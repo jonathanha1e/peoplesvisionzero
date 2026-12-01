@@ -63,13 +63,16 @@
   .chip { --c: #555; border: 2px solid var(--c); color: var(--c); background: #fff; border-radius: 999px;
     padding: 3px 12px; font-size: 14px; font-weight: 700; cursor: pointer; }
   .chip[aria-pressed=true] { background: var(--c); color: #fff; }
+  .quick { display: inline-flex; gap: 12px; align-items: center; }
+  .linkbtn { background: none; border: 0; padding: 0; cursor: pointer; font-size: 14px; font-weight: 700; color: var(--ink);
+    text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
 
   /* where picker */
   .picker-btn { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 260px; max-width: 340px;
     border: 2px solid var(--ink); border-radius: 0; padding: 6px 10px; background: #fff; cursor: pointer; min-height: 38px; text-align: left; font-weight: 700; color: var(--ink); }
   .picker-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .picker-btn.on { background: var(--accent); }
-  .picker { position: absolute; top: calc(100% + 4px); left: 0; width: 380px; max-width: calc(100vw - 30px); max-height: 70vh;
+  .picker { position: absolute; top: calc(100% + 4px); right: 0; width: 400px; max-width: calc(100vw - 30px); max-height: 70vh;
     display: flex; flex-direction: column; background: #fff; border: 2px solid var(--ink);
     box-shadow: 5px 5px 0 var(--ink); z-index: 1100; }
   .picker-top { padding: 10px; border-bottom: 2px solid var(--ink); display: flex; gap: 6px; }
@@ -90,7 +93,7 @@
   .tree .n { margin-left: auto; color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
   .tree .n.has { color: var(--ink); font-weight: 700; background: var(--accent); padding: 0 6px; }
   .tree input[type=checkbox] { margin: 0; accent-color: var(--ink); }
-  .picker-foot { padding: 8px 10px; border-top: 2px solid var(--ink); display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; color: var(--muted); }
+  .picker-foot { padding: 8px 10px; border-top: 2px solid var(--ink); display: flex; flex-wrap: wrap; gap: 6px; justify-content: space-between; align-items: center; font-size: 13.5px; color: var(--muted); }
 
   /* address */
   .addr { min-width: 280px; flex: 1; }
@@ -249,7 +252,7 @@
         <div class="picker" id="picker" hidden>
           <div class="picker-top"><input type="search" id="pickerQ" placeholder="Find a city or neighborhood council…"></div>
           <div class="tree" id="tree"></div>
-          <div class="picker-foot"><span id="pickerCount"></span><span><button class="btn btn-small" id="pickerClear">Clear</button> <button class="btn btn-small btn-dark" id="pickerDone">Done</button></span></div>
+          <div class="picker-foot"><span id="pickerCount"></span><span><button class="btn btn-small" id="pickerAll">Select all</button> <button class="btn btn-small" id="pickerClear">Select none</button> <button class="btn btn-small btn-dark" id="pickerDone">Done</button></span></div>
         </div>
       </div>
       <div class="field">
@@ -279,6 +282,7 @@
     <div class="row">
       <span class="lbl">Topics</span>
       <div class="chips" id="topics"></div>
+      <span class="quick"><button type="button" class="linkbtn" id="topicsAll">Select all</button><button type="button" class="linkbtn" id="topicsNone">Select none</button></span>
     </div>
   </div>
 </div>
@@ -317,7 +321,9 @@
    MAILCHIMP_TAG_ID (optional): the number of an "Urbanist Watch" tag.            */
 const MAILCHIMP_FORM_URL = "https://peoplesvisionzero.us19.list-manage.com/subscribe/post?u=d258001d853d549ecb7afdbc9&id=13928e010b";
 const MAILCHIMP_TAG_ID = "";
-/* Address suggestions come from Photon (OpenStreetMap data, photon.komoot.io). */
+/* Address suggestions: Esri World Geocoder (house-number autocomplete from the first digit),
+   falling back to Photon (OpenStreetMap, photon.komoot.io) if Esri is unavailable. */
+const ESRI_GEOCODER = "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/";
 const GEOCODER = "https://photon.komoot.io/api/";
 const LA_BBOX = "-118.95,33.70,-117.64,34.82";
 /* ==================== */
@@ -420,7 +426,10 @@ function setupPicker() {
   const open = (v) => { panel.hidden = !v; btn.setAttribute("aria-expanded", v); if (v) { renderTree(); $("#pickerQ").focus(); } };
   btn.onclick = (e) => { e.stopPropagation(); open(panel.hidden); };
   $("#pickerDone").onclick = () => open(false);
-  $("#pickerClear").onclick = () => { state.places.clear(); renderTree(); render(); };
+  // With a search typed, Select all / none apply to the matching places only.
+  const shownLeaves = () => [...$("#tree").querySelectorAll("[data-leaf]")].map((c) => c.dataset.leaf);
+  $("#pickerAll").onclick = () => { ($("#pickerQ").value.trim() ? shownLeaves() : ALL()).forEach((l) => state.places.add(l)); renderTree(); render(); };
+  $("#pickerClear").onclick = () => { if ($("#pickerQ").value.trim()) shownLeaves().forEach((l) => state.places.delete(l)); else state.places.clear(); renderTree(); render(); };
   $("#pickerQ").oninput = renderTree;
   panel.onclick = (e) => e.stopPropagation();
   document.addEventListener("click", () => open(false));
@@ -499,35 +508,60 @@ function setupAddress() {
   const inp = $("#addr"), box = $("#sugg");
   let t, results = [], act = -1, ctrl;
   const close = () => { box.hidden = true; inp.setAttribute("aria-expanded", "false"); act = -1; };
-  const fmt = (p) => {
-    const line1 = [p.housenumber, p.street || p.name].filter(Boolean).join(" ");
+  const photonFmt = (p) => {
+    const line1 = [p.housenumber, p.street || p.name].filter(Boolean).join(" ") || p.name || "";
     const line2 = [p.city || p.district || p.county, p.postcode].filter(Boolean).join(", ");
-    return { line1: line1 || p.name || "", line2 };
+    return { line1, line2 };
   };
   const draw = () => {
     if (!results.length) { close(); return; }
-    box.innerHTML = results.map((r, i) => { const f = fmt(r.properties);
-      return `<button role="option" data-i="${i}" class="${i === act ? "act" : ""}">${esc(f.line1)} <small>${esc(f.line2)}</small></button>`; }).join("") +
-      `<div class="src">Suggestions from OpenStreetMap</div>`;
+    box.innerHTML = results.map((r, i) =>
+      `<button role="option" data-i="${i}" class="${i === act ? "act" : ""}">${esc(r.line1)} <small>${esc(r.line2)}</small></button>`).join("") +
+      `<div class="src">Suggestions from ${results[0].src}</div>`;
     box.hidden = false; inp.setAttribute("aria-expanded", "true");
   };
-  const choose = (i) => {
+  async function esriSuggest(q, signal) {
+    const u = `${ESRI_GEOCODER}suggest?f=json&maxSuggestions=6&countryCode=USA&location=-118.3,34.05&searchExtent=${LA_BBOX}` +
+      `&category=${encodeURIComponent("Address,Postal,Street Name,Neighborhood,City")}&text=${encodeURIComponent(q)}`;
+    const d = await (await fetch(u, { signal })).json();
+    if (!d.suggestions) throw new Error("esri");
+    return d.suggestions.map((x) => {
+      const [line1, ...rest] = x.text.replace(/, USA$/, "").split(", ");
+      return { src: "Esri", line1, line2: rest.join(", "), text: x.text, magicKey: x.magicKey };
+    });
+  }
+  async function photonSuggest(q, signal) {
+    const d = await (await fetch(`${GEOCODER}?q=${encodeURIComponent(q)}&limit=6&lang=en&bbox=${LA_BBOX}`, { signal })).json();
+    return (d.features || []).map((f) => ({ src: "OpenStreetMap", ...photonFmt(f.properties), coords: f.geometry.coordinates }));
+  }
+  async function locate(r) {
+    if (r.coords) return r.coords;
+    const u = `${ESRI_GEOCODER}findAddressCandidates?f=json&maxLocations=1&SingleLine=${encodeURIComponent(r.text)}&magicKey=${encodeURIComponent(r.magicKey)}`;
+    const c = (await (await fetch(u)).json()).candidates?.[0];
+    if (!c) throw new Error("not found");
+    return [c.location.x, c.location.y];
+  }
+  const choose = async (i) => {
     const r = results[i]; if (!r) return;
-    const f = fmt(r.properties); inp.value = [f.line1, f.line2].filter(Boolean).join(", ");
-    close(); const [lon, lat] = r.geometry.coordinates; showReps(inp.value, lon, lat);
+    inp.value = [r.line1, r.line2].filter(Boolean).join(", ");
+    close();
+    try { const [lon, lat] = await locate(r); showReps(inp.value, lon, lat); }
+    catch { alert("Couldn't find that address. Try picking another suggestion."); }
   };
   inp.oninput = () => {
     clearTimeout(t);
     const q = inp.value.trim();
-    if (q.length < 3) { results = []; close(); return; }
+    // Start suggesting from the first digit of a house number; otherwise after 3 letters.
+    if (!q || (!/^\d/.test(q) && q.length < 3)) { results = []; close(); return; }
     t = setTimeout(async () => {
       ctrl?.abort(); ctrl = new AbortController();
-      try {
-        const u = `${GEOCODER}?q=${encodeURIComponent(q)}&limit=6&lang=en&bbox=${LA_BBOX}`;
-        const d = await (await fetch(u, { signal: ctrl.signal })).json();
-        results = d.features || []; act = -1; draw();
-      } catch (e) { if (e.name !== "AbortError") { results = []; close(); } }
-    }, 280);
+      try { results = await esriSuggest(q, ctrl.signal); }
+      catch (e) {
+        if (e.name === "AbortError") return;
+        try { results = await photonSuggest(q, ctrl.signal); } catch (e2) { if (e2.name === "AbortError") return; results = []; }
+      }
+      act = -1; draw();
+    }, 180);
   };
   inp.onkeydown = (e) => {
     if (box.hidden) return;
@@ -568,6 +602,9 @@ function writeHash() {
 function buildControls() {
   $("#topics").innerHTML = Object.entries(DATA.topics).map(([k, label]) =>
     `<button class="chip" data-t="${k}" style="--c:${TOPIC_COLORS[k] || "#555"}" aria-pressed="${state.topics.has(k)}">${esc(label)}</button>`).join("");
+  const setTopics = (keys) => { state.topics = new Set(keys); $("#topics").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", state.topics.has(c.dataset.t))); render(); };
+  $("#topicsAll").onclick = () => setTopics(Object.keys(DATA.topics));
+  $("#topicsNone").onclick = () => setTopics([]);
   $("#topics").onclick = (e) => {
     const b = e.target.closest(".chip"); if (!b) return;
     const t = b.dataset.t; state.topics.has(t) ? state.topics.delete(t) : state.topics.add(t);
@@ -932,13 +969,13 @@ function renderPrefs() {
   const nc = myNC();
   $("#prefs").innerHTML = `
     <fieldset><legend>Areas</legend>
-      <div class="quick"><button type="button" data-all="area">All</button><button type="button" data-none="area">None</button></div>
+      <div class="quick"><button type="button" data-all="area">Select all</button><button type="button" data-none="area">Select none</button></div>
       ${Object.keys(EPREFS.areas).map((a) => `<label><input type="checkbox" name="area" value="${esc(a)}" ${all || areas.has(a) ? "checked" : ""}> ${esc(a)}</label>`).join("")}
       <div class="mync"><label><input type="checkbox" name="mync" ${nc ? "checked" : "disabled"}> Always include my neighborhood council${nc ? `: <b>${esc(nc)}</b>` : ""}</label>
       ${nc ? "" : `<p class="tiny">Type your address in “Who represents you?” above to add your own council.</p>`}</div>
     </fieldset>
     <fieldset><legend>Topics</legend>
-      <div class="quick"><button type="button" data-all="topic">All</button><button type="button" data-none="topic">None</button></div>
+      <div class="quick"><button type="button" data-all="topic">Select all</button><button type="button" data-none="topic">Select none</button></div>
       ${Object.entries(EPREFS.topics).map(([k, label]) => `<label><input type="checkbox" name="topic" value="${k}" ${topics.has(k) ? "checked" : ""}> ${esc(label)}</label>`).join("")}
     </fieldset>
     <fieldset><legend>How often</legend>
