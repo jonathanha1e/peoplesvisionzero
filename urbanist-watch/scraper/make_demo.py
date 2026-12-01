@@ -72,11 +72,13 @@ def add(agency, region, subregion, body, day, pending=False):
 
 
 for s in cfg["sources"]:
-    if s["platform"] == "nc_inbox":
+    if s["platform"] == "nc_inbox" or s.get("enabled") is False:
         continue
-    for _ in range(random.randint(2, 4)):
+    big = s["region"] in ("Countywide",)
+    for _ in range(random.randint(2, 4) if big else random.choice([0, 1, 1, 2])):
         add(s["name"], s["region"], s["subregion"], random.choice(BODIES), random.randint(-25, 50))
-    add(s["name"], s["region"], s["subregion"], "City Council", random.randint(20, 60), pending=True)
+    if big or random.random() < 0.2:
+        add(s["name"], s["region"], s["subregion"], "City Council", random.randint(20, 60), pending=True)
 
 for c in random.sample(nc_names, 30):
     add(c["name"], "City of Los Angeles", c["subregion"], random.choice(BODIES[2:]), random.randint(-20, 45))
@@ -90,7 +92,8 @@ out = {
     "demo": True,
     "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     "regions": cfg["regions"], "topics": topics,
-    "sources": [{"name": s["name"], "ok": True} for s in cfg["sources"]],
+    "sources": [{"name": s["name"], "region": s["region"], "subregion": s["subregion"],
+                 "ok": None if s.get("enabled") is False else True, "note": s.get("_note", "")} for s in cfg["sources"]],
     "meetings": meetings,
 }
 path = os.path.join(HERE, "..", "data", "demo.json")

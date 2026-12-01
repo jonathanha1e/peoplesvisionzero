@@ -40,6 +40,21 @@ NUM_RE = re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](\d{4})\b")
 TIME_RE = re.compile(r"\b(\d{1,2}):(\d{2})\s*([AP])\.?M\.?", re.I)
 
 
+# Other agencies we get by email (cities without a public agenda feed). Each "inbox" source in
+# sources.json lists "inbox_match": words found in the sender address or subject of its emails,
+# and "confirm_hosts": the only hosts whose subscription-confirm links we will follow.
+with open(os.path.join(HERE, "sources.json"), encoding="utf-8") as f:
+    INBOX_SOURCES = [s for s in json.load(f)["sources"] if s["platform"] == "inbox" and s.get("inbox_match")]
+CONFIRM_HOSTS = {"ens2.lacity.org"} | {h.lower() for s in INBOX_SOURCES for h in s.get("confirm_hosts", [])}
+
+
+def _inbox_source(sender: str, subject: str) -> dict | None:
+    hay = f"{sender} {subject}".lower()
+    # Longest match wins, so "City of Bell Gardens" isn't filed under "City of Bell".
+    hits = [(len(w), s) for s in INBOX_SOURCES for w in s["inbox_match"] if w.lower() in hay]
+    return max(hits, key=lambda h: h[0])[1] if hits else None
+
+
 def enabled() -> bool:
     return bool(os.environ.get("NC_IMAP_USERNAME") and os.environ.get("NC_IMAP_APP_PASSWORD"))
 
@@ -97,7 +112,7 @@ def _confirm_subscription(msg) -> None:
             continue
         txt = html.unescape(payload.decode(part.get_content_charset() or "utf-8", errors="replace"))
         for link in URL_RE.findall(txt):
-            if urlparse(link).hostname == "ens2.lacity.org" and re.search(r"confirm|verify|activate", link, re.I):
+            if (urlparse(link).hostname or "").lower() in CONFIRM_HOSTS and re.search(r"confirm|verify|activate|optin|opt-in", link, re.I):
                 try:
                     get(link)
                     print(f"   confirmed subscription: {link[:80]}")
@@ -139,9 +154,12 @@ def collect(data_dir: str) -> list[dict]:
         msg = email.message_from_bytes(raw)
         subject = " ".join(str(msg.get("Subject") or "").split())
         domain = (re.search(r"@([\w.-]+)", msg.get("From") or "") or [None, "?"])[1].lower()
+        other = None
         if sender not in (msg.get("From") or "").lower():
-            print(f"   - ignored (from {domain}): {subject[:80]}")
-            continue
+            other = _inbox_source(msg.get("From") or "", subject)
+            if not other:
+                print(f"   - ignored (from {domain}): {subject[:80]}")
+                continue
         _confirm_subscription(msg)  # no-op unless it's a city "please confirm" email
         try:
             received = parsedate_to_datetime(msg.get("Date")).date().isoformat()
@@ -164,7 +182,8 @@ def collect(data_dir: str) -> list[dict]:
         if not pdfs and _SKIP_SUBJECT.search(subject):
             print(f"   - subscription notice: {subject[:80]}")
             continue  # a subscription/confirmation notice, not an agenda
-        council = _council(subject + " " + body_text[:2000])
+        council = ({"name": other["name"], "subregion": other["subregion"], "region": other["region"], "source": other["id"]}
+                   if other else _council(subject + " " + body_text[:2000]))
         if not pdfs and body_text.strip():
             # Some lists email a link to a web page (or the agenda itself) instead of a PDF.
             from fetch import html_to_text
@@ -188,12 +207,12 @@ def collect(data_dir: str) -> list[dict]:
                 "name": re.sub(r"(?i)^(ens|fw|fwd)\s*:\s*", "", subject).strip()[:80] or "Neighborhood Council",
                 "subregion": "Citywide"}
             key = page if link != "__body__" else None
-            mid = "nc-" + re.sub(r"\W+", "", (key or f"{u}-{len(text)}"))[-40:]
+            mid = (council.get("source") or "nc") + "-" + re.sub(r"\W+", "", (key or f"{u}-{len(text)}"))[-40:]
             by_id[mid] = {
                 "id": mid,
-                "agency": "City of Los Angeles" if council.get("board") else council["name"],
-                "body": council["name"] if council.get("board") else _title(text, subject),
-                "region": "City of Los Angeles",
+                "agency": council["name"] if council.get("source") else "City of Los Angeles" if council.get("board") else council["name"],
+                "body": _title(text, subject) if council.get("source") or not council.get("board") else council["name"],
+                "region": council.get("region", "City of Los Angeles"),
                 "subregion": council["subregion"],
                 "start": _meeting_start(text, received),
                 "location": find_in_person(text),

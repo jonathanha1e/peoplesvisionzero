@@ -70,7 +70,7 @@ def scan_meeting(src, ev) -> dict:
     if ev.get("EventAgendaFile") and (not raw or not online):
         try:
             blob = get(ev["EventAgendaFile"]).content
-            text = pdf_to_text(blob, max_pages=None if not raw else 4)
+            text = pdf_to_text(blob, max_pages=40 if not raw else 4)
             online = online or find_online(text[:15000], pdf_links(blob))
             if not raw:
                 items = tag_blocks(split_blocks(text))

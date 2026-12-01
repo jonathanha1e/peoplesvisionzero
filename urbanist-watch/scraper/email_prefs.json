@@ -29,25 +29,124 @@
     "Harbor NCs": {
       "nc_subregion": "Harbor"
     },
-    "Culver City": {
+    "Westside cities (Santa Monica WeHo Beverly Hills Culver City)": {
       "subregions": [
-        "Culver City"
+        "Beverly Hills",
+        "Culver City",
+        "Santa Monica",
+        "West Hollywood"
       ]
     },
-    "South Bay (Redondo & Manhattan Beach)": {
+    "South Bay cities": {
       "subregions": [
+        "Carson",
+        "El Segundo",
+        "Gardena",
+        "Hawthorne",
+        "Hermosa Beach",
+        "Inglewood",
+        "Lawndale",
+        "Lomita",
+        "Manhattan Beach",
+        "Palos Verdes Estates",
+        "Rancho Palos Verdes",
         "Redondo Beach",
-        "Manhattan Beach"
+        "Rolling Hills",
+        "Rolling Hills Estates",
+        "Torrance"
       ]
     },
-    "Long Beach": {
+    "Gateway Cities (incl. Long Beach)": {
       "subregions": [
-        "Long Beach"
+        "Artesia",
+        "Avalon",
+        "Bell",
+        "Bell Gardens",
+        "Bellflower",
+        "Cerritos",
+        "Commerce",
+        "Compton",
+        "Cudahy",
+        "Downey",
+        "Hawaiian Gardens",
+        "Huntington Park",
+        "La Habra Heights",
+        "La Mirada",
+        "Lakewood",
+        "Long Beach",
+        "Lynwood",
+        "Maywood",
+        "Montebello",
+        "Norwalk",
+        "Paramount",
+        "Pico Rivera",
+        "Santa Fe Springs",
+        "Signal Hill",
+        "South Gate",
+        "Vernon",
+        "Whittier"
       ]
     },
-    "Pomona": {
+    "San Gabriel Valley cities": {
       "subregions": [
-        "Pomona"
+        "Alhambra",
+        "Arcadia",
+        "Azusa",
+        "Baldwin Park",
+        "Bradbury",
+        "Claremont",
+        "Covina",
+        "Diamond Bar",
+        "Duarte",
+        "El Monte",
+        "Glendora",
+        "Industry",
+        "Irwindale",
+        "La Puente",
+        "La Verne",
+        "Monrovia",
+        "Monterey Park",
+        "Pasadena",
+        "Pomona",
+        "Rosemead",
+        "San Dimas",
+        "San Gabriel",
+        "San Marino",
+        "Sierra Madre",
+        "South El Monte",
+        "South Pasadena",
+        "Temple City",
+        "Walnut",
+        "West Covina"
+      ]
+    },
+    "Burbank Glendale & San Fernando": {
+      "subregions": [
+        "Burbank",
+        "Glendale",
+        "La Canada Flintridge",
+        "San Fernando"
+      ]
+    },
+    "North County (Santa Clarita & Antelope Valley)": {
+      "subregions": [
+        "Lancaster",
+        "Palmdale",
+        "Santa Clarita"
+      ]
+    },
+    "Malibu & Las Virgenes": {
+      "subregions": [
+        "Agoura Hills",
+        "Calabasas",
+        "Hidden Hills",
+        "Malibu",
+        "Westlake Village"
+      ]
+    },
+    "Unincorporated LA County": {
+      "subregions": [
+        "Unincorporated LA County"
       ]
     }
   },

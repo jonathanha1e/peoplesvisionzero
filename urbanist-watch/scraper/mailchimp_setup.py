@@ -1,5 +1,6 @@
 """One-time Mailchimp setup for Urbanist Watch email preferences. Safe to re-run:
-it only adds what's missing and never deletes or edits existing contacts.
+it adds what's missing, removes group options nobody has picked that we no longer offer,
+and never deletes or edits contacts.
 
 Creates in the audience:
   - group categories "Areas" (checkboxes), "Topics" (checkboxes), "Look-ahead" (radio)
@@ -45,8 +46,12 @@ def main():
             print(f"Created group category '{title}'")
         else:
             print(f"Group category '{title}' already exists")
-        have = {i["name"] for i in mc("GET", f"/lists/{list_id}/interest-categories/{cat['id']}/interests",
-                                       params={"count": 60})["interests"]}
+        existing = mc("GET", f"/lists/{list_id}/interest-categories/{cat['id']}/interests", params={"count": 60})["interests"]
+        have = {i["name"] for i in existing}
+        for i in existing:  # retire options we no longer offer, but only if nobody has picked them
+            if i["name"] not in options and str(i.get("subscriber_count", "0")) == "0":
+                mc("DELETE", f"/lists/{list_id}/interest-categories/{cat['id']}/interests/{i['id']}")
+                print(f"   - removed unused option {i['name']}")
         for i, name in enumerate(options):
             if name not in have:
                 mc("POST", f"/lists/{list_id}/interest-categories/{cat['id']}/interests",

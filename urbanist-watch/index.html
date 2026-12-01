@@ -90,6 +90,8 @@
   .field .tree .leaf { color: var(--ink); font-weight: 400; }
   .tree .leaf { display: flex; align-items: center; gap: 6px; padding: 3px 6px 3px 22px; font-size: 14.5px; cursor: pointer; }
   .tree .lvl2 .leaf { padding-left: 38px; }
+  .tree .leaf.off { color: var(--muted); }
+  .tree .leaf.off small { font-size: 11.5px; }
   .tree .gq { display: inline-flex; gap: 6px; margin-left: 8px; }
   .tree .gq button { border: 0; background: none; padding: 0; font-size: 12.5px; font-weight: 700; color: var(--muted); cursor: pointer;
     text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
@@ -213,6 +215,9 @@
   .subscribe .alt a { color: var(--ink); font-weight: 700; }
   footer { color: var(--muted); font-size: 13px; margin-top: 30px; padding-top: 14px; border-top: 2px solid var(--line); line-height: 1.6; }
   footer .src { display: inline-block; margin-right: 10px; }
+  footer .srcs summary { cursor: pointer; margin-bottom: 6px; }
+  footer .srcgrp { margin: 4px 0; }
+  footer .tiny { font-size: 12px; }
   .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; vertical-align: 1px; }
 
   @media (max-width: 640px) {
@@ -363,6 +368,8 @@ function buildTree() {
     (NC_BY_SUB[m.subregion] ||= []).push(m.agency); // NCs without a map shape
   Object.values(NC_BY_SUB).forEach((a) => a.sort());
   NC_NAMES = new Set(Object.values(NC_BY_SUB).flat());
+  const live = new Set(DATA.sources.filter((s) => s.ok !== null).map((s) => s.subregion));
+  UNCOVERED = new Set(Object.entries(DATA.regions).filter(([r]) => r !== LA_CITY).flatMap(([, subs]) => subs).filter((x) => !live.has(x)));
   TREE = Object.entries(DATA.regions).map(([region, subs]) => {
     if (region === LA_CITY) return { name: region, groups: [
       { name: "Citywide", leaves: [LA_CITY_LEAF] },
@@ -370,6 +377,7 @@ function buildTree() {
     return { name: region, leaves: subs };
   });
 }
+let UNCOVERED = new Set(); // places listed in regions with no working source yet
 const allLeaves = (node) => node.leaves ? node.leaves : node.groups.flatMap((g) => g.leaves);
 const ALL = () => TREE.flatMap(allLeaves);
 
@@ -387,7 +395,8 @@ function renderTree() {
   };
   const leafHtml = (l) => {
     const n = upcomingCount(l);
-    return `<label class="leaf"><input type="checkbox" data-leaf="${esc(l)}" ${state.places.has(l) ? "checked" : ""}> ${esc(l)}<span class="n ${n ? "has" : ""}">${n || ""}</span></label>`;
+    const off = UNCOVERED.has(l);
+    return `<label class="leaf${off ? " off" : ""}"${off ? ' title="We don\'t have this city\'s agendas yet"' : ""}><input type="checkbox" data-leaf="${esc(l)}" ${state.places.has(l) ? "checked" : ""}> ${esc(l)}${off ? ' <small>(not covered yet)</small>' : ""}<span class="n ${n ? "has" : ""}">${n || ""}</span></label>`;
   };
   const match = (l) => !q || l.toLowerCase().includes(q);
   const gq = (key) => `<span class="gq"><button type="button" data-gall="${esc(key)}" title="Select every place in this group">all</button><button type="button" data-gnone="${esc(key)}" title="Unselect every place in this group">none</button></span>`;
@@ -488,7 +497,7 @@ function whoRepresents(lon, lat) {
   for (const f of GEO.features) if (!hit[f.properties.kind] && inGeom([lon, lat], f.geometry)) hit[f.properties.kind] = f.properties;
   return hit;
 }
-const TRACKED = () => new Set(Object.entries(DATA.regions).filter(([r]) => r !== LA_CITY && r !== "Countywide").flatMap(([, s]) => s));
+const TRACKED = () => new Set(DATA.sources.filter((s) => s.ok !== null && s.region !== LA_CITY && s.region !== "Countywide").map((s) => s.subregion));
 
 function showReps(label, lon, lat) {
   const h = whoRepresents(lon, lat);
@@ -967,8 +976,14 @@ document.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.
 
 function footer() {
   const upd = new Date(DATA.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
-  const src = DATA.sources.map((s) => `<span class="src"><span class="dot" style="background:${s.ok ? "#2a9d55" : s.ok === false ? "#c0122f" : "#bbb"}"></span>${esc(s.name)}${s.ok === null ? " (coming soon)" : s.ok === false ? " (unavailable this update)" : ""}</span>`).join("");
-  $("#footer").innerHTML = `<p><b>Agencies we check:</b> ${src}</p>
+  const dot = (s) => `<span class="src"><span class="dot" style="background:${s.ok ? "#2a9d55" : s.ok === false ? "#c0122f" : "#bbb"}"></span>${esc(s.name)}${s.ok === null ? ` (${esc(s.note && s.note.length < 40 ? s.note : "coming soon")})` : s.ok === false ? " (unavailable this update)" : ""}</span>`;
+  const byRegion = {};
+  for (const s of DATA.sources) (byRegion[s.region || "Other"] ||= []).push(s);
+  const live = DATA.sources.filter((s) => s.ok).length;
+  const groups = Object.keys(DATA.regions).concat(Object.keys(byRegion).filter((r) => !(r in DATA.regions)))
+    .filter((r) => byRegion[r]).map((r) => `<p class="srcgrp"><b>${esc(r)}:</b> ${byRegion[r].map(dot).join("")}</p>`).join("");
+  $("#footer").innerHTML = `<details class="srcs"><summary><b>Agencies we check</b> — ${live} of ${DATA.sources.length} working this update</summary>${groups}
+    <p class="tiny"><span class="dot" style="background:#2a9d55"></span>checked this update · <span class="dot" style="background:#c0122f"></span>site was down this update · <span class="dot" style="background:#bbb"></span>not covered yet</p></details>
     <p>Updated ${esc(upd)}. Meetings are found by searching official agendas for keywords, so double-check the agenda before you go — times and items can change, and some relevant items may be worded in ways we miss.
     Address lookup uses Esri and OpenStreetMap; boundaries from the City and County of Los Angeles.
     A project of <a href="https://peoplesvisionzero.org" target="_top">Peoples Vision Zero</a>.</p>`;

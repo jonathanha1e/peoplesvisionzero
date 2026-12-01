@@ -20,7 +20,7 @@ _ONLINE_WORDS = re.compile(r"\bzoom\b|teleconference|virtual(?:ly)? meeting|join
 
 
 def _clean(url: str) -> str:
-    return url.rstrip(".,;:")
+    return url.rstrip(".,;:?")
 
 
 def find_online(text: str, links=()) -> dict | None:

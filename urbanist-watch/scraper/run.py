@@ -13,6 +13,11 @@ from datetime import date, datetime, timedelta, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
 
+import civicclerk
+import civicplus
+import escribe
+import iqm2
+import granicus
 import legistar
 import nc_inbox
 import primegov
@@ -22,7 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
 SITE_URL = os.environ.get("SITE_URL", "https://peoplesvisionzero.org/urbanist-watch")
 PAST_DAYS, FUTURE_DAYS = 30, 120
-PLATFORMS = {"legistar": legistar, "primegov": primegov}
+PLATFORMS = {"legistar": legistar, "primegov": primegov, "civicclerk": civicclerk, "civicplus": civicplus, "granicus": granicus, "escribe": escribe, "iqm2": iqm2}
 # Bodies worth showing even before their agenda is posted, so people can plan ahead.
 import re
 KEY_BODIES = re.compile(r"city council|board of (directors|supervisors)|planning|transportation|traffic|mobility|"
@@ -41,7 +46,7 @@ def scan_source(src, start, end):
             print(f"   ! {src['id']}: {e}")
             return None
 
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=3) as pool:
         for rec in pool.map(one, meetings):
             if rec is None:
                 continue
@@ -213,37 +218,50 @@ def main():
     only = set(args.only.split(",")) if args.only else None
 
     meetings, status = [], []
-    for src in cfg["sources"]:
-        if only and src["id"] not in only:
-            continue
-        print(f"→ {src['name']}")
+    import threading
+    _inbox_lock, _inbox = threading.Lock(), []
+
+    def inbox_meetings():
+        """Read the agenda inbox once per run; NC and city 'inbox' sources share it."""
+        with _inbox_lock:
+            if not _inbox:
+                _inbox.append(nc_inbox.collect(DATA))
+        return _inbox[0]
+
+    def run_one(src):
+        """Scan one agency. Returns (meetings, status line, log lines)."""
+        base = {"name": src["name"], "region": src.get("region"), "subregion": src.get("subregion"),
+                "how": "email" if src["platform"] in ("nc_inbox", "inbox") else "website"}
         if src.get("enabled") is False:
-            status.append({"name": src["name"], "ok": None, "note": "not available yet"})
-            print("   (skipped: disabled in sources.json)")
-            continue
+            return [], {**base, "ok": None, "note": src.get("_note", "not available yet")}
         try:
-            if src["platform"] == "nc_inbox":
+            if src["platform"] in ("nc_inbox", "inbox"):
                 if not nc_inbox.enabled():
-                    status.append({"name": src["name"], "ok": None, "note": "not set up yet"})
-                    print("   (skipped: inbox not configured)")
-                    continue
-                found = [m for m in nc_inbox.collect(DATA) if m["items"]
+                    return [], {**base, "ok": None, "note": "not set up yet"}
+                prefix = "nc-" if src["platform"] == "nc_inbox" else src["id"] + "-"
+                found = [m for m in inbox_meetings() if m["id"].startswith(prefix) and m["items"]
                          and start.isoformat() <= (m["start"] or "")[:10] <= end.isoformat()]
                 checked = len(found)
             else:
                 found, checked = scan_source(src, start, end)
-            meetings += found
-            status.append({"name": src["name"], "ok": True, "checked": checked, "flagged": sum(1 for m in found if m["items"])})
-            print(f"   {checked} meetings checked, {sum(1 for m in found if m['items'])} flagged")
+            n = sum(1 for m in found if m["items"])
+            print(f"→ {src['name']}: {checked} meetings checked, {n} flagged")
+            return found, {**base, "ok": True, "checked": checked, "flagged": n}
         except Exception as e:
-            print(f"   ! source failed: {e}")
-            status.append({"name": src["name"], "ok": False, "note": str(e)[:200]})
+            print(f"→ {src['name']}: ! source failed: {e}")
             # keep whatever we had from this source last time rather than dropping it
-            meetings += [m for m in previous.values() if m["id"].startswith(src["id"] + "-")]
+            return ([m for m in previous.values() if m["id"].startswith(src["id"] + "-")],
+                    {**base, "ok": False, "note": str(e)[:200]})
+
+    todo = [s for s in cfg["sources"] if not only or s["id"] in only]
+    with ThreadPoolExecutor(max_workers=4) as pool:  # agencies in parallel (each also reads 3 agendas at once)
+        for found, st in pool.map(run_one, todo):
+            meetings += found
+            status.append(st)
 
     if only:  # partial run: keep the other sources' previous results
         ran = {s["id"] for s in cfg["sources"] if s["id"] in only}
-        meetings += [m for m in previous.values() if m["id"].split("-")[0] not in ran]
+        meetings += [m for m in previous.values() if not any(m["id"].startswith(r + "-") for r in ran)]
         names = {s["name"] for s in status}
         order = [s["name"] for s in cfg["sources"]]
         status += [s for s in prev.get("sources", []) if s["name"] not in names]

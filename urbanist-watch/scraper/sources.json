@@ -1,44 +1,2031 @@
 {
-  "_help": "Each entry is one government agency whose meeting agendas get checked. 'platform' is the agenda software the agency uses (legistar or primegov); 'client' is that agency's name inside it. 'region' and 'subregion' control the geography filter on the page. 'skip_bodies' hides committees whose names contain any of these words.",
-
-  "regions": {
-    "Countywide": ["LA Metro", "LA County"],
-    "City of Los Angeles": ["Citywide", "San Fernando Valley", "Central LA & Hollywood", "East & Northeast LA", "South LA", "Westside (City of LA)", "Harbor"],
-    "Westside": ["Culver City"],
-    "South Bay": ["Redondo Beach", "Manhattan Beach"],
-    "Gateway Cities": ["Long Beach"],
-    "San Gabriel Valley": ["Pomona"]
-  },
-
-  "sources": [
-    {"id": "metro", "name": "LA Metro", "platform": "legistar", "client": "metro",
-     "region": "Countywide", "subregion": "LA Metro",
-     "skip_bodies": ["(SAP)", "Test", "Taxpayer Oversight", "Ethics"]},
-
-    {"id": "lacounty", "name": "LA County", "platform": "legistar", "client": "lacounty",
-     "region": "Countywide", "subregion": "LA County", "skip_bodies": ["Sanitation"]},
-
-    {"id": "lacity", "name": "City of Los Angeles", "platform": "primegov", "client": "lacity",
-     "region": "City of Los Angeles", "subregion": "Citywide", "skip_bodies": ["- SAP", "Personnel"],
-     "enabled": false, "_note": "LA City moved to lms.lacity.gov in Nov 2026, which blocks automated access. Old PrimeGov feed stopped Oct 28. Re-enable if a public feed appears."},
-
-    {"id": "longbeach", "name": "City of Long Beach", "platform": "primegov", "client": "longbeach",
-     "region": "Gateway Cities", "subregion": "Long Beach", "skip_bodies": ["Civil Service", "Ethics"]},
-
-    {"id": "culvercity", "name": "Culver City", "platform": "legistar", "client": "culver-city",
-     "region": "Westside", "subregion": "Culver City", "skip_bodies": ["Civil Service", "Cultural Affairs", "Performing Arts"]},
-
-    {"id": "redondo", "name": "Redondo Beach", "platform": "legistar", "client": "redondo",
-     "region": "South Bay", "subregion": "Redondo Beach", "skip_bodies": ["Budget", "Cultural Arts", "Library"]},
-
-    {"id": "manhattanbeach", "name": "Manhattan Beach", "platform": "legistar", "client": "manhattanbeach",
-     "region": "South Bay", "subregion": "Manhattan Beach", "skip_bodies": ["Cultural Arts", "Library"]},
-
-    {"id": "pomona", "name": "Pomona", "platform": "legistar", "client": "pomona",
-     "region": "San Gabriel Valley", "subregion": "Pomona", "skip_bodies": ["Ethics", "Assessment District"]},
-
-    {"id": "nc", "name": "LA Neighborhood Councils & City commissions", "platform": "nc_inbox",
-     "region": "City of Los Angeles", "subregion": "by council",
-     "_note": "Only runs once NC_IMAP_USERNAME / NC_IMAP_APP_PASSWORD are set up. See README."}
+ "_help": "Each entry is one government agency whose meeting agendas get checked. 'platform' is the agenda software the agency uses (legistar, primegov, civicclerk, civicplus, granicus, escribe, iqm2; 'inbox' = read from email); 'client' is that agency's name inside it. 'region' and 'subregion' control the geography filter on the page. 'skip_bodies' hides committees whose names contain any of these words.",
+ "regions": {
+  "Countywide": [
+   "LA Metro",
+   "LA County"
+  ],
+  "City of Los Angeles": [
+   "Citywide",
+   "San Fernando Valley",
+   "Central LA & Hollywood",
+   "East & Northeast LA",
+   "South LA",
+   "Westside (City of LA)",
+   "Harbor"
+  ],
+  "Westside": [
+   "Beverly Hills",
+   "Culver City",
+   "Santa Monica",
+   "West Hollywood"
+  ],
+  "South Bay": [
+   "Carson",
+   "El Segundo",
+   "Gardena",
+   "Hawthorne",
+   "Hermosa Beach",
+   "Inglewood",
+   "Lawndale",
+   "Lomita",
+   "Manhattan Beach",
+   "Palos Verdes Estates",
+   "Rancho Palos Verdes",
+   "Redondo Beach",
+   "Rolling Hills",
+   "Rolling Hills Estates",
+   "Torrance"
+  ],
+  "Gateway Cities": [
+   "Artesia",
+   "Avalon",
+   "Bell",
+   "Bell Gardens",
+   "Bellflower",
+   "Cerritos",
+   "Commerce",
+   "Compton",
+   "Cudahy",
+   "Downey",
+   "Hawaiian Gardens",
+   "Huntington Park",
+   "La Habra Heights",
+   "La Mirada",
+   "Lakewood",
+   "Long Beach",
+   "Lynwood",
+   "Maywood",
+   "Montebello",
+   "Norwalk",
+   "Paramount",
+   "Pico Rivera",
+   "Santa Fe Springs",
+   "Signal Hill",
+   "South Gate",
+   "Vernon",
+   "Whittier"
+  ],
+  "San Gabriel Valley": [
+   "Alhambra",
+   "Arcadia",
+   "Azusa",
+   "Baldwin Park",
+   "Bradbury",
+   "Claremont",
+   "Covina",
+   "Diamond Bar",
+   "Duarte",
+   "El Monte",
+   "Glendora",
+   "Industry",
+   "Irwindale",
+   "La Puente",
+   "La Verne",
+   "Monrovia",
+   "Monterey Park",
+   "Pasadena",
+   "Pomona",
+   "Rosemead",
+   "San Dimas",
+   "San Gabriel",
+   "San Marino",
+   "Sierra Madre",
+   "South El Monte",
+   "South Pasadena",
+   "Temple City",
+   "Walnut",
+   "West Covina"
+  ],
+  "Burbank, Glendale & San Fernando": [
+   "Burbank",
+   "Glendale",
+   "La Canada Flintridge",
+   "San Fernando"
+  ],
+  "North County": [
+   "Lancaster",
+   "Palmdale",
+   "Santa Clarita"
+  ],
+  "Malibu & Las Virgenes": [
+   "Agoura Hills",
+   "Calabasas",
+   "Hidden Hills",
+   "Malibu",
+   "Westlake Village"
+  ],
+  "Unincorporated LA County": [
+   "Unincorporated LA County"
   ]
+ },
+ "sources": [
+  {
+   "id": "metro",
+   "name": "LA Metro",
+   "platform": "legistar",
+   "client": "metro",
+   "region": "Countywide",
+   "subregion": "LA Metro",
+   "skip_bodies": [
+    "(SAP)",
+    "Test",
+    "Taxpayer Oversight",
+    "Ethics"
+   ]
+  },
+  {
+   "id": "lacounty",
+   "name": "LA County",
+   "platform": "legistar",
+   "client": "lacounty",
+   "region": "Countywide",
+   "subregion": "LA County",
+   "skip_bodies": [
+    "Sanitation"
+   ]
+  },
+  {
+   "id": "lacity",
+   "name": "City of Los Angeles",
+   "platform": "primegov",
+   "client": "lacity",
+   "region": "City of Los Angeles",
+   "subregion": "Citywide",
+   "skip_bodies": [
+    "- SAP",
+    "Personnel"
+   ],
+   "enabled": false,
+   "_note": "LA City moved to lms.lacity.gov in Nov 2026, which blocks automated access. Old PrimeGov feed stopped Oct 28. Re-enable if a public feed appears."
+  },
+  {
+   "id": "beverlyhills",
+   "name": "Beverly Hills",
+   "platform": "civicplus",
+   "url": "https://beverlyhills.org",
+   "region": "Westside",
+   "subregion": "Beverly Hills",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "culvercity",
+   "name": "Culver City",
+   "platform": "legistar",
+   "client": "culver-city",
+   "region": "Westside",
+   "subregion": "Culver City",
+   "skip_bodies": [
+    "Civil Service",
+    "Cultural Affairs",
+    "Performing Arts"
+   ]
+  },
+  {
+   "id": "santamonica",
+   "name": "Santa Monica",
+   "platform": "iqm2",
+   "client": "santamonicacityca",
+   "region": "Westside",
+   "subregion": "Santa Monica",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "elsegundo",
+   "name": "El Segundo",
+   "platform": "civicclerk",
+   "client": "elsegundoca",
+   "region": "South Bay",
+   "subregion": "El Segundo",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "hermosabeach",
+   "name": "Hermosa Beach",
+   "platform": "escribe",
+   "client": "hermosabeach",
+   "region": "South Bay",
+   "subregion": "Hermosa Beach",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "inglewood",
+   "name": "Inglewood",
+   "platform": "civicplus",
+   "url": "https://www.cityofinglewood.org",
+   "region": "South Bay",
+   "subregion": "Inglewood",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "lomita",
+   "name": "Lomita",
+   "platform": "primegov",
+   "client": "lomitacity",
+   "region": "South Bay",
+   "subregion": "Lomita",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "manhattanbeach",
+   "name": "Manhattan Beach",
+   "platform": "legistar",
+   "client": "manhattanbeach",
+   "region": "South Bay",
+   "subregion": "Manhattan Beach",
+   "skip_bodies": [
+    "Cultural Arts",
+    "Library"
+   ]
+  },
+  {
+   "id": "palosverdesestates",
+   "name": "Palos Verdes Estates",
+   "platform": "granicus",
+   "client": "pvestates",
+   "views": [
+    1,
+    2
+   ],
+   "region": "South Bay",
+   "subregion": "Palos Verdes Estates",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "ranchopalosverdes",
+   "name": "Rancho Palos Verdes",
+   "platform": "granicus",
+   "client": "rpv",
+   "views": [
+    1,
+    2,
+    5
+   ],
+   "region": "South Bay",
+   "subregion": "Rancho Palos Verdes",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "redondo",
+   "name": "Redondo Beach",
+   "platform": "legistar",
+   "client": "redondo",
+   "region": "South Bay",
+   "subregion": "Redondo Beach",
+   "skip_bodies": [
+    "Budget",
+    "Cultural Arts",
+    "Library"
+   ]
+  },
+  {
+   "id": "rollinghills",
+   "name": "Rolling Hills",
+   "platform": "civicclerk",
+   "client": "rollinghillsca",
+   "region": "South Bay",
+   "subregion": "Rolling Hills",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "rollinghillsestates",
+   "name": "Rolling Hills Estates",
+   "platform": "legistar",
+   "client": "rollinghillsestatesca",
+   "region": "South Bay",
+   "subregion": "Rolling Hills Estates",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "torrance",
+   "name": "Torrance",
+   "platform": "primegov",
+   "client": "torranceca",
+   "region": "South Bay",
+   "subregion": "Torrance",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "avalon",
+   "name": "Avalon",
+   "platform": "civicplus",
+   "url": "https://cityofavalon.com",
+   "region": "Gateway Cities",
+   "subregion": "Avalon",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "commerce",
+   "name": "Commerce",
+   "platform": "legistar",
+   "client": "commerce",
+   "region": "Gateway Cities",
+   "subregion": "Commerce",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "hawaiiangardens",
+   "name": "Hawaiian Gardens",
+   "platform": "primegov",
+   "client": "hgcity",
+   "region": "Gateway Cities",
+   "subregion": "Hawaiian Gardens",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "huntingtonpark",
+   "name": "Huntington Park",
+   "platform": "civicclerk",
+   "client": "huntingtonparkca",
+   "region": "Gateway Cities",
+   "subregion": "Huntington Park",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "lahabraheights",
+   "name": "La Habra Heights",
+   "platform": "granicus",
+   "client": "la-habra-heights",
+   "views": [
+    2,
+    4
+   ],
+   "region": "Gateway Cities",
+   "subregion": "La Habra Heights",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "lamirada",
+   "name": "La Mirada",
+   "platform": "granicus",
+   "client": "cityoflamirada",
+   "views": [
+    1
+   ],
+   "region": "Gateway Cities",
+   "subregion": "La Mirada",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "lakewood",
+   "name": "Lakewood",
+   "platform": "escribe",
+   "client": "lakewood",
+   "region": "Gateway Cities",
+   "subregion": "Lakewood",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "longbeach",
+   "name": "City of Long Beach",
+   "platform": "primegov",
+   "client": "longbeach",
+   "region": "Gateway Cities",
+   "subregion": "Long Beach",
+   "skip_bodies": [
+    "Civil Service",
+    "Ethics"
+   ]
+  },
+  {
+   "id": "lynwood",
+   "name": "Lynwood",
+   "platform": "civicplus",
+   "url": "https://lynwoodca.gov",
+   "region": "Gateway Cities",
+   "subregion": "Lynwood",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "maywood",
+   "name": "Maywood",
+   "platform": "civicclerk",
+   "client": "maywoodca",
+   "region": "Gateway Cities",
+   "subregion": "Maywood",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "montebello",
+   "name": "Montebello",
+   "platform": "civicclerk",
+   "client": "montebelloca",
+   "region": "Gateway Cities",
+   "subregion": "Montebello",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "norwalk",
+   "name": "Norwalk",
+   "platform": "primegov",
+   "client": "norwalk",
+   "region": "Gateway Cities",
+   "subregion": "Norwalk",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "paramount",
+   "name": "Paramount",
+   "platform": "primegov",
+   "client": "paramountcity",
+   "region": "Gateway Cities",
+   "subregion": "Paramount",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "signalhill",
+   "name": "Signal Hill",
+   "platform": "legistar",
+   "client": "cityofsignalhill",
+   "region": "Gateway Cities",
+   "subregion": "Signal Hill",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "southgate",
+   "name": "South Gate",
+   "platform": "escribe",
+   "client": "southgate",
+   "region": "Gateway Cities",
+   "subregion": "South Gate",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "vernon",
+   "name": "Vernon",
+   "platform": "primegov",
+   "client": "cityofvernon",
+   "region": "Gateway Cities",
+   "subregion": "Vernon",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "alhambra",
+   "name": "Alhambra",
+   "platform": "civicplus",
+   "url": "https://cityofalhambra.org",
+   "region": "San Gabriel Valley",
+   "subregion": "Alhambra",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "azusa",
+   "name": "Azusa",
+   "platform": "granicus",
+   "client": "azusa",
+   "views": [
+    2
+   ],
+   "region": "San Gabriel Valley",
+   "subregion": "Azusa",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "baldwinpark",
+   "name": "Baldwin Park",
+   "platform": "civicclerk",
+   "client": "baldwinparkca",
+   "region": "San Gabriel Valley",
+   "subregion": "Baldwin Park",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "claremont",
+   "name": "Claremont",
+   "platform": "legistar",
+   "client": "claremontca",
+   "region": "San Gabriel Valley",
+   "subregion": "Claremont",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "covina",
+   "name": "Covina",
+   "platform": "escribe",
+   "client": "covinaca",
+   "region": "San Gabriel Valley",
+   "subregion": "Covina",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "diamondbar",
+   "name": "Diamond Bar",
+   "platform": "civicclerk",
+   "client": "diamondbarca",
+   "region": "San Gabriel Valley",
+   "subregion": "Diamond Bar",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "duarte",
+   "name": "Duarte",
+   "platform": "civicclerk",
+   "client": "duarteca",
+   "region": "San Gabriel Valley",
+   "subregion": "Duarte",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "elmonte",
+   "name": "El Monte",
+   "platform": "civicplus",
+   "url": "https://elmonteca.gov",
+   "region": "San Gabriel Valley",
+   "subregion": "El Monte",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "industry",
+   "name": "Industry",
+   "platform": "civicclerk",
+   "client": "industryca",
+   "region": "San Gabriel Valley",
+   "subregion": "Industry",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "irwindale",
+   "name": "Irwindale",
+   "platform": "civicclerk",
+   "client": "irwindaleca",
+   "region": "San Gabriel Valley",
+   "subregion": "Irwindale",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "lapuente",
+   "name": "La Puente",
+   "platform": "civicclerk",
+   "client": "lapuenteca",
+   "region": "San Gabriel Valley",
+   "subregion": "La Puente",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "laverne",
+   "name": "La Verne",
+   "platform": "civicclerk",
+   "client": "laverneca",
+   "region": "San Gabriel Valley",
+   "subregion": "La Verne",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "montereypark",
+   "name": "Monterey Park",
+   "platform": "civicclerk",
+   "client": "montereyparkca",
+   "region": "San Gabriel Valley",
+   "subregion": "Monterey Park",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "pomona",
+   "name": "Pomona",
+   "platform": "legistar",
+   "client": "pomona",
+   "region": "San Gabriel Valley",
+   "subregion": "Pomona",
+   "skip_bodies": [
+    "Ethics",
+    "Assessment District"
+   ]
+  },
+  {
+   "id": "rosemead",
+   "name": "Rosemead",
+   "platform": "granicus",
+   "client": "cityofrosemead",
+   "views": [
+    2,
+    3
+   ],
+   "region": "San Gabriel Valley",
+   "subregion": "Rosemead",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "sandimas",
+   "name": "San Dimas",
+   "platform": "primegov",
+   "client": "sandimasca",
+   "region": "San Gabriel Valley",
+   "subregion": "San Dimas",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "sangabriel",
+   "name": "San Gabriel",
+   "platform": "civicplus",
+   "url": "https://sangabrielcity.com",
+   "region": "San Gabriel Valley",
+   "subregion": "San Gabriel",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "sanmarino",
+   "name": "San Marino",
+   "platform": "primegov",
+   "client": "cityofsanmarino",
+   "region": "San Gabriel Valley",
+   "subregion": "San Marino",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "southelmonte",
+   "name": "South El Monte",
+   "platform": "civicclerk",
+   "client": "southelmonteca",
+   "region": "San Gabriel Valley",
+   "subregion": "South El Monte",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "southpasadena",
+   "name": "South Pasadena",
+   "platform": "granicus",
+   "client": "southpasadena",
+   "views": [
+    1
+   ],
+   "region": "San Gabriel Valley",
+   "subregion": "South Pasadena",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "templecity",
+   "name": "Temple City",
+   "platform": "civicplus",
+   "url": "https://templecity.us",
+   "region": "San Gabriel Valley",
+   "subregion": "Temple City",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "burbank",
+   "name": "Burbank",
+   "platform": "granicus",
+   "client": "burbank",
+   "views": [
+    2,
+    11,
+    15
+   ],
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Burbank",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "glendale",
+   "name": "Glendale",
+   "platform": "primegov",
+   "client": "glendaleca",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Glendale",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "lancaster",
+   "name": "Lancaster",
+   "platform": "primegov",
+   "client": "cityoflancasterca",
+   "region": "North County",
+   "subregion": "Lancaster",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "palmdale",
+   "name": "Palmdale",
+   "platform": "granicus",
+   "client": "palmdale",
+   "views": [
+    2,
+    3
+   ],
+   "region": "North County",
+   "subregion": "Palmdale",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "santaclarita",
+   "name": "Santa Clarita",
+   "platform": "escribe",
+   "client": "santaclarita",
+   "region": "North County",
+   "subregion": "Santa Clarita",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "calabasas",
+   "name": "Calabasas",
+   "platform": "primegov",
+   "client": "calabasas",
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Calabasas",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "hiddenhills",
+   "name": "Hidden Hills",
+   "platform": "granicus",
+   "client": "hiddenhillscity",
+   "views": [
+    1
+   ],
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Hidden Hills",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "malibu",
+   "name": "Malibu",
+   "platform": "civicplus",
+   "url": "https://malibucity.org",
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Malibu",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "westlakevillage",
+   "name": "Westlake Village",
+   "platform": "civicplus",
+   "url": "https://wlv.org",
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Westlake Village",
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "nc",
+   "name": "LA Neighborhood Councils & City commissions",
+   "platform": "nc_inbox",
+   "region": "City of Los Angeles",
+   "subregion": "by council",
+   "_note": "Only runs once NC_IMAP_USERNAME / NC_IMAP_APP_PASSWORD are set up. See README."
+  },
+  {
+   "id": "westhollywood",
+   "name": "West Hollywood",
+   "platform": "inbox",
+   "region": "Westside",
+   "subregion": "West Hollywood",
+   "enabled": false,
+   "_note": "email signup started (needs a person to pass the I'm-not-a-robot check)",
+   "inbox_match": [
+    "City of West Hollywood",
+    "weho.org",
+    "weho.org"
+   ],
+   "confirm_hosts": [
+    "weho.org",
+    "www.weho.org"
+   ]
+  },
+  {
+   "id": "carson",
+   "name": "Carson",
+   "platform": "inbox",
+   "region": "South Bay",
+   "subregion": "Carson",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Carson",
+    "carsonca.gov"
+   ],
+   "confirm_hosts": [
+    "carsonca.gov",
+    "www.carsonca.gov"
+   ]
+  },
+  {
+   "id": "gardena",
+   "name": "Gardena",
+   "platform": "inbox",
+   "region": "South Bay",
+   "subregion": "Gardena",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Gardena",
+    "cityofgardena.org"
+   ],
+   "confirm_hosts": [
+    "cityofgardena.org",
+    "www.cityofgardena.org"
+   ]
+  },
+  {
+   "id": "hawthorne",
+   "name": "Hawthorne",
+   "platform": "inbox",
+   "region": "South Bay",
+   "subregion": "Hawthorne",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Hawthorne",
+    "cityofhawthorne.org"
+   ],
+   "confirm_hosts": [
+    "cityofhawthorne.org",
+    "www.cityofhawthorne.org"
+   ]
+  },
+  {
+   "id": "lawndale",
+   "name": "Lawndale",
+   "platform": "inbox",
+   "region": "South Bay",
+   "subregion": "Lawndale",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Lawndale",
+    "lawndalecity.org"
+   ],
+   "confirm_hosts": [
+    "lawndalecity.org",
+    "www.lawndalecity.org"
+   ]
+  },
+  {
+   "id": "artesia",
+   "name": "Artesia",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Artesia",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Artesia",
+    "cityofartesia.ca.gov"
+   ],
+   "confirm_hosts": [
+    "cityofartesia.ca.gov",
+    "www.cityofartesia.ca.gov"
+   ]
+  },
+  {
+   "id": "bell",
+   "name": "Bell",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Bell",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Bell",
+    "cityofbell.org"
+   ],
+   "confirm_hosts": [
+    "cityofbell.org",
+    "www.cityofbell.org"
+   ]
+  },
+  {
+   "id": "bellgardens",
+   "name": "Bell Gardens",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Bell Gardens",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Bell Gardens",
+    "bellgardens.org"
+   ],
+   "confirm_hosts": [
+    "bellgardens.org",
+    "www.bellgardens.org"
+   ]
+  },
+  {
+   "id": "bellflower",
+   "name": "Bellflower",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Bellflower",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Bellflower",
+    "bellflower.org"
+   ],
+   "confirm_hosts": [
+    "bellflower.org",
+    "www.bellflower.org"
+   ]
+  },
+  {
+   "id": "cerritos",
+   "name": "Cerritos",
+   "platform": "granicus",
+   "region": "Gateway Cities",
+   "subregion": "Cerritos",
+   "client": "cerritos",
+   "views": [
+    8,
+    10
+   ],
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "compton",
+   "name": "Compton",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Compton",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Compton",
+    "comptoncity.org"
+   ],
+   "confirm_hosts": [
+    "comptoncity.org",
+    "www.comptoncity.org"
+   ]
+  },
+  {
+   "id": "cudahy",
+   "name": "Cudahy",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Cudahy",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Cudahy",
+    "cityofcudahy.com"
+   ],
+   "confirm_hosts": [
+    "cityofcudahy.com",
+    "www.cityofcudahy.com"
+   ]
+  },
+  {
+   "id": "downey",
+   "name": "Downey",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Downey",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Downey",
+    "downeyca.org"
+   ],
+   "confirm_hosts": [
+    "downeyca.org",
+    "www.downeyca.org"
+   ]
+  },
+  {
+   "id": "picorivera",
+   "name": "Pico Rivera",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Pico Rivera",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Pico Rivera",
+    "pico-rivera.org"
+   ],
+   "confirm_hosts": [
+    "pico-rivera.org",
+    "www.pico-rivera.org"
+   ]
+  },
+  {
+   "id": "santafesprings",
+   "name": "Santa Fe Springs",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Santa Fe Springs",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Santa Fe Springs",
+    "santafesprings.org"
+   ],
+   "confirm_hosts": [
+    "santafesprings.org",
+    "www.santafesprings.org"
+   ]
+  },
+  {
+   "id": "whittier",
+   "name": "Whittier",
+   "platform": "inbox",
+   "region": "Gateway Cities",
+   "subregion": "Whittier",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Whittier",
+    "cityofwhittier.org"
+   ],
+   "confirm_hosts": [
+    "cityofwhittier.org",
+    "www.cityofwhittier.org"
+   ]
+  },
+  {
+   "id": "arcadia",
+   "name": "Arcadia",
+   "platform": "inbox",
+   "region": "San Gabriel Valley",
+   "subregion": "Arcadia",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Arcadia",
+    "arcadiaca.gov"
+   ],
+   "confirm_hosts": [
+    "arcadiaca.gov",
+    "www.arcadiaca.gov"
+   ]
+  },
+  {
+   "id": "bradbury",
+   "name": "Bradbury",
+   "platform": "inbox",
+   "region": "San Gabriel Valley",
+   "subregion": "Bradbury",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Bradbury",
+    "cityofbradbury.org"
+   ],
+   "confirm_hosts": [
+    "cityofbradbury.org",
+    "www.cityofbradbury.org"
+   ]
+  },
+  {
+   "id": "glendora",
+   "name": "Glendora",
+   "platform": "inbox",
+   "region": "San Gabriel Valley",
+   "subregion": "Glendora",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Glendora",
+    "cityofglendora.org"
+   ],
+   "confirm_hosts": [
+    "cityofglendora.org",
+    "www.cityofglendora.org"
+   ]
+  },
+  {
+   "id": "monrovia",
+   "name": "Monrovia",
+   "platform": "inbox",
+   "region": "San Gabriel Valley",
+   "subregion": "Monrovia",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Monrovia",
+    "monroviaca.gov"
+   ],
+   "confirm_hosts": [
+    "monroviaca.gov",
+    "www.monroviaca.gov"
+   ]
+  },
+  {
+   "id": "pasadena",
+   "name": "Pasadena",
+   "platform": "inbox",
+   "region": "San Gabriel Valley",
+   "subregion": "Pasadena",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Pasadena",
+    "cityofpasadena.net"
+   ],
+   "confirm_hosts": [
+    "cityofpasadena.net",
+    "www.cityofpasadena.net"
+   ]
+  },
+  {
+   "id": "sierramadre",
+   "name": "Sierra Madre",
+   "platform": "inbox",
+   "region": "San Gabriel Valley",
+   "subregion": "Sierra Madre",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Sierra Madre",
+    "cityofsierramadre.com"
+   ],
+   "confirm_hosts": [
+    "cityofsierramadre.com",
+    "www.cityofsierramadre.com"
+   ]
+  },
+  {
+   "id": "walnut",
+   "name": "Walnut",
+   "platform": "granicus",
+   "region": "San Gabriel Valley",
+   "subregion": "Walnut",
+   "client": "cityofwalnut",
+   "views": [
+    2
+   ],
+   "skip_bodies": [
+    "Civil Service",
+    "Personnel",
+    "Library",
+    "Cultural",
+    "Arts",
+    "Youth",
+    "Senior",
+    "Oversight Board",
+    "Investment",
+    "Audit",
+    "Ethics",
+    "Pension",
+    "Retirement"
+   ]
+  },
+  {
+   "id": "westcovina",
+   "name": "West Covina",
+   "platform": "inbox",
+   "region": "San Gabriel Valley",
+   "subregion": "West Covina",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of West Covina",
+    "westcovina.gov"
+   ],
+   "confirm_hosts": [
+    "westcovina.gov",
+    "www.westcovina.gov"
+   ]
+  },
+  {
+   "id": "lacanadaflintridge",
+   "name": "La Canada Flintridge",
+   "platform": "inbox",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "La Canada Flintridge",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of La Canada Flintridge",
+    "cityoflcf.org"
+   ],
+   "confirm_hosts": [
+    "cityoflcf.org",
+    "www.cityoflcf.org"
+   ]
+  },
+  {
+   "id": "sanfernando",
+   "name": "San Fernando",
+   "platform": "inbox",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "San Fernando",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of San Fernando",
+    "sfcity.org"
+   ],
+   "confirm_hosts": [
+    "sfcity.org",
+    "www.sfcity.org"
+   ]
+  },
+  {
+   "id": "agourahills",
+   "name": "Agoura Hills",
+   "platform": "inbox",
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Agoura Hills",
+   "enabled": false,
+   "_note": "no public agenda feed; needs email subscription",
+   "inbox_match": [
+    "City of Agoura Hills",
+    "agourahillscity.org"
+   ],
+   "confirm_hosts": [
+    "agourahillscity.org",
+    "www.agourahillscity.org"
+   ]
+  },
+  {
+   "id": "unincorporated",
+   "name": "LA County Regional Planning Commission",
+   "platform": "inbox",
+   "region": "Unincorporated LA County",
+   "subregion": "Unincorporated LA County",
+   "enabled": false,
+   "_note": "agendas only on a script-driven page; needs email subscription",
+   "inbox_match": [
+    "planning.lacounty.gov",
+    "Regional Planning Commission"
+   ],
+   "confirm_hosts": [
+    "planning.lacounty.gov"
+   ]
+  }
+ ]
 }

@@ -60,4 +60,5 @@ def pdf_to_text(data: bytes, max_pages: int = 60) -> str:
     with pdfplumber.open(io.BytesIO(data)) as pdf:
         for page in pdf.pages[:max_pages]:
             pages.append(page.extract_text() or "")
+            page.close()  # free each page's parsed objects; big agendas otherwise eat gigabytes
     return "\n\n".join(pages)
