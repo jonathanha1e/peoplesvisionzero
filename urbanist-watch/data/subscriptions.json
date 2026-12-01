@@ -1,0 +1,632 @@
+{
+ "ensnc_823:Arleta NC": {
+  "name": "Arleta NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_817:Arroyo Seco NC": {
+  "name": "Arroyo Seco NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_795:Arts District and Little Tokyo Neighborhood Council": {
+  "name": "Arts District and Little Tokyo Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_1021:Atwater Village NC": {
+  "name": "Atwater Village NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_1020:Bel Air-Beverly Crest NC": {
+  "name": "Bel Air-Beverly Crest NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_799:Boyle Heights NC": {
+  "name": "Boyle Heights NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_804:Canoga Park NC": {
+  "name": "Canoga Park NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_848:Central Alameda NC": {
+  "name": "Central Alameda NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_790:Central Hollywood NC": {
+  "name": "Central Hollywood NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_851:Central San Pedro NC": {
+  "name": "Central San Pedro NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_838:Chatsworth NC": {
+  "name": "Chatsworth NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_768:Coastal San Pedro NC": {
+  "name": "Coastal San Pedro NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_835:Community and Neighbors for Ninth District Unity (CANNDU)": {
+  "name": "Community and Neighbors for Ninth District Unity (CANNDU)",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_849:Del Rey NC": {
+  "name": "Del Rey NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_793:Downtown Los Angeles NC": {
+  "name": "Downtown Los Angeles NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_789:Eagle Rock NC": {
+  "name": "Eagle Rock NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3137:East Hollywood NC": {
+  "name": "East Hollywood NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_791:Echo Park": {
+  "name": "Echo Park",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_807:Elysian Valley Riverside NC": {
+  "name": "Elysian Valley Riverside NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_783:Emp. Congress Central Area NDC": {
+  "name": "Emp. Congress Central Area NDC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_792:Emp. Congress North Area NDC": {
+  "name": "Emp. Congress North Area NDC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_785:Emp. Congress Southeast Area NDC": {
+  "name": "Emp. Congress Southeast Area NDC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_784:Emp. Congress Southwest Area NDC": {
+  "name": "Emp. Congress Southwest Area NDC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_786:Emp. Congress West Area NDC": {
+  "name": "Emp. Congress West Area NDC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_818:Encino Neighborhood Council": {
+  "name": "Encino Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_836:Foothill Trails District NC": {
+  "name": "Foothill Trails District NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_769:Glassell Park Neighborhood Councils": {
+  "name": "Glassell Park Neighborhood Councils",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_812:Granada Hills North NC": {
+  "name": "Granada Hills North NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_2763:Granada Hills South NC": {
+  "name": "Granada Hills South NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_827:Greater Cypress Park NC": {
+  "name": "Greater Cypress Park NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_813:Greater Toluca Lake NC": {
+  "name": "Greater Toluca Lake NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_811:Greater Valley Glen Council": {
+  "name": "Greater Valley Glen Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_1024:Greater Wilshire NC": {
+  "name": "Greater Wilshire NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_788:Harbor City NC": {
+  "name": "Harbor City NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_826:Harbor Gateway North NC": {
+  "name": "Harbor Gateway North NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_837:Harbor Gateway South NC": {
+  "name": "Harbor Gateway South NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3548:Hermon NC": {
+  "name": "Hermon NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3571:Historic Cultural North NC": {
+  "name": "Historic Cultural North NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_801:Historic Highland Park NC": {
+  "name": "Historic Highland Park NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_796:Hollywood Hills West NC": {
+  "name": "Hollywood Hills West NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3138:Hollywood Studio District NC": {
+  "name": "Hollywood Studio District NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_822:Hollywood United NC": {
+  "name": "Hollywood United NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_800:LA-32 NC": {
+  "name": "LA-32 NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_2411:Lake Balboa Neighborhood Council": {
+  "name": "Lake Balboa Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_794:Lincoln Heights NC": {
+  "name": "Lincoln Heights NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_803:Los Feliz NC": {
+  "name": "Los Feliz NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_841:MacArthur Park NC": {
+  "name": "MacArthur Park NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_810:Mar Vista NC": {
+  "name": "Mar Vista NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_775:Mid City Neighborhood Council": {
+  "name": "Mid City Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_805:Mid City West NC": {
+  "name": "Mid City West NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_2412:Mission Hills NC": {
+  "name": "Mission Hills NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_816:NoHo Neighborhood Council": {
+  "name": "NoHo Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3325:North Hills East NC": {
+  "name": "North Hills East NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_834:North Hills West NC": {
+  "name": "North Hills West NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_815:North Hollywood Northeast Neighborhood Council": {
+  "name": "North Hollywood Northeast Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3192:North Hollywood West Neighborhood Council": {
+  "name": "North Hollywood West Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3565:North Westwood Neighborhood Council": {
+  "name": "North Westwood Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_2413:Northridge East NC": {
+  "name": "Northridge East NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3134:Northridge South NC": {
+  "name": "Northridge South NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_2414:Northridge West NC": {
+  "name": "Northridge West NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_773:Northwest San Pedro Neighborhood Councils": {
+  "name": "Northwest San Pedro Neighborhood Councils",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_1023:Olympic Park NC": {
+  "name": "Olympic Park NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_781:P.I.C.O. NC": {
+  "name": "P.I.C.O. NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_777:Pacoima Neighborhood Council": {
+  "name": "Pacoima Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_2410:Palms NC": {
+  "name": "Palms NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3139:Panorama City NC": {
+  "name": "Panorama City NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_787:Park Mesa Heights CC": {
+  "name": "Park Mesa Heights CC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_842:Pico Union NC": {
+  "name": "Pico Union NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_844:Porter Ranch NC": {
+  "name": "Porter Ranch NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3140:Rampart Village NC": {
+  "name": "Rampart Village NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_820:Reseda NC": {
+  "name": "Reseda NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_825:Sherman Oaks NC": {
+  "name": "Sherman Oaks NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_833:Silver Lake NC": {
+  "name": "Silver Lake NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3370:South Central NC": {
+  "name": "South Central NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_809:South Robertson NC": {
+  "name": "South Robertson NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_824:Studio City NC": {
+  "name": "Studio City NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_797:Sun Valley Area NC": {
+  "name": "Sun Valley Area NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_840:Sunland-Tujunga NC": {
+  "name": "Sunland-Tujunga NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_839:Sylmar NC": {
+  "name": "Sylmar NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_830:Tarzana NC": {
+  "name": "Tarzana NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_798:United Neighborhoods of the Historic Arlington Heights West Adams and Jefferson Park Communities": {
+  "name": "United Neighborhoods of the Historic Arlington Heights West Adams and Jefferson Park Communities",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_2409:Valley Village NC": {
+  "name": "Valley Village NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_808:Van Nuys NC": {
+  "name": "Van Nuys NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3141:Venice NC": {
+  "name": "Venice NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3142:Voices of 90037 NC": {
+  "name": "Voices of 90037 NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_828:Watts NC": {
+  "name": "Watts NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_774:West Adams Neighborhood Councils": {
+  "name": "West Adams Neighborhood Councils",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_770:West Hills Neighborhood Councils": {
+  "name": "West Hills Neighborhood Councils",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_847:West Los Angeles NC": {
+  "name": "West Los Angeles NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_2415:Westchester/Playa del Rey NC": {
+  "name": "Westchester/Playa del Rey NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3217:Westlake North NC": {
+  "name": "Westlake North NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3218:Westlake South NC": {
+  "name": "Westlake South NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_802:Westside NC": {
+  "name": "Westside NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3135:Westwood Neighborhood Council": {
+  "name": "Westwood Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_767:Wilmington Neighborhood Councils": {
+  "name": "Wilmington Neighborhood Councils",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_846:Wilshire Center-Koreatown NC": {
+  "name": "Wilshire Center-Koreatown NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_845:Winnetka NC": {
+  "name": "Winnetka NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_776:Woodland Hills-Warner Center Neighborhood Council": {
+  "name": "Woodland Hills-Warner Center Neighborhood Council",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "ensnc_3371:Zapata King NC": {
+  "name": "Zapata King NC",
+  "kind": "nc",
+  "at": "2026-12-01"
+ },
+ "bpw_agendas:Board of Public Works Commissioners Agendas": {
+  "name": "Board of Public Works Commissioners Agendas",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "bpw_3530:Community Forest Advisory Committee": {
+  "name": "Community Forest Advisory Committee",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "cao_3178:Street and Transportation Projects Oversight Committee": {
+  "name": "Street and Transportation Projects Oversight Committee",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "cao_3401:Street and Transportation Projects Oversight Committee Minutes": {
+  "name": "Street and Transportation Projects Oversight Committee Minutes",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "cemc_3665:Climate Emergency Mobilization Commission Agd": {
+  "name": "Climate Emergency Mobilization Commission Agd",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "engr_3159:Transportation Construction Traffic Management Committee": {
+  "name": "Transportation Construction Traffic Management Committee",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "lahd_3651:Affordable Housing Linkage Fee Oversight Committee Agenda": {
+  "name": "Affordable Housing Linkage Fee Oversight Committee Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "lahd_3640:Los Angeles Housing Depart Affordable Housing Commission Agendas": {
+  "name": "Los Angeles Housing Depart Affordable Housing Commission Agendas",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "lahd_3684:United to House LA Citizen Oversight Committee": {
+  "name": "United to House LA Citizen Oversight Committee",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "done_agendas:Board of Neighborhood Commissioners Agendas": {
+  "name": "Board of Neighborhood Commissioners Agendas",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_centralagenda:Central Area Planning Commission Agenda": {
+  "name": "Central Area Planning Commission Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_cityplnagenda:City Planning Commission Agendas": {
+  "name": "City Planning Commission Agendas",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_1217:Cultural Heritage Commission Agenda": {
+  "name": "Cultural Heritage Commission Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_eastlaagenda:East Los Angeles Area Planning Commission Agenda": {
+  "name": "East Los Angeles Area Planning Commission Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_harboragenda:Harbor Area Planning Commission Agenda": {
+  "name": "Harbor Area Planning Commission Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_northvagenda:North Valley Area Planning Commission Agenda": {
+  "name": "North Valley Area Planning Commission Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_southlaagenda:South Los Angeles Area Planning Commission Agenda": {
+  "name": "South Los Angeles Area Planning Commission Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_southvagenda:South Valley Area Planning Commission Agenda": {
+  "name": "South Valley Area Planning Commission Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_3715:Street Standards Committee Agenda": {
+  "name": "Street Standards Committee Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "pln_westlaagenda:West Los Angeles Area Planning Commission Agenda": {
+  "name": "West Los Angeles Area Planning Commission Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "portofla_agenda:Board of Harbor Commissioners Agendas": {
+  "name": "Board of Harbor Commissioners Agendas",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "rap_agenda:Board of Recreation and Parks Commissioners Agendas": {
+  "name": "Board of Recreation and Parks Commissioners Agendas",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "ladot_3576: Mobility Plan 2035 Street Redesign Project Notification": {
+  "name": "Mobility Plan 2035 Street Redesign Project Notification",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "ladot_3317:Bicycle Advisory Comm Agendas": {
+  "name": "Bicycle Advisory Comm Agendas",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "ladot_transagenda:Board of Transportation Commissioners Agendas": {
+  "name": "Board of Transportation Commissioners Agendas",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "ladot_3155:Pedestrian Advisory Committee Agenda": {
+  "name": "Pedestrian Advisory Committee Agenda",
+  "kind": "boards",
+  "at": "2026-12-01"
+ },
+ "ladot_3667:Traffic Enforcement Alternatives Advisory Task Force Agendas": {
+  "name": "Traffic Enforcement Alternatives Advisory Task Force Agendas",
+  "kind": "boards",
+  "at": "2026-12-01"
+ }
+}

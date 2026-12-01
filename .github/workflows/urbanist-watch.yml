@@ -1,0 +1,49 @@
+name: Urbanist Watch
+
+# Checks LA County agendas twice a day and publishes the results to
+# urbanist-watch/data/ (served by GitHub Pages).
+on:
+  schedule:
+    - cron: "15 13,1 * * *"   # ~5:15am and ~5:15pm Pacific
+  workflow_dispatch: {}
+
+concurrency:
+  group: urbanist-watch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: urbanist-watch/scraper/requirements.txt
+
+      - run: pip install -r urbanist-watch/scraper/requirements.txt
+
+      - name: Scan agendas
+        working-directory: urbanist-watch/scraper
+        env:
+          # Optional: Neighborhood Council email inbox (see urbanist-watch/README.md)
+          NC_IMAP_USERNAME: ${{ secrets.NC_IMAP_USERNAME || secrets.IMAP_USERNAME }}
+          NC_IMAP_APP_PASSWORD: ${{ secrets.NC_IMAP_APP_PASSWORD || secrets.IMAP_APP_PASSWORD }}
+        run: python run.py
+
+      - name: Publish results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add urbanist-watch/data
+          if ! git diff --cached --quiet; then
+            git commit -m "Urbanist Watch: update meetings"
+            git pull --rebase
+            git push
+          fi

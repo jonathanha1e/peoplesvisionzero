@@ -1,0 +1,137 @@
+{
+ "bpw_agendas": {
+  "name": "Board of Public Works Commissioners",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "bpw_3530": {
+  "name": "Community Forest Advisory Committee",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "cao_3178": {
+  "name": "Street and Transportation Projects Oversight Committee",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "cao_3401": {
+  "name": "Street and Transportation Projects Oversight Committee Minutes",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "cemc_3665": {
+  "name": "Climate Emergency Mobilization Commission",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "engr_3159": {
+  "name": "Transportation Construction Traffic Management Committee",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "lahd_3651": {
+  "name": "Affordable Housing Linkage Fee Oversight Committee",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "lahd_3640": {
+  "name": "Los Angeles Housing Depart Affordable Housing Commission",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "lahd_3684": {
+  "name": "United to House LA Citizen Oversight Committee",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "done_agendas": {
+  "name": "Board of Neighborhood Commissioners",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "pln_centralagenda": {
+  "name": "Central Area Planning Commission",
+  "subregion": "Central LA & Hollywood",
+  "board": true
+ },
+ "pln_cityplnagenda": {
+  "name": "City Planning Commission",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "pln_1217": {
+  "name": "Cultural Heritage Commission",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "pln_eastlaagenda": {
+  "name": "East Los Angeles Area Planning Commission",
+  "subregion": "East & Northeast LA",
+  "board": true
+ },
+ "pln_harboragenda": {
+  "name": "Harbor Area Planning Commission",
+  "subregion": "Harbor",
+  "board": true
+ },
+ "pln_northvagenda": {
+  "name": "North Valley Area Planning Commission",
+  "subregion": "San Fernando Valley",
+  "board": true
+ },
+ "pln_southlaagenda": {
+  "name": "South Los Angeles Area Planning Commission",
+  "subregion": "South LA",
+  "board": true
+ },
+ "pln_southvagenda": {
+  "name": "South Valley Area Planning Commission",
+  "subregion": "San Fernando Valley",
+  "board": true
+ },
+ "pln_3715": {
+  "name": "Street Standards Committee",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "pln_westlaagenda": {
+  "name": "West Los Angeles Area Planning Commission",
+  "subregion": "Westside (City of LA)",
+  "board": true
+ },
+ "portofla_agenda": {
+  "name": "Board of Harbor Commissioners",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "rap_agenda": {
+  "name": "Board of Recreation and Parks Commissioners",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "ladot_3576": {
+  "name": "Mobility Plan 2035 Street Redesign Project Notification",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "ladot_3317": {
+  "name": "Bicycle Advisory Comm",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "ladot_transagenda": {
+  "name": "Board of Transportation Commissioners",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "ladot_3155": {
+  "name": "Pedestrian Advisory Committee",
+  "subregion": "Citywide",
+  "board": true
+ },
+ "ladot_3667": {
+  "name": "Traffic Enforcement Alternatives Advisory Task Force",
+  "subregion": "Citywide",
+  "board": true
+ }
+}

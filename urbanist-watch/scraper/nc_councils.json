@@ -1,0 +1,398 @@
+{
+ "ensnc_823": {
+  "name": "Arleta NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_817": {
+  "name": "Arroyo Seco NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_795": {
+  "name": "Arts District and Little Tokyo Neighborhood Council",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_1021": {
+  "name": "Atwater Village NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_1020": {
+  "name": "Bel Air-Beverly Crest NC",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_799": {
+  "name": "Boyle Heights NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_804": {
+  "name": "Canoga Park NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_848": {
+  "name": "Central Alameda NC",
+  "subregion": "South LA"
+ },
+ "ensnc_790": {
+  "name": "Central Hollywood NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_851": {
+  "name": "Central San Pedro NC",
+  "subregion": "Harbor"
+ },
+ "ensnc_838": {
+  "name": "Chatsworth NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_768": {
+  "name": "Coastal San Pedro NC",
+  "subregion": "Harbor"
+ },
+ "ensnc_835": {
+  "name": "Community and Neighbors for Ninth District Unity (CANNDU)",
+  "subregion": "South LA"
+ },
+ "ensnc_849": {
+  "name": "Del Rey NC",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_793": {
+  "name": "Downtown Los Angeles NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_789": {
+  "name": "Eagle Rock NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_3137": {
+  "name": "East Hollywood NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_791": {
+  "name": "Echo Park",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_807": {
+  "name": "Elysian Valley Riverside NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_783": {
+  "name": "Emp. Congress Central Area NDC",
+  "subregion": "South LA"
+ },
+ "ensnc_792": {
+  "name": "Emp. Congress North Area NDC",
+  "subregion": "South LA"
+ },
+ "ensnc_785": {
+  "name": "Emp. Congress Southeast Area NDC",
+  "subregion": "South LA"
+ },
+ "ensnc_784": {
+  "name": "Emp. Congress Southwest Area NDC",
+  "subregion": "South LA"
+ },
+ "ensnc_786": {
+  "name": "Emp. Congress West Area NDC",
+  "subregion": "South LA"
+ },
+ "ensnc_818": {
+  "name": "Encino Neighborhood Council",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_836": {
+  "name": "Foothill Trails District NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_769": {
+  "name": "Glassell Park Neighborhood Councils",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_812": {
+  "name": "Granada Hills North NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_2763": {
+  "name": "Granada Hills South NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_827": {
+  "name": "Greater Cypress Park NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_813": {
+  "name": "Greater Toluca Lake NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_811": {
+  "name": "Greater Valley Glen Council",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_1024": {
+  "name": "Greater Wilshire NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_788": {
+  "name": "Harbor City NC",
+  "subregion": "Harbor"
+ },
+ "ensnc_826": {
+  "name": "Harbor Gateway North NC",
+  "subregion": "Harbor"
+ },
+ "ensnc_837": {
+  "name": "Harbor Gateway South NC",
+  "subregion": "Harbor"
+ },
+ "ensnc_3548": {
+  "name": "Hermon NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_3571": {
+  "name": "Historic Cultural North NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_801": {
+  "name": "Historic Highland Park NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_796": {
+  "name": "Hollywood Hills West NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_3138": {
+  "name": "Hollywood Studio District NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_822": {
+  "name": "Hollywood United NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_800": {
+  "name": "LA-32 NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_2411": {
+  "name": "Lake Balboa Neighborhood Council",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_794": {
+  "name": "Lincoln Heights NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_803": {
+  "name": "Los Feliz NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_841": {
+  "name": "MacArthur Park NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_810": {
+  "name": "Mar Vista NC",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_775": {
+  "name": "Mid City Neighborhood Council",
+  "subregion": "South LA"
+ },
+ "ensnc_805": {
+  "name": "Mid City West NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_2412": {
+  "name": "Mission Hills NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_816": {
+  "name": "NoHo Neighborhood Council",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_3325": {
+  "name": "North Hills East NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_834": {
+  "name": "North Hills West NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_815": {
+  "name": "North Hollywood Northeast Neighborhood Council",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_3192": {
+  "name": "North Hollywood West Neighborhood Council",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_3565": {
+  "name": "North Westwood Neighborhood Council",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_2413": {
+  "name": "Northridge East NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_3134": {
+  "name": "Northridge South NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_2414": {
+  "name": "Northridge West NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_773": {
+  "name": "Northwest San Pedro Neighborhood Councils",
+  "subregion": "Harbor"
+ },
+ "ensnc_1023": {
+  "name": "Olympic Park NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_781": {
+  "name": "P.I.C.O. NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_777": {
+  "name": "Pacoima Neighborhood Council",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_2410": {
+  "name": "Palms NC",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_3139": {
+  "name": "Panorama City NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_787": {
+  "name": "Park Mesa Heights CC",
+  "subregion": "South LA"
+ },
+ "ensnc_842": {
+  "name": "Pico Union NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_844": {
+  "name": "Porter Ranch NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_3140": {
+  "name": "Rampart Village NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_820": {
+  "name": "Reseda NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_825": {
+  "name": "Sherman Oaks NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_833": {
+  "name": "Silver Lake NC",
+  "subregion": "East & Northeast LA"
+ },
+ "ensnc_3370": {
+  "name": "South Central NC",
+  "subregion": "South LA"
+ },
+ "ensnc_809": {
+  "name": "South Robertson NC",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_824": {
+  "name": "Studio City NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_797": {
+  "name": "Sun Valley Area NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_840": {
+  "name": "Sunland-Tujunga NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_839": {
+  "name": "Sylmar NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_830": {
+  "name": "Tarzana NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_798": {
+  "name": "United Neighborhoods of the Historic Arlington Heights West Adams and Jefferson Park Communities",
+  "subregion": "South LA"
+ },
+ "ensnc_2409": {
+  "name": "Valley Village NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_808": {
+  "name": "Van Nuys NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_3141": {
+  "name": "Venice NC",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_3142": {
+  "name": "Voices of 90037 NC",
+  "subregion": "South LA"
+ },
+ "ensnc_828": {
+  "name": "Watts NC",
+  "subregion": "South LA"
+ },
+ "ensnc_774": {
+  "name": "West Adams Neighborhood Councils",
+  "subregion": "South LA"
+ },
+ "ensnc_770": {
+  "name": "West Hills Neighborhood Councils",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_847": {
+  "name": "West Los Angeles NC",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_2415": {
+  "name": "Westchester/Playa del Rey NC",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_3217": {
+  "name": "Westlake North NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_3218": {
+  "name": "Westlake South NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_802": {
+  "name": "Westside NC",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_3135": {
+  "name": "Westwood Neighborhood Council",
+  "subregion": "Westside (City of LA)"
+ },
+ "ensnc_767": {
+  "name": "Wilmington Neighborhood Councils",
+  "subregion": "Harbor"
+ },
+ "ensnc_846": {
+  "name": "Wilshire Center-Koreatown NC",
+  "subregion": "Central LA & Hollywood"
+ },
+ "ensnc_845": {
+  "name": "Winnetka NC",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_776": {
+  "name": "Woodland Hills-Warner Center Neighborhood Council",
+  "subregion": "San Fernando Valley"
+ },
+ "ensnc_3371": {
+  "name": "Zapata King NC",
+  "subregion": "South LA"
+ }
+}

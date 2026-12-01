@@ -1,0 +1,1216 @@
+{
+ "generated_at": "2026-12-01T17:44:53+00:00",
+ "window": {
+  "start": "2026-11-01",
+  "end": "2027-03-31"
+ },
+ "regions": {
+  "Countywide": [
+   "LA Metro",
+   "LA County"
+  ],
+  "City of Los Angeles": [
+   "Citywide",
+   "San Fernando Valley",
+   "Central LA & Hollywood",
+   "East & Northeast LA",
+   "South LA",
+   "Westside (City of LA)",
+   "Harbor"
+  ],
+  "Westside": [
+   "Culver City"
+  ],
+  "South Bay": [
+   "Redondo Beach",
+   "Manhattan Beach"
+  ],
+  "Gateway Cities": [
+   "Long Beach"
+  ],
+  "San Gabriel Valley": [
+   "Pomona"
+  ]
+ },
+ "topics": {
+  "bike": "Bike lanes & cycling",
+  "safety": "Street safety & redesign",
+  "transit": "Transit & bus lanes",
+  "parking": "Parking",
+  "housing": "Housing & transit-oriented development",
+  "publicspace": "Parklets, outdoor dining & public space"
+ },
+ "sources": [
+  {
+   "name": "LA Metro",
+   "ok": true,
+   "checked": 21,
+   "flagged": 4
+  },
+  {
+   "name": "LA County",
+   "ok": true,
+   "checked": 2,
+   "flagged": 0
+  },
+  {
+   "name": "City of Los Angeles",
+   "ok": null,
+   "note": "not available yet"
+  },
+  {
+   "name": "City of Long Beach",
+   "ok": true,
+   "checked": 36,
+   "flagged": 7
+  },
+  {
+   "name": "Culver City",
+   "ok": true,
+   "checked": 11,
+   "flagged": 4
+  },
+  {
+   "name": "Redondo Beach",
+   "ok": true,
+   "checked": 13,
+   "flagged": 4
+  },
+  {
+   "name": "Manhattan Beach",
+   "ok": true,
+   "checked": 6,
+   "flagged": 2
+  },
+  {
+   "name": "Pomona",
+   "ok": true,
+   "checked": 11,
+   "flagged": 4
+  },
+  {
+   "name": "LA Neighborhood Councils",
+   "ok": null,
+   "note": "not set up yet"
+  }
+ ],
+ "meetings": [
+  {
+   "id": "redondo-2156",
+   "body": "City Council",
+   "start": "2026-11-03T18:00:00",
+   "location": "",
+   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2156&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
+   "agenda_url": "https://redondo.legistar1.com/redondo/meetings/2026/11/2156_A_City_Council_26-11-03_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item H.7.",
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "street closure"
+     ],
+     "snippet": "APPROVE THE TEMPORARY STREET CLOSURE OF AVENUE H AT DORIS WAY FROM NOVEMBER 27, 2026 THROUGH JANUARY 2, 2027 AND THE ASSOCIATED TRAFFIC CONTROL AND TRASH COLLECTION MEASURES TO HELP MITIGATE THE EFFECTS OF THE ANNUAL TORRANCE NEIGHBORHOOD HOLIDAY LIGHT DISPLAY",
+     "url": "https://redondo.legistar.com/LegislationDetail.aspx?ID=13914&GUID=6090233E-1319-41D0-BDF9-DE2222D197DA"
+    }
+   ],
+   "pending": false,
+   "agency": "Redondo Beach",
+   "region": "South Bay",
+   "subregion": "Redondo Beach",
+   "topics": [
+    "publicspace"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "manhattanbeach-2307",
+   "body": "City Council Regular Meeting",
+   "start": "2026-11-04T18:00:00",
+   "location": "City Council Chambers and Zoom",
+   "url": "https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1",
+   "agenda_url": "https://legistar.granicus.com/ManhattanBeach/meetings/2026/11/2307_A_City_Council_Regular_Meeting_26-11-04_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 10.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "off-street parking"
+     ],
+     "snippet": "…rs and Time Limits of Paid Parking Enforcement for Paid Parking Zones on City-Owned or Controlled On- and Off-Street Parking Facilities in the City’s Coastal Zone; and b) A Resolution Establishing Paid Parking Zones and Setting the Days, Hours, and Time Limits of Paid Parking Enforcement for Paid Parking Zones on City-…",
+     "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8482&GUID=13340345-363F-4923-B2F6-D4DE6D386841"
+    },
+    {
+     "title": "Item 5.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking lot"
+     ],
+     "snippet": "Consideration of a Resolution Approving an Amended and Restated Ground Lease and Parking Lot Lease Between the City and Bay Club for the Manhattan Country Club Properties Located at 1330-1332-1334 Parkview Avenue (Partially Budgeted) (Finance Director Bretthauer). ADOPT RESOLUTION NO. 26-0109",
+     "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8477&GUID=C611701D-EF80-4A63-8976-2989BEFA26A1"
+    },
+    {
+     "title": "Item 5.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking lot"
+     ],
+     "snippet": "Consideration of a Resolution Approving an Amended and Restated Ground Lease and Parking Lot Lease Between the City and Bay Club for the Manhattan Country Club Properties Located at 1330-1332-1334 Parkview Avenue (Partially Budgeted) (Finance Director Bretthauer). ADOPT RESOLUTION NO. 26-0109",
+     "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8477&GUID=C611701D-EF80-4A63-8976-2989BEFA26A1"
+    }
+   ],
+   "pending": false,
+   "agency": "Manhattan Beach",
+   "region": "South Bay",
+   "subregion": "Manhattan Beach",
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "longbeach-7009",
+   "body": "Planning Commission",
+   "start": "2026-11-05T17:00:00",
+   "location": "411 W. Ocean Boulevard",
+   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528",
+   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37528&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "parking"
+     ],
+     "terms": [
+      "bicycle parking",
+      "parking stalls",
+      "reduction of parking"
+     ],
+     "snippet": "…ict. Site improvements are also modified to accommodate modifications to Hangar 1 and Office 1, including reduction of parking stalls (117 to 84 stalls), increase in bicycle parking (10 to 18 bicycle parking stalls), reduction of landscaping (23,763 to 19,557 sq. ft.), reduction of total hardscape (226,298 to 159,819 s…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528"
+    }
+   ],
+   "pending": false,
+   "agency": "City of Long Beach",
+   "region": "Gateway Cities",
+   "subregion": "Long Beach",
+   "topics": [
+    "bike",
+    "parking"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "culvercity-6002",
+   "body": "City Council Meeting Agenda",
+   "start": "2026-11-09T19:00:00",
+   "location": "",
+   "url": "https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575",
+   "agenda_url": "https://culver-city.legistar1.com/culver-city/meetings/2026/11/6002_A_City_Council_Meeting_Agenda_26-11-09_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item C-5.",
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bicycle"
+     ],
+     "snippet": "…ed Budget Amendment to Allocate and Appropriate the Grant Funds to CIP Projects PS029 (Overland-Playa Ped-Bicycle Imp) and PZ923 (Fox Hills Parking Supply Augment). Accept CPF Grant for Overland/Fox Hills",
+     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=34912&GUID=BF76CC8A-CFF3-4E2C-937A-FC42BF0B4D8A"
+    },
+    {
+     "title": "Item PH-1.",
+     "topics": [
+      "housing",
+      "parking"
+     ],
+     "terms": [
+      "off-street parking",
+      "zoning code"
+     ],
+     "snippet": "CC - PUBLIC HEARING: Introduction of an Ordinance Approving City-Initiated Zoning Code Amendment (P2026-0196-ZCA) to Adopt an Exemption Pursuant to CEQA Section 15183; and Amend the Culver City Municipal Code (CCMC) Chapter 17.320, Off-Street Parking and Loading, to Implement Citywide Maximum Parking Ratios for New Dev…",
+     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35446&GUID=F49225AB-465A-414C-ABA4-E88DCB3189A4"
+    }
+   ],
+   "pending": false,
+   "agency": "Culver City",
+   "region": "Westside",
+   "subregion": "Culver City",
+   "topics": [
+    "bike",
+    "housing",
+    "parking"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "longbeach-7003",
+   "body": "City Council - Revised",
+   "start": "2026-11-10T17:00:00",
+   "location": "411 W. Ocean Boulevard",
+   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487",
+   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37487&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing"
+     ],
+     "snippet": "…om CEQA under State CEQA Guidelines Categorical Exemption, Section 15192 (Residential Infill Projects and Affordable Housing), 15194 (Affordable Housing), and 15195 (Residential Infill Exemption) of the California Environmental Quality Act (CEQA) Guidelines. Accept the filed Notice of Exemption No. CE23-072 prepared in…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "bus shelter",
+      "sidewalk",
+      "street improvements"
+     ],
+     "snippet": "…the Long Beach Community College District, to accept and expend a financial contribution of $532,129, for sidewalk, curb, driveway, bus pad, bus shelter and related street improvements to be constructed within Long Beach City College property on Clark Avenue between Conant Street and Lew Davis Street; and Increase appr…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "active transportation",
+      "cycle track"
+     ],
+     "snippet": "…-7279 and award a contract to All American Asphalt, of Corona, CA, for construction of the Pacific Avenue Cycle Track Project, in a contract amount of $12,174,471, authorize a 15-percent contingency in the amount of $1,826,171, for a total contract amount not to exceed $14,000,642; authorize City Manager, or designee,…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "corridor improvements"
+     ],
+     "snippet": "…award a contract to Sully-Miller Contracting Company, of Brea, CA, for construction of the Pacific Avenue Corridor Improvements Project, in a total amount of $17,117,131, authorize a 15 percent contingency in the amount of $2,567,570, for a total contract amount not to exceed $19,684,701; authorize City Manager, or des…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zoning code"
+     ],
+     "snippet": "…at 4:00 P.M., Civic Chambers. HEARING REMINDER Tuesday, December 1, 2026 – Hearing for Consideration of a Zoning Code Amendment and Local Coastal Program Amendment for changes to the Zoning Regulations for the Omnibus Housing Ordinance. (Citywide) Page 17 of 20",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
+    }
+   ],
+   "pending": false,
+   "agency": "City of Long Beach",
+   "region": "Gateway Cities",
+   "subregion": "Long Beach",
+   "topics": [
+    "bike",
+    "housing",
+    "safety",
+    "transit"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "redondo-2166",
+   "body": "City Council",
+   "start": "2026-11-10T18:00:00",
+   "location": "City Council Chamber",
+   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
+   "agenda_url": "https://redondo.legistar1.com/redondo/meetings/2026/11/2166_A_City_Council_26-11-10_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item H.5.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking study"
+     ],
+     "snippet": "APPROVE AN AGREEMENT WITH FEHR & PEERS, INC. TO COMPLETE THE AVIATION BOULEVARD PARKING STUDY FOR AN AMOUNT NOT TO EXCEED $41,458 AND THE TERM NOVEMBER 11, 2026 TO NOVEMBER 9, 2029",
+     "url": "https://redondo.legistar.com/LegislationDetail.aspx?ID=14013&GUID=308C921E-6625-4E1A-B20E-1AF1668BD66B"
+    }
+   ],
+   "pending": false,
+   "agency": "Redondo Beach",
+   "region": "South Bay",
+   "subregion": "Redondo Beach",
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "longbeach-7022",
+   "body": "Advisory Commission on Aging - Special Meeting",
+   "start": "2026-11-11T10:00:00",
+   "location": "2800 N. Studebaker Road",
+   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612",
+   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37612&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "long beach transit"
+     ],
+     "snippet": "5. 26-56709 Recommendation to review, discuss, and if appropriate, approve the transmittal of a letter from the Fares for Seniors on LB Transit Ad Hoc Committee to City Council outlining free Long Beach transit fare for all ages over 50. Suggested Action: Approve recommendation. Page 1 of 2",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612"
+    }
+   ],
+   "pending": false,
+   "agency": "City of Long Beach",
+   "region": "Gateway Cities",
+   "subregion": "Long Beach",
+   "topics": [
+    "transit"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "culvercity-6234",
+   "body": "Standing Housing and Homelessness Subcommittee",
+   "start": "2026-11-11T16:00:00",
+   "location": "Patacchia Room (1st Floor, City Hall)",
+   "url": "https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575",
+   "agenda_url": "https://culver-city.legistar1.com/culver-city/meetings/2026/11/6234_A_Standing_Housing_and_Homelessness_Subcommittee_26-11-11_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item A-1",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "transit oriented development"
+     ],
+     "snippet": "SHHS: ACTION ITEM - Discussion and Direction on Culver City Transit Oriented Development Alternative Plan Options",
+     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35580&GUID=C8FE0D72-057B-4A33-9E59-9D309509C90A"
+    }
+   ],
+   "pending": false,
+   "agency": "Culver City",
+   "region": "Westside",
+   "subregion": "Culver City",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "pomona-3215",
+   "body": "Board of Parking Place Commissioners (VPD)",
+   "start": "2026-11-12T18:00:00",
+   "location": "Council Chambers",
+   "url": "https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B",
+   "agenda_url": "https://pomona.legistar1.com/pomona/meetings/2026/11/3215_A_Board_of_Parking_Place_Commissioners_%28VPD%29_26-11-12_Regular_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 1.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "Approval of the September 10, 2026 Vehicle Parking District Board of Parking Place Commissioners Regular Meeting Minutes",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13026&GUID=2B0557A3-A7D7-4F65-AC30-BC619BAFC7E6"
+    },
+    {
+     "title": "Item 2.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "Approval of the Vehicle Parking District Revenue and Expenditure Report for October 2026",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13027&GUID=D926691F-BDCB-49D5-92DE-BBBCA3D1EAE4"
+    },
+    {
+     "title": "Item 4.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "Receive and File the Vehicle Parking District Board of Parking Place Commissioners Attendance Report for September 2026",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13029&GUID=84E1C678-FCA1-45D9-B585-B4271F1522CC"
+    },
+    {
+     "title": "Item 7.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "Cancellation of the December 12, 2026 Vehicle Parking District (VPD) Board of Parking Place Commission Meeting",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13167&GUID=0433633A-3665-4FE0-8A57-8B644E5B93B1"
+    },
+    {
+     "title": "Item 5.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking lots"
+     ],
+     "snippet": "Receive and File an Update on the VPD Parking Lots ADA Project",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13170&GUID=98C2FA05-CB6E-4CCF-A63F-2D7AC168396A"
+    },
+    {
+     "title": "Item 6.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "Appointment of the Vehicle Parking District (VPD) Board of Parking Place Commissioners Downtown Pomona Owners’ Association Board Member Representative to Complete the Term Ending February 2027",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13174&GUID=474FF7B0-E46B-4D70-A1B2-A98CE5DB5C63"
+    }
+   ],
+   "pending": false,
+   "agency": "Pomona",
+   "region": "San Gabriel Valley",
+   "subregion": "Pomona",
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "culvercity-6186",
+   "body": "City Council Meeting Agenda",
+   "start": "2026-11-16T18:00:00",
+   "location": "",
+   "url": "https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575",
+   "agenda_url": "https://culver-city.legistar1.com/culver-city/meetings/2026/11/6186_A_City_Council_Meeting_Agenda_26-11-16_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item A-3.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zoning code"
+     ],
+     "snippet": "CC - ACTION ITEM: Adoption of an Ordinance Approving City-Initiated Zoning Code Amendment (P2026-0196-ZCA) to Implement Citywide Maximum Parking Ratios for New Development and Redevelopment Projects.",
+     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35491&GUID=E9B0932F-7F03-44C2-9AD0-A2774F695DA7"
+    }
+   ],
+   "pending": false,
+   "agency": "Culver City",
+   "region": "Westside",
+   "subregion": "Culver City",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "pomona-3132",
+   "body": "City Council and Housing Authority",
+   "start": "2026-11-16T19:00:00",
+   "location": "Council Chambers and Online",
+   "url": "https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B",
+   "agenda_url": "https://pomona.legistar1.com/pomona/meetings/2026/11/3132_A_City_Council_and_Housing_Authority_26-11-16_Regular_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 11.",
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "pedestrian safety"
+     ],
+     "snippet": "Approval of Construction and Maintenance Agreements for “Pomona Safe and Active - Bicycle and Pedestrian Safety Improvements,” FD428 CIP Project Fund | CC2590 CIP | Project No. 68585 Including Maintenance Agreement with Union Pacific Railroad It is recommended that the City Council take the following actions: 1) Approv…",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13120&GUID=C7F8CEFE-01EF-4B82-A559-62DCA7163530"
+    },
+    {
+     "title": "Item 16.",
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "transit center"
+     ],
+     "snippet": "…to the 2022 Agreement with Base Hill, Inc. (Base Hill) for janitorial services at the City Yard, Regional Transit Center, and Pomona Police Department Facilities to authorize a 3% rate increase, in the amount of $6,175.92, for the final one-year extension period, effective retroactive to October 1, 2026, through Septem…",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13142&GUID=0103B031-3E6E-47FE-87B8-80366793F140"
+    },
+    {
+     "title": "Item 30.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "multifamily",
+      "sb 35"
+     ],
+     "snippet": "Public Meeting for a Multifamily Housing Project Pursuing Streamlined Ministerial Housing Review under Government Code Section 65913.4 (SB 35/423) located at 1600 W. Holt Avenue",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13138&GUID=848225AC-1399-45AC-AFE9-26B8DF9E902D"
+    },
+    {
+     "title": "Item 39.",
+     "topics": [
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "a-line",
+      "first/last mile",
+      "pedestrian"
+     ],
+     "snippet": "…d Projects; Adopt a Resolution Accepting and Appropriating Metro Funding for “Legacy Olympics Project FLM Pedestrian Bus Improvements - North Station Arrow at Fulton,” FD428 | CC2590 | PRJ-00007 and Approve a Sole Source Professional Services Agreement with HR Green Pacific, Inc. for Design, Construction Management, an…",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13125&GUID=28D96F6B-DAB8-4763-9DE3-3F2ACB553FBF"
+    }
+   ],
+   "pending": false,
+   "agency": "Pomona",
+   "region": "San Gabriel Valley",
+   "subregion": "Pomona",
+   "topics": [
+    "bike",
+    "housing",
+    "safety",
+    "transit"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "longbeach-7017",
+   "body": "City Council Special Meeting - Revised",
+   "start": "2026-11-17T16:30:00",
+   "location": "411 W. Ocean Boulevard",
+   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576",
+   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37576&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zoning code"
+     ],
+     "snippet": "…orting documentation into the record, conclude the public hearing, review and determine that the proposed Zoning Code Amendment and Local Coastal Program Amendment are exempt from the California Environmental Quality Act (CEQA) pursuant to Section 15061(b)(3) (Common Sense Exemption) of the State CEQA Guidelines, as it…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zoning code"
+     ],
+     "snippet": "…EVARD CIVIC CHAMBERS, 4:30 PM HEARING REMINDER Tuesday, December 1, 2026 – Hearing for Consideration of a Zoning Code Amendment and Local Coastal Program Amendment for changes to the Zoning Regulations for the Omnibus Housing Ordinance. (Citywide) ANNOUNCEMENTS ADJOURNMENT Page 14 of 17",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576"
+    }
+   ],
+   "pending": false,
+   "agency": "City of Long Beach",
+   "region": "Gateway Cities",
+   "subregion": "Long Beach",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "redondo-2167",
+   "body": "City Council",
+   "start": "2026-11-17T18:00:00",
+   "location": "",
+   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
+   "agenda_url": "https://redondo.legistar1.com/redondo/meetings/2026/11/2167_A_City_Council_26-11-17_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item H.5.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing"
+     ],
+     "snippet": "…N AGREEMENT WITH KEYSER MARSTON ASSOCIATES, INC. FOR CONSULTING SERVICES FOR ADMINISTRATION OF THE CITY’S AFFORDABLE HOUSING PROGRAM IN AN AMOUNT NOT TO EXCEED $34,999 AND THE TERM NOVEMBER 18, 2026 TO NOVEMBER 17, 2027 CONTACT: ELIZABETH HAUSE, WATERFRONT AND COMMUNITY SERVICES DIRECTOR 2. APPROVE A FIRST AMENDMENT TO…",
+     "url": "https://redondo.legistar.com/LegislationDetail.aspx?ID=14157&GUID=8D6299B6-8576-47BF-99B7-18237E4DC876"
+    }
+   ],
+   "pending": false,
+   "agency": "Redondo Beach",
+   "region": "South Bay",
+   "subregion": "Redondo Beach",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "manhattanbeach-2211",
+   "body": "City Council Regular Meeting",
+   "start": "2026-11-17T18:00:00",
+   "location": "City Council Chambers and Zoom Teleconference by Councilmember Tarnay (per Government Code Section 54953 (b)) Avenida del Batlle Pere Molas, 3, 43840, Salou, Tarragona, Spain",
+   "url": "https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2211&GID=220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1",
+   "agenda_url": null,
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 7.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "housing element"
+     ],
+     "snippet": "Midyear Update on Sixth Cycle Housing Element Progress (No Budget Impact) (Community Development Director Alkire) (Estimated Time: 10 Min.) RECEIVE AND FILE",
+     "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8491&GUID=508CDC4E-75DE-4F07-81AB-3AB009DFDBC5"
+    }
+   ],
+   "pending": false,
+   "agency": "Manhattan Beach",
+   "region": "South Bay",
+   "subregion": "Manhattan Beach",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "metro-3550",
+   "body": "Planning and Programming Committee",
+   "start": "2026-11-18T11:00:00",
+   "location": "One Gateway Plaza, Los Angeles, CA 90012, 3rd Floor, Metro Board Room",
+   "url": "https://metro.legistar.com/MeetingDetail.aspx?LEGID=3550&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F765FA94",
+   "agenda_url": "https://metro.legistar1.com/metro/meetings/2026/11/3550_A_Planning_and_Programming_Committee_26-11-18_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 5.",
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bike lanes"
+     ],
+     "snippet": "…th and IOS-south, to prioritize planned Class IV cycle tracks, in combination with the existing on-street bike lanes, which can serve as an interim connection until funding for the off-street river channel paths between Broadway/Spring Street and Sixth Street is secured.",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12751&GUID=0408B125-20C7-4D4D-BD60-97A91AD4CE7C"
+    },
+    {
+     "title": "Item 8.",
+     "topics": [
+      "housing",
+      "transit"
+     ],
+     "terms": [
+      "first/last mile",
+      "light rail",
+      "transit oriented development",
+      "transit station"
+     ],
+     "snippet": "…illa, Bass, Ayala, Horvath, and Barger that the Board direct the Chief Executive Officer to: A. Prepare a First/Last Mile plan for the Sun Valley Metrolink Station with a Transit Oriented Development (TOD) Vision study focused on the redevelopment potential of underutilized industrial parcels in Sun Valley and along th…",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12974&GUID=C72834BD-565B-49E3-8ABB-7CAE94376CCA"
+    }
+   ],
+   "pending": false,
+   "agency": "LA Metro",
+   "region": "Countywide",
+   "subregion": "LA Metro",
+   "topics": [
+    "bike",
+    "housing",
+    "transit"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "pomona-3304",
+   "body": "Zoning Administrator",
+   "start": "2026-11-18T15:00:00",
+   "location": "Council Chambers",
+   "url": "https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B",
+   "agenda_url": "https://pomona.legistar1.com/pomona/meetings/2026/11/3304_A_Zoning_Administrator_26-11-18_Regular_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "housing",
+      "parking"
+     ],
+     "terms": [
+      "bicycle",
+      "mixed use",
+      "mixed-use",
+      "parking spaces"
+     ],
+     "snippet": "…Assistant Planner Council District: CC District No. 2 A request of a Development Plan Review (DPR) for a Mixed-Use Development Project consisting of a 5-story mixed-used commercial and apartment complex with 64 rental units and 2 commercial rental units on a 0.66-acre lot. The project includes on-site and off-site imp…",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13181&GUID=8B9A8C76-607B-433C-8087-AE28F37D2A67"
+    }
+   ],
+   "pending": false,
+   "agency": "Pomona",
+   "region": "San Gabriel Valley",
+   "subregion": "Pomona",
+   "topics": [
+    "bike",
+    "housing",
+    "parking"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "pomona-3306",
+   "body": "Planning Commission",
+   "start": "2026-11-18T19:00:00",
+   "location": "Council Chambers & Commissioner Philip Chu will be teleconferencing from 5 Quail Summit Circle, Pomona, CA 91766",
+   "url": "https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B",
+   "agenda_url": "https://pomona.legistar1.com/pomona/meetings/2026/11/3306_A_Planning_Commission_26-11-18_Special_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "parking"
+     ],
+     "terms": [
+      "community plan",
+      "parking spaces"
+     ],
+     "snippet": "…and architectural features up to 80-feet in height. The proposed addition is 38,573 square feet with 199 parking spaces on a 9.36-acre site in the Phillips Ranch Specific Plan, Multiple Family Residential District. Pursuant to the Guidelines for Implementation of the California Environmental Quality Act (CEQA), the pr…",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13183&GUID=5B1A755E-4F34-4BB7-9F0B-0A51B4F59B54"
+    }
+   ],
+   "pending": false,
+   "agency": "Pomona",
+   "region": "San Gabriel Valley",
+   "subregion": "Pomona",
+   "topics": [
+    "housing",
+    "parking"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "longbeach-7035",
+   "body": "Belmont Shore Parking and Business Improvement Area Advisory Commission",
+   "start": "2026-11-19T09:00:00",
+   "location": "5365 2nd Street",
+   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692",
+   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37692&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "long beach transit"
+     ],
+     "snippet": "3. 26-56766 Recommendation to receive and file the Long Beach Transit Employee Bus Pass Program Status for October 2026. Suggested Action: Approve recommendation.",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692"
+    }
+   ],
+   "pending": false,
+   "agency": "City of Long Beach",
+   "region": "Gateway Cities",
+   "subregion": "Long Beach",
+   "topics": [
+    "transit"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "metro-3553",
+   "body": "Executive Management Committee",
+   "start": "2026-11-19T11:00:00",
+   "location": "One Gateway Plaza, Los Angeles, CA 90012, 3rd Floor, Metro Board Room",
+   "url": "https://metro.legistar.com/MeetingDetail.aspx?LEGID=3553&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F765FA94",
+   "agenda_url": "https://metro.legistar1.com/metro/meetings/2026/11/3553_A_Executive_Management_Committee_26-11-19_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 19.",
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "sepulveda transit corridor"
+     ],
+     "snippet": "AUTHORIZE the Chief Executive Officer to: A. EXECUTE Modification No. 14 to Contract No. PS66773HRT with Sepulveda Transit Corridor Partners, LLC (STCP) to provide additional technical services in the amount of $29,645,334.25 for design and project development to advance the approved Sepulveda Transit Corridor Locally…",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12867&GUID=BF788451-A845-462C-A4DD-C6CFA7085EB4"
+    },
+    {
+     "title": "Item 5.",
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bike lanes"
+     ],
+     "snippet": "…th and IOS-south, to prioritize planned Class IV cycle tracks, in combination with the existing on-street bike lanes, which can serve as an interim connection until funding for the off-street river channel paths between Broadway/Spring Street and Sixth Street is secured.",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12751&GUID=0408B125-20C7-4D4D-BD60-97A91AD4CE7C"
+    }
+   ],
+   "pending": false,
+   "agency": "LA Metro",
+   "region": "Countywide",
+   "subregion": "LA Metro",
+   "topics": [
+    "bike",
+    "transit"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "metro-3554",
+   "body": "Operations, Safety, and Customer Experience Committee",
+   "start": "2026-11-19T13:00:00",
+   "location": "One Gateway Plaza, Los Angeles, CA 90012, 3rd Floor, Metro Board Room",
+   "url": "https://metro.legistar.com/MeetingDetail.aspx?LEGID=3554&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F765FA94",
+   "agenda_url": "https://metro.legistar1.com/metro/meetings/2026/11/3554_A_Operations%2C_Safety%2C_and_Customer_Experience_Committee_26-11-19_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 27.",
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "light rail"
+     ],
+     "snippet": "…eed (NTE) amount of $962,985.60 for the purchase of 870 traction motor hardware kits to support the P3010 Light Rail Vehicle (LRV) fleet component overhaul, subject to the resolution of any properly submitted protest(s), if any. .",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12826&GUID=E8FB089B-3C04-4AC9-981E-43711350F2E8"
+    },
+    {
+     "title": "Item 24.",
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "k line"
+     ],
+     "snippet": "…5000 to Balfour Beatty Infrastructure, Inc., the lowest responsive and responsible bidder for the Metro C/K Line Mainline Fastener Replacement Project in the amount of $13,683,652, subject to the resolution of any properly submitted protest(s), if any; and B. INCREASE the Life of Project Budget (LOP) for Project 205695…",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12815&GUID=90C043B2-F767-4673-A1F8-7F14D21F804B"
+    }
+   ],
+   "pending": false,
+   "agency": "LA Metro",
+   "region": "Countywide",
+   "subregion": "LA Metro",
+   "topics": [
+    "transit"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "culvercity-6136",
+   "body": "Bicycle & Pedestrian Advisory Committee",
+   "start": "2026-11-19T18:00:00",
+   "location": "Dan Patacchia Meeting Room, City Hall, 1st Floor",
+   "url": "https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575",
+   "agenda_url": "https://culver-city.legistar1.com/culver-city/meetings/2026/11/6136_A_Bicycle___Pedestrian_Advisory_Committee_26-11-19_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item C-1.",
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "pedestrian"
+     ],
+     "snippet": "BPAC - CONSENT ITEM - Approval of Minutes of the Bicycle and Pedestrian Advisory Committee Regular Meeting September 17, 2026. Approval of BPAC mtg minutes for 09/17/26 meeting",
+     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35603&GUID=9C9AF23D-EEC9-42E3-98CE-21F9513AAB0A"
+    }
+   ],
+   "pending": false,
+   "agency": "Culver City",
+   "region": "Westside",
+   "subregion": "Culver City",
+   "topics": [
+    "bike",
+    "safety"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "redondo-2170",
+   "body": "Planning Commission",
+   "start": "2026-11-19T18:30:00",
+   "location": "",
+   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
+   "agenda_url": "https://redondo.legistar1.com/redondo/meetings/2026/11/2170_A_Planning_Commission_26-11-19_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item J.1.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "mixed-use"
+     ],
+     "snippet": "…FOR THE OPERATION OF A NEW FITNESS CENTER WITHIN AN EXISTING COMMERCIAL BUILDING ON PROPERTY LOCATED IN A MIXED-USE HOUSING (MU-H) ZONE AT 1770 S PACIFIC COAST HIGHWAY. RECOMMENDATION: 1. Open public hearing, receive and file all documents and correspondence on the proposed project; 2. Accept all testimony from staff,…",
+     "url": "https://redondo.legistar.com/LegislationDetail.aspx?ID=14183&GUID=992D6D4F-D043-493C-B907-7287F3A341E2"
+    }
+   ],
+   "pending": false,
+   "agency": "Redondo Beach",
+   "region": "South Bay",
+   "subregion": "Redondo Beach",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "longbeach-7040",
+   "body": "City Council - Revised",
+   "start": "2026-12-01T17:00:00",
+   "location": "411 W. Ocean Boulevard",
+   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725",
+   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37725&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "housing element",
+      "zoning code"
+     ],
+     "snippet": "Declare ordinance adopting Zoning Code Amendment (ZCA24-004), adopting the proposed findings related thereto, to amend Title 21 of the Long Beach Municipal Code (Zoning Regulations) to implement the Housing Omnibus update which includes (1) adopting a number of Housing Element Implementation actions, (2) implementing p…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zoning code"
+     ],
+     "snippet": "Declare ordinance to amend Title 22 of the Long Beach Municipal Code (Transitional Zoning Code: Zone in Specified Areas), and adopt the proposed findings related thereto, to implement the Housing Omnibus Package, read the first time and laid over to the next regular meeting of the City Council for final reading; Office…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zoning code"
+     ],
+     "snippet": "Recommendation to declare ordinance approving a Zoning Code Amendment (ZCA26-003), and adopting the proposed findings related thereto, to amend Long Beach Municipal Code (LBMC) Chapters 21.25 of Title 21 (Zoning) by adding subsections 21.25.903(D), 21.25.903(E) and 21.25.904(H) to establish a local emergency coastal de…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725"
+    }
+   ],
+   "pending": false,
+   "agency": "City of Long Beach",
+   "region": "Gateway Cities",
+   "subregion": "Long Beach",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "metro-3555",
+   "body": "Board of Directors - Regular Board Meeting",
+   "start": "2026-12-03T10:00:00",
+   "location": "One Gateway Plaza, Los Angeles, CA 90012, 3rd Floor, Metro Board Room",
+   "url": "https://metro.legistar.com/MeetingDetail.aspx?LEGID=3555&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F765FA94",
+   "agenda_url": "https://metro.legistar1.com/metro/meetings/2026/12/3555_A_Board_of_Directors_-_Regular_Board_Meeting_26-12-03_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 27.",
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "light rail"
+     ],
+     "snippet": "…eed (NTE) amount of $962,985.60 for the purchase of 870 traction motor hardware kits to support the P3010 Light Rail Vehicle (LRV) fleet component overhaul, subject to the resolution of any properly submitted protest(s), if any. .",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12826&GUID=E8FB089B-3C04-4AC9-981E-43711350F2E8"
+    },
+    {
+     "title": "Item 8.",
+     "topics": [
+      "housing",
+      "transit"
+     ],
+     "terms": [
+      "first/last mile",
+      "light rail",
+      "transit oriented development",
+      "transit station"
+     ],
+     "snippet": "…illa, Bass, Ayala, Horvath, and Barger that the Board direct the Chief Executive Officer to: A. Prepare a First/Last Mile plan for the Sun Valley Metrolink Station with a Transit Oriented Development (TOD) Vision study focused on the redevelopment potential of underutilized industrial parcels in Sun Valley and along th…",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12974&GUID=C72834BD-565B-49E3-8ABB-7CAE94376CCA"
+    },
+    {
+     "title": "Item 5.",
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bike lanes"
+     ],
+     "snippet": "…th and IOS-south, to prioritize planned Class IV cycle tracks, in combination with the existing on-street bike lanes, which can serve as an interim connection until funding for the off-street river channel paths between Broadway/Spring Street and Sixth Street is secured.",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12751&GUID=0408B125-20C7-4D4D-BD60-97A91AD4CE7C"
+    },
+    {
+     "title": "Item 19.",
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "sepulveda transit corridor"
+     ],
+     "snippet": "AUTHORIZE the Chief Executive Officer to: A. EXECUTE Modification No. 14 to Contract No. PS66773HRT with Sepulveda Transit Corridor Partners, LLC (STCP) to provide additional technical services in the amount of $29,645,334.25 for design and project development to advance the approved Sepulveda Transit Corridor Locally…",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12867&GUID=BF788451-A845-462C-A4DD-C6CFA7085EB4"
+    },
+    {
+     "title": "Item 24.",
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "k line"
+     ],
+     "snippet": "…5000 to Balfour Beatty Infrastructure, Inc., the lowest responsive and responsible bidder for the Metro C/K Line Mainline Fastener Replacement Project in the amount of $13,683,652, subject to the resolution of any properly submitted protest(s), if any; and B. INCREASE the Life of Project Budget (LOP) for Project 205695…",
+     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12815&GUID=90C043B2-F767-4673-A1F8-7F14D21F804B"
+    }
+   ],
+   "pending": false,
+   "agency": "LA Metro",
+   "region": "Countywide",
+   "subregion": "LA Metro",
+   "topics": [
+    "bike",
+    "housing",
+    "transit"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "longbeach-7044",
+   "body": "City Council",
+   "start": "2026-12-08T17:00:00",
+   "location": "411 W. Ocean Boulevard",
+   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755",
+   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37755&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "Authorize City Manager, or designee, to accept the dedication of two easement deeds from Long Beach SS Investors LLC, owner of the property located at 1700 Santa Fe Avenue, for sidewalk dedication purposes; and",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "housing element",
+      "zoning code"
+     ],
+     "snippet": "Recommendation to declare ordinance adopting Zoning Code Amendment (ZCA24-004), adopting the proposed findings related thereto, to amend Title 21 of the Long Beach Municipal Code (Zoning Regulations) to implement the Housing Omnibus update which includes (1) adopting a number of Housing Element Implementation actions,…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zoning code"
+     ],
+     "snippet": "Recommendation to declare ordinance to amend Title 22 of the Long Beach Municipal Code (Transitional Zoning Code: Zone in Specified Areas), and adopt the proposed findings related thereto, to implement the Housing Omnibus Package, read and adopted as read. (Citywide) Office or Department: Community Development Suggeste…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755"
+    }
+   ],
+   "pending": false,
+   "agency": "City of Long Beach",
+   "region": "Gateway Cities",
+   "subregion": "Long Beach",
+   "topics": [
+    "housing",
+    "safety"
+   ],
+   "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "redondo-2182",
+   "body": "Public Works, Safety and Sustainability Commission",
+   "start": "2026-12-28T19:00:00",
+   "location": "",
+   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2182&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Redondo Beach",
+   "region": "South Bay",
+   "subregion": "Redondo Beach",
+   "topics": [],
+   "first_seen": "2026-12-01T17:43:51+00:00"
+  }
+ ]
+}

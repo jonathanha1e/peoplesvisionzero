@@ -1,0 +1,561 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch (LA County)
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:redondo-2156@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261103T180000
+DTEND;TZID=America/Los_Angeles:20261103T200000
+SUMMARY:Redondo Beach: City Council
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• APPROV
+ E THE TEMPORARY STREET CLOSURE OF AVENUE H AT DORIS WAY FROM NOVEMBER 27\
+ , 2026 THROUGH JANUARY 2\, 2027 AND THE ASSOCIATED TRAFFIC CONTROL AND TR
+ ASH COLLECTION MEASURES TO HELP MITIGATE THE EFFECTS OF THE ANNUAL TORRAN
+ CE NEIGHBORHOOD HOLIDAY LIGHT DISPLAY\n\nAgenda: https://redondo.legistar
+ .com/MeetingDetail.aspx?LEGID=2156&GID=739&G=0FF8EA0E-184A-4E37-8673-8620
+ 7AD4398E\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:
+URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2156&GID=739&G=0
+ FF8EA0E-184A-4E37-8673-86207AD4398E
+END:VEVENT
+BEGIN:VEVENT
+UID:manhattanbeach-2307@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261104T180000
+DTEND;TZID=America/Los_Angeles:20261104T200000
+SUMMARY:Manhattan Beach: City Council Regular Meeting
+DESCRIPTION:Topics: Parking\n\n• …rs and Time Limits of Paid Parking E
+ nforcement for Paid Parking Zones on City-Owned or Controlled On- and Off
+ -Street Parking Facilities in the City’s Coastal Zone\; and b) A Resolu
+ tion Establishing Paid Parking Zones and Setting the Days\, Hours\, and T
+ ime Limits of Paid Parking Enforcement for Paid Parking Zones on City-…
+ \n\n• Consideration of a Resolution Approving an Amended and Restated G
+ round Lease and Parking Lot Lease Between the City and Bay Club for the M
+ anhattan Country Club Properties Located at 1330-1332-1334 Parkview Avenu
+ e (Partially Budgeted) (Finance Director Bretthauer). ADOPT RESOLUTION NO
+ . 26-0109\n\n• Consideration of a Resolution Approving an Amended and R
+ estated Ground Lease and Parking Lot Lease Between the City and Bay Club 
+ for the Manhattan Country Club Properties Located at 1330-1332-1334 Parkv
+ iew Avenue (Partially Budgeted) (Finance Director Bretthauer). ADOPT RESO
+ LUTION NO. 26-0109\n\nAgenda: https://manhattanbeach.legistar.com/Meeting
+ Detail.aspx?LEGID=2307&GID=220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1\nMo
+ re: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chambers and Zoom
+URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=
+ 220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7009@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261105T170000
+DTEND;TZID=America/Los_Angeles:20261105T190000
+SUMMARY:City of Long Beach: Planning Commission
+DESCRIPTION:Topics: Bike lanes & cycling\, Parking\n\n• …ict. Site imp
+ rovements are also modified to accommodate modifications to Hangar 1 and 
+ Office 1\, including reduction of parking stalls (117 to 84 stalls)\, inc
+ rease in bicycle parking (10 to 18 bicycle parking stalls)\, reduction of
+  landscaping (23\,763 to 19\,557 sq. ft.)\, reduction of total hardscape 
+ (226\,298 to 159\,819 s…\n\nAgenda: https://longbeach.primegov.com/Port
+ al/Meeting?meetingTemplateId=37528\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528
+END:VEVENT
+BEGIN:VEVENT
+UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261109T190000
+DTEND;TZID=America/Los_Angeles:20261109T210000
+SUMMARY:Culver City: City Council Meeting Agenda
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\n\n• …ed Budget Amendment to Allocate and Appropria
+ te the Grant Funds to CIP Projects PS029 (Overland-Playa Ped-Bicycle Imp)
+  and PZ923 (Fox Hills Parking Supply Augment). Accept CPF Grant for Overl
+ and/Fox Hills\n\n• CC - PUBLIC HEARING: Introduction of an Ordinance Ap
+ proving City-Initiated Zoning Code Amendment (P2026-0196-ZCA) to Adopt an
+  Exemption Pursuant to CEQA Section 15183\; and Amend the Culver City Mun
+ icipal Code (CCMC) Chapter 17.320\, Off-Street Parking and Loading\, to I
+ mplement Citywide Maximum Parking Ratios for New Dev…\n\nAgenda: https:
+ //culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535&G=3B694A
+ EB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:
+URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
+ &G=3B694AEB-5377-435E-A801-C8AA214B3575
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261110T170000
+DTEND;TZID=America/Los_Angeles:20261110T190000
+SUMMARY:City of Long Beach: City Council - Revised
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Street safety & redesign\, Transit & bus lanes\n\n• …om CEQ
+ A under State CEQA Guidelines Categorical Exemption\, Section 15192 (Resi
+ dential Infill Projects and Affordable Housing)\, 15194 (Affordable Housi
+ ng)\, and 15195 (Residential Infill Exemption) of the California Environm
+ ental Quality Act (CEQA) Guidelines. Accept the filed Notice of Exemption
+  No. CE23-072 prepared in…\n\n• …the Long Beach Community College D
+ istrict\, to accept and expend a financial contribution of $532\,129\, fo
+ r sidewalk\, curb\, driveway\, bus pad\, bus shelter and related street i
+ mprovements to be constructed within Long Beach City College property on 
+ Clark Avenue between Conant Street and Lew Davis Street\; and Increase ap
+ pr…\n\n• …-7279 and award a contract to All American Asphalt\, of C
+ orona\, CA\, for construction of the Pacific Avenue Cycle Track Project\,
+  in a contract amount of $12\,174\,471\, authorize a 15-percent contingen
+ cy in the amount of $1\,826\,171\, for a total contract amount not to exc
+ eed $14\,000\,642\; authorize City Manager\, or designee\,…\n\n• …a
+ ward a contract to Sully-Miller Contracting Company\, of Brea\, CA\, for 
+ construction of the Pacific Avenue Corridor Improvements Project\, in a t
+ otal amount of $17\,117\,131\, authorize a 15 percent contingency in the 
+ amount of $2\,567\,570\, for a total contract amount not to exceed $19\,6
+ 84\,701\; authorize City Manager\, or des…\n\n• …at 4:00 P.M.\, Civ
+ ic Chambers. HEARING REMINDER Tuesday\, December 1\, 2026 – Hearing for
+  Consideration of a Zoning Code Amendment and Local Coastal Program Amend
+ ment for changes to the Zoning Regulations for the Omnibus Housing Ordina
+ nce. (Citywide) Page 17 of 20\n\nAgenda: https://longbeach.primegov.com/P
+ ortal/Meeting?meetingTemplateId=37487\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
+END:VEVENT
+BEGIN:VEVENT
+UID:redondo-2166@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261110T180000
+DTEND;TZID=America/Los_Angeles:20261110T200000
+SUMMARY:Redondo Beach: City Council
+DESCRIPTION:Topics: Parking\n\n• APPROVE AN AGREEMENT WITH FEHR & PEERS\
+ , INC. TO COMPLETE THE AVIATION BOULEVARD PARKING STUDY FOR AN AMOUNT NOT
+  TO EXCEED $41\,458 AND THE TERM NOVEMBER 11\, 2026 TO NOVEMBER 9\, 2029\
+ n\nAgenda: https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID
+ =739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E\nMore: https://peoplesvisionz
+ ero.org/urbanist-watch
+LOCATION:City Council Chamber
+URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0
+ FF8EA0E-184A-4E37-8673-86207AD4398E
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261111T100000
+DTEND;TZID=America/Los_Angeles:20261111T120000
+SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
+DESCRIPTION:Topics: Transit & bus lanes\n\n• 5. 26-56709 Recommendation 
+ to review\, discuss\, and if appropriate\, approve the transmittal of a l
+ etter from the Fares for Seniors on LB Transit Ad Hoc Committee to City C
+ ouncil outlining free Long Beach transit fare for all ages over 50. Sugge
+ sted Action: Approve recommendation. Page 1 of 2\n\nAgenda: https://longb
+ each.primegov.com/Portal/Meeting?meetingTemplateId=37612\nMore: https://p
+ eoplesvisionzero.org/urbanist-watch
+LOCATION:2800 N. Studebaker Road
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
+END:VEVENT
+BEGIN:VEVENT
+UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261111T160000
+DTEND;TZID=America/Los_Angeles:20261111T180000
+SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• SHHS: AC
+ TION ITEM - Discussion and Direction on Culver City Transit Oriented Deve
+ lopment Alternative Plan Options\n\nAgenda: https://culver-city.legistar.
+ com/MeetingDetail.aspx?LEGID=6234&GID=535&G=3B694AEB-5377-435E-A801-C8AA2
+ 14B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Patacchia Room (1st Floor\, City Hall)
+URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
+ &G=3B694AEB-5377-435E-A801-C8AA214B3575
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3215@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261112T180000
+DTEND;TZID=America/Los_Angeles:20261112T200000
+SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
+DESCRIPTION:Topics: Parking\n\n• Approval of the September 10\, 2026 Veh
+ icle Parking District Board of Parking Place Commissioners Regular Meetin
+ g Minutes\n\n• Approval of the Vehicle Parking District Revenue and Exp
+ enditure Report for October 2026\n\n• Receive and File the Vehicle Park
+ ing District Board of Parking Place Commissioners Attendance Report for S
+ eptember 2026\n\n• Cancellation of the December 12\, 2026 Vehicle Parki
+ ng District (VPD) Board of Parking Place Commission Meeting\n\n• Receiv
+ e and File an Update on the VPD Parking Lots ADA Project\n\n• Appointme
+ nt of the Vehicle Parking District (VPD) Board of Parking Place Commissio
+ ners Downtown Pomona Owners’ Association Board Member Representative to
+  Complete the Term Ending February 2027\n\nAgenda: https://pomona.legista
+ r.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7C284AA-7536-4467-80FE-E5F
+ B5B4AA15B\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:culvercity-6186@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261116T180000
+DTEND;TZID=America/Los_Angeles:20261116T200000
+SUMMARY:Culver City: City Council Meeting Agenda
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• CC - ACT
+ ION ITEM: Adoption of an Ordinance Approving City-Initiated Zoning Code A
+ mendment (P2026-0196-ZCA) to Implement Citywide Maximum Parking Ratios fo
+ r New Development and Redevelopment Projects.\n\nAgenda: https://culver-c
+ ity.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535&G=3B694AEB-5377-43
+ 5E-A801-C8AA214B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:
+URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535
+ &G=3B694AEB-5377-435E-A801-C8AA214B3575
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3132@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261116T190000
+DTEND;TZID=America/Los_Angeles:20261116T210000
+SUMMARY:Pomona: City Council and Housing Authority
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Street safety & redesign\, Transit & bus lanes\n\n• Approval 
+ of Construction and Maintenance Agreements for “Pomona Safe and Active 
+ - Bicycle and Pedestrian Safety Improvements\,” FD428 CIP Project Fund 
+ | CC2590 CIP | Project No. 68585 Including Maintenance Agreement with Uni
+ on Pacific Railroad It is recommended that the City Council take the foll
+ owing actions: 1) Approv…\n\n• …to the 2022 Agreement with Base Hil
+ l\, Inc. (Base Hill) for janitorial services at the City Yard\, Regional 
+ Transit Center\, and Pomona Police Department Facilities to authorize a 3
+ % rate increase\, in the amount of $6\,175.92\, for the final one-year ex
+ tension period\, effective retroactive to October 1\, 2026\, through Sept
+ em…\n\n• Public Meeting for a Multifamily Housing Project Pursuing St
+ reamlined Ministerial Housing Review under Government Code Section 65913.
+ 4 (SB 35/423) located at 1600 W. Holt Avenue\n\n• …d Projects\; Adopt
+  a Resolution Accepting and Appropriating Metro Funding for “Legacy Oly
+ mpics Project FLM Pedestrian Bus Improvements - North Station Arrow at Fu
+ lton\,” FD428 | CC2590 | PRJ-00007 and Approve a Sole Source Profession
+ al Services Agreement with HR Green Pacific\, Inc. for Design\, Construct
+ ion Management\, an…\n\nAgenda: https://pomona.legistar.com/MeetingDeta
+ il.aspx?LEGID=3132&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B\nMore: 
+ https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers and Online
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7017@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261117T163000
+DTEND;TZID=America/Los_Angeles:20261117T183000
+SUMMARY:City of Long Beach: City Council Special Meeting - Revised
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ortin
+ g documentation into the record\, conclude the public hearing\, review an
+ d determine that the proposed Zoning Code Amendment and Local Coastal Pro
+ gram Amendment are exempt from the California Environmental Quality Act (
+ CEQA) pursuant to Section 15061(b)(3) (Common Sense Exemption) of the Sta
+ te CEQA Guidelines\, as it…\n\n• …EVARD CIVIC CHAMBERS\, 4:30 PM HE
+ ARING REMINDER Tuesday\, December 1\, 2026 – Hearing for Consideration 
+ of a Zoning Code Amendment and Local Coastal Program Amendment for change
+ s to the Zoning Regulations for the Omnibus Housing Ordinance. (Citywide)
+  ANNOUNCEMENTS ADJOURNMENT Page 14 of 17\n\nAgenda: https://longbeach.pri
+ megov.com/Portal/Meeting?meetingTemplateId=37576\nMore: https://peoplesvi
+ sionzero.org/urbanist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576
+END:VEVENT
+BEGIN:VEVENT
+UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261117T180000
+DTEND;TZID=America/Los_Angeles:20261117T200000
+SUMMARY:Redondo Beach: City Council
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …N AGR
+ EEMENT WITH KEYSER MARSTON ASSOCIATES\, INC. FOR CONSULTING SERVICES FOR 
+ ADMINISTRATION OF THE CITY’S AFFORDABLE HOUSING PROGRAM IN AN AMOUNT NO
+ T TO EXCEED $34\,999 AND THE TERM NOVEMBER 18\, 2026 TO NOVEMBER 17\, 202
+ 7 CONTACT: ELIZABETH HAUSE\, WATERFRONT AND COMMUNITY SERVICES DIRECTOR 2
+ . APPROVE A FIRST AMENDMENT TO…\n\nAgenda: https://redondo.legistar.com
+ /MeetingDetail.aspx?LEGID=2167&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4
+ 398E\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:
+URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
+ FF8EA0E-184A-4E37-8673-86207AD4398E
+END:VEVENT
+BEGIN:VEVENT
+UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261117T180000
+DTEND;TZID=America/Los_Angeles:20261117T200000
+SUMMARY:Manhattan Beach: City Council Regular Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Midyear 
+ Update on Sixth Cycle Housing Element Progress (No Budget Impact) (Commun
+ ity Development Director Alkire) (Estimated Time: 10 Min.) RECEIVE AND FI
+ LE\n\nAgenda: https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGI
+ D=2211&GID=220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1\nMore: https://peop
+ lesvisionzero.org/urbanist-watch
+LOCATION:City Council Chambers and Zoom Teleconference by Councilmember Ta
+ rnay (per Government Code Section 54953 (b)) Avenida del Batlle Pere Mola
+ s\, 3\, 43840\, Salou\, Tarragona\, Spain
+URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2211&GID=
+ 220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1
+END:VEVENT
+BEGIN:VEVENT
+UID:metro-3550@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261118T110000
+DTEND;TZID=America/Los_Angeles:20261118T130000
+SUMMARY:LA Metro: Planning and Programming Committee
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Transit & bus lanes\n\n• …th and IOS-south\, to prioritize 
+ planned Class IV cycle tracks\, in combination with the existing on-stree
+ t bike lanes\, which can serve as an interim connection until funding for
+  the off-street river channel paths between Broadway/Spring Street and Si
+ xth Street is secured.\n\n• …illa\, Bass\, Ayala\, Horvath\, and Barg
+ er that the Board direct the Chief Executive Officer to: A. Prepare a Fir
+ st/Last Mile plan for the Sun Valley Metrolink Station with a Transit Ori
+ ented Development (TOD) Vision study focused on the redevelopment potenti
+ al of underutilized industrial parcels in Sun Valley and along th…\n\nA
+ genda: https://metro.legistar.com/MeetingDetail.aspx?LEGID=3550&GID=557&G
+ =A5FAA737-A54D-4A6C-B1E8-FF70F765FA94\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:One Gateway Plaza\, Los Angeles\, CA 90012\, 3rd Floor\, Metro Bo
+ ard Room
+URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3550&GID=557&G=A5F
+ AA737-A54D-4A6C-B1E8-FF70F765FA94
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261118T150000
+DTEND;TZID=America/Los_Angeles:20261118T170000
+SUMMARY:Pomona: Zoning Administrator
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\n\n• …Assistant Planner Council District: CC Distri
+ ct No. 2 A request of a Development Plan Review (DPR) for a Mixed-Use Dev
+ elopment Project consisting of a 5-story mixed-used commercial and apartm
+ ent complex with 64 rental units and 2 commercial rental units on a 0.66-
+ acre lot. The project includes on-site and off-site imp…\n\nAgenda: htt
+ ps://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7C284AA
+ -7536-4467-80FE-E5FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanis
+ t-watch
+LOCATION:Council Chambers
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261118T190000
+DTEND;TZID=America/Los_Angeles:20261118T210000
+SUMMARY:Pomona: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
+ • …and architectural features up to 80-feet in height. The proposed a
+ ddition is 38\,573 square feet with 199 parking spaces on a 9.36-acre sit
+ e in the Phillips Ranch Specific Plan\, Multiple Family Residential Distr
+ ict. Pursuant to the Guidelines for Implementation of the California Envi
+ ronmental Quality Act (CEQA)\, the pr…\n\nAgenda: https://pomona.legist
+ ar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7C284AA-7536-4467-80FE-E5
+ FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers & Commissioner Philip Chu will be teleconferenci
+ ng from 5 Quail Summit Circle\, Pomona\, CA 91766
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261119T090000
+DTEND;TZID=America/Los_Angeles:20261119T110000
+SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
+  Area Advisory Commission
+DESCRIPTION:Topics: Transit & bus lanes\n\n• 3. 26-56766 Recommendation 
+ to receive and file the Long Beach Transit Employee Bus Pass Program Stat
+ us for October 2026. Suggested Action: Approve recommendation.\n\nAgenda:
+  https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:5365 2nd Street
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
+END:VEVENT
+BEGIN:VEVENT
+UID:metro-3553@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261119T110000
+DTEND;TZID=America/Los_Angeles:20261119T130000
+SUMMARY:LA Metro: Executive Management Committee
+DESCRIPTION:Topics: Bike lanes & cycling\, Transit & bus lanes\n\n• AUTH
+ ORIZE the Chief Executive Officer to: A. EXECUTE Modification No. 14 to C
+ ontract No. PS66773HRT with Sepulveda Transit Corridor Partners\, LLC (ST
+ CP) to provide additional technical services in the amount of $29\,645\,3
+ 34.25 for design and project development to advance the approved Sepulved
+ a Transit Corridor Locally…\n\n• …th and IOS-south\, to prioritize 
+ planned Class IV cycle tracks\, in combination with the existing on-stree
+ t bike lanes\, which can serve as an interim connection until funding for
+  the off-street river channel paths between Broadway/Spring Street and Si
+ xth Street is secured.\n\nAgenda: https://metro.legistar.com/MeetingDetai
+ l.aspx?LEGID=3553&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F765FA94\nMore: h
+ ttps://peoplesvisionzero.org/urbanist-watch
+LOCATION:One Gateway Plaza\, Los Angeles\, CA 90012\, 3rd Floor\, Metro Bo
+ ard Room
+URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3553&GID=557&G=A5F
+ AA737-A54D-4A6C-B1E8-FF70F765FA94
+END:VEVENT
+BEGIN:VEVENT
+UID:metro-3554@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261119T130000
+DTEND;TZID=America/Los_Angeles:20261119T150000
+SUMMARY:LA Metro: Operations\, Safety\, and Customer Experience Committee
+DESCRIPTION:Topics: Transit & bus lanes\n\n• …eed (NTE) amount of $962
+ \,985.60 for the purchase of 870 traction motor hardware kits to support 
+ the P3010 Light Rail Vehicle (LRV) fleet component overhaul\, subject to 
+ the resolution of any properly submitted protest(s)\, if any. .\n\n• 
+ …5000 to Balfour Beatty Infrastructure\, Inc.\, the lowest responsive a
+ nd responsible bidder for the Metro C/K Line Mainline Fastener Replacemen
+ t Project in the amount of $13\,683\,652\, subject to the resolution of a
+ ny properly submitted protest(s)\, if any\; and B. INCREASE the Life of P
+ roject Budget (LOP) for Project 205695…\n\nAgenda: https://metro.legist
+ ar.com/MeetingDetail.aspx?LEGID=3554&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF
+ 70F765FA94\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:One Gateway Plaza\, Los Angeles\, CA 90012\, 3rd Floor\, Metro Bo
+ ard Room
+URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3554&GID=557&G=A5F
+ AA737-A54D-4A6C-B1E8-FF70F765FA94
+END:VEVENT
+BEGIN:VEVENT
+UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261119T180000
+DTEND;TZID=America/Los_Angeles:20261119T200000
+SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
+DESCRIPTION:Topics: Bike lanes & cycling\, Street safety & redesign\n\n•
+  BPAC - CONSENT ITEM - Approval of Minutes of the Bicycle and Pedestrian 
+ Advisory Committee Regular Meeting September 17\, 2026. Approval of BPAC 
+ mtg minutes for 09/17/26 meeting\n\nAgenda: https://culver-city.legistar.
+ com/MeetingDetail.aspx?LEGID=6136&GID=535&G=3B694AEB-5377-435E-A801-C8AA2
+ 14B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Dan Patacchia Meeting Room\, City Hall\, 1st Floor
+URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
+ &G=3B694AEB-5377-435E-A801-C8AA214B3575
+END:VEVENT
+BEGIN:VEVENT
+UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261119T183000
+DTEND;TZID=America/Los_Angeles:20261119T203000
+SUMMARY:Redondo Beach: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …FOR T
+ HE OPERATION OF A NEW FITNESS CENTER WITHIN AN EXISTING COMMERCIAL BUILDI
+ NG ON PROPERTY LOCATED IN A MIXED-USE HOUSING (MU-H) ZONE AT 1770 S PACIF
+ IC COAST HIGHWAY. RECOMMENDATION: 1. Open public hearing\, receive and fi
+ le all documents and correspondence on the proposed project\; 2. Accept a
+ ll testimony from staff\,…\n\nAgenda: https://redondo.legistar.com/Meet
+ ingDetail.aspx?LEGID=2170&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E\
+ nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:
+URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
+ FF8EA0E-184A-4E37-8673-86207AD4398E
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261201T170000
+DTEND;TZID=America/Los_Angeles:20261201T190000
+SUMMARY:City of Long Beach: City Council - Revised
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Declare 
+ ordinance adopting Zoning Code Amendment (ZCA24-004)\, adopting the propo
+ sed findings related thereto\, to amend Title 21 of the Long Beach Munici
+ pal Code (Zoning Regulations) to implement the Housing Omnibus update whi
+ ch includes (1) adopting a number of Housing Element Implementation actio
+ ns\, (2) implementing p…\n\n• Declare ordinance to amend Title 22 of 
+ the Long Beach Municipal Code (Transitional Zoning Code: Zone in Specifie
+ d Areas)\, and adopt the proposed findings related thereto\, to implement
+  the Housing Omnibus Package\, read the first time and laid over to the n
+ ext regular meeting of the City Council for final reading\; Office…\n\n
+ • Recommendation to declare ordinance approving a Zoning Code Amendment
+  (ZCA26-003)\, and adopting the proposed findings related thereto\, to am
+ end Long Beach Municipal Code (LBMC) Chapters 21.25 of Title 21 (Zoning) 
+ by adding subsections 21.25.903(D)\, 21.25.903(E) and 21.25.904(H) to est
+ ablish a local emergency coastal de…\n\nAgenda: https://longbeach.prime
+ gov.com/Portal/Meeting?meetingTemplateId=37725\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
+END:VEVENT
+BEGIN:VEVENT
+UID:metro-3555@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261203T100000
+DTEND;TZID=America/Los_Angeles:20261203T120000
+SUMMARY:LA Metro: Board of Directors - Regular Board Meeting
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Transit & bus lanes\n\n• …eed (NTE) amount of $962\,985.60 
+ for the purchase of 870 traction motor hardware kits to support the P3010
+  Light Rail Vehicle (LRV) fleet component overhaul\, subject to the resol
+ ution of any properly submitted protest(s)\, if any. .\n\n• …illa\, B
+ ass\, Ayala\, Horvath\, and Barger that the Board direct the Chief Execut
+ ive Officer to: A. Prepare a First/Last Mile plan for the Sun Valley Metr
+ olink Station with a Transit Oriented Development (TOD) Vision study focu
+ sed on the redevelopment potential of underutilized industrial parcels in
+  Sun Valley and along th…\n\n• …th and IOS-south\, to prioritize pl
+ anned Class IV cycle tracks\, in combination with the existing on-street 
+ bike lanes\, which can serve as an interim connection until funding for t
+ he off-street river channel paths between Broadway/Spring Street and Sixt
+ h Street is secured.\n\n• AUTHORIZE the Chief Executive Officer to: A. 
+ EXECUTE Modification No. 14 to Contract No. PS66773HRT with Sepulveda Tra
+ nsit Corridor Partners\, LLC (STCP) to provide additional technical servi
+ ces in the amount of $29\,645\,334.25 for design and project development 
+ to advance the approved Sepulveda Transit Corridor Locally…\n\n• …5
+ 000 to Balfour Beatty Infrastructure\, Inc.\, the lowest responsive and r
+ esponsible bidder for the Metro C/K Line Mainline Fastener Replacement Pr
+ oject in the amount of $13\,683\,652\, subject to the resolution of any p
+ roperly submitted protest(s)\, if any\; and B. INCREASE the Life of Proje
+ ct Budget (LOP) for Project 205695…\n\nAgenda: https://metro.legistar.c
+ om/MeetingDetail.aspx?LEGID=3555&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F7
+ 65FA94\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:One Gateway Plaza\, Los Angeles\, CA 90012\, 3rd Floor\, Metro Bo
+ ard Room
+URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3555&GID=557&G=A5F
+ AA737-A54D-4A6C-B1E8-FF70F765FA94
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T174520Z
+DTSTART;TZID=America/Los_Angeles:20261208T170000
+DTEND;TZID=America/Los_Angeles:20261208T190000
+SUMMARY:City of Long Beach: City Council
+DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
+  & redesign\n\n• Authorize City Manager\, or designee\, to accept the d
+ edication of two easement deeds from Long Beach SS Investors LLC\, owner 
+ of the property located at 1700 Santa Fe Avenue\, for sidewalk dedication
+  purposes\; and\n\n• Recommendation to declare ordinance adopting Zonin
+ g Code Amendment (ZCA24-004)\, adopting the proposed findings related the
+ reto\, to amend Title 21 of the Long Beach Municipal Code (Zoning Regulat
+ ions) to implement the Housing Omnibus update which includes (1) adopting
+  a number of Housing Element Implementation actions\,…\n\n• Recommend
+ ation to declare ordinance to amend Title 22 of the Long Beach Municipal 
+ Code (Transitional Zoning Code: Zone in Specified Areas)\, and adopt the 
+ proposed findings related thereto\, to implement the Housing Omnibus Pack
+ age\, read and adopted as read. (Citywide) Office or Department: Communit
+ y Development Suggeste…\n\nAgenda: https://longbeach.primegov.com/Porta
+ l/Meeting?meetingTemplateId=37755\nMore: https://peoplesvisionzero.org/ur
+ banist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
+END:VEVENT
+END:VCALENDAR

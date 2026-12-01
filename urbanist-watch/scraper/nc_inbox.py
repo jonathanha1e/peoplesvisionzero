@@ -1,0 +1,196 @@
+"""LA Neighborhood Councils + City boards/commissions, via the city's agenda emails.
+
+LA has no working public feed of Neighborhood Council agendas (checked Dec
+2026: the lacity.gov NC calendar API returns zero events and the old ENS
+website is offline). What does work is the ENS *email* service: subscribe
+a dedicated inbox to all 99 councils and it receives a link to each new
+agenda PDF. This module reads that inbox.
+
+It only runs when NC_IMAP_USERNAME and NC_IMAP_APP_PASSWORD are set
+(GitHub Actions secrets). Because each email only arrives once, results
+are saved to data/nc_meetings.json and carried between runs.
+"""
+import email
+import html
+import imaplib
+import json
+import os
+import re
+from datetime import date, datetime
+from email.utils import parsedate_to_datetime
+from urllib.parse import urlparse
+
+from fetch import get, pdf_to_text
+from tagger import split_blocks, tag_blocks
+
+HERE = os.path.dirname(__file__)
+with open(os.path.join(HERE, "nc_councils.json"), encoding="utf-8") as f:
+    COUNCILS = json.load(f)  # {"ensnc_823": {"name": "Arleta NC", "subregion": "San Fernando Valley"}}
+with open(os.path.join(HERE, "city_boards.json"), encoding="utf-8") as f:
+    BOARDS = json.load(f)    # {"ensbc_123": {"name": "City Planning Commission", "subregion": "Citywide", "board": true}}
+_BY_LEN = sorted(list(COUNCILS.values()) + list(BOARDS.values()), key=lambda c: len(c["name"]), reverse=True)
+_SKIP_SUBJECT = re.compile(r"subscri|confirm|welcome|verify", re.I)
+URL_RE = re.compile(r"https?://[^\s\"'<>]+")
+
+PDF_LINK_RE = re.compile(r"https?://[^\s\"'<>]+\.pdf", re.I)
+MONTH_RE = re.compile(r"\b(January|February|March|April|May|June|July|August|September|October|"
+                      r"November|December)\s+(\d{1,2}),?\s+(\d{4})\b", re.I)
+NUM_RE = re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](\d{4})\b")
+TIME_RE = re.compile(r"\b(\d{1,2}):(\d{2})\s*([AP])\.?M\.?", re.I)
+
+
+def enabled() -> bool:
+    return bool(os.environ.get("NC_IMAP_USERNAME") and os.environ.get("NC_IMAP_APP_PASSWORD"))
+
+
+def _council(text: str) -> dict | None:
+    """Which council/board an email or agenda is from: by ENS list id if present, else by name."""
+    for list_id in re.findall(r"ens(?:nc|bc)_\d+", text, re.I):
+        c = COUNCILS.get(list_id.lower()) or BOARDS.get(list_id.lower())
+        if c:
+            return c
+    low = " ".join(text.lower().split())
+    for c in _BY_LEN:
+        core = re.sub(r"\b(nc|neighborhood councils?|council)\b", "", c["name"], flags=re.I).strip().lower()
+        if c["name"].lower() in low or (len(core) > 4 and core in low):
+            return c
+    return None
+
+
+def _meeting_start(text: str, fallback: str | None) -> str | None:
+    head = text[:1200]
+    d = None
+    for m in sorted(filter(None, [MONTH_RE.search(head), NUM_RE.search(head)]), key=lambda m: m.start()):
+        try:
+            if m.re is MONTH_RE:
+                d = datetime.strptime(" ".join(m.groups()), "%B %d %Y").date()
+            else:
+                d = datetime.strptime("/".join(m.groups()), "%m/%d/%Y").date()
+            break
+        except ValueError:
+            continue
+    if not d:
+        return fallback
+    t = TIME_RE.search(head)
+    if t:
+        h = int(t.group(1)) % 12 + (12 if t.group(3).upper() == "P" else 0)
+        return f"{d.isoformat()}T{h:02d}:{t.group(2)}:00"
+    return d.isoformat()
+
+
+def _title(text: str, subject: str) -> str:
+    lines = [l.strip() for l in text.splitlines()[:40] if 4 < len(l.strip()) < 120]
+    for pat in (r"meeting|agenda|town hall", r"committee|board"):
+        for line in lines:
+            if re.search(pat, line, re.I) and not re.search(r"@|www\.|president|secretary", line, re.I):
+                return line
+    return subject.strip() or "Meeting"
+
+
+def _confirm_subscription(msg) -> None:
+    """If the city asks us to confirm a subscription, follow its confirm link.
+    Only links on the city's own sign-up host are ever opened."""
+    for part in msg.walk():
+        payload = part.get_payload(decode=True)
+        if not payload or part.get_content_type() not in ("text/plain", "text/html"):
+            continue
+        txt = html.unescape(payload.decode(part.get_content_charset() or "utf-8", errors="replace"))
+        for link in URL_RE.findall(txt):
+            if urlparse(link).hostname == "ens2.lacity.org" and re.search(r"confirm|verify|activate", link, re.I):
+                try:
+                    get(link)
+                    print(f"   confirmed subscription: {link[:80]}")
+                except Exception as e:
+                    print(f"   ! couldn't confirm ({e})")
+
+
+def collect(data_dir: str) -> list[dict]:
+    """Reads new ENS emails, returns ALL stored NC meetings (old + new)."""
+    store_path = os.path.join(data_dir, "nc_meetings.json")
+    seen_path = os.path.join(data_dir, "nc_seen_uids.json")
+    stored = json.load(open(store_path)) if os.path.exists(store_path) else []
+    seen = set(json.load(open(seen_path))) if os.path.exists(seen_path) else set()
+
+    conn = imaplib.IMAP4_SSL(os.environ.get("NC_IMAP_HOST", "imap.gmail.com"), 993)
+    conn.login(os.environ["NC_IMAP_USERNAME"], os.environ["NC_IMAP_APP_PASSWORD"])
+    conn.select("INBOX")
+    _, data = conn.uid("search", None, "ALL")
+    sender = os.environ.get("NC_SENDER_FILTER", "lacity.org").lower()
+    by_id = {m["id"]: m for m in stored}
+
+    for uid in data[0].split():
+        u = uid.decode()
+        if u in seen:
+            continue
+        _, msg_data = conn.uid("fetch", uid, "(RFC822)")
+        seen.add(u)
+        if not msg_data or not msg_data[0]:
+            continue
+        msg = email.message_from_bytes(msg_data[0][1])
+        if sender not in (msg.get("From") or "").lower():
+            continue
+        subject = str(msg.get("Subject") or "")
+        _confirm_subscription(msg)  # no-op unless it's a city "please confirm" email
+        try:
+            received = parsedate_to_datetime(msg.get("Date")).date().isoformat()
+        except Exception:
+            received = date.today().isoformat()
+
+        pdfs, body_text = [], ""
+        for part in msg.walk():
+            fn = part.get_filename() or ""
+            payload = part.get_payload(decode=True)
+            if not payload:
+                continue
+            if fn.lower().endswith(".pdf"):
+                pdfs.append((None, payload))
+            elif part.get_content_type() in ("text/plain", "text/html"):
+                txt = payload.decode(part.get_content_charset() or "utf-8", errors="replace")
+                body_text += txt
+                pdfs += [(link, None) for link in dict.fromkeys(PDF_LINK_RE.findall(txt))]
+
+        if not pdfs and _SKIP_SUBJECT.search(subject):
+            continue  # a subscription/confirmation notice, not an agenda
+        council = _council(subject + " " + body_text[:2000])
+        if not pdfs and body_text.strip():
+            # Some lists email a link to a web page (or the agenda itself) instead of a PDF.
+            from fetch import html_to_text
+            plain = html_to_text(body_text)
+            links = [u for u in URL_RE.findall(body_text) if "unsubscribe" not in u.lower()]
+            pdfs = [("__body__", plain.encode("utf-8"), links[0] if links else None)]
+        else:
+            pdfs = [(link, blob, link) for link, blob in pdfs]
+        for link, blob, page in pdfs:
+            try:
+                if link == "__body__":
+                    text = blob.decode("utf-8")
+                else:
+                    text = pdf_to_text(blob if blob is not None else get(link).content)
+            except Exception as e:
+                print(f"   ! NC PDF failed ({link}): {e}")
+                continue
+            # Email didn't say who it's from? Look in the agenda's header; else label it a generic NC.
+            council = council or _council(text[:2500]) or {
+                "name": re.sub(r"(?i)^(ens|fw|fwd)\s*:\s*", "", subject).strip()[:80] or "Neighborhood Council",
+                "subregion": "Citywide"}
+            key = page if link != "__body__" else None
+            mid = "nc-" + re.sub(r"\W+", "", (key or f"{u}-{len(text)}"))[-40:]
+            by_id[mid] = {
+                "id": mid,
+                "agency": "City of Los Angeles" if council.get("board") else council["name"],
+                "body": council["name"] if council.get("board") else _title(text, subject),
+                "region": "City of Los Angeles",
+                "subregion": council["subregion"],
+                "start": _meeting_start(text, received),
+                "location": "",
+                "url": page or "https://lacity.gov/government/subscribe-agendas",
+                "agenda_url": page,
+                "has_agenda": True,
+                "items": tag_blocks(split_blocks(text)),
+            }
+    conn.logout()
+
+    out = sorted(by_id.values(), key=lambda m: m["start"] or "")
+    json.dump(out, open(store_path, "w"), indent=1)
+    json.dump(sorted(seen), open(seen_path, "w"))
+    return out

@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urbanist Watch — Peoples Vision Zero</title>
+<meta name="description" content="Upcoming LA County public meetings about bike lanes, street safety, transit, parking and housing.">
+<link rel="alternate" type="application/rss+xml" title="Urbanist Watch" href="data/feed.xml">
+<style>
+  :root {
+    --ink: #1b1b1f; --muted: #5d6068; --line: #e3e4e8; --bg: #f6f6f4; --card: #fff;
+    --accent: #F5C800; --red: #c0122f;
+    --t-bike: #1f77b4; --t-safety: #c0122f; --t-transit: #2a9d55; --t-parking: #7a4fc9;
+    --t-housing: #d9730d; --t-publicspace: #0f8b8d;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  a { color: inherit; }
+  button, input, select { font: inherit; color: inherit; }
+
+  header { background: var(--ink); color: #fff; padding: 18px 20px 16px; }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+  header .top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  header h1 { margin: 0; font-size: 24px; letter-spacing: -0.01em; }
+  header h1 span { color: var(--accent); }
+  header p { margin: 4px 0 0; color: #cfd2d8; font-size: 14px; max-width: 640px; }
+  .hbtns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid transparent; border-radius: 8px;
+    padding: 8px 12px; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: none; white-space: nowrap; }
+  .btn-accent { background: var(--accent); color: var(--ink); }
+  .btn-ghost { background: transparent; color: #fff; border-color: #50525a; }
+  .btn-ghost:hover { border-color: #fff; }
+  .btn-small { padding: 4px 9px; font-size: 13px; font-weight: 500; background: #fff; border-color: var(--line); color: var(--ink); }
+  .btn-small:hover { border-color: #9a9ca3; }
+
+  .controls { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid var(--line);
+    padding: 12px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.04); }
+  .controls .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .controls .row + .row { margin-top: 10px; }
+  .field { display: flex; flex-direction: column; gap: 3px; }
+  .field label, .lbl { font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; }
+  select, input[type=search], input[type=email] { border: 1px solid #cfd1d6; border-radius: 8px; padding: 7px 10px; background: #fff; min-height: 36px; }
+  select { min-width: 220px; }
+  input[type=search] { min-width: 200px; flex: 1; }
+  .seg { display: inline-flex; border: 1px solid #cfd1d6; border-radius: 8px; overflow: hidden; }
+  .seg button { border: 0; background: #fff; padding: 7px 11px; cursor: pointer; font-size: 13.5px; border-right: 1px solid #cfd1d6; }
+  .seg button:last-child { border-right: 0; }
+  .seg button[aria-pressed=true] { background: var(--ink); color: #fff; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip { --c: #555; border: 1.5px solid var(--c); color: var(--c); background: #fff; border-radius: 999px;
+    padding: 4px 11px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--c); color: #fff; }
+  .spacer { flex: 1; }
+
+  main { padding: 18px 20px 40px; }
+  .summary { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+  .day { margin: 0 0 22px; }
+  .day h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 8px;
+    padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  .day h2 .rel { color: var(--red); margin-left: 6px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+  .card .meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; font-size: 13px; color: var(--muted); }
+  .card .time { font-weight: 700; color: var(--ink); }
+  .card h3 { margin: 2px 0 6px; font-size: 16.5px; line-height: 1.3; }
+  .card h3 small { font-weight: 500; color: var(--muted); }
+  .tag { display: inline-block; font-size: 11.5px; font-weight: 700; border-radius: 4px; padding: 1px 6px; color: #fff; background: var(--c, #777); }
+  .place { background: #eef0f3; color: #3b3e45; }
+  .new { background: var(--accent); color: var(--ink); }
+  .items { list-style: none; padding: 0; margin: 10px 0 8px; display: grid; gap: 8px; }
+  .items li { border-left: 3px solid var(--c, #ccc); padding: 2px 0 2px 10px; font-size: 14px; color: #2b2d33; }
+  .items li .itags { display: inline-flex; gap: 4px; margin-right: 6px; vertical-align: 1px; }
+  .items li a { font-size: 13px; color: var(--muted); margin-left: 4px; }
+  .pending { font-size: 13.5px; color: var(--muted); margin: 8px 0; }
+  mark { background: #fff1a8; padding: 0 1px; border-radius: 2px; }
+  .more { font-size: 13px; border: 0; background: none; color: var(--muted); text-decoration: underline; cursor: pointer; padding: 0; }
+  .actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .empty { text-align: center; padding: 50px 20px; color: var(--muted); background: #fff; border: 1px dashed #cfd1d6; border-radius: 12px; }
+
+  /* calendar view */
+  .cal-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .cal-head h2 { margin: 0; font-size: 18px; min-width: 170px; }
+  .cal { display: grid; grid-template-columns: repeat(7, 1fr); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--line); gap: 1px; }
+  .cal .dow { background: #fafafa; font-size: 11.5px; font-weight: 700; color: var(--muted); padding: 6px 8px; text-transform: uppercase; }
+  .cal .cell { background: #fff; min-height: 96px; padding: 5px 6px; font-size: 12px; cursor: pointer; }
+  .cal .cell.out { background: #fafafa; color: #aaa; }
+  .cal .cell.today .n { background: var(--red); color: #fff; border-radius: 999px; padding: 0 6px; }
+  .cal .cell.sel { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .cal .n { font-weight: 700; font-size: 12.5px; display: inline-block; margin-bottom: 3px; }
+  .cal .ev { display: block; border-left: 3px solid var(--c, #999); background: #f4f5f7; border-radius: 3px; padding: 1px 4px; margin-bottom: 2px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cal .plus { color: var(--muted); }
+  #dayDetail { margin-top: 16px; }
+
+  /* subscribe */
+  .subscribe { background: var(--ink); color: #fff; border-radius: 14px; padding: 20px; margin-top: 30px; }
+  .subscribe h2 { margin: 0 0 4px; font-size: 19px; }
+  .subscribe p { margin: 0 0 12px; color: #cfd2d8; font-size: 14px; }
+  .subscribe form { display: flex; gap: 8px; flex-wrap: wrap; }
+  .subscribe input[type=email] { flex: 1; min-width: 220px; border-color: #50525a; }
+  .subscribe .msg { margin-top: 10px; font-size: 14px; color: var(--accent); min-height: 1em; }
+  .subscribe .alt { margin-top: 14px; font-size: 13px; color: #a9acb4; }
+  .subscribe .alt a { color: #fff; }
+  footer { color: var(--muted); font-size: 12.5px; margin-top: 28px; line-height: 1.6; }
+  footer .src { display: inline-block; margin-right: 10px; }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; vertical-align: 1px; }
+
+  @media (max-width: 640px) {
+    header h1 { font-size: 20px; }
+    .controls { position: static; }
+    select { min-width: 0; width: 100%; }
+    .field { flex: 1 1 100%; }
+    .cal .cell { min-height: 64px; }
+    .cal .ev { font-size: 0; height: 6px; padding: 0; border-left-width: 0; background: var(--c); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div>
+      <h1>Urbanist <span>Watch</span></h1>
+      <p>Upcoming public meetings across LA County where bike lanes, street safety, transit, parking and housing are on the agenda. Show up, comment, and make streets safer.</p>
+    </div>
+    <div class="hbtns">
+      <a class="btn btn-accent" href="#subscribe">✉ Get email alerts</a>
+      <a class="btn btn-ghost" id="calFeed" href="data/urbanist-watch.ics" title="Subscribe in Google Calendar, Apple Calendar or Outlook">📅 Add to my calendar</a>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="row">
+      <div class="field">
+        <label for="region">Where</label>
+        <select id="region"></select>
+      </div>
+      <div class="field">
+        <span class="lbl">When</span>
+        <div class="seg" id="when">
+          <button data-v="7">Next 7 days</button>
+          <button data-v="30">Next 30 days</button>
+          <button data-v="all">All upcoming</button>
+          <button data-v="past">Past 30 days</button>
+        </div>
+      </div>
+      <div class="field" style="flex:1">
+        <label for="q">Search</label>
+        <input id="q" type="search" placeholder="Street, project, council…">
+      </div>
+      <div class="field">
+        <span class="lbl">View</span>
+        <div class="seg" id="view">
+          <button data-v="list">List</button>
+          <button data-v="cal">Calendar</button>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <span class="lbl">Topics</span>
+      <div class="chips" id="topics"></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="summary" id="summary">Loading meetings…</p>
+  <div id="out"></div>
+
+  <section class="subscribe" id="subscribe">
+    <h2>Get a weekly email of upcoming meetings</h2>
+    <p>Every week we'll send you the meetings coming up where street safety, transit and housing are on the agenda.</p>
+    <form id="subForm" novalidate>
+      <input type="email" id="email" name="EMAIL" placeholder="you@example.com" required autocomplete="email" aria-label="Email address">
+      <button class="btn btn-accent" type="submit">Subscribe</button>
+    </form>
+    <div class="msg" id="subMsg" role="status"></div>
+    <div class="alt">Prefer a calendar? <a href="data/urbanist-watch.ics" id="calFeed2">Subscribe to the meeting calendar</a> and it stays up to date by itself. Or follow the <a href="data/feed.xml">RSS feed</a>.</div>
+  </section>
+
+  <footer id="footer"></footer>
+</main>
+
+<script>
+/* ===== SETTINGS =====
+   MAILCHIMP_FORM_URL: from Mailchimp → Audience → Signup forms → Embedded forms,
+   copy the URL in the form's action="..." (it looks like
+   https://peoplesvisionzero.us21.list-manage.com/subscribe/post?u=abc123&id=def456&f_id=...).
+   MAILCHIMP_TAG_ID (optional): the number of an "Urbanist Watch" tag, so these
+   subscribers can be emailed separately from the main newsletter.             */
+const MAILCHIMP_FORM_URL = "";
+const MAILCHIMP_TAG_ID = "";
+/* ==================== */
+
+const TOPIC_COLORS = { bike: "var(--t-bike)", safety: "var(--t-safety)", transit: "var(--t-transit)",
+  parking: "var(--t-parking)", housing: "var(--t-housing)", publicspace: "var(--t-publicspace)" };
+const SHORT = { bike: "Bike", safety: "Street safety", transit: "Transit", parking: "Parking", housing: "Housing", publicspace: "Public space" };
+
+const state = { region: "all", when: "all", q: "", view: "list", topics: new Set(), month: null, selDay: null };
+let DATA = null;
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const parseStart = (s) => s.includes("T") ? new Date(s) : new Date(s + "T00:00:00");
+const hasTime = (m) => m.start.includes("T") && !m.start.endsWith("T00:00:00");
+
+function readHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  if (p.get("region")) state.region = p.get("region");
+  if (p.get("when")) state.when = p.get("when");
+  if (p.get("view")) state.view = p.get("view");
+  if (p.get("q")) state.q = p.get("q");
+  if (p.get("topics")) state.topics = new Set(p.get("topics").split(",").filter(Boolean));
+}
+function writeHash() {
+  const p = new URLSearchParams();
+  if (state.region !== "all") p.set("region", state.region);
+  if (state.when !== "all") p.set("when", state.when);
+  if (state.view !== "list") p.set("view", state.view);
+  if (state.q) p.set("q", state.q);
+  if (state.topics.size) p.set("topics", [...state.topics].join(","));
+  history.replaceState(null, "", p.toString() ? "#" + p : location.pathname + location.search);
+}
+
+function buildControls() {
+  const sel = $("#region");
+  const today = ymd(new Date());
+  const up = DATA.meetings.filter((m) => m.start.slice(0, 10) >= today);
+  const count = (f) => { const n = up.filter(f).length; return n ? ` (${n})` : " — none yet"; };
+  let html = `<option value="all">All of LA County${count(() => true)}</option>`;
+  for (const [region, subs] of Object.entries(DATA.regions)) {
+    html += `<optgroup label="${esc(region)}"><option value="r:${esc(region)}">All ${esc(region)}${count((m) => m.region === region)}</option>`;
+    const nc = region === "City of Los Angeles";
+    for (const s of subs) html += `<option value="s:${esc(s)}">${esc(s)}${nc && s !== "Citywide" ? " Neighborhood Councils" : ""}${count((m) => m.subregion === s)}</option>`;
+    html += `</optgroup>`;
+  }
+  sel.innerHTML = html;
+  sel.value = state.region;
+  if (sel.value !== state.region) { state.region = "all"; sel.value = "all"; }
+  sel.onchange = () => { state.region = sel.value; render(); };
+
+  $("#topics").innerHTML = Object.entries(DATA.topics).map(([k, label]) =>
+    `<button class="chip" data-t="${k}" style="--c:${TOPIC_COLORS[k] || "#555"}" aria-pressed="${state.topics.has(k)}">${esc(label)}</button>`).join("");
+  $("#topics").onclick = (e) => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    const t = b.dataset.t; state.topics.has(t) ? state.topics.delete(t) : state.topics.add(t);
+    b.setAttribute("aria-pressed", state.topics.has(t)); render();
+  };
+
+  for (const id of ["when", "view"]) {
+    const seg = $("#" + id);
+    const sync = () => seg.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === state[id]));
+    sync();
+    seg.onclick = (e) => { const b = e.target.closest("button"); if (!b) return; state[id] = b.dataset.v; sync(); render(); };
+  }
+  const q = $("#q"); q.value = state.q;
+  let t; q.oninput = () => { clearTimeout(t); t = setTimeout(() => { state.q = q.value.trim(); render(); }, 150); };
+}
+
+function filtered(ignoreWhen = false) {
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const q = state.q.toLowerCase();
+  return DATA.meetings.filter((m) => {
+    if (state.region.startsWith("r:") && m.region !== state.region.slice(2)) return false;
+    if (state.region.startsWith("s:") && m.subregion !== state.region.slice(2)) return false;
+    if (state.topics.size && !m.topics.some((t) => state.topics.has(t))) return false;
+    if (q) {
+      const hay = [m.agency, m.body, m.location, m.subregion, ...m.items.map((i) => i.snippet)].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    if (ignoreWhen) return true;
+    const d = parseStart(m.start); d.setHours(0, 0, 0, 0);
+    const days = (d - today) / 864e5;
+    if (state.when === "past") return days < 0 && days >= -30;
+    if (days < 0) return false;
+    if (state.when === "7") return days <= 7;
+    if (state.when === "30") return days <= 30;
+    return true;
+  });
+}
+
+function highlight(text, terms) {
+  let out = esc(text);
+  for (const t of [...terms].sort((a, b) => b.length - a.length)) {
+    const re = new RegExp("(?<![\\w])(" + esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/ /g, "[\\s\\-]+") + ")(?![\\w])", "gi");
+    out = out.replace(re, "<mark>$1</mark>");
+  }
+  return out;
+}
+
+function itemVisible(it) { return !state.topics.size || it.topics.some((t) => state.topics.has(t)); }
+
+function gcalLink(m) {
+  const s = parseStart(m.start);
+  const fmt = (d) => d.getFullYear() + String(d.getMonth() + 1).padStart(2, "0") + String(d.getDate()).padStart(2, "0") +
+    "T" + String(d.getHours()).padStart(2, "0") + String(d.getMinutes()).padStart(2, "0") + "00";
+  let dates;
+  if (hasTime(m)) { const e = new Date(s.getTime() + 2 * 36e5); dates = fmt(s) + "/" + fmt(e); }
+  else { const e = new Date(s); e.setDate(e.getDate() + 1); dates = ymd(s).replace(/-/g, "") + "/" + ymd(e).replace(/-/g, ""); }
+  const details = m.items.slice(0, 5).map((i) => "• " + i.snippet).join("\n\n") + "\n\nAgenda: " + m.url;
+  const p = new URLSearchParams({ action: "TEMPLATE", text: `${m.agency}: ${m.body}`, dates, details, location: m.location || "", ctz: "America/Los_Angeles" });
+  return "https://calendar.google.com/calendar/render?" + p;
+}
+
+function downloadIcs(m) {
+  const s = parseStart(m.start);
+  const pad = (n) => String(n).padStart(2, "0");
+  const loc = (d) => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+  const escI = (t) => String(t || "").replace(/\\/g, "\\\\").replace(/[;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
+  let when;
+  if (hasTime(m)) when = [`DTSTART;TZID=America/Los_Angeles:${loc(s)}`, `DTEND;TZID=America/Los_Angeles:${loc(new Date(s.getTime() + 72e5))}`];
+  else { const e = new Date(s); e.setDate(e.getDate() + 1); when = [`DTSTART;VALUE=DATE:${ymd(s).replace(/-/g, "")}`, `DTEND;VALUE=DATE:${ymd(e).replace(/-/g, "")}`]; }
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Peoples Vision Zero//Urbanist Watch//EN", "BEGIN:VEVENT",
+    `UID:${m.id}@urbanist-watch.peoplesvisionzero.org`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`, ...when,
+    `SUMMARY:${escI(m.agency + ": " + m.body)}`, `LOCATION:${escI(m.location)}`,
+    `DESCRIPTION:${escI(m.items.slice(0, 6).map((i) => "• " + i.snippet).join("\n\n") + "\n\nAgenda: " + m.url)}`,
+    `URL:${m.url}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+  a.download = (m.agency + " " + m.body).replace(/[^\w]+/g, "-").slice(0, 60) + ".ics";
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+function card(m) {
+  const d = parseStart(m.start);
+  const time = hasTime(m) ? d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : "Time TBA";
+  const items = m.items.filter(itemVisible);
+  const isNew = (Date.now() - new Date(m.first_seen)) < 3 * 864e5;
+  const shown = 3;
+  const li = (it, i) => `<li style="--c:${TOPIC_COLORS[it.topics[0]]}" ${i >= shown ? 'hidden data-extra' : ""}>
+      <span class="itags">${it.topics.map((t) => `<span class="tag" style="--c:${TOPIC_COLORS[t]}">${esc(SHORT[t] || t)}</span>`).join("")}</span>${highlight(it.snippet, it.terms)}
+      ${it.url && it.url !== m.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">details ↗</a>` : ""}</li>`;
+  return `<article class="card">
+    <div class="meta"><span class="time">${esc(time)}</span>
+      <span class="tag place">${esc(m.subregion === "by council" ? m.agency : m.subregion)}</span>
+      ${isNew ? '<span class="tag new">NEW</span>' : ""}
+      ${m.location ? `<span>📍 ${esc(m.location)}</span>` : ""}</div>
+    <h3>${esc(m.body)} <small>· ${esc(m.agency)}</small></h3>
+    ${m.pending ? `<p class="pending">🕒 Agenda not posted yet — agencies usually post 3–10 days before. We'll flag it here if it covers street safety, transit, parking or housing.</p>` : `<ul class="items">${items.map(li).join("")}</ul>`}
+    ${items.length > shown ? `<button class="more" data-more>Show ${items.length - shown} more item${items.length - shown > 1 ? "s" : ""}</button>` : ""}
+    <div class="actions">
+      <a class="btn btn-small" href="${esc(m.url)}" target="_blank" rel="noopener">Read agenda ↗</a>
+      <a class="btn btn-small" href="${esc(gcalLink(m))}" target="_blank" rel="noopener">+ Google Calendar</a>
+      <button class="btn btn-small" data-ics="${esc(m.id)}">+ Apple / Outlook</button>
+    </div>
+  </article>`;
+}
+
+function dayLabel(key) {
+  const d = new Date(key + "T00:00:00"); const today = new Date(); today.setHours(0, 0, 0, 0);
+  const diff = Math.round((d - today) / 864e5);
+  const rel = diff === 0 ? "Today" : diff === 1 ? "Tomorrow" : diff > 1 && diff < 7 ? `In ${diff} days` : diff < 0 ? `${-diff} day${diff === -1 ? "" : "s"} ago` : "";
+  return `${d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}${rel ? `<span class="rel">${rel}</span>` : ""}`;
+}
+
+function renderList(list) {
+  if (!list.length) return `<div class="empty">No meetings match these filters.<br>Try a wider time range or fewer topics.</div>`;
+  const groups = {};
+  for (const m of list) (groups[m.start.slice(0, 10)] ||= []).push(m);
+  const keys = Object.keys(groups).sort();
+  if (state.when === "past") keys.reverse();
+  return keys.map((k) => `<section class="day"><h2>${dayLabel(k)}</h2>${groups[k].map(card).join("")}</section>`).join("");
+}
+
+function renderCal(list) {
+  const today = new Date();
+  if (!state.month) state.month = new Date(today.getFullYear(), today.getMonth(), 1);
+  const m0 = state.month, first = new Date(m0); first.setDate(1 - first.getDay());
+  const byDay = {};
+  for (const m of list) (byDay[m.start.slice(0, 10)] ||= []).push(m);
+  let cells = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((d) => `<div class="dow">${d}</div>`).join("");
+  for (let i = 0; i < 42; i++) {
+    const d = new Date(first); d.setDate(first.getDate() + i);
+    if (i === 35 && d.getMonth() !== m0.getMonth()) break;
+    const k = ymd(d), evs = byDay[k] || [];
+    const cls = ["cell", d.getMonth() !== m0.getMonth() && "out", k === ymd(today) && "today", k === state.selDay && "sel"].filter(Boolean).join(" ");
+    cells += `<div class="${cls}" data-day="${k}" role="button" tabindex="0" aria-label="${d.toDateString()}: ${evs.length} meetings">
+      <span class="n">${d.getDate()}</span>
+      ${evs.slice(0, 3).map((m) => `<span class="ev" style="--c:${TOPIC_COLORS[m.topics[0]]}" title="${esc(m.agency + ": " + m.body)}">${esc(m.body)}</span>`).join("")}
+      ${evs.length > 3 ? `<span class="plus">+${evs.length - 3} more</span>` : ""}</div>`;
+  }
+  const sel = state.selDay && byDay[state.selDay];
+  return `<div class="cal-head">
+      <button class="btn btn-small" data-mon="-1" aria-label="Previous month">←</button>
+      <h2>${m0.toLocaleDateString("en-US", { month: "long", year: "numeric" })}</h2>
+      <button class="btn btn-small" data-mon="1" aria-label="Next month">→</button>
+      <button class="btn btn-small" data-mon="0">Today</button></div>
+    <div class="cal">${cells}</div>
+    <div id="dayDetail">${state.selDay ? (sel ? `<section class="day"><h2>${dayLabel(state.selDay)}</h2>${sel.map(card).join("")}</section>` : `<p class="summary">No flagged meetings on this day.</p>`) : `<p class="summary">Click a day to see its meetings.</p>`}</div>`;
+}
+
+function render() {
+  writeHash();
+  const list = state.view === "cal" ? filtered(true) : filtered();
+  const out = $("#out");
+  out.innerHTML = state.view === "cal" ? renderCal(list) : renderList(list);
+  const n = list.filter((m) => !m.pending).length, items = list.reduce((a, m) => a + m.items.filter(itemVisible).length, 0);
+  const whenTxt = state.view === "cal" ? "" : { 7: " in the next 7 days", 30: " in the next 30 days", all: " coming up", past: " in the past 30 days" }[state.when];
+  $("#summary").textContent = `${n} meeting${n === 1 ? "" : "s"}${whenTxt} · ${items} flagged agenda item${items === 1 ? "" : "s"}`;
+}
+
+document.addEventListener("click", (e) => {
+  const more = e.target.closest("[data-more]");
+  if (more) { more.closest(".card").querySelectorAll("[data-extra]").forEach((li) => (li.hidden = false)); more.remove(); return; }
+  const ics = e.target.closest("[data-ics]");
+  if (ics) { downloadIcs(DATA.meetings.find((m) => m.id === ics.dataset.ics)); return; }
+  const mon = e.target.closest("[data-mon]");
+  if (mon) {
+    const v = +mon.dataset.mon, t = new Date();
+    state.month = v === 0 ? new Date(t.getFullYear(), t.getMonth(), 1) : new Date(state.month.getFullYear(), state.month.getMonth() + v, 1);
+    render(); return;
+  }
+  const day = e.target.closest("[data-day]");
+  if (day) { state.selDay = day.dataset.day; render(); $("#dayDetail").scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+});
+document.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.matches("[data-day]")) e.target.click(); });
+
+function footer() {
+  const upd = new Date(DATA.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
+  const src = DATA.sources.map((s) => `<span class="src"><span class="dot" style="background:${s.ok ? "#2a9d55" : s.ok === false ? "#c0122f" : "#bbb"}"></span>${esc(s.name)}${s.ok === null ? " (coming soon)" : s.ok === false ? " (unavailable this update)" : ""}</span>`).join("");
+  $("#footer").innerHTML = `<p><b>Agencies we check:</b> ${src}</p>
+    <p>Updated ${esc(upd)}. Meetings are found by searching official agendas for keywords, so double-check the agenda before you go — times and items can change, and some relevant items may be worded in ways we miss.
+    A project of <a href="https://peoplesvisionzero.org" target="_top">Peoples Vision Zero</a>.</p>`;
+}
+
+function setupFeeds() {
+  const abs = new URL("data/urbanist-watch.ics", location.href).href;
+  const webcal = abs.replace(/^https?:/, "webcal:");
+  for (const id of ["#calFeed", "#calFeed2"]) {
+    const a = $(id); a.href = webcal;
+    a.onclick = (e) => {
+      if (!/Mac|iPhone|iPad/.test(navigator.userAgent)) {
+        e.preventDefault();
+        window.open("https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcal), "_blank", "noopener");
+      }
+    };
+  }
+}
+
+function setupSubscribe() {
+  const form = $("#subForm"), msg = $("#subMsg");
+  form.onsubmit = (e) => {
+    e.preventDefault();
+    const email = $("#email").value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Please enter a valid email address."; return; }
+    if (!MAILCHIMP_FORM_URL) { msg.textContent = "Email sign-up is almost ready — check back soon! In the meantime, use “Add to my calendar.”"; return; }
+    // Mailchimp's JSONP endpoint lets us subscribe without leaving the page.
+    const cb = "mc_cb_" + Date.now();
+    const u = new URL(MAILCHIMP_FORM_URL.replace("/post?", "/post-json?"));
+    u.searchParams.set("EMAIL", email);
+    if (MAILCHIMP_TAG_ID) u.searchParams.set("tags", MAILCHIMP_TAG_ID);
+    u.searchParams.set("c", cb);
+    msg.textContent = "Subscribing…";
+    const s = document.createElement("script");
+    window[cb] = (r) => {
+      delete window[cb]; s.remove();
+      const text = (r.msg || "").replace(/<[^>]+>/g, "").replace(/^\d+ - /, "");
+      msg.textContent = r.result === "success" ? "Almost done — check your inbox to confirm your subscription." :
+        /already subscribed/i.test(text) ? "You're already subscribed. Thanks!" : text || "Something went wrong. Please try again.";
+      if (r.result === "success") form.reset();
+    };
+    s.onerror = () => { msg.textContent = "Couldn't reach the sign-up service. Please try again later."; };
+    s.src = u.toString(); document.body.appendChild(s);
+  };
+}
+
+readHash();
+setupFeeds();
+setupSubscribe();
+fetch("data/meetings.json", { cache: "no-cache" })
+  .then((r) => r.json())
+  .then((d) => { DATA = d; buildControls(); footer(); render(); })
+  .catch(() => { $("#summary").textContent = "Couldn't load meetings right now. Please refresh in a minute."; });
+</script>
+</body>
+</html>

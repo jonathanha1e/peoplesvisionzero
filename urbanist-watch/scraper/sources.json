@@ -1,0 +1,44 @@
+{
+  "_help": "Each entry is one government agency whose meeting agendas get checked. 'platform' is the agenda software the agency uses (legistar or primegov); 'client' is that agency's name inside it. 'region' and 'subregion' control the geography filter on the page. 'skip_bodies' hides committees whose names contain any of these words.",
+
+  "regions": {
+    "Countywide": ["LA Metro", "LA County"],
+    "City of Los Angeles": ["Citywide", "San Fernando Valley", "Central LA & Hollywood", "East & Northeast LA", "South LA", "Westside (City of LA)", "Harbor"],
+    "Westside": ["Culver City"],
+    "South Bay": ["Redondo Beach", "Manhattan Beach"],
+    "Gateway Cities": ["Long Beach"],
+    "San Gabriel Valley": ["Pomona"]
+  },
+
+  "sources": [
+    {"id": "metro", "name": "LA Metro", "platform": "legistar", "client": "metro",
+     "region": "Countywide", "subregion": "LA Metro",
+     "skip_bodies": ["(SAP)", "Test", "Taxpayer Oversight", "Ethics"]},
+
+    {"id": "lacounty", "name": "LA County", "platform": "legistar", "client": "lacounty",
+     "region": "Countywide", "subregion": "LA County", "skip_bodies": ["Sanitation"]},
+
+    {"id": "lacity", "name": "City of Los Angeles", "platform": "primegov", "client": "lacity",
+     "region": "City of Los Angeles", "subregion": "Citywide", "skip_bodies": ["- SAP", "Personnel"],
+     "enabled": false, "_note": "LA City moved to lms.lacity.gov in Nov 2026, which blocks automated access. Old PrimeGov feed stopped Oct 28. Re-enable if a public feed appears."},
+
+    {"id": "longbeach", "name": "City of Long Beach", "platform": "primegov", "client": "longbeach",
+     "region": "Gateway Cities", "subregion": "Long Beach", "skip_bodies": ["Civil Service", "Ethics"]},
+
+    {"id": "culvercity", "name": "Culver City", "platform": "legistar", "client": "culver-city",
+     "region": "Westside", "subregion": "Culver City", "skip_bodies": ["Civil Service", "Cultural Affairs", "Performing Arts"]},
+
+    {"id": "redondo", "name": "Redondo Beach", "platform": "legistar", "client": "redondo",
+     "region": "South Bay", "subregion": "Redondo Beach", "skip_bodies": ["Budget", "Cultural Arts", "Library"]},
+
+    {"id": "manhattanbeach", "name": "Manhattan Beach", "platform": "legistar", "client": "manhattanbeach",
+     "region": "South Bay", "subregion": "Manhattan Beach", "skip_bodies": ["Cultural Arts", "Library"]},
+
+    {"id": "pomona", "name": "Pomona", "platform": "legistar", "client": "pomona",
+     "region": "San Gabriel Valley", "subregion": "Pomona", "skip_bodies": ["Ethics", "Assessment District"]},
+
+    {"id": "nc", "name": "LA Neighborhood Councils & City commissions", "platform": "nc_inbox",
+     "region": "City of Los Angeles", "subregion": "by council",
+     "_note": "Only runs once NC_IMAP_USERNAME / NC_IMAP_APP_PASSWORD are set up. See README."}
+  ]
+}
