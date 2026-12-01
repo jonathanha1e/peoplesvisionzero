@@ -90,6 +90,10 @@
   .field .tree .leaf { color: var(--ink); font-weight: 400; }
   .tree .leaf { display: flex; align-items: center; gap: 6px; padding: 3px 6px 3px 22px; font-size: 14.5px; cursor: pointer; }
   .tree .lvl2 .leaf { padding-left: 38px; }
+  .tree .gq { display: inline-flex; gap: 6px; margin-left: 8px; }
+  .tree .gq button { border: 0; background: none; padding: 0; font-size: 12.5px; font-weight: 700; color: var(--muted); cursor: pointer;
+    text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+  .tree .gq button:hover { color: var(--ink); }
   .tree .n { margin-left: auto; color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
   .tree .n.has { color: var(--ink); font-weight: 700; background: var(--accent); padding: 0 6px; }
   .tree input[type=checkbox] { margin: 0; accent-color: var(--ink); }
@@ -371,6 +375,7 @@ function upcomingCount(leaf) {
   return DATA.meetings.filter((m) => leafOf(m) === leaf && m.start.slice(0, 10) >= t && !m.pending).length;
 }
 
+const OPEN = new Set(); // groups the visitor has expanded stay expanded while they tick
 function renderTree() {
   const q = $("#pickerQ").value.trim().toLowerCase();
   const box = (leaves) => {
@@ -382,19 +387,20 @@ function renderTree() {
     return `<label class="leaf"><input type="checkbox" data-leaf="${esc(l)}" ${state.places.has(l) ? "checked" : ""}> ${esc(l)}<span class="n ${n ? "has" : ""}">${n || ""}</span></label>`;
   };
   const match = (l) => !q || l.toLowerCase().includes(q);
+  const gq = (key) => `<span class="gq"><button type="button" data-gall="${esc(key)}" title="Select every place in this group">all</button><button type="button" data-gnone="${esc(key)}" title="Unselect every place in this group">none</button></span>`;
   let html = "";
   for (const r of TREE) {
     const leaves = allLeaves(r).filter(match);
     if (!leaves.length && !r.name.toLowerCase().includes(q)) continue;
     const b = box(allLeaves(r)), total = allLeaves(r).reduce((a, l) => a + upcomingCount(l), 0);
-    html += `<details class="lvl1" ${q || b.checked || b.ind ? "open" : ""}><summary><input type="checkbox" data-group="${esc(r.name)}" ${b.checked ? "checked" : ""} ${b.ind ? 'data-ind="1"' : ""}> ${esc(r.name)}<span class="n ${total ? "has" : ""}">${total || ""}</span></summary>`;
+    html += `<details class="lvl1" ${q || b.checked || b.ind || OPEN.has(r.name) ? "open" : ""}><summary><input type="checkbox" data-group="${esc(r.name)}" ${b.checked ? "checked" : ""} ${b.ind ? 'data-ind="1"' : ""}> ${esc(r.name)}${allLeaves(r).length > 1 ? gq(r.name) : ""}<span class="n ${total ? "has" : ""}">${total || ""}</span></summary>`;
     if (r.groups) {
       for (const g of r.groups) {
         const gl = g.leaves.filter(match);
         if (!gl.length) continue;
         const gb = box(g.leaves), gt = g.leaves.reduce((a, l) => a + upcomingCount(l), 0);
         if (g.leaves.length === 1 && g.name === "Citywide") { html += `<div class="lvl2">${leafHtml(g.leaves[0])}</div>`; continue; }
-        html += `<details class="lvl2" ${q || gb.ind ? "open" : ""}><summary><input type="checkbox" data-group="${esc(r.name)}|${esc(g.name)}" ${gb.checked ? "checked" : ""} ${gb.ind ? 'data-ind="1"' : ""}> ${esc(g.name)} <small style="color:var(--muted);font-weight:400">(${g.leaves.length})</small><span class="n ${gt ? "has" : ""}">${gt || ""}</span></summary>${gl.map(leafHtml).join("")}</details>`;
+        html += `<details class="lvl2" ${q || gb.ind || OPEN.has(r.name + "|" + g.name) ? "open" : ""}><summary><input type="checkbox" data-group="${esc(r.name)}|${esc(g.name)}" ${gb.checked ? "checked" : ""} ${gb.ind ? 'data-ind="1"' : ""}> ${esc(g.name)} <small style="color:var(--muted);font-weight:400">(${g.leaves.length})</small>${gq(r.name + "|" + g.name)}<span class="n ${gt ? "has" : ""}">${gt || ""}</span></summary>${gl.map(leafHtml).join("")}</details>`;
       }
     } else html += leaves.map(leafHtml).join("");
     html += `</details>`;
@@ -431,9 +437,21 @@ function setupPicker() {
   $("#pickerAll").onclick = () => { ($("#pickerQ").value.trim() ? shownLeaves() : ALL()).forEach((l) => state.places.add(l)); renderTree(); render(); };
   $("#pickerClear").onclick = () => { if ($("#pickerQ").value.trim()) shownLeaves().forEach((l) => state.places.delete(l)); else state.places.clear(); renderTree(); render(); };
   $("#pickerQ").oninput = renderTree;
+  $("#tree").addEventListener("toggle", (e) => { const k = e.target.querySelector(":scope > summary [data-group]")?.dataset.group;
+    if (k) e.target.open ? OPEN.add(k) : OPEN.delete(k); }, true);
   panel.onclick = (e) => e.stopPropagation();
   document.addEventListener("click", () => open(false));
   $("#tree").addEventListener("click", (e) => { if (e.target.matches("summary input")) e.stopPropagation(); }, true);
+  const groupLeaves = (key) => { const [rn, gn] = key.split("|"); const r = TREE.find((x) => x.name === rn);
+    return gn ? r.groups.find((g) => g.name === gn).leaves : allLeaves(r); };
+  $("#tree").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-gall],[data-gnone]"); if (!b) return;
+    e.preventDefault(); e.stopPropagation(); // don't open/close the group
+    const add = "gall" in b.dataset;
+    groupLeaves(b.dataset.gall || b.dataset.gnone).forEach((l) => (add ? state.places.add(l) : state.places.delete(l)));
+    OPEN.add(b.dataset.gall || b.dataset.gnone); // keep it open so you can then untick single councils
+    renderTree(); render();
+  });
   $("#tree").addEventListener("change", (e) => {
     const c = e.target;
     if (c.dataset.leaf) c.checked ? state.places.add(c.dataset.leaf) : state.places.delete(c.dataset.leaf);
