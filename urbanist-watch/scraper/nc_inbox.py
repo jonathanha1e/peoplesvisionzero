@@ -128,9 +128,11 @@ def collect(data_dir: str) -> list[dict]:
         if not msg_data or not msg_data[0]:
             continue
         msg = email.message_from_bytes(msg_data[0][1])
+        subject = " ".join(str(msg.get("Subject") or "").split())
+        domain = (re.search(r"@([\w.-]+)", msg.get("From") or "") or [None, "?"])[1].lower()
         if sender not in (msg.get("From") or "").lower():
+            print(f"   - ignored (from {domain}): {subject[:80]}")
             continue
-        subject = str(msg.get("Subject") or "")
         _confirm_subscription(msg)  # no-op unless it's a city "please confirm" email
         try:
             received = parsedate_to_datetime(msg.get("Date")).date().isoformat()
@@ -151,13 +153,14 @@ def collect(data_dir: str) -> list[dict]:
                 pdfs += [(link, None) for link in dict.fromkeys(PDF_LINK_RE.findall(txt))]
 
         if not pdfs and _SKIP_SUBJECT.search(subject):
+            print(f"   - subscription notice: {subject[:80]}")
             continue  # a subscription/confirmation notice, not an agenda
         council = _council(subject + " " + body_text[:2000])
         if not pdfs and body_text.strip():
             # Some lists email a link to a web page (or the agenda itself) instead of a PDF.
             from fetch import html_to_text
             plain = html_to_text(body_text)
-            links = [u for u in URL_RE.findall(body_text) if "unsubscribe" not in u.lower()]
+            links = [x for x in URL_RE.findall(body_text) if "unsubscribe" not in x.lower()]
             pdfs = [("__body__", plain.encode("utf-8"), links[0] if links else None)]
         else:
             pdfs = [(link, blob, link) for link, blob in pdfs]
@@ -189,6 +192,8 @@ def collect(data_dir: str) -> list[dict]:
                 "has_agenda": True,
                 "items": tag_blocks(split_blocks(text)),
             }
+            print(f"   - agenda: {council['name']} | {by_id[mid]['start']} | "
+                  f"{len(by_id[mid]['items'])} flagged items | {subject[:60]}")
     conn.logout()
 
     out = sorted(by_id.values(), key=lambda m: m["start"] or "")
