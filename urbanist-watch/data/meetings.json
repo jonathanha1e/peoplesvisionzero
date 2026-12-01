@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:20:59+00:00",
+ "generated_at": "2026-12-01T18:27:05+00:00",
  "window": {
   "start": "2026-11-01",
   "end": "2027-03-31"
@@ -90,8 +90,9 @@
   },
   {
    "name": "LA Neighborhood Councils & City commissions",
-   "ok": false,
-   "note": "[AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+   "ok": true,
+   "checked": 0,
+   "flagged": 0
   }
  ],
  "meetings": [
