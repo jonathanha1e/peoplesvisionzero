@@ -278,11 +278,8 @@
    copy the URL in the form's action="..." (looks like
    https://peoplesvisionzero.us21.list-manage.com/subscribe/post?u=abc123&id=def456&f_id=...).
    MAILCHIMP_TAG_ID (optional): the number of an "Urbanist Watch" tag.            */
-const MAILCHIMP_FORM_URL = "";
+const MAILCHIMP_FORM_URL = "https://peoplesvisionzero.us19.list-manage.com/subscribe/post?u=d258001d853d549ecb7afdbc9&id=13928e010b";
 const MAILCHIMP_TAG_ID = "";
-/* Filled in after the Mailchimp groups are created: preference label -> [form field name, value]
-   (copied from Mailchimp's embedded form code, e.g. "Westside NCs": ["group[1234][8]", "8"]). */
-const MAILCHIMP_GROUPS = {};
 /* Address suggestions come from Photon (OpenStreetMap data, photon.komoot.io). */
 const GEOCODER = "https://photon.komoot.io/api/";
 const LA_BBOX = "-118.95,33.70,-117.64,34.82";
@@ -893,12 +890,9 @@ function setupSubscribe() {
     u.searchParams.set("EMAIL", email);
     if (MAILCHIMP_TAG_ID) u.searchParams.set("tags", MAILCHIMP_TAG_ID);
     if (nc) u.searchParams.set(EPREFS.nc_merge_field, nc);
-    // Each preference is a Mailchimp group checkbox: MAILCHIMP_GROUPS maps label -> [field name, value].
-    const choices = [...areas, ...topics.map((t) => EPREFS.topics[t]), EPREFS.lookahead[freq === "monthly" ? "30" : look],
-      EPREFS.frequency[freq], EPREFS.newsletter[newsletter ? "yes" : "no"]];
-    for (const label of choices) {
-      const f = MAILCHIMP_GROUPS[label]; if (f) u.searchParams.set(f[0], f[1]);
-    }
+    // Choices travel in one hidden field; the GitHub job turns them into Mailchimp group ticks.
+    const areaIdx = areas.map((a) => Object.keys(EPREFS.areas).indexOf(a)).filter((i) => i >= 0);
+    u.searchParams.set("UWPREFS", `a=${areaIdx.join(",")};t=${topics.join(",")};f=${freq};l=${freq === "monthly" ? "30" : look};n=${newsletter ? "yes" : "no"}`);
     u.searchParams.set("c", cb);
     msg.textContent = "Subscribing…";
     const s = document.createElement("script");

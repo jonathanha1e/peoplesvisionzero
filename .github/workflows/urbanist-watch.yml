@@ -37,6 +37,13 @@ jobs:
           NC_IMAP_APP_PASSWORD: ${{ secrets.NC_IMAP_APP_PASSWORD || secrets.IMAP_APP_PASSWORD }}
         run: python run.py
 
+      - name: Apply new email sign-ups' preferences in Mailchimp
+        working-directory: urbanist-watch/scraper
+        env:
+          MAILCHIMP_API_KEY: ${{ secrets.MAILCHIMP_API_KEY }}
+          MAILCHIMP_LIST_ID: ${{ vars.MAILCHIMP_LIST_ID }}
+        run: python mailchimp_sync.py || echo "Mailchimp sync failed (will retry next run)"
+
       - name: Publish results
         run: |
           git config user.name "github-actions[bot]"

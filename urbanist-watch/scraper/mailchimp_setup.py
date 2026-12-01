@@ -62,6 +62,13 @@ def main():
     else:
         print(f"Field {tag} already exists")
 
+    if not any(f["tag"] == "UWPREFS" for f in fields):
+        mc("POST", f"/lists/{list_id}/merge-fields",
+           json={"tag": "UWPREFS", "name": "Urbanist Watch signup choices", "type": "text", "public": False, "required": False})
+        print("Created hidden field UWPREFS")
+    else:
+        print("Field UWPREFS already exists")
+
     segs = mc("GET", f"/lists/{list_id}/segments", params={"type": "static", "count": 1000})["segments"]
     if not any(s["name"] == PREFS["subscriber_tag"] for s in segs):
         mc("POST", f"/lists/{list_id}/segments", json={"name": PREFS["subscriber_tag"], "static_segment": []})
