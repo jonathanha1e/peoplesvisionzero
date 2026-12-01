@@ -20,7 +20,12 @@ def get(url: str, *, timeout: int = 60, tries: int = 3, **kw) -> requests.Respon
     last = None
     for attempt in range(tries):
         try:
-            r = _session.get(url, timeout=timeout, **kw)
+            r = _session.get(url, timeout=timeout, allow_redirects=False, **kw)
+            for _ in range(6):  # follow redirects ourselves so S3 links get rewritten too
+                if r.status_code not in (301, 302, 303, 307, 308) or "location" not in r.headers:
+                    break
+                nxt = _S3_VHOST.sub(r"https://s3.amazonaws.com/\1/", requests.compat.urljoin(r.url, r.headers["location"]))
+                r = _session.get(nxt, timeout=timeout, allow_redirects=False)
             if r.status_code < 500:
                 r.raise_for_status()
                 return r
