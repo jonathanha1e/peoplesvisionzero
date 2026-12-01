@@ -112,7 +112,8 @@ def collect(data_dir: str) -> list[dict]:
     seen = set(json.load(open(seen_path))) if os.path.exists(seen_path) else set()
 
     conn = imaplib.IMAP4_SSL(os.environ.get("NC_IMAP_HOST", "imap.gmail.com"), 993)
-    conn.login(os.environ["NC_IMAP_USERNAME"], os.environ["NC_IMAP_APP_PASSWORD"])
+    # Strip spaces: Google shows app passwords as "abcd efgh ijkl mnop".
+    conn.login(os.environ["NC_IMAP_USERNAME"].strip(), "".join(os.environ["NC_IMAP_APP_PASSWORD"].split()))
     conn.select("INBOX")
     _, data = conn.uid("search", None, "ALL")
     sender = os.environ.get("NC_SENDER_FILTER", "lacity.org").lower()
