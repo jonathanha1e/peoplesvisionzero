@@ -114,20 +114,28 @@ def collect(data_dir: str) -> list[dict]:
     conn = imaplib.IMAP4_SSL(os.environ.get("NC_IMAP_HOST", "imap.gmail.com"), 993)
     # Strip spaces: Google shows app passwords as "abcd efgh ijkl mnop".
     conn.login(os.environ["NC_IMAP_USERNAME"].strip(), "".join(os.environ["NC_IMAP_APP_PASSWORD"].split()))
-    conn.select("INBOX")
-    _, data = conn.uid("search", None, "ALL")
     sender = os.environ.get("NC_SENDER_FILTER", "lacity.org").lower()
     by_id = {m["id"]: m for m in stored}
 
-    for uid in data[0].split():
-        u = uid.decode()
-        if u in seen:
+    # Read the inbox AND spam: city bulk mail often lands in Gmail's spam folder.
+    # Seen-keys are "<uid>" for the inbox (as before) and "spam:<uid>" for spam.
+    new_msgs = []
+    for folder, prefix in (("INBOX", ""), ('"[Gmail]/Spam"', "spam:")):
+        status, _ = conn.select(folder, readonly=bool(prefix))
+        if status != "OK":
             continue
-        _, msg_data = conn.uid("fetch", uid, "(RFC822)")
-        seen.add(u)
-        if not msg_data or not msg_data[0]:
-            continue
-        msg = email.message_from_bytes(msg_data[0][1])
+        _, data = conn.uid("search", None, "ALL")
+        for uid in data[0].split():
+            key = prefix + uid.decode()
+            if key in seen:
+                continue
+            _, msg_data = conn.uid("fetch", uid, "(RFC822)")
+            seen.add(key)
+            if msg_data and msg_data[0]:
+                new_msgs.append((key, msg_data[0][1]))
+
+    for u, raw in new_msgs:
+        msg = email.message_from_bytes(raw)
         subject = " ".join(str(msg.get("Subject") or "").split())
         domain = (re.search(r"@([\w.-]+)", msg.get("From") or "") or [None, "?"])[1].lower()
         if sender not in (msg.get("From") or "").lower():
