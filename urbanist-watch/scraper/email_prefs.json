@@ -1,0 +1,31 @@
+{
+  "_help": "Email preference options. These names must match the Mailchimp group names exactly (Audience → Manage contacts → Groups). Mailchimp allows at most 60 options in total, so areas are grouped. Avoid commas in names.",
+  "areas_category": "Areas",
+  "areas": {
+    "Countywide (Metro & LA County)": {"subregions": ["LA Metro", "LA County"]},
+    "LA City Council & commissions": {"la_city_boards": true},
+    "San Fernando Valley NCs": {"nc_subregion": "San Fernando Valley"},
+    "Central LA & Hollywood NCs": {"nc_subregion": "Central LA & Hollywood"},
+    "East & Northeast LA NCs": {"nc_subregion": "East & Northeast LA"},
+    "South LA NCs": {"nc_subregion": "South LA"},
+    "Westside NCs": {"nc_subregion": "Westside (City of LA)"},
+    "Harbor NCs": {"nc_subregion": "Harbor"},
+    "Culver City": {"subregions": ["Culver City"]},
+    "South Bay (Redondo & Manhattan Beach)": {"subregions": ["Redondo Beach", "Manhattan Beach"]},
+    "Long Beach": {"subregions": ["Long Beach"]},
+    "Pomona": {"subregions": ["Pomona"]}
+  },
+  "topics_category": "Topics",
+  "topics": {
+    "bike": "Bike lanes and cycling",
+    "safety": "Street safety and redesign",
+    "transit": "Transit and bus lanes",
+    "parking": "Parking",
+    "housing": "Housing and TOD",
+    "publicspace": "Parklets and public space"
+  },
+  "lookahead_category": "Look-ahead",
+  "lookahead": {"7": "Next 7 days", "30": "Next 30 days"},
+  "nc_merge_field": "MYNC",
+  "subscriber_tag": "Urbanist Watch"
+}

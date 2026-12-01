@@ -18,6 +18,7 @@
     font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
   a { color: inherit; }
   button, input, select { font: inherit; color: inherit; }
+  [hidden] { display: none !important; }
 
   header { background: var(--ink); color: #fff; padding: 18px 20px 16px; }
   .wrap { max-width: 1080px; margin: 0 auto; }
@@ -33,16 +34,16 @@
   .btn-ghost:hover { border-color: #fff; }
   .btn-small { padding: 4px 9px; font-size: 13px; font-weight: 500; background: #fff; border-color: var(--line); color: var(--ink); }
   .btn-small:hover { border-color: #9a9ca3; }
+  .btn-dark { background: var(--ink); color: #fff; }
 
-  .controls { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid var(--line);
+  .controls { position: sticky; top: 0; z-index: 1000; background: #fff; border-bottom: 1px solid var(--line);
     padding: 12px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.04); }
-  .controls .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .controls .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; }
   .controls .row + .row { margin-top: 10px; }
-  .field { display: flex; flex-direction: column; gap: 3px; }
+  .field { display: flex; flex-direction: column; gap: 3px; position: relative; }
   .field label, .lbl { font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; }
-  select, input[type=search], input[type=email] { border: 1px solid #cfd1d6; border-radius: 8px; padding: 7px 10px; background: #fff; min-height: 36px; }
-  select { min-width: 220px; }
-  input[type=search] { min-width: 200px; flex: 1; }
+  input[type=search], input[type=email], input[type=text] { border: 1px solid #cfd1d6; border-radius: 8px; padding: 7px 10px; background: #fff; min-height: 36px; }
+  input[type=search] { min-width: 200px; }
   .seg { display: inline-flex; border: 1px solid #cfd1d6; border-radius: 8px; overflow: hidden; }
   .seg button { border: 0; background: #fff; padding: 7px 11px; cursor: pointer; font-size: 13.5px; border-right: 1px solid #cfd1d6; }
   .seg button:last-child { border-right: 0; }
@@ -51,9 +52,57 @@
   .chip { --c: #555; border: 1.5px solid var(--c); color: var(--c); background: #fff; border-radius: 999px;
     padding: 4px 11px; font-size: 13px; font-weight: 600; cursor: pointer; }
   .chip[aria-pressed=true] { background: var(--c); color: #fff; }
-  .spacer { flex: 1; }
+
+  /* where picker */
+  .picker-btn { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 260px; max-width: 340px;
+    border: 1px solid #cfd1d6; border-radius: 8px; padding: 7px 10px; background: #fff; cursor: pointer; min-height: 36px; text-align: left; }
+  .picker-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .picker-btn.on { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+  .picker { position: absolute; top: calc(100% + 4px); left: 0; width: 380px; max-width: calc(100vw - 30px); max-height: 70vh;
+    display: flex; flex-direction: column; background: #fff; border: 1px solid #cfd1d6; border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15); z-index: 1100; }
+  .picker-top { padding: 10px; border-bottom: 1px solid var(--line); display: flex; gap: 6px; }
+  .picker-top input { flex: 1; min-width: 0; }
+  .tree { overflow: auto; padding: 6px 4px 10px; }
+  .tree details { margin: 0; }
+  .tree summary { list-style: none; display: flex; align-items: center; gap: 6px; padding: 4px 6px; border-radius: 6px; cursor: pointer; }
+  .tree summary::-webkit-details-marker { display: none; }
+  .tree summary::before { content: "▸"; width: 10px; color: var(--muted); font-size: 11px; transition: transform .1s; }
+  .tree details[open] > summary::before { transform: rotate(90deg); }
+  .tree summary:hover, .tree .leaf:hover { background: #f3f4f6; }
+  .tree .lvl1 > summary { font-weight: 700; }
+  .tree .lvl2 { margin-left: 16px; }
+  .tree .lvl2 > summary { font-weight: 600; font-size: 14px; }
+  .field .tree .leaf { text-transform: none; letter-spacing: normal; color: var(--ink); font-weight: 400; }
+  .tree .leaf { display: flex; align-items: center; gap: 6px; padding: 3px 6px 3px 22px; border-radius: 6px; font-size: 14px; cursor: pointer; }
+  .tree .lvl2 .leaf { padding-left: 38px; }
+  .tree .n { margin-left: auto; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .tree .n.has { color: var(--ink); font-weight: 700; }
+  .tree input[type=checkbox] { margin: 0; accent-color: var(--ink); }
+  .picker-foot { padding: 8px 10px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted); }
+
+  /* address */
+  .addr { min-width: 280px; flex: 1; }
+  .addr .box { display: flex; gap: 6px; }
+  .addr input { flex: 1; min-width: 0; }
+  .sugg { position: absolute; top: calc(100% + 4px); left: 0; right: 0; background: #fff; border: 1px solid #cfd1d6; border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15); z-index: 1100; overflow: hidden; }
+  .sugg button { display: block; width: 100%; text-align: left; border: 0; background: #fff; padding: 8px 12px; cursor: pointer; font-size: 14px; }
+  .sugg button small { color: var(--muted); }
+  .sugg button:hover, .sugg button.act { background: #f3f4f6; }
+  .sugg .src { font-size: 11px; color: var(--muted); padding: 4px 12px 6px; }
 
   main { padding: 18px 20px 40px; }
+  .reps { background: #fff; border: 2px solid var(--ink); border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; }
+  .reps h2 { margin: 0 0 2px; font-size: 16px; }
+  .reps .where { color: var(--muted); font-size: 13.5px; margin-bottom: 10px; }
+  .reps ul { list-style: none; margin: 0 0 10px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+  .reps li { background: #f6f6f4; border-radius: 8px; padding: 8px 10px; font-size: 14px; }
+  .reps li .k { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 700; }
+  .reps li .nt { display: block; font-size: 12px; color: var(--red); }
+  .reps li a { font-size: 12.5px; color: var(--muted); }
+  .reps .acts { display: flex; gap: 8px; flex-wrap: wrap; }
+
   .summary { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
   .day { margin: 0 0 22px; }
   .day h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 8px;
@@ -92,11 +141,31 @@
   .cal .plus { color: var(--muted); }
   #dayDetail { margin-top: 16px; }
 
+  /* map view */
+  #map { position: relative; z-index: 0; height: 560px; border-radius: 12px; border: 1px solid var(--line); background: #e9eef2; margin-bottom: 18px; }
+  .map-legend { background: #fff; padding: 8px 10px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.3); font-size: 12.5px; line-height: 1.5; max-width: 220px; }
+  .map-legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -1px; margin-right: 5px; border: 1px solid rgba(0,0,0,.2); }
+  .map-legend button { margin-top: 6px; }
+  .leaflet-popup-content { font: 13.5px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .leaflet-popup-content b { font-size: 14.5px; }
+  .leaflet-popup-content .pbtns { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+
   /* subscribe */
   .subscribe { background: var(--ink); color: #fff; border-radius: 14px; padding: 20px; margin-top: 30px; }
   .subscribe h2 { margin: 0 0 4px; font-size: 19px; }
   .subscribe p { margin: 0 0 12px; color: #cfd2d8; font-size: 14px; }
-  .subscribe form { display: flex; gap: 8px; flex-wrap: wrap; }
+  .subscribe form { display: block; }
+  .subscribe .subrow { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+  .prefs { display: grid; grid-template-columns: 2fr 1.3fr 1fr; gap: 14px; }
+  .prefs fieldset { border: 1px solid #3a3c44; border-radius: 10px; padding: 10px 12px; margin: 0; min-width: 0; }
+  .prefs legend { font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: #a9acb4; font-weight: 700; padding: 0 4px; }
+  .prefs label { display: flex; gap: 7px; align-items: flex-start; font-size: 14px; padding: 3px 0; cursor: pointer; color: #eceef2; }
+  .prefs input { margin-top: 3px; accent-color: var(--accent); }
+  .prefs .tiny { font-size: 12px; color: #a9acb4; margin: 6px 0 0; }
+  .prefs .quick { display: flex; gap: 10px; margin-bottom: 4px; }
+  .prefs .quick button { background: none; border: 0; color: var(--accent); font-size: 12.5px; padding: 0; cursor: pointer; text-decoration: underline; }
+  .prefs .mync { margin-top: 8px; padding-top: 8px; border-top: 1px solid #3a3c44; }
+  @media (max-width: 760px) { .prefs { grid-template-columns: 1fr; } }
   .subscribe input[type=email] { flex: 1; min-width: 220px; border-color: #50525a; }
   .subscribe .msg { margin-top: 10px; font-size: 14px; color: var(--accent); min-height: 1em; }
   .subscribe .alt { margin-top: 14px; font-size: 13px; color: #a9acb4; }
@@ -108,10 +177,11 @@
   @media (max-width: 640px) {
     header h1 { font-size: 20px; }
     .controls { position: static; }
-    select { min-width: 0; width: 100%; }
-    .field { flex: 1 1 100%; }
+    .field, .addr { flex: 1 1 100%; }
+    .picker-btn { max-width: none; min-width: 0; width: 100%; }
     .cal .cell { min-height: 64px; }
     .cal .ev { font-size: 0; height: 6px; padding: 0; border-left-width: 0; background: var(--c); }
+    #map { height: 420px; }
   }
 </style>
 </head>
@@ -132,9 +202,22 @@
 <div class="controls">
   <div class="wrap">
     <div class="row">
+      <div class="field addr">
+        <label for="addr">Who represents you?</label>
+        <div class="box">
+          <input id="addr" type="text" placeholder="Type your address…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugg">
+          <button class="btn btn-small" id="geoBtn" title="Use my current location">📍</button>
+        </div>
+        <div class="sugg" id="sugg" hidden role="listbox"></div>
+      </div>
       <div class="field">
-        <label for="region">Where</label>
-        <select id="region"></select>
+        <span class="lbl">Where</span>
+        <button class="picker-btn" id="pickerBtn" aria-haspopup="true" aria-expanded="false"><span id="pickerLabel">All of LA County</span>▾</button>
+        <div class="picker" id="picker" hidden>
+          <div class="picker-top"><input type="search" id="pickerQ" placeholder="Find a city or neighborhood council…"></div>
+          <div class="tree" id="tree"></div>
+          <div class="picker-foot"><span id="pickerCount"></span><span><button class="btn btn-small" id="pickerClear">Clear</button> <button class="btn btn-small btn-dark" id="pickerDone">Done</button></span></div>
+        </div>
       </div>
       <div class="field">
         <span class="lbl">When</span>
@@ -145,15 +228,18 @@
           <button data-v="past">Past 30 days</button>
         </div>
       </div>
+    </div>
+    <div class="row">
       <div class="field" style="flex:1">
         <label for="q">Search</label>
-        <input id="q" type="search" placeholder="Street, project, council…">
+        <input id="q" type="search" placeholder="Street, project, keyword…">
       </div>
       <div class="field">
         <span class="lbl">View</span>
         <div class="seg" id="view">
           <button data-v="list">List</button>
           <button data-v="cal">Calendar</button>
+          <button data-v="map">Map</button>
         </div>
       </div>
     </div>
@@ -165,15 +251,19 @@
 </div>
 
 <main class="wrap">
+  <section class="reps" id="reps" hidden></section>
   <p class="summary" id="summary">Loading meetings…</p>
   <div id="out"></div>
 
   <section class="subscribe" id="subscribe">
     <h2>Get a weekly email of upcoming meetings</h2>
-    <p>Every week we'll send you the meetings coming up where street safety, transit and housing are on the agenda.</p>
+    <p>Pick the areas and topics you care about. Every week we'll email you what's coming up — you can change these anytime from a link in the email.</p>
     <form id="subForm" novalidate>
-      <input type="email" id="email" name="EMAIL" placeholder="you@example.com" required autocomplete="email" aria-label="Email address">
-      <button class="btn btn-accent" type="submit">Subscribe</button>
+      <div class="prefs" id="prefs"></div>
+      <div class="subrow">
+        <input type="email" id="email" name="EMAIL" placeholder="you@example.com" required autocomplete="email" aria-label="Email address">
+        <button class="btn btn-accent" type="submit">Subscribe</button>
+      </div>
     </form>
     <div class="msg" id="subMsg" role="status"></div>
     <div class="alt">Prefer a calendar? <a href="data/urbanist-watch.ics" id="calFeed2">Subscribe to the meeting calendar</a> and it stays up to date by itself. Or follow the <a href="data/feed.xml">RSS feed</a>.</div>
@@ -185,38 +275,252 @@
 <script>
 /* ===== SETTINGS =====
    MAILCHIMP_FORM_URL: from Mailchimp → Audience → Signup forms → Embedded forms,
-   copy the URL in the form's action="..." (it looks like
+   copy the URL in the form's action="..." (looks like
    https://peoplesvisionzero.us21.list-manage.com/subscribe/post?u=abc123&id=def456&f_id=...).
-   MAILCHIMP_TAG_ID (optional): the number of an "Urbanist Watch" tag, so these
-   subscribers can be emailed separately from the main newsletter.             */
+   MAILCHIMP_TAG_ID (optional): the number of an "Urbanist Watch" tag.            */
 const MAILCHIMP_FORM_URL = "";
 const MAILCHIMP_TAG_ID = "";
+/* Filled in after the Mailchimp groups are created: preference label -> [form field name, value]
+   (copied from Mailchimp's embedded form code, e.g. "Westside NCs": ["group[1234][8]", "8"]). */
+const MAILCHIMP_GROUPS = {};
+/* Address suggestions come from Photon (OpenStreetMap data, photon.komoot.io). */
+const GEOCODER = "https://photon.komoot.io/api/";
+const LA_BBOX = "-118.95,33.70,-117.64,34.82";
 /* ==================== */
 
 const TOPIC_COLORS = { bike: "var(--t-bike)", safety: "var(--t-safety)", transit: "var(--t-transit)",
   parking: "var(--t-parking)", housing: "var(--t-housing)", publicspace: "var(--t-publicspace)" };
 const SHORT = { bike: "Bike", safety: "Street safety", transit: "Transit", parking: "Parking", housing: "Housing", publicspace: "Public space" };
+const LA_CITY = "City of Los Angeles";
+const LA_CITY_LEAF = "LA City Council & commissions";
+const DEMO = new URLSearchParams(location.search).has("demo");
 
-const state = { region: "all", when: "all", q: "", view: "list", topics: new Set(), month: null, selDay: null };
-let DATA = null;
+const state = { places: new Set(), when: "all", q: "", view: "list", topics: new Set(), month: null, selDay: null, home: null };
+let DATA = null, GEO = null, NC_BY_SUB = {}, NC_NAMES = new Set(), TREE = [];
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const parseStart = (s) => s.includes("T") ? new Date(s) : new Date(s + "T00:00:00");
 const hasTime = (m) => m.start.includes("T") && !m.start.endsWith("T00:00:00");
+const todayKey = () => ymd(new Date());
 
+/* ---------- places: every meeting belongs to one "leaf" you can tick ---------- */
+function leafOf(m) {
+  if (m.region === LA_CITY) return NC_NAMES.has(m.agency) ? m.agency : LA_CITY_LEAF;
+  return m.subregion;
+}
+function buildTree() {
+  for (const f of GEO?.features || []) if (f.properties.kind === "nc") (NC_BY_SUB[f.properties.subregion] ||= []).push(f.properties.name);
+  for (const m of DATA.meetings) if (m.region === LA_CITY && m.agency !== LA_CITY && !Object.values(NC_BY_SUB).flat().includes(m.agency))
+    (NC_BY_SUB[m.subregion] ||= []).push(m.agency); // NCs without a map shape
+  Object.values(NC_BY_SUB).forEach((a) => a.sort());
+  NC_NAMES = new Set(Object.values(NC_BY_SUB).flat());
+  TREE = Object.entries(DATA.regions).map(([region, subs]) => {
+    if (region === LA_CITY) return { name: region, groups: [
+      { name: "Citywide", leaves: [LA_CITY_LEAF] },
+      ...subs.filter((s) => s !== "Citywide").map((s) => ({ name: s.replace(" (City of LA)", "") + " NCs", leaves: NC_BY_SUB[s] || [] }))] };
+    return { name: region, leaves: subs };
+  });
+}
+const allLeaves = (node) => node.leaves ? node.leaves : node.groups.flatMap((g) => g.leaves);
+const ALL = () => TREE.flatMap(allLeaves);
+
+function upcomingCount(leaf) {
+  const t = todayKey();
+  return DATA.meetings.filter((m) => leafOf(m) === leaf && m.start.slice(0, 10) >= t && !m.pending).length;
+}
+
+function renderTree() {
+  const q = $("#pickerQ").value.trim().toLowerCase();
+  const box = (leaves) => {
+    const on = leaves.filter((l) => state.places.has(l)).length;
+    return { checked: on && on === leaves.length, ind: on > 0 && on < leaves.length };
+  };
+  const leafHtml = (l) => {
+    const n = upcomingCount(l);
+    return `<label class="leaf"><input type="checkbox" data-leaf="${esc(l)}" ${state.places.has(l) ? "checked" : ""}> ${esc(l)}<span class="n ${n ? "has" : ""}">${n || ""}</span></label>`;
+  };
+  const match = (l) => !q || l.toLowerCase().includes(q);
+  let html = "";
+  for (const r of TREE) {
+    const leaves = allLeaves(r).filter(match);
+    if (!leaves.length && !r.name.toLowerCase().includes(q)) continue;
+    const b = box(allLeaves(r)), total = allLeaves(r).reduce((a, l) => a + upcomingCount(l), 0);
+    html += `<details class="lvl1" ${q || b.checked || b.ind ? "open" : ""}><summary><input type="checkbox" data-group="${esc(r.name)}" ${b.checked ? "checked" : ""} ${b.ind ? 'data-ind="1"' : ""}> ${esc(r.name)}<span class="n ${total ? "has" : ""}">${total || ""}</span></summary>`;
+    if (r.groups) {
+      for (const g of r.groups) {
+        const gl = g.leaves.filter(match);
+        if (!gl.length) continue;
+        const gb = box(g.leaves), gt = g.leaves.reduce((a, l) => a + upcomingCount(l), 0);
+        if (g.leaves.length === 1 && g.name === "Citywide") { html += `<div class="lvl2">${leafHtml(g.leaves[0])}</div>`; continue; }
+        html += `<details class="lvl2" ${q || gb.ind ? "open" : ""}><summary><input type="checkbox" data-group="${esc(r.name)}|${esc(g.name)}" ${gb.checked ? "checked" : ""} ${gb.ind ? 'data-ind="1"' : ""}> ${esc(g.name)} <small style="color:var(--muted);font-weight:400">(${g.leaves.length})</small><span class="n ${gt ? "has" : ""}">${gt || ""}</span></summary>${gl.map(leafHtml).join("")}</details>`;
+      }
+    } else html += leaves.map(leafHtml).join("");
+    html += `</details>`;
+  }
+  $("#tree").innerHTML = html || `<p style="padding:10px;color:var(--muted)">No match.</p>`;
+  $("#tree").querySelectorAll("[data-ind]").forEach((c) => (c.indeterminate = true));
+  $("#pickerCount").textContent = state.places.size ? `${state.places.size} selected` : "Showing everywhere";
+}
+
+function pickerLabel() {
+  if (!state.places.size) return "All of LA County";
+  if (state.home && state.home.key === [...state.places].sort().join("|")) return "📍 Your representatives";
+  // Collapse fully-selected regions/groups into their names: "Westside NCs + Long Beach"
+  const left = new Set(state.places), parts = [];
+  const full = (leaves) => leaves.length > 1 && leaves.every((l) => left.has(l));
+  for (const r of TREE) {
+    if (full(allLeaves(r))) { parts.push("All " + r.name); allLeaves(r).forEach((l) => left.delete(l)); continue; }
+    for (const g of r.groups || []) if (full(g.leaves)) { parts.push(g.name); g.leaves.forEach((l) => left.delete(l)); }
+  }
+  parts.push(...left);
+  return parts.length <= 2 ? parts.join(" + ") : `${parts[0]} + ${parts.length - 1} more`;
+}
+
+function setupPicker() {
+  const btn = $("#pickerBtn"), panel = $("#picker");
+  const open = (v) => { panel.hidden = !v; btn.setAttribute("aria-expanded", v); if (v) { renderTree(); $("#pickerQ").focus(); } };
+  btn.onclick = (e) => { e.stopPropagation(); open(panel.hidden); };
+  $("#pickerDone").onclick = () => open(false);
+  $("#pickerClear").onclick = () => { state.places.clear(); renderTree(); render(); };
+  $("#pickerQ").oninput = renderTree;
+  panel.onclick = (e) => e.stopPropagation();
+  document.addEventListener("click", () => open(false));
+  $("#tree").addEventListener("click", (e) => { if (e.target.matches("summary input")) e.stopPropagation(); }, true);
+  $("#tree").addEventListener("change", (e) => {
+    const c = e.target;
+    if (c.dataset.leaf) c.checked ? state.places.add(c.dataset.leaf) : state.places.delete(c.dataset.leaf);
+    if (c.dataset.group) {
+      const [rn, gn] = c.dataset.group.split("|");
+      const r = TREE.find((x) => x.name === rn);
+      const leaves = gn ? r.groups.find((g) => g.name === gn).leaves : allLeaves(r);
+      leaves.forEach((l) => (c.checked ? state.places.add(l) : state.places.delete(l)));
+    }
+    renderTree(); render();
+  });
+}
+
+/* ---------- "Who represents you?" ---------- */
+function inRing([x, y], ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+function inGeom(pt, g) {
+  if (!g) return false;
+  if (g.type === "GeometryCollection") return g.geometries.some((x) => inGeom(pt, x));
+  const polys = g.type === "Polygon" ? [g.coordinates] : g.type === "MultiPolygon" ? g.coordinates : [];
+  return polys.some((p) => inRing(pt, p[0]) && !p.slice(1).some((h) => inRing(pt, h)));
+}
+function whoRepresents(lon, lat) {
+  const hit = {};
+  for (const f of GEO.features) if (!hit[f.properties.kind] && inGeom([lon, lat], f.geometry)) hit[f.properties.kind] = f.properties;
+  return hit;
+}
+const TRACKED = () => new Set(Object.entries(DATA.regions).filter(([r]) => r !== LA_CITY && r !== "Countywide").flatMap(([, s]) => s));
+
+function showReps(label, lon, lat) {
+  const h = whoRepresents(lon, lat);
+  state.home = { label, lon, lat };
+  const el = $("#reps");
+  if (!h.city && !h.sup) {
+    el.hidden = false;
+    el.innerHTML = `<h2>That address looks like it's outside LA County</h2><div class="where">${esc(label)}</div><div class="acts"><button class="btn btn-small" data-reps-clear>Clear</button></div>`;
+    return;
+  }
+  const sel = new Set(["LA Metro", "LA County"]);
+  const items = [];
+  const isLA = h.city?.name === "Los Angeles";
+  if (isLA) {
+    sel.add(LA_CITY_LEAF);
+    items.push(`<li><span class="k">City</span>City of Los Angeles</li>`);
+    if (h.nc) { sel.add(h.nc.name); items.push(`<li><span class="k">Neighborhood Council</span>${esc(h.nc.name)}${h.nc.web ? ` · <a href="${esc(h.nc.web)}" target="_blank" rel="noopener">website ↗</a>` : ""}</li>`); }
+    if (h.cd) items.push(`<li><span class="k">City Council</span>District ${h.cd.district}${h.cd.member ? ` · ${esc(h.cd.member)}` : ""}</li>`);
+  } else if (h.city && h.city.name !== "Unincorporated LA County") {
+    const tracked = TRACKED().has(h.city.name);
+    if (tracked) sel.add(h.city.name);
+    items.push(`<li><span class="k">City</span>${esc(h.city.name)}${tracked ? "" : `<span class="nt">We don't track this city's agendas yet</span>`}</li>`);
+  } else {
+    items.push(`<li><span class="k">Area</span>Unincorporated LA County<span class="nt">The County Board of Supervisors is your local government</span></li>`);
+  }
+  if (h.sup) items.push(`<li><span class="k">LA County</span>Supervisorial District ${h.sup.district}</li>`);
+  items.push(`<li><span class="k">Transit</span>LA Metro (countywide)</li>`);
+  state.places = sel;
+  state.home.key = [...sel].sort().join("|");
+  el.hidden = false;
+  el.innerHTML = `<h2>Who represents you</h2><div class="where">📍 ${esc(label)}</div><ul>${items.join("")}</ul>
+    <div class="acts"><span class="summary" style="margin:0">Showing meetings for these bodies.</span>
+    <button class="btn btn-small" data-reps-map>See on map</button><button class="btn btn-small" data-reps-clear>Clear address</button></div>`;
+  render();
+}
+
+function setupAddress() {
+  const inp = $("#addr"), box = $("#sugg");
+  let t, results = [], act = -1, ctrl;
+  const close = () => { box.hidden = true; inp.setAttribute("aria-expanded", "false"); act = -1; };
+  const fmt = (p) => {
+    const line1 = [p.housenumber, p.street || p.name].filter(Boolean).join(" ");
+    const line2 = [p.city || p.district || p.county, p.postcode].filter(Boolean).join(", ");
+    return { line1: line1 || p.name || "", line2 };
+  };
+  const draw = () => {
+    if (!results.length) { close(); return; }
+    box.innerHTML = results.map((r, i) => { const f = fmt(r.properties);
+      return `<button role="option" data-i="${i}" class="${i === act ? "act" : ""}">${esc(f.line1)} <small>${esc(f.line2)}</small></button>`; }).join("") +
+      `<div class="src">Suggestions from OpenStreetMap</div>`;
+    box.hidden = false; inp.setAttribute("aria-expanded", "true");
+  };
+  const choose = (i) => {
+    const r = results[i]; if (!r) return;
+    const f = fmt(r.properties); inp.value = [f.line1, f.line2].filter(Boolean).join(", ");
+    close(); const [lon, lat] = r.geometry.coordinates; showReps(inp.value, lon, lat);
+  };
+  inp.oninput = () => {
+    clearTimeout(t);
+    const q = inp.value.trim();
+    if (q.length < 3) { results = []; close(); return; }
+    t = setTimeout(async () => {
+      ctrl?.abort(); ctrl = new AbortController();
+      try {
+        const u = `${GEOCODER}?q=${encodeURIComponent(q)}&limit=6&lang=en&bbox=${LA_BBOX}`;
+        const d = await (await fetch(u, { signal: ctrl.signal })).json();
+        results = d.features || []; act = -1; draw();
+      } catch (e) { if (e.name !== "AbortError") { results = []; close(); } }
+    }, 280);
+  };
+  inp.onkeydown = (e) => {
+    if (box.hidden) return;
+    if (e.key === "ArrowDown") { act = Math.min(results.length - 1, act + 1); draw(); e.preventDefault(); }
+    if (e.key === "ArrowUp") { act = Math.max(0, act - 1); draw(); e.preventDefault(); }
+    if (e.key === "Enter") { choose(act < 0 ? 0 : act); e.preventDefault(); }
+    if (e.key === "Escape") close();
+  };
+  box.onclick = (e) => { const b = e.target.closest("[data-i]"); if (b) choose(+b.dataset.i); };
+  document.addEventListener("click", (e) => { if (!e.target.closest(".addr")) close(); });
+  $("#geoBtn").onclick = () => {
+    if (!navigator.geolocation) return;
+    $("#geoBtn").textContent = "…";
+    navigator.geolocation.getCurrentPosition((p) => { $("#geoBtn").textContent = "📍"; inp.value = "My location"; showReps("Your current location", p.coords.longitude, p.coords.latitude); },
+      () => { $("#geoBtn").textContent = "📍"; alert("Couldn't get your location. Try typing your address instead."); });
+  };
+}
+
+/* ---------- hash (shareable links) ---------- */
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
-  if (p.get("region")) state.region = p.get("region");
   if (p.get("when")) state.when = p.get("when");
   if (p.get("view")) state.view = p.get("view");
   if (p.get("q")) state.q = p.get("q");
   if (p.get("topics")) state.topics = new Set(p.get("topics").split(",").filter(Boolean));
+  if (p.get("places")) state.places = new Set(p.get("places").split("|").filter(Boolean));
 }
 function writeHash() {
   const p = new URLSearchParams();
-  if (state.region !== "all") p.set("region", state.region);
+  if (state.places.size) p.set("places", [...state.places].join("|"));
   if (state.when !== "all") p.set("when", state.when);
   if (state.view !== "list") p.set("view", state.view);
   if (state.q) p.set("q", state.q);
@@ -225,22 +529,6 @@ function writeHash() {
 }
 
 function buildControls() {
-  const sel = $("#region");
-  const today = ymd(new Date());
-  const up = DATA.meetings.filter((m) => m.start.slice(0, 10) >= today);
-  const count = (f) => { const n = up.filter(f).length; return n ? ` (${n})` : " — none yet"; };
-  let html = `<option value="all">All of LA County${count(() => true)}</option>`;
-  for (const [region, subs] of Object.entries(DATA.regions)) {
-    html += `<optgroup label="${esc(region)}"><option value="r:${esc(region)}">All ${esc(region)}${count((m) => m.region === region)}</option>`;
-    const nc = region === "City of Los Angeles";
-    for (const s of subs) html += `<option value="s:${esc(s)}">${esc(s)}${nc && s !== "Citywide" ? " Neighborhood Councils" : ""}${count((m) => m.subregion === s)}</option>`;
-    html += `</optgroup>`;
-  }
-  sel.innerHTML = html;
-  sel.value = state.region;
-  if (sel.value !== state.region) { state.region = "all"; sel.value = "all"; }
-  sel.onchange = () => { state.region = sel.value; render(); };
-
   $("#topics").innerHTML = Object.entries(DATA.topics).map(([k, label]) =>
     `<button class="chip" data-t="${k}" style="--c:${TOPIC_COLORS[k] || "#555"}" aria-pressed="${state.topics.has(k)}">${esc(label)}</button>`).join("");
   $("#topics").onclick = (e) => {
@@ -248,23 +536,22 @@ function buildControls() {
     const t = b.dataset.t; state.topics.has(t) ? state.topics.delete(t) : state.topics.add(t);
     b.setAttribute("aria-pressed", state.topics.has(t)); render();
   };
-
   for (const id of ["when", "view"]) {
     const seg = $("#" + id);
-    const sync = () => seg.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === state[id]));
-    sync();
-    seg.onclick = (e) => { const b = e.target.closest("button"); if (!b) return; state[id] = b.dataset.v; sync(); render(); };
+    seg.sync = () => seg.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === state[id]));
+    seg.sync();
+    seg.onclick = (e) => { const b = e.target.closest("button"); if (!b) return; state[id] = b.dataset.v; seg.sync(); render(); };
   }
   const q = $("#q"); q.value = state.q;
   let t; q.oninput = () => { clearTimeout(t); t = setTimeout(() => { state.q = q.value.trim(); render(); }, 150); };
 }
+function setView(v) { state.view = v; $("#view").sync(); render(); }
 
-function filtered(ignoreWhen = false) {
+function filtered({ ignoreWhen = false, ignorePlace = false } = {}) {
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const q = state.q.toLowerCase();
   return DATA.meetings.filter((m) => {
-    if (state.region.startsWith("r:") && m.region !== state.region.slice(2)) return false;
-    if (state.region.startsWith("s:") && m.subregion !== state.region.slice(2)) return false;
+    if (!ignorePlace && state.places.size && !state.places.has(leafOf(m))) return false;
     if (state.topics.size && !m.topics.some((t) => state.topics.has(t))) return false;
     if (q) {
       const hay = [m.agency, m.body, m.location, m.subregion, ...m.items.map((i) => i.snippet)].join(" ").toLowerCase();
@@ -289,7 +576,6 @@ function highlight(text, terms) {
   }
   return out;
 }
-
 function itemVisible(it) { return !state.topics.size || it.topics.some((t) => state.topics.has(t)); }
 
 function gcalLink(m) {
@@ -303,7 +589,6 @@ function gcalLink(m) {
   const p = new URLSearchParams({ action: "TEMPLATE", text: `${m.agency}: ${m.body}`, dates, details, location: m.location || "", ctz: "America/Los_Angeles" });
   return "https://calendar.google.com/calendar/render?" + p;
 }
-
 function downloadIcs(m) {
   const s = parseStart(m.start);
   const pad = (n) => String(n).padStart(2, "0");
@@ -356,7 +641,7 @@ function dayLabel(key) {
 }
 
 function renderList(list) {
-  if (!list.length) return `<div class="empty">No meetings match these filters.<br>Try a wider time range or fewer topics.</div>`;
+  if (!list.length) return `<div class="empty">No meetings match these filters.<br>Try a wider time range, more places, or fewer topics.</div>`;
   const groups = {};
   for (const m of list) (groups[m.start.slice(0, 10)] ||= []).push(m);
   const keys = Object.keys(groups).sort();
@@ -364,6 +649,10 @@ function renderList(list) {
   return keys.map((k) => `<section class="day"><h2>${dayLabel(k)}</h2>${groups[k].map(card).join("")}</section>`).join("");
 }
 
+function calLabel(m) {
+  const who = m.agency.replace(/ Neighborhood Councils?$| NC$/, " NC").replace(/^City of /, "");
+  return `${who}: ${m.body}`;
+}
 function renderCal(list) {
   const today = new Date();
   if (!state.month) state.month = new Date(today.getFullYear(), today.getMonth(), 1);
@@ -378,7 +667,7 @@ function renderCal(list) {
     const cls = ["cell", d.getMonth() !== m0.getMonth() && "out", k === ymd(today) && "today", k === state.selDay && "sel"].filter(Boolean).join(" ");
     cells += `<div class="${cls}" data-day="${k}" role="button" tabindex="0" aria-label="${d.toDateString()}: ${evs.length} meetings">
       <span class="n">${d.getDate()}</span>
-      ${evs.slice(0, 3).map((m) => `<span class="ev" style="--c:${TOPIC_COLORS[m.topics[0]]}" title="${esc(m.agency + ": " + m.body)}">${esc(m.body)}</span>`).join("")}
+      ${evs.slice(0, 3).map((m) => `<span class="ev" style="--c:${TOPIC_COLORS[m.topics[0]] || "#bbb"}" title="${esc(m.agency + ": " + m.body)}">${esc(calLabel(m))}</span>`).join("")}
       ${evs.length > 3 ? `<span class="plus">+${evs.length - 3} more</span>` : ""}</div>`;
   }
   const sel = state.selDay && byDay[state.selDay];
@@ -391,15 +680,105 @@ function renderCal(list) {
     <div id="dayDetail">${state.selDay ? (sel ? `<section class="day"><h2>${dayLabel(state.selDay)}</h2>${sel.map(card).join("")}</section>` : `<p class="summary">No flagged meetings on this day.</p>`) : `<p class="summary">Click a day to see its meetings.</p>`}</div>`;
 }
 
+/* ---------- map view ---------- */
+let MAP = null, MAP_LAYER = null, MAP_HOME = null, MAP_LEGEND = null;
+function loadLeaflet() {
+  if (window.L) return Promise.resolve();
+  return new Promise((res, rej) => {
+    const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"; document.head.appendChild(css);
+    const s = document.createElement("script"); s.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s);
+  });
+}
+function mapLeaf(p) {
+  if (p.kind === "nc") return p.name;
+  if (p.kind === "city") return p.name === "Los Angeles" ? LA_CITY_LEAF : TRACKED().has(p.name) ? p.name : null;
+  return null;
+}
+const RAMP = ["#fff3b0", "#ffd166", "#f4a259", "#e4572e", "#b5172f"];
+function rampColor(n, max) { return RAMP[Math.min(RAMP.length - 1, Math.floor((n / Math.max(1, max)) * (RAMP.length - 0.01)))]; }
+
+async function drawMap(list) {
+  await loadLeaflet();
+  const el = $("#map");
+  if (!MAP || MAP.getContainer() !== el) {
+    MAP = L.map(el, { scrollWheelZoom: false }).setView([34.05, -118.3], 9);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+      attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors", maxZoom: 16 }).addTo(MAP);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 16, pane: "shadowPane" }).addTo(MAP);
+    MAP_LAYER = null; MAP_HOME = null; MAP_LEGEND = null;
+  }
+  const counts = {};
+  for (const m of list) if (!m.pending) { const l = leafOf(m); counts[l] = (counts[l] || 0) + 1; }
+  const max = Math.max(1, ...Object.entries(counts).filter(([l]) => l !== "LA Metro" && l !== "LA County").map(([, n]) => n));
+  const feats = GEO.features.filter((f) => f.properties.kind === "nc" || (f.properties.kind === "city" && f.properties.name !== "Unincorporated LA County"));
+  // draw LA City under its NCs
+  feats.sort((a, b) => (a.properties.kind === "city" && a.properties.name === "Los Angeles" ? -1 : 0) - (b.properties.kind === "city" && b.properties.name === "Los Angeles" ? -1 : 0));
+  if (MAP_LAYER) MAP_LAYER.remove();
+  MAP_LAYER = L.geoJSON({ type: "FeatureCollection", features: feats }, {
+    style: (f) => {
+      const leaf = mapLeaf(f.properties), n = counts[leaf] || 0, sel = leaf && state.places.has(leaf);
+      if (!leaf) return { color: "#b9bcc3", weight: 0.6, fillColor: "#d9dbe0", fillOpacity: 0.35, dashArray: "2 3" };
+      if (f.properties.name === "Los Angeles") return { color: "#666", weight: 1.2, fillOpacity: 0, interactive: false };
+      return { color: sel ? "#1b1b1f" : "#8a8d94", weight: sel ? 2.5 : 0.7, fillColor: n ? rampColor(n, max) : "#f1f2f4", fillOpacity: n ? 0.75 : 0.45 };
+    },
+    onEachFeature: (f, layer) => {
+      const p = f.properties, leaf = mapLeaf(p), n = counts[leaf] || 0;
+      if (p.kind === "city" && p.name === "Los Angeles") return;
+      layer.bindTooltip(`${esc(p.name)}${leaf ? ` — ${n} meeting${n === 1 ? "" : "s"}` : " — not tracked yet"}`, { sticky: true });
+      if (!leaf) return;
+      const sel = state.places.has(leaf);
+      layer.bindPopup(`<b>${esc(p.name)}</b><br>${n} flagged meeting${n === 1 ? "" : "s"} with these filters
+        <div class="pbtns"><button class="btn btn-small btn-dark" data-map-only="${esc(leaf)}">Show only this</button>
+        <button class="btn btn-small" data-map-toggle="${esc(leaf)}">${sel ? "Remove from selection" : "Add to selection"}</button></div>`);
+    },
+  }).addTo(MAP);
+  if (MAP_HOME) { MAP_HOME.remove(); MAP_HOME = null; }
+  if (state.home) MAP_HOME = L.marker([state.home.lat, state.home.lon]).addTo(MAP).bindTooltip("Your address");
+  const cw = (counts["LA Metro"] || 0) + (counts["LA County"] || 0);
+  if (MAP_LEGEND) MAP_LEGEND.remove();
+  MAP_LEGEND = L.control({ position: "topright" });
+  MAP_LEGEND.onAdd = () => {
+    const d = L.DomUtil.create("div", "map-legend");
+    d.innerHTML = `<b>Flagged meetings</b><br>${RAMP.map((c) => `<span class="sw" style="background:${c}"></span>`).join("")} more →<br>
+      <span class="sw" style="background:#f1f2f4"></span>none right now<br><span class="sw" style="background:#d9dbe0;border-style:dashed"></span>not tracked yet
+      <hr style="border:0;border-top:1px solid #eee;margin:6px 0">Countywide (Metro, LA County): <b>${cw}</b> meeting${cw === 1 ? "" : "s"}
+      <br><button class="btn btn-small" data-map-only="LA Metro|LA County">Show countywide</button>`;
+    L.DomEvent.disableClickPropagation(d);
+    return d;
+  };
+  MAP_LEGEND.addTo(MAP);
+  if (!MAP._fitted) { MAP.setView([34.0, -118.3], 10); MAP._fitted = true; } // LA basin; zoom out for the rest of the county
+  if (state.home && !MAP._homed) { MAP.setView([state.home.lat, state.home.lon], 12); MAP._homed = state.home.label; }
+}
+
+function renderMap(list) {
+  const sel = state.places.size ? list : [];
+  return `<div id="map" role="region" aria-label="Map of meetings by neighborhood council and city"></div>
+    ${state.places.size ? renderList(sel) : `<p class="summary">Click a neighborhood council or city on the map to see its meetings, or pick places in “Where”.</p>`}`;
+}
+
 function render() {
   writeHash();
-  const list = state.view === "cal" ? filtered(true) : filtered();
+  if (EPREFS && !$("#subForm").dataset.touched) renderPrefs();
+  $("#pickerLabel").textContent = pickerLabel();
+  $("#pickerBtn").classList.toggle("on", state.places.size > 0);
   const out = $("#out");
-  out.innerHTML = state.view === "cal" ? renderCal(list) : renderList(list);
-  const n = list.filter((m) => !m.pending).length, items = list.reduce((a, m) => a + m.items.filter(itemVisible).length, 0);
+  let list;
+  if (state.view === "cal") { list = filtered({ ignoreWhen: true }); out.innerHTML = renderCal(list); }
+  else if (state.view === "map") {
+    list = filtered();
+    if (MAP && MAP.getContainer().isConnected) { // keep the map, refresh the list below it
+      out.querySelectorAll(":scope > :not(#map)").forEach((n) => n.remove());
+      out.insertAdjacentHTML("beforeend", renderMap(list).replace(/^<div id="map"[^>]*><\/div>/, ""));
+    } else out.innerHTML = renderMap(list);
+    drawMap(filtered({ ignorePlace: true })).catch(() => { $("#map").innerHTML = `<p style="padding:20px">Couldn't load the map.</p>`; });
+  } else { list = filtered(); out.innerHTML = renderList(list); }
+  const real = list.filter((m) => !m.pending), n = real.length, pend = list.length - n;
+  const items = real.reduce((a, m) => a + m.items.filter(itemVisible).length, 0);
   const whenTxt = state.view === "cal" ? "" : { 7: " in the next 7 days", 30: " in the next 30 days", all: " coming up", past: " in the past 30 days" }[state.when];
-  const pend = list.length - n;
-  $("#summary").textContent = `${n} meeting${n === 1 ? "" : "s"}${whenTxt} · ${items} flagged agenda item${items === 1 ? "" : "s"}` +
+  const where = !state.places.size ? "" : pickerLabel().startsWith("📍") ? " for your address" : ` in ${pickerLabel()}`;
+  $("#summary").textContent = `${n} meeting${n === 1 ? "" : "s"}${whenTxt}${where} · ${items} flagged agenda item${items === 1 ? "" : "s"}` +
     (pend ? ` · ${pend} more scheduled, agenda not posted yet` : "");
 }
 
@@ -408,6 +787,12 @@ document.addEventListener("click", (e) => {
   if (more) { more.closest(".card").querySelectorAll("[data-extra]").forEach((li) => (li.hidden = false)); more.remove(); return; }
   const ics = e.target.closest("[data-ics]");
   if (ics) { downloadIcs(DATA.meetings.find((m) => m.id === ics.dataset.ics)); return; }
+  const only = e.target.closest("[data-map-only]");
+  if (only) { state.places = new Set(only.dataset.mapOnly.split("|")); MAP?.closePopup(); render(); $("#out > :not(#map)")?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+  const tog = e.target.closest("[data-map-toggle]");
+  if (tog) { const l = tog.dataset.mapToggle; state.places.has(l) ? state.places.delete(l) : state.places.add(l); MAP?.closePopup(); render(); return; }
+  if (e.target.closest("[data-reps-clear]")) { state.home = null; state.places.clear(); $("#reps").hidden = true; $("#addr").value = ""; if (MAP) MAP._homed = null; render(); return; }
+  if (e.target.closest("[data-reps-map]")) { if (MAP) MAP._homed = null; setView("map"); return; }
   const mon = e.target.closest("[data-mon]");
   if (mon) {
     const v = +mon.dataset.mon, t = new Date();
@@ -424,6 +809,7 @@ function footer() {
   const src = DATA.sources.map((s) => `<span class="src"><span class="dot" style="background:${s.ok ? "#2a9d55" : s.ok === false ? "#c0122f" : "#bbb"}"></span>${esc(s.name)}${s.ok === null ? " (coming soon)" : s.ok === false ? " (unavailable this update)" : ""}</span>`).join("");
   $("#footer").innerHTML = `<p><b>Agencies we check:</b> ${src}</p>
     <p>Updated ${esc(upd)}. Meetings are found by searching official agendas for keywords, so double-check the agenda before you go — times and items can change, and some relevant items may be worded in ways we miss.
+    Address lookup uses OpenStreetMap; boundaries from the City and County of Los Angeles.
     A project of <a href="https://peoplesvisionzero.org" target="_top">Peoples Vision Zero</a>.</p>`;
 }
 
@@ -441,18 +827,71 @@ function setupFeeds() {
   }
 }
 
+/* ---------- email sign-up with preferences ---------- */
+let EPREFS = null;
+function emailAreaOfLeaf(leaf) {
+  if (!EPREFS) return null;
+  for (const [name, r] of Object.entries(EPREFS.areas)) {
+    if ((r.subregions || []).includes(leaf)) return name;
+    if (r.la_city_boards && leaf === LA_CITY_LEAF) return name;
+    if (r.nc_subregion && (NC_BY_SUB[r.nc_subregion] || []).includes(leaf)) return name;
+  }
+  return null;
+}
+function myNC() { return state.home ? whoRepresents(state.home.lon, state.home.lat).nc?.name || "" : ""; }
+
+function renderPrefs() {
+  if (!EPREFS) { $("#prefs").hidden = true; return; }
+  // Pre-tick what the visitor is already looking at.
+  const areas = new Set([...state.places].map(emailAreaOfLeaf).filter(Boolean));
+  const topics = state.topics.size ? state.topics : new Set(Object.keys(EPREFS.topics));
+  const all = !areas.size;
+  const nc = myNC();
+  $("#prefs").innerHTML = `
+    <fieldset><legend>Areas</legend>
+      <div class="quick"><button type="button" data-all="area">All</button><button type="button" data-none="area">None</button></div>
+      ${Object.keys(EPREFS.areas).map((a) => `<label><input type="checkbox" name="area" value="${esc(a)}" ${all || areas.has(a) ? "checked" : ""}> ${esc(a)}</label>`).join("")}
+      <div class="mync"><label><input type="checkbox" name="mync" ${nc ? "checked" : "disabled"}> Always include my neighborhood council${nc ? `: <b>${esc(nc)}</b>` : ""}</label>
+      ${nc ? "" : `<p class="tiny">Type your address in “Who represents you?” above to add your own council.</p>`}</div>
+    </fieldset>
+    <fieldset><legend>Topics</legend>
+      <div class="quick"><button type="button" data-all="topic">All</button><button type="button" data-none="topic">None</button></div>
+      ${Object.entries(EPREFS.topics).map(([k, label]) => `<label><input type="checkbox" name="topic" value="${k}" ${topics.has(k) ? "checked" : ""}> ${esc(label)}</label>`).join("")}
+    </fieldset>
+    <fieldset><legend>Look ahead</legend>
+      ${Object.entries(EPREFS.lookahead).map(([k, label]) => `<label><input type="radio" name="look" value="${k}" ${k === "7" ? "checked" : ""}> ${esc(label)}</label>`).join("")}
+      <p class="tiny">Sent weekly. “Next 7 days” covers the coming week; “Next 30 days” gives you more time to plan.</p>
+    </fieldset>`;
+}
+
 function setupSubscribe() {
   const form = $("#subForm"), msg = $("#subMsg");
+  form.addEventListener("change", () => (form.dataset.touched = "1"));
+  form.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-all],[data-none]"); if (!b) return;
+    const n = b.dataset.all || b.dataset.none;
+    form.querySelectorAll(`input[name=${n}]`).forEach((c) => (c.checked = !!b.dataset.all));
+  });
   form.onsubmit = (e) => {
     e.preventDefault();
     const email = $("#email").value.trim();
+    const pick = (n) => [...form.querySelectorAll(`input[name=${n}]:checked`)].map((c) => c.value);
+    const areas = pick("area"), topics = pick("topic"), look = pick("look")[0] || "7";
+    const nc = form.querySelector("input[name=mync]:checked") ? myNC() : "";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Please enter a valid email address."; return; }
+    if (!areas.length && !nc) { msg.textContent = "Pick at least one area."; return; }
+    if (!topics.length) { msg.textContent = "Pick at least one topic."; return; }
+    if (DEMO) { msg.textContent = `Almost done — check your inbox to confirm. (demo, nothing sent: ${areas.length} areas, ${topics.length} topics, next ${look} days${nc ? ", plus " + nc : ""})`; return; }
     if (!MAILCHIMP_FORM_URL) { msg.textContent = "Email sign-up is almost ready — check back soon! In the meantime, use “Add to my calendar.”"; return; }
-    // Mailchimp's JSONP endpoint lets us subscribe without leaving the page.
     const cb = "mc_cb_" + Date.now();
     const u = new URL(MAILCHIMP_FORM_URL.replace("/post?", "/post-json?"));
     u.searchParams.set("EMAIL", email);
     if (MAILCHIMP_TAG_ID) u.searchParams.set("tags", MAILCHIMP_TAG_ID);
+    if (nc) u.searchParams.set(EPREFS.nc_merge_field, nc);
+    // Each preference is a Mailchimp group checkbox: MAILCHIMP_GROUPS maps label -> [field name, value].
+    for (const label of [...areas, ...topics.map((t) => EPREFS.topics[t]), EPREFS.lookahead[look]]) {
+      const f = MAILCHIMP_GROUPS[label]; if (f) u.searchParams.set(f[0], f[1]);
+    }
     u.searchParams.set("c", cb);
     msg.textContent = "Subscribing…";
     const s = document.createElement("script");
@@ -460,21 +899,30 @@ function setupSubscribe() {
       delete window[cb]; s.remove();
       const text = (r.msg || "").replace(/<[^>]+>/g, "").replace(/^\d+ - /, "");
       msg.textContent = r.result === "success" ? "Almost done — check your inbox to confirm your subscription." :
-        /already subscribed/i.test(text) ? "You're already subscribed. Thanks!" : text || "Something went wrong. Please try again.";
-      if (r.result === "success") form.reset();
+        /already subscribed/i.test(text) ? "You're already subscribed — use “Update your preferences” in any Urbanist Watch email to change them." : text || "Something went wrong. Please try again.";
+      if (r.result === "success") $("#email").value = "";
     };
     s.onerror = () => { msg.textContent = "Couldn't reach the sign-up service. Please try again later."; };
     s.src = u.toString(); document.body.appendChild(s);
   };
 }
 
+// ?demo loads made-up meetings for design previews (data/demo.json is never published).
+if (DEMO) document.body.insertAdjacentHTML("afterbegin",
+  `<div style="background:#c0122f;color:#fff;text-align:center;font:700 13px/1 sans-serif;padding:7px;letter-spacing:.06em">DEMO DATA — FAKE MEETINGS FOR DESIGN PREVIEW</div>`);
 readHash();
 setupFeeds();
 setupSubscribe();
-fetch("data/meetings.json", { cache: "no-cache" })
-  .then((r) => r.json())
-  .then((d) => { DATA = d; buildControls(); footer(); render(); })
-  .catch(() => { $("#summary").textContent = "Couldn't load meetings right now. Please refresh in a minute."; });
+Promise.all([
+  fetch(DEMO ? "data/demo.json" : "data/meetings.json", { cache: "no-cache" }).then((r) => r.json()),
+  fetch("data/boundaries.geojson").then((r) => r.json()).catch(() => null),
+  fetch("scraper/email_prefs.json").then((r) => r.json()).catch(() => null),
+]).then(([d, g, p]) => {
+  DATA = d; GEO = g; EPREFS = p;
+  buildTree(); buildControls(); setupPicker(); footer(); renderPrefs();
+  if (GEO) setupAddress(); else $("#addr").closest(".field").hidden = true;
+  render();
+}).catch(() => { $("#summary").textContent = "Couldn't load meetings right now. Please refresh in a minute."; });
 </script>
 </body>
 </html>

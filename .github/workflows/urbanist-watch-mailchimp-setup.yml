@@ -1,0 +1,22 @@
+name: Urbanist Watch Mailchimp setup
+
+# Run by hand (Actions → this workflow → Run workflow). Adds the preference groups,
+# the MYNC field and the "Urbanist Watch" tag to the Mailchimp audience. Safe to re-run.
+on:
+  workflow_dispatch: {}
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install requests
+      - working-directory: urbanist-watch/scraper
+        env:
+          MAILCHIMP_API_KEY: ${{ secrets.MAILCHIMP_API_KEY }}
+          MAILCHIMP_LIST_ID: ${{ vars.MAILCHIMP_LIST_ID }}
+        run: python mailchimp_setup.py
