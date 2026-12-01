@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:redondo-2156@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261103T180000
 DTEND;TZID=America/Los_Angeles:20261103T200000
 SUMMARY:Redondo Beach: City Council
@@ -42,7 +42,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2156&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:manhattanbeach-2307@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -68,7 +68,7 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7009@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261105T170000
 DTEND;TZID=America/Los_Angeles:20261105T190000
 SUMMARY:City of Long Beach: Planning Commission
@@ -85,7 +85,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
@@ -107,7 +107,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -143,7 +143,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2166@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Redondo Beach: City Council
@@ -159,7 +159,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261111T100000
 DTEND;TZID=America/Los_Angeles:20261111T120000
 SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
@@ -175,7 +175,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -190,7 +190,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3215@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261112T180000
 DTEND;TZID=America/Los_Angeles:20261112T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
@@ -213,7 +213,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6186@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261116T180000
 DTEND;TZID=America/Los_Angeles:20261116T200000
 SUMMARY:Culver City: City Council Meeting Agenda
@@ -229,7 +229,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3132@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261116T190000
 DTEND;TZID=America/Los_Angeles:20261116T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -260,7 +260,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7017@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261117T163000
 DTEND;TZID=America/Los_Angeles:20261117T183000
 SUMMARY:City of Long Beach: City Council Special Meeting - Revised
@@ -281,7 +281,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Redondo Beach: City Council
@@ -299,7 +299,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -317,7 +317,7 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2211&GID=
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3550@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261118T110000
 DTEND;TZID=America/Los_Angeles:20261118T130000
 SUMMARY:LA Metro: Planning and Programming Committee
@@ -341,7 +341,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3550&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261118T150000
 DTEND;TZID=America/Los_Angeles:20261118T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -360,7 +360,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Pomona: Planning Commission
@@ -379,7 +379,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -394,7 +394,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3553@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261119T110000
 DTEND;TZID=America/Los_Angeles:20261119T130000
 SUMMARY:LA Metro: Executive Management Committee
@@ -417,7 +417,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3553&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3554@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261119T130000
 DTEND;TZID=America/Los_Angeles:20261119T150000
 SUMMARY:LA Metro: Operations\, Safety\, and Customer Experience Committee
@@ -439,7 +439,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3554&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -455,7 +455,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261119T183000
 DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Redondo Beach: Planning Commission
@@ -473,7 +473,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -499,7 +499,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3555@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261203T100000
 DTEND;TZID=America/Los_Angeles:20261203T120000
 SUMMARY:LA Metro: Board of Directors - Regular Board Meeting
@@ -535,7 +535,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3555&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T182724Z
+DTSTAMP:20261201T182842Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council
