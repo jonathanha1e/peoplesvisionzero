@@ -1,0 +1,27 @@
+name: PVZ email draft
+
+# Turns a campaign file (email/campaigns/*.md) into a branded email and puts it in
+# Mailchimp as a DRAFT. Run by hand: Actions → PVZ email draft → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Campaign file, e.g. email/campaigns/2026-12-06-sunset.md"
+        required: true
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install requests
+      - working-directory: email
+        env:
+          MAILCHIMP_API_KEY: ${{ secrets.MAILCHIMP_API_KEY }}
+          MAILCHIMP_LIST_ID: ${{ vars.MAILCHIMP_LIST_ID }}
+          CAMPAIGN_FILE: ${{ inputs.file }}
+        run: python make_draft.py "../$CAMPAIGN_FILE"

@@ -3,3 +3,4 @@ __pycache__/
 .DS_Store
 urbanist-watch/data/demo.json
 urbanist-watch/data/digest-*.html
+urbanist-watch/data/welcome-preview.html

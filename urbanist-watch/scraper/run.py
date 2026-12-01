@@ -4,6 +4,7 @@ Run:  python run.py            (writes ../data/meetings.json, urbanist-watch.ics
       python run.py --only metro,longbeach   (quick test on a few sources)
 """
 import argparse
+import re
 import json
 import os
 import sys
@@ -97,10 +98,10 @@ END:STANDARD
 END:VTIMEZONE"""
 
 
-def write_ics(meetings, path):
+def write_ics(meetings, path, calname="Urbanist Watch (LA County)"):
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Peoples Vision Zero//Urbanist Watch//EN",
-             "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Urbanist Watch (LA County)",
+             "CALSCALE:GREGORIAN", "METHOD:PUBLISH", f"X-WR-CALNAME:{_ics_escape(calname)}",
              "X-WR-TIMEZONE:America/Los_Angeles", "REFRESH-INTERVAL;VALUE=DURATION:PT12H"]
     lines += VTIMEZONE.split("\n")
     for m in meetings:
@@ -123,6 +124,46 @@ def write_ics(meetings, path):
     lines.append("END:VCALENDAR")
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write("\r\n".join(_fold(l) for l in lines) + "\r\n")
+
+
+LA_CITY_LEAF = "LA City Council & commissions"
+
+
+def slug(name: str) -> str:
+    """Same rule as the web page's feedSlug()."""
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def write_place_feeds(meetings, cfg):
+    """One subscribable calendar per place, NC area and region, so people can follow just
+    what they picked on the page: data/feeds/<slug>.ics. Every place gets a file (even
+    when empty) so a subscription never breaks."""
+    ncs = json.load(open(os.path.join(HERE, "nc_councils.json"))).values()
+    nc_names = {c["name"] for c in ncs}
+
+    def leaf(m):
+        if m["region"] == "City of Los Angeles":
+            return m["agency"] if m["agency"] in nc_names else LA_CITY_LEAF
+        return m["subregion"]
+
+    groups = {}  # feed name -> set of leaves
+    for region, subs in cfg["regions"].items():
+        if region == "City of Los Angeles":
+            leaves = {LA_CITY_LEAF} | nc_names
+            for sub in subs:
+                if sub != "Citywide":
+                    groups[sub.replace(" (City of LA)", "") + " NCs"] = {c["name"] for c in ncs if c["subregion"] == sub}
+        else:
+            leaves = set(subs)
+        groups["All " + region] = leaves
+        for l in leaves:
+            groups[l] = {l}
+    out = os.path.join(DATA, "feeds")
+    os.makedirs(out, exist_ok=True)
+    for name, leaves in groups.items():
+        write_ics([m for m in meetings if leaf(m) in leaves], os.path.join(out, slug(name) + ".ics"),
+                  f"Urbanist Watch: {name}")
+    return len(groups)
 
 
 def write_rss(meetings, path, today):
@@ -216,6 +257,7 @@ def main():
     }, open(out_path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     flagged = [m for m in meetings if m["items"]]
     write_ics(flagged, os.path.join(DATA, "urbanist-watch.ics"))
+    print(f"Wrote {write_place_feeds(flagged, cfg)} per-place calendar feeds to data/feeds/")
     write_rss(flagged, os.path.join(DATA, "feed.xml"), today)
     print(f"\nDone: {len(flagged)} flagged + {len(meetings) - len(flagged)} awaiting agendas, written to data/")
     if any(s["ok"] is False for s in status):

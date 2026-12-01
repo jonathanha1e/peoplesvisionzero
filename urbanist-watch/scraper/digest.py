@@ -17,7 +17,12 @@ import json
 import os
 from datetime import date, datetime, timedelta
 
+import sys
+
 import requests
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "email"))
+import pvz_email as pvz  # noqa: E402  (shared Peoples Vision Zero email branding)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
@@ -47,13 +52,16 @@ def meeting_html(m) -> str:
     st = datetime.fromisoformat(m["start"]) if "T" in m["start"] else datetime.fromisoformat(m["start"][:10])
     when = st.strftime("%a %b %-d") + (st.strftime(" · %-I:%M %p") if "T" in m["start"] else "")
     items = "".join(
-        f'<li style="margin:0 0 6px;padding-left:8px;border-left:3px solid {COLORS.get(i["topics"][0], "#ccc")}">{e(i["snippet"])}</li>'
+        f'<li style="margin:0 0 8px;padding-left:10px;border-left:4px solid {COLORS.get(i["topics"][0], "#ccc")}">{e(i["snippet"])}</li>'
         for i in m["items"][:4])
-    return (f'<div style="border:1px solid #e3e4e8;border-radius:10px;padding:12px 14px;margin:0 0 10px">'
-            f'<div style="font-size:13px;color:#5d6068"><b style="color:#1b1b1f">{e(when)}</b> · {e(m["agency"])}</div>'
-            f'<div style="font-size:16px;font-weight:700;margin:2px 0 6px">{e(m["body"])}</div>'
-            f'<ul style="list-style:none;padding:0;margin:0 0 8px;font-size:14px;color:#2b2d33">{items}</ul>'
-            f'<a href="{e(m["url"])}" style="font-size:13px;color:#1b1b1f">Read the agenda →</a></div>')
+    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 16px">'
+            f'<tr><td style="border:2px solid {pvz.INK};padding:14px 16px;font-family:{pvz.FONT}">'
+            f'<div style="font-size:14px;color:{pvz.TEXT}"><span style="background:{pvz.YELLOW};color:{pvz.INK};font-weight:700;padding:1px 6px">{e(when)}</span>'
+            f' &nbsp;{e(m["agency"])}</div>'
+            f'<div style="font-size:19px;font-weight:700;color:{pvz.INK};margin:6px 0 8px">{e(m["body"])}</div>'
+            f'<ul style="list-style:none;padding:0;margin:0 0 10px;font-size:15px;line-height:1.5;color:{pvz.TEXT}">{items}</ul>'
+            f'<a href="{e(m["url"])}" style="font-size:15px;font-weight:700;{pvz.A}">Read the agenda →</a>'
+            f'</td></tr></table>')
 
 
 def wrap(m, block: str, monthly: bool = False) -> str:
@@ -84,20 +92,16 @@ def build(meetings, preview_prefs=None, monthly=False) -> str:
         elif matches(m, preview_prefs):
             body.append(meeting_html(m))
     if preview_prefs is not None and not body:
-        body.append('<p style="color:#5d6068">No meetings match your preferences this week.</p>')
-    return f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head><body style="margin:0;background:#f6f6f4">
-<div style="max-width:620px;margin:0 auto;padding:20px;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#1b1b1f">
-  <div style="background:#1b1b1f;color:#fff;border-radius:12px;padding:18px 20px;margin-bottom:16px">
-    <div style="font-size:22px;font-weight:800">Urbanist <span style="color:#F5C800">Watch</span></div>
-    <div style="font-size:14px;color:#cfd2d8;margin-top:4px">Upcoming meetings on street safety, transit, parking and housing in the areas you follow.</div>
-  </div>
-  {''.join(body)}
-  <p style="font-size:14px;margin:18px 0"><a href="{SITE}" style="color:#1b1b1f;font-weight:700">See every meeting on the map and calendar →</a></p>
-  <p style="font-size:12.5px;color:#5d6068;line-height:1.6">You're getting this because you signed up for Urbanist Watch alerts from Peoples Vision Zero.
-  Meetings are flagged by searching official agendas for keywords — always check the agenda before you go.<br>
-  <a href="*|UPDATE_PROFILE|*" style="color:#1b1b1f">Change your areas, topics, how often, or the PVZ newsletter</a> ·
-  <a href="*|UPDATE_PROFILE|*" style="color:#5d6068">Stop Urbanist Watch emails</a> · <a href="*|UNSUB|*" style="color:#5d6068">Unsubscribe from everything</a></p>
-</div></body></html>"""
+        body.append(f'<p style="{pvz.P}">No meetings match your preferences this week.</p>')
+    intro = (pvz.title_box("Urbanist Watch") +
+             f'<p style="{pvz.P}">Public meetings coming up where street safety, bike lanes, transit, parking and housing '
+             f'are on the agenda — in the areas you follow. Show up, comment, and make streets safer.</p>')
+    outro = (pvz.button("See every meeting on the map &amp; calendar", SITE) +
+             f'<p style="{pvz.P};font-size:14px">Meetings are flagged by searching official agendas for keywords, so always '
+             f'check the agenda before you go — times and items can change.</p>')
+    return pvz.page(intro + "".join(body) + outro,
+                    preheader="Bike lanes, street safety, transit and housing on upcoming agendas near you.",
+                    footer_note='You signed up for Urbanist Watch meeting alerts. <br>')
 
 
 class Mailchimp:

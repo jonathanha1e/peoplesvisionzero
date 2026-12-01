@@ -150,6 +150,18 @@
   .leaflet-popup-content b { font-size: 14.5px; }
   .leaflet-popup-content .pbtns { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
 
+  /* calendar panel */
+  .calpanel { position: fixed; inset: 0; background: rgba(20,20,24,.45); z-index: 2000; display: flex; align-items: flex-start; justify-content: center; padding: 60px 16px; overflow: auto; }
+  .calpanel .sheet { position: relative; background: #fff; border-radius: 14px; max-width: 620px; width: 100%; padding: 20px 22px; box-shadow: 0 20px 60px rgba(0,0,0,.3); }
+  .calpanel h2 { margin: 0 0 6px; font-size: 19px; }
+  .calpanel .x { position: absolute; top: 10px; right: 12px; border: 0; background: none; font-size: 26px; cursor: pointer; color: var(--muted); }
+  .calpanel .tiny { font-size: 13.5px; color: var(--muted); margin: 4px 0 10px; }
+  .calpanel .warn { color: var(--red); }
+  .calpanel .feeds { display: grid; gap: 8px; margin: 10px 0 14px; }
+  .calpanel .feed { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 9px 12px; background: #f6f6f4; border-radius: 10px; font-size: 14.5px; }
+  .calpanel .fbtns { display: flex; gap: 5px; flex-wrap: wrap; }
+  .calpanel .once { border-top: 1px solid var(--line); padding-top: 12px; font-size: 14.5px; }
+
   /* subscribe */
   .subscribe { background: var(--ink); color: #fff; border-radius: 14px; padding: 20px; margin-top: 30px; }
   .subscribe h2 { margin: 0 0 4px; font-size: 19px; }
@@ -248,6 +260,10 @@
       <div class="chips" id="topics"></div>
     </div>
   </div>
+</div>
+
+<div class="calpanel" id="calPanel" hidden role="dialog" aria-modal="true" aria-label="Add to my calendar">
+  <div class="sheet"><button class="x" data-cal-close aria-label="Close">×</button><div class="body"></div></div>
 </div>
 
 <main class="wrap">
@@ -361,17 +377,20 @@ function renderTree() {
   $("#pickerCount").textContent = state.places.size ? `${state.places.size} selected` : "Showing everywhere";
 }
 
-function pickerLabel() {
-  if (!state.places.size) return "All of LA County";
-  if (state.home && state.home.key === [...state.places].sort().join("|")) return "📍 Your representatives";
-  // Collapse fully-selected regions/groups into their names: "Westside NCs + Long Beach"
+/* Selection collapsed into named chunks: whole regions, whole NC areas, then single places. */
+function selectionParts() {
   const left = new Set(state.places), parts = [];
   const full = (leaves) => leaves.length > 1 && leaves.every((l) => left.has(l));
   for (const r of TREE) {
     if (full(allLeaves(r))) { parts.push("All " + r.name); allLeaves(r).forEach((l) => left.delete(l)); continue; }
     for (const g of r.groups || []) if (full(g.leaves)) { parts.push(g.name); g.leaves.forEach((l) => left.delete(l)); }
   }
-  parts.push(...left);
+  return [...parts, ...left];
+}
+function pickerLabel() {
+  if (!state.places.size) return "All of LA County";
+  if (state.home && state.home.key === [...state.places].sort().join("|")) return "📍 Your representatives";
+  const parts = selectionParts();
   return parts.length <= 2 ? parts.join(" + ") : `${parts[0]} + ${parts.length - 1} more`;
 }
 
@@ -586,6 +605,26 @@ function gcalLink(m) {
   const p = new URLSearchParams({ action: "TEMPLATE", text: `${m.agency}: ${m.body}`, dates, details, location: m.location || "", ctz: "America/Los_Angeles" });
   return "https://calendar.google.com/calendar/render?" + p;
 }
+function downloadIcsMany(list, filename) {
+  const pad = (n) => String(n).padStart(2, "0");
+  const loc = (d) => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+  const escI = (t) => String(t || "").replace(/\\/g, "\\\\").replace(/[;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  const ev = list.flatMap((m) => {
+    const s = parseStart(m.start);
+    let when;
+    if (hasTime(m)) when = [`DTSTART;TZID=America/Los_Angeles:${loc(s)}`, `DTEND;TZID=America/Los_Angeles:${loc(new Date(s.getTime() + 72e5))}`];
+    else { const e = new Date(s); e.setDate(e.getDate() + 1); when = [`DTSTART;VALUE=DATE:${ymd(s).replace(/-/g, "")}`, `DTEND;VALUE=DATE:${ymd(e).replace(/-/g, "")}`]; }
+    return ["BEGIN:VEVENT", `UID:${m.id}@urbanist-watch.peoplesvisionzero.org`, `DTSTAMP:${stamp}`, ...when,
+      `SUMMARY:${escI(m.agency + ": " + m.body)}`, `LOCATION:${escI(m.location)}`,
+      `DESCRIPTION:${escI(m.items.slice(0, 6).map((i) => "• " + i.snippet).join("\n\n") + "\n\nAgenda: " + m.url)}`, `URL:${m.url}`, "END:VEVENT"];
+  });
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Peoples Vision Zero//Urbanist Watch//EN", ...ev, "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+  a.download = (filename || "urbanist-watch") + ".ics";
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
 function downloadIcs(m) {
   const s = parseStart(m.start);
   const pad = (n) => String(n).padStart(2, "0");
@@ -675,6 +714,35 @@ function renderCal(list) {
       <button class="btn btn-small" data-mon="0">Today</button></div>
     <div class="cal">${cells}</div>
     <div id="dayDetail">${state.selDay ? (sel ? `<section class="day"><h2>${dayLabel(state.selDay)}</h2>${sel.map(card).join("")}</section>` : `<p class="summary">No flagged meetings on this day.</p>`) : `<p class="summary">Click a day to see its meetings.</p>`}</div>`;
+}
+
+/* ---------- "Add to my calendar": live feeds for what you picked ---------- */
+const FEED_BASE = "https://jonathanha1e.github.io/peoplesvisionzero/urbanist-watch/data/";
+const feedSlug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+function feedLinks(name, file) {
+  const https = FEED_BASE + file, webcal = https.replace(/^https:/, "webcal:");
+  return `<div class="feed"><b>${esc(name)}</b><span class="fbtns">
+    <a class="btn btn-small" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcal)}">Google</a>
+    <a class="btn btn-small" href="${esc(webcal)}">Apple</a>
+    <a class="btn btn-small" target="_blank" rel="noopener" href="https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(https)}&name=${encodeURIComponent("Urbanist Watch: " + name)}">Outlook</a>
+    <button class="btn btn-small" data-copy="${esc(https)}">Copy link</button></span></div>`;
+}
+function openCalPanel() {
+  const parts = state.places.size ? selectionParts() : null;
+  const list = filtered().filter((m) => !m.pending);
+  const feeds = parts ? parts.map((p) => feedLinks(p, "feeds/" + feedSlug(p) + ".ics")).join("") : feedLinks("All of LA County", "urbanist-watch.ics");
+  const many = parts && parts.length > 6;
+  $("#calPanel .body").innerHTML = `
+    <h2>Add meetings to your calendar</h2>
+    <p class="tiny">${parts ? `Based on your “Where” selection: <b>${esc(pickerLabel())}</b>.` : "Tip: pick places in “Where” (or type your address) first to follow just those."}
+      Subscribed calendars update by themselves as new agendas are posted.</p>
+    ${many ? `<p class="tiny warn">That's ${parts.length} separate calendars — try selecting whole areas instead (e.g. “Westside NCs”), which collapse into one.</p>` : ""}
+    <div class="feeds">${feeds}</div>
+    ${state.topics.size ? `<p class="tiny">Subscribed calendars include every street-safety, transit, parking and housing meeting for those places; topic filters can't apply to them.</p>` : ""}
+    <div class="once"><b>Just these ${list.length} meeting${list.length === 1 ? "" : "s"}, exactly as filtered</b>
+      <p class="tiny">A one-time download (won't update) that respects your place, topic and date filters.</p>
+      <button class="btn btn-small btn-dark" data-ics-all ${list.length ? "" : "disabled"}>Download .ics</button></div>`;
+  $("#calPanel").hidden = false;
 }
 
 /* ---------- map view ---------- */
@@ -811,17 +879,14 @@ function footer() {
 }
 
 function setupFeeds() {
-  const abs = new URL("data/urbanist-watch.ics", location.href).href;
-  const webcal = abs.replace(/^https?:/, "webcal:");
-  for (const id of ["#calFeed", "#calFeed2"]) {
-    const a = $(id); a.href = webcal;
-    a.onclick = (e) => {
-      if (!/Mac|iPhone|iPad/.test(navigator.userAgent)) {
-        e.preventDefault();
-        window.open("https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcal), "_blank", "noopener");
-      }
-    };
-  }
+  for (const id of ["#calFeed", "#calFeed2"]) $(id).onclick = (e) => { e.preventDefault(); if (DATA) openCalPanel(); };
+  $("#calPanel").onclick = (e) => {
+    if (e.target.id === "calPanel" || e.target.closest("[data-cal-close]")) { $("#calPanel").hidden = true; return; }
+    const c = e.target.closest("[data-copy]");
+    if (c) { navigator.clipboard?.writeText(c.dataset.copy); c.textContent = "Copied ✓"; return; }
+    if (e.target.closest("[data-ics-all]")) downloadIcsMany(filtered().filter((m) => !m.pending), "urbanist-watch-" + feedSlug(pickerLabel().replace("📍", "")));
+  };
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("#calPanel").hidden = true; });
 }
 
 /* ---------- email sign-up with preferences ---------- */

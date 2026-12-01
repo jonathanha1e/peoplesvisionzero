@@ -1,0 +1,182 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Long Beach
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:longbeach-7009@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261105T170000
+DTEND;TZID=America/Los_Angeles:20261105T190000
+SUMMARY:City of Long Beach: Planning Commission
+DESCRIPTION:Topics: Bike lanes & cycling\, Parking\n\n• …ict. Site imp
+ rovements are also modified to accommodate modifications to Hangar 1 and 
+ Office 1\, including reduction of parking stalls (117 to 84 stalls)\, inc
+ rease in bicycle parking (10 to 18 bicycle parking stalls)\, reduction of
+  landscaping (23\,763 to 19\,557 sq. ft.)\, reduction of total hardscape 
+ (226\,298 to 159\,819 s…\n\nAgenda: https://longbeach.primegov.com/Port
+ al/Meeting?meetingTemplateId=37528\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261110T170000
+DTEND;TZID=America/Los_Angeles:20261110T190000
+SUMMARY:City of Long Beach: City Council - Revised
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Street safety & redesign\, Transit & bus lanes\n\n• …om CEQ
+ A under State CEQA Guidelines Categorical Exemption\, Section 15192 (Resi
+ dential Infill Projects and Affordable Housing)\, 15194 (Affordable Housi
+ ng)\, and 15195 (Residential Infill Exemption) of the California Environm
+ ental Quality Act (CEQA) Guidelines. Accept the filed Notice of Exemption
+  No. CE23-072 prepared in…\n\n• …the Long Beach Community College D
+ istrict\, to accept and expend a financial contribution of $532\,129\, fo
+ r sidewalk\, curb\, driveway\, bus pad\, bus shelter and related street i
+ mprovements to be constructed within Long Beach City College property on 
+ Clark Avenue between Conant Street and Lew Davis Street\; and Increase ap
+ pr…\n\n• …-7279 and award a contract to All American Asphalt\, of C
+ orona\, CA\, for construction of the Pacific Avenue Cycle Track Project\,
+  in a contract amount of $12\,174\,471\, authorize a 15-percent contingen
+ cy in the amount of $1\,826\,171\, for a total contract amount not to exc
+ eed $14\,000\,642\; authorize City Manager\, or designee\,…\n\n• …a
+ ward a contract to Sully-Miller Contracting Company\, of Brea\, CA\, for 
+ construction of the Pacific Avenue Corridor Improvements Project\, in a t
+ otal amount of $17\,117\,131\, authorize a 15 percent contingency in the 
+ amount of $2\,567\,570\, for a total contract amount not to exceed $19\,6
+ 84\,701\; authorize City Manager\, or des…\n\n• …at 4:00 P.M.\, Civ
+ ic Chambers. HEARING REMINDER Tuesday\, December 1\, 2026 – Hearing for
+  Consideration of a Zoning Code Amendment and Local Coastal Program Amend
+ ment for changes to the Zoning Regulations for the Omnibus Housing Ordina
+ nce. (Citywide) Page 17 of 20\n\nAgenda: https://longbeach.primegov.com/P
+ ortal/Meeting?meetingTemplateId=37487\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261111T100000
+DTEND;TZID=America/Los_Angeles:20261111T120000
+SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
+DESCRIPTION:Topics: Transit & bus lanes\n\n• 5. 26-56709 Recommendation 
+ to review\, discuss\, and if appropriate\, approve the transmittal of a l
+ etter from the Fares for Seniors on LB Transit Ad Hoc Committee to City C
+ ouncil outlining free Long Beach transit fare for all ages over 50. Sugge
+ sted Action: Approve recommendation. Page 1 of 2\n\nAgenda: https://longb
+ each.primegov.com/Portal/Meeting?meetingTemplateId=37612\nMore: https://p
+ eoplesvisionzero.org/urbanist-watch
+LOCATION:2800 N. Studebaker Road
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7017@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261117T163000
+DTEND;TZID=America/Los_Angeles:20261117T183000
+SUMMARY:City of Long Beach: City Council Special Meeting - Revised
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ortin
+ g documentation into the record\, conclude the public hearing\, review an
+ d determine that the proposed Zoning Code Amendment and Local Coastal Pro
+ gram Amendment are exempt from the California Environmental Quality Act (
+ CEQA) pursuant to Section 15061(b)(3) (Common Sense Exemption) of the Sta
+ te CEQA Guidelines\, as it…\n\n• …EVARD CIVIC CHAMBERS\, 4:30 PM HE
+ ARING REMINDER Tuesday\, December 1\, 2026 – Hearing for Consideration 
+ of a Zoning Code Amendment and Local Coastal Program Amendment for change
+ s to the Zoning Regulations for the Omnibus Housing Ordinance. (Citywide)
+  ANNOUNCEMENTS ADJOURNMENT Page 14 of 17\n\nAgenda: https://longbeach.pri
+ megov.com/Portal/Meeting?meetingTemplateId=37576\nMore: https://peoplesvi
+ sionzero.org/urbanist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261119T090000
+DTEND;TZID=America/Los_Angeles:20261119T110000
+SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
+  Area Advisory Commission
+DESCRIPTION:Topics: Transit & bus lanes\n\n• 3. 26-56766 Recommendation 
+ to receive and file the Long Beach Transit Employee Bus Pass Program Stat
+ us for October 2026. Suggested Action: Approve recommendation.\n\nAgenda:
+  https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:5365 2nd Street
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261201T170000
+DTEND;TZID=America/Los_Angeles:20261201T190000
+SUMMARY:City of Long Beach: City Council - Revised
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Declare 
+ ordinance adopting Zoning Code Amendment (ZCA24-004)\, adopting the propo
+ sed findings related thereto\, to amend Title 21 of the Long Beach Munici
+ pal Code (Zoning Regulations) to implement the Housing Omnibus update whi
+ ch includes (1) adopting a number of Housing Element Implementation actio
+ ns\, (2) implementing p…\n\n• Declare ordinance to amend Title 22 of 
+ the Long Beach Municipal Code (Transitional Zoning Code: Zone in Specifie
+ d Areas)\, and adopt the proposed findings related thereto\, to implement
+  the Housing Omnibus Package\, read the first time and laid over to the n
+ ext regular meeting of the City Council for final reading\; Office…\n\n
+ • Recommendation to declare ordinance approving a Zoning Code Amendment
+  (ZCA26-003)\, and adopting the proposed findings related thereto\, to am
+ end Long Beach Municipal Code (LBMC) Chapters 21.25 of Title 21 (Zoning) 
+ by adding subsections 21.25.903(D)\, 21.25.903(E) and 21.25.904(H) to est
+ ablish a local emergency coastal de…\n\nAgenda: https://longbeach.prime
+ gov.com/Portal/Meeting?meetingTemplateId=37725\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261208T170000
+DTEND;TZID=America/Los_Angeles:20261208T190000
+SUMMARY:City of Long Beach: City Council
+DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
+  & redesign\n\n• Authorize City Manager\, or designee\, to accept the d
+ edication of two easement deeds from Long Beach SS Investors LLC\, owner 
+ of the property located at 1700 Santa Fe Avenue\, for sidewalk dedication
+  purposes\; and\n\n• Recommendation to declare ordinance adopting Zonin
+ g Code Amendment (ZCA24-004)\, adopting the proposed findings related the
+ reto\, to amend Title 21 of the Long Beach Municipal Code (Zoning Regulat
+ ions) to implement the Housing Omnibus update which includes (1) adopting
+  a number of Housing Element Implementation actions\,…\n\n• Recommend
+ ation to declare ordinance to amend Title 22 of the Long Beach Municipal 
+ Code (Transitional Zoning Code: Zone in Specified Areas)\, and adopt the 
+ proposed findings related thereto\, to implement the Housing Omnibus Pack
+ age\, read and adopted as read. (Citywide) Office or Department: Communit
+ y Development Suggeste…\n\nAgenda: https://longbeach.primegov.com/Porta
+ l/Meeting?meetingTemplateId=37755\nMore: https://peoplesvisionzero.org/ur
+ banist-watch
+LOCATION:411 W. Ocean Boulevard
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
+END:VEVENT
+END:VCALENDAR

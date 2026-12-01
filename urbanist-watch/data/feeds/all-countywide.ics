@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: All Countywide
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:metro-3550@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261118T110000
+DTEND;TZID=America/Los_Angeles:20261118T130000
+SUMMARY:LA Metro: Planning and Programming Committee
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Transit & bus lanes\n\n• …th and IOS-south\, to prioritize 
+ planned Class IV cycle tracks\, in combination with the existing on-stree
+ t bike lanes\, which can serve as an interim connection until funding for
+  the off-street river channel paths between Broadway/Spring Street and Si
+ xth Street is secured.\n\n• …illa\, Bass\, Ayala\, Horvath\, and Barg
+ er that the Board direct the Chief Executive Officer to: A. Prepare a Fir
+ st/Last Mile plan for the Sun Valley Metrolink Station with a Transit Ori
+ ented Development (TOD) Vision study focused on the redevelopment potenti
+ al of underutilized industrial parcels in Sun Valley and along th…\n\nA
+ genda: https://metro.legistar.com/MeetingDetail.aspx?LEGID=3550&GID=557&G
+ =A5FAA737-A54D-4A6C-B1E8-FF70F765FA94\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:One Gateway Plaza\, Los Angeles\, CA 90012\, 3rd Floor\, Metro Bo
+ ard Room
+URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3550&GID=557&G=A5F
+ AA737-A54D-4A6C-B1E8-FF70F765FA94
+END:VEVENT
+BEGIN:VEVENT
+UID:metro-3553@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261119T110000
+DTEND;TZID=America/Los_Angeles:20261119T130000
+SUMMARY:LA Metro: Executive Management Committee
+DESCRIPTION:Topics: Bike lanes & cycling\, Transit & bus lanes\n\n• AUTH
+ ORIZE the Chief Executive Officer to: A. EXECUTE Modification No. 14 to C
+ ontract No. PS66773HRT with Sepulveda Transit Corridor Partners\, LLC (ST
+ CP) to provide additional technical services in the amount of $29\,645\,3
+ 34.25 for design and project development to advance the approved Sepulved
+ a Transit Corridor Locally…\n\n• …th and IOS-south\, to prioritize 
+ planned Class IV cycle tracks\, in combination with the existing on-stree
+ t bike lanes\, which can serve as an interim connection until funding for
+  the off-street river channel paths between Broadway/Spring Street and Si
+ xth Street is secured.\n\nAgenda: https://metro.legistar.com/MeetingDetai
+ l.aspx?LEGID=3553&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F765FA94\nMore: h
+ ttps://peoplesvisionzero.org/urbanist-watch
+LOCATION:One Gateway Plaza\, Los Angeles\, CA 90012\, 3rd Floor\, Metro Bo
+ ard Room
+URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3553&GID=557&G=A5F
+ AA737-A54D-4A6C-B1E8-FF70F765FA94
+END:VEVENT
+BEGIN:VEVENT
+UID:metro-3554@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261119T130000
+DTEND;TZID=America/Los_Angeles:20261119T150000
+SUMMARY:LA Metro: Operations\, Safety\, and Customer Experience Committee
+DESCRIPTION:Topics: Transit & bus lanes\n\n• …eed (NTE) amount of $962
+ \,985.60 for the purchase of 870 traction motor hardware kits to support 
+ the P3010 Light Rail Vehicle (LRV) fleet component overhaul\, subject to 
+ the resolution of any properly submitted protest(s)\, if any. .\n\n• 
+ …5000 to Balfour Beatty Infrastructure\, Inc.\, the lowest responsive a
+ nd responsible bidder for the Metro C/K Line Mainline Fastener Replacemen
+ t Project in the amount of $13\,683\,652\, subject to the resolution of a
+ ny properly submitted protest(s)\, if any\; and B. INCREASE the Life of P
+ roject Budget (LOP) for Project 205695…\n\nAgenda: https://metro.legist
+ ar.com/MeetingDetail.aspx?LEGID=3554&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF
+ 70F765FA94\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:One Gateway Plaza\, Los Angeles\, CA 90012\, 3rd Floor\, Metro Bo
+ ard Room
+URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3554&GID=557&G=A5F
+ AA737-A54D-4A6C-B1E8-FF70F765FA94
+END:VEVENT
+BEGIN:VEVENT
+UID:metro-3555@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261203T100000
+DTEND;TZID=America/Los_Angeles:20261203T120000
+SUMMARY:LA Metro: Board of Directors - Regular Board Meeting
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Transit & bus lanes\n\n• …eed (NTE) amount of $962\,985.60 
+ for the purchase of 870 traction motor hardware kits to support the P3010
+  Light Rail Vehicle (LRV) fleet component overhaul\, subject to the resol
+ ution of any properly submitted protest(s)\, if any. .\n\n• …illa\, B
+ ass\, Ayala\, Horvath\, and Barger that the Board direct the Chief Execut
+ ive Officer to: A. Prepare a First/Last Mile plan for the Sun Valley Metr
+ olink Station with a Transit Oriented Development (TOD) Vision study focu
+ sed on the redevelopment potential of underutilized industrial parcels in
+  Sun Valley and along th…\n\n• …th and IOS-south\, to prioritize pl
+ anned Class IV cycle tracks\, in combination with the existing on-street 
+ bike lanes\, which can serve as an interim connection until funding for t
+ he off-street river channel paths between Broadway/Spring Street and Sixt
+ h Street is secured.\n\n• AUTHORIZE the Chief Executive Officer to: A. 
+ EXECUTE Modification No. 14 to Contract No. PS66773HRT with Sepulveda Tra
+ nsit Corridor Partners\, LLC (STCP) to provide additional technical servi
+ ces in the amount of $29\,645\,334.25 for design and project development 
+ to advance the approved Sepulveda Transit Corridor Locally…\n\n• …5
+ 000 to Balfour Beatty Infrastructure\, Inc.\, the lowest responsive and r
+ esponsible bidder for the Metro C/K Line Mainline Fastener Replacement Pr
+ oject in the amount of $13\,683\,652\, subject to the resolution of any p
+ roperly submitted protest(s)\, if any\; and B. INCREASE the Life of Proje
+ ct Budget (LOP) for Project 205695…\n\nAgenda: https://metro.legistar.c
+ om/MeetingDetail.aspx?LEGID=3555&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F7
+ 65FA94\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:One Gateway Plaza\, Los Angeles\, CA 90012\, 3rd Floor\, Metro Bo
+ ard Room
+URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3555&GID=557&G=A5F
+ AA737-A54D-4A6C-B1E8-FF70F765FA94
+END:VEVENT
+END:VCALENDAR
