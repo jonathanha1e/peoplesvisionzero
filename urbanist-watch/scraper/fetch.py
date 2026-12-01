@@ -11,7 +11,12 @@ _session = requests.Session()
 _session.headers.update(HEADERS)
 
 
+_S3_VHOST = re.compile(r"^https://([\w.-]*_[\w.-]*)\.s3\.amazonaws\.com/")
+
+
 def get(url: str, *, timeout: int = 60, tries: int = 3, **kw) -> requests.Response:
+    # Bucket names with "_" (Granicus attachments) fail TLS as subdomains; use the path-style URL.
+    url = _S3_VHOST.sub(r"https://s3.amazonaws.com/\1/", url)
     last = None
     for attempt in range(tries):
         try:

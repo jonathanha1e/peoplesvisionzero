@@ -94,6 +94,23 @@ def _meeting_start(text: str, fallback: str | None) -> str | None:
     return d.isoformat()
 
 
+# ENS subjects start with the exact meeting time: "12/02/2026 06:30 PM - Greater Wilshire NC ..."
+_SUBJECT_WHEN = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\s+(\d{1,2}):(\d{2})\s*([AP])M\b", re.I)
+_CANCELLED = re.compile(r"\bcancel+ed\b|\bcancellation\b", re.I)
+
+
+def _subject_start(subject: str) -> str | None:
+    m = _SUBJECT_WHEN.search(subject)
+    if not m:
+        return None
+    mo, dy, yr, hh, mi, ap = m.groups()
+    h = int(hh) % 12 + (12 if ap.upper() == "P" else 0)
+    try:
+        return datetime(int(yr), int(mo), int(dy), h, int(mi)).isoformat()
+    except ValueError:
+        return None
+
+
 def _title(text: str, subject: str) -> str:
     lines = [l.strip() for l in text.splitlines()[:40] if 4 < len(l.strip()) < 120]
     for pat in (r"meeting|agenda|town hall", r"committee|board"):
@@ -179,6 +196,12 @@ def collect(data_dir: str) -> list[dict]:
                 body_text += txt
                 pdfs += [(link, None) for link in dict.fromkeys(PDF_LINK_RE.findall(txt))]
 
+        if _CANCELLED.search(subject):
+            print(f"   - cancelled, skipped: {subject[:80]}")
+            continue
+        # The same agenda often comes both attached and linked: keep the link (it gives us a URL).
+        if any(link for link, _ in pdfs):
+            pdfs = [(link, blob) for link, blob in pdfs if link]
         if not pdfs and _SKIP_SUBJECT.search(subject):
             print(f"   - subscription notice: {subject[:80]}")
             continue  # a subscription/confirmation notice, not an agenda
@@ -214,7 +237,7 @@ def collect(data_dir: str) -> list[dict]:
                 "body": _title(text, subject) if council.get("source") or not council.get("board") else council["name"],
                 "region": council.get("region", "City of Los Angeles"),
                 "subregion": council["subregion"],
-                "start": _meeting_start(text, received),
+                "start": _subject_start(subject) or _meeting_start(text, received),
                 "location": find_in_person(text),
                 "online": find_online(text[:15000], links),
                 "url": page or "https://lacity.gov/government/subscribe-agendas",
