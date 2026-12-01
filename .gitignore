@@ -4,3 +4,6 @@ __pycache__/
 urbanist-watch/data/demo.json
 urbanist-watch/data/digest-*.html
 urbanist-watch/data/welcome-preview.html
+
+# macOS/iCloud duplicate copies
+* 2.*
