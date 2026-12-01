@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:glendale-10864@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Glendale: Planning Commission
@@ -42,7 +42,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41135
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11461@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261105T170000
 DTEND;TZID=America/Los_Angeles:20261105T190000
 SUMMARY:Burbank: BWP Board Meeting
@@ -59,7 +59,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11461
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-11067@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Glendale: City Council
@@ -75,7 +75,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -125,7 +125,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -151,7 +151,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -168,7 +168,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-event_id5963@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261124T144100
 DTEND;TZID=America/Los_Angeles:20261124T164100
 SUMMARY:Burbank: BWP Board Meeting
@@ -218,7 +218,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-event_id9774@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261201T104100
 DTEND;TZID=America/Los_Angeles:20261201T124100
 SUMMARY:Burbank: Landlord Tenant Commission
@@ -237,7 +237,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9774
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-10873@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261202T170000
 DTEND;TZID=America/Los_Angeles:20261202T190000
 SUMMARY:Glendale: Planning Commission

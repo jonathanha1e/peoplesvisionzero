@@ -24,11 +24,35 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261201T235433Z
+DTSTART;TZID=America/Los_Angeles:20261202T181500
+DTEND;TZID=America/Los_Angeles:20261202T201500
+SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81081618471 · Call in
+  (669) 444-9171\n\nTopics: Housing & transit-oriented development\, Trans
+ it & bus lanes\n\n• 4. Future Plans. a. Should we ask Council Member Pa
+ dilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD 
+ Captain for January or February. c. Van Nuys Airport is processing lease 
+ agreements even before rezoning issues are heard by City Planning.\n\n•
+  12. PLUM Committee report a. Concerns related to Draft SE Valley Communi
+ ty Plan Update. b. Concerns related to Sepulveda Transit Corridor propose
+ d options for location of Management and Storage Facility (MSF) c. Input 
+ regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 
+ 13. Dalilah report on East Va…\n\nAgenda: http://ens.lacity.org/ensnc/v
+ annuysnc/ensncvannuysnc808201778_12022026.pdf\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/81081618471
+URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
+ .pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTAMP:20261201T235433Z
+DTSTART;TZID=America/Los_Angeles:20261202T183000
+DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
  ee Meeting Agenda 정기회의 의제
 DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/92827811179 · Meeting
@@ -50,253 +74,93 @@ URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
  6.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:nc-1714850@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
- ee Meeting Agenda 정기회의 의제
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/92827811179 · Meeting
-  ID 928 2781 1179 · Call in (669) 900-6833\n\nTopics: Parklets\, outdoor
-  dining & public space\, Street safety & redesign\n\n• …the GWNC's le
- tters on reducing cosmetic pesticide use on City property and on compost 
- and mulch for City street trees. If the committee is interested in pursui
- ng this step\, we will look for specific members to contact designated su
- stainability committee chairs.\n\n• …on Plans – Reports from the ac
- tion plan leads: tree care (MJ Anderson)\; maintenance of parks\, medians
-  and sidewalks (Andy Galan)\; pesticides (Anders Waalen)\; and gas-powere
- d garden equipment\, including distribution of the Board-approved handout
-  at GWNC event tables (Aysie Bowers). Possible assignment of a lead for a
- cce…\n\nAgenda: https://lacity.gov/government/subscribe-agendas\nMore: 
- https://peoplesvisionzero.org/urbanist-watch
-LOCATION:419 N. Larchmont Blvd.\, #331\, Los Angeles\, CA 90004 / https://
- us02web.zoom.us/j/92827811179
-URL:https://lacity.gov/government/subscribe-agendas
-END:VEVENT
-BEGIN:VEVENT
-UID:nc-sncensncwesthillsnc770201684_12012026pdf@urbanist-watch.peoplesvisi
- onzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;TZID=America/Los_Angeles:20261201T190000
-DTEND;TZID=America/Los_Angeles:20261201T210000
-SUMMARY:West Hills Neighborhood Councils: COMMITTEE MEETING AGENDA
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84321090352 · Call in
-  (669) 900-6833\n\nTopics: Parking\n\n• …nter Chaminade through the C
- ohasset Street entrance between Woodlake and Platt Avenues. Drive through
-  the parking lot\, bear left and continue over the hill until you see the
-  Condon Family Technology Center on the left. Park in the nearest lot. In
-  conformity with the January 1\, 2026\, enactment of California Senate Bi
- ll…\n\nAgenda: http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc
- 770201684_12012026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watc
- h
-LOCATION:23241 W. Cohasset Street\, West Hills\, CA 91304 / https://us02we
- b.zoom.us/j/84321090352
-URL:http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770201684_1201
- 2026.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:nc-127443@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;TZID=America/Los_Angeles:20261201T190000
-DTEND;TZID=America/Los_Angeles:20261201T210000
-SUMMARY:West Hills Neighborhood Councils: COMMITTEE MEETING AGENDA
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84321090352 · Call in
-  (669) 900-6833\n\nTopics: Parking\n\n• …nter Chaminade through the C
- ohasset Street entrance between Woodlake and Platt Avenues. Drive through
-  the parking lot\, bear left and continue over the hill until you see the
-  Condon Family Technology Center on the left. Park in the nearest lot. In
-  conformity with the January 1\, 2026\, enactment of California Senate Bi
- ll…\n\nAgenda: https://lacity.gov/government/subscribe-agendas\nMore: h
- ttps://peoplesvisionzero.org/urbanist-watch
-LOCATION:23241 W. Cohasset Street\, West Hills\, CA 91304 / https://us02we
- b.zoom.us/j/84321090352
-URL:https://lacity.gov/government/subscribe-agendas
-END:VEVENT
-BEGIN:VEVENT
-UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
- onzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81081618471 · Call in
-  (669) 444-9171\n\nTopics: Housing & transit-oriented development\, Trans
- it & bus lanes\n\n• 4. Future Plans. a. Should we ask Council Member Pa
- dilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD 
- Captain for January or February. c. Van Nuys Airport is processing lease 
- agreements even before rezoning issues are heard by City Planning.\n\n•
-  12. PLUM Committee report a. Concerns related to Draft SE Valley Communi
- ty Plan Update. b. Concerns related to Sepulveda Transit Corridor propose
- d options for location of Management and Storage Facility (MSF) c. Input 
- regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 
- 13. Dalilah report on East Va…\n\nAgenda: http://ens.lacity.org/ensnc/v
- annuysnc/ensncvannuysnc808201778_12022026.pdf\nMore: https://peoplesvisio
- nzero.org/urbanist-watch
-LOCATION:https://us02web.zoom.us/j/81081618471
-URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
- .pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:nc-1010083@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81081618471 · Call in
-  (669) 444-9171\n\nTopics: Housing & transit-oriented development\, Trans
- it & bus lanes\n\n• 4. Future Plans. a. Should we ask Council Member Pa
- dilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD 
- Captain for January or February. c. Van Nuys Airport is processing lease 
- agreements even before rezoning issues are heard by City Planning.\n\n•
-  12. PLUM Committee report a. Concerns related to Draft SE Valley Communi
- ty Plan Update. b. Concerns related to Sepulveda Transit Corridor propose
- d options for location of Management and Storage Facility (MSF) c. Input 
- regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 
- 13. Dalilah report on East Va…\n\nAgenda: https://lacity.gov/government
- /subscribe-agendas\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://us02web.zoom.us/j/81081618471
+UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T235433Z
+DTSTART;TZID=America/Los_Angeles:20261202T210000
+DTEND;TZID=America/Los_Angeles:20261202T230000
+SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
+DESCRIPTION:Topics: Parking\, Transit & bus lanes\n\n• 2. METRO housing 
+ project of 248 units at Balboa/Victory @ G Line parking lot (East of Balb
+ oa)\n\nAgenda: https://lacity.gov/government/subscribe-agendas\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:17000 Gault Street Lake Balboa CA
 URL:https://lacity.gov/government/subscribe-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• C. South
- west Community Plan Feedback Extension Request Discussion and possible ac
- tion\; review feedback for the Southwest Community Plan and propose an ex
- tension for community feedback in light of the transitions of CD3 council
- person. (Jill) Extension Request for Southwest Community Plan\n\n• C. S
- outhwest Community Plan Feedback Extension Request: • Extension Request
-  for Southwest Community Plan SB 707 UPDATES In the event of a disruption
-  that prevents the eligible legislative body from broadcasting the meetin
- g to members of the public using the call-in option or internet-based ser
- vice option\, or in the eve…\n\nAgenda: http://ens.lacity.org/ensnc/res
- edanc/ensncresedanc820201775_12032026.pdf\nMore: https://peoplesvisionzer
- o.org/urbanist-watch
-LOCATION:
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85100868985 · Meeting
+  ID 851 0086 8985 · Call in (877) 853-5257\n\nTopics: Housing & transit-
+ oriented development\n\n• C. Southwest Community Plan Feedback Extensio
+ n Request Discussion and possible action\; review feedback for the Southw
+ est Community Plan and propose an extension for community feedback in lig
+ ht of the transitions of CD3 councilperson. (Jill) Extension Request for 
+ Southwest Community Plan\n\n• C. Southwest Community Plan Feedback Exte
+ nsion Request: • Extension Request for Southwest Community Plan SB 707 
+ UPDATES In the event of a disruption that prevents the eligible legislati
+ ve body from broadcasting the meeting to members of the public using the 
+ call-in option or internet-based service option\, or in the eve…\n\nAge
+ nda: http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026
+ .pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:19040 Vanowen St\, Reseda\, CA 91335 / https://us02web.zoom.us/j/
+ 85100868985
 URL:http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.p
  df
 END:VEVENT
 BEGIN:VEVENT
-UID:nc-68973@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;TZID=America/Los_Angeles:20261203T183000
-DTEND;TZID=America/Los_Angeles:20261203T203000
-SUMMARY:Reseda NC: AGENDA
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• C. South
- west Community Plan Feedback Extension Request Discussion and possible ac
- tion\; review feedback for the Southwest Community Plan and propose an ex
- tension for community feedback in light of the transitions of CD3 council
- person. (Jill) Extension Request for Southwest Community Plan\n\n• C. S
- outhwest Community Plan Feedback Extension Request: • Extension Request
-  for Southwest Community Plan SB 707 UPDATES In the event of a disruption
-  that prevents the eligible legislative body from broadcasting the meetin
- g to members of the public using the call-in option or internet-based ser
- vice option\, or in the eve…\n\nAgenda: https://lacity.gov/government/s
- ubscribe-agendas\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:
-URL:https://lacity.gov/government/subscribe-agendas
-END:VEVENT
-BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\, Parklets\, outdoor dining & public space\n\n• …
- – Completed October 28\, 2026 PROJECT SITE: 3251 – 3257 West 6th Stre
- et PROPOSED PROJECT: A request for a General Plan Amendment and a Zone Ch
- ange to allow the continued use and maintenance of office\, medical offic
- e\, and medical clinic uses within an existing four-story building. The p
- roject consists of interior tenant…\n\n• 2. Pursuant to Charter Secti
- on 555 and Chapter 1A Section 13B.1.1 of the Los Angeles Municipal Code (
- LAMC)\, a General Plan Amendment to the Wilshire Community Plan to change
-  the land use designation of the Project Site from High Medium Residentia
- l to Regional Commercial\; and\n\n• 3. Pursuant to LAMC Chapter 1 Secti
- on 12.32 F and LAMC Chapter 1A Section 13B.1.4\, a Zone Change from R4-2 
- to (T)(Q)C2-2D. Applicant: Mike Ascione and Ben Jarvis\, Integrity Proper
- ty Group Staff: Nashya Sadono-Jensen\, City Planning Associate nashya.sad
- ono-jensen@lacity.org (213) 978-1363\n\n• …orth Serrano Avenue\; 5433
-  – 5499 West Fernwood Avenue PROPOSED PROJECT: Demolition of an existin
- g surface parking lot and the construction\, use\, and maintenance of a n
- ew eight-story\, 85-foot tall\, 244\,836 square-foot mixed-use building w
- ith 250 residential units (of which 21 units will be reserved for Very Lo
- w-Income H…\n\n• …o Chapter 1 Section 12.22 A.37 and Chapter 1A Sec
- tion 13B.2.3 of the Los Angeles Municipal Code (LAMC)\, a Density Bonus t
- o allow a 35 percent density increase to allow the construction of a new 
- mixed-use building with 250 dwelling units\, including 21 units (11 perce
- nt of base density) reserved for Very Low Income House…\n\n• …3B.2.
- 4\, a Project Review for a development project which creates\, or results
-  in an increase of 50 or more dwelling units. Applicant: Georgetown 1350 
- Western\, LLC Representative: Kyndra Casper\, DLA Piper\, LLP Staff: Mich
- elle Carter\, City Planner michelle.carter@lacity.org (213) 978-1262\n\n
- • …26 PROJECT SITE: Citywide PROPOSED CODE AMENDMENT: Citywide Object
- ive Design Standards (ODS) for eligible multi-family residential developm
- ents in Historic Preservation Overlay Zones (HPOZ)\; citywide ODS for Acc
- essory Dwelling Units (ADUs) in HPOZs\; and a code amendment to Chapter 1
- A of the Los Angeles Municipal Code t…\n\n• …hat the proposed ODS f
- or HPOZs and accompanying code amendments were assessed in the previously
-  certified Housing Element Environmental Impact Report No. ENV-2020-6762-
- EIR (SCH No. 2021010130)\, certified on November 29\, 2021\, and the prev
- iously adopted Addendum No. 1 (ENV-2020- 6762-EIR-ADD1) adopted on June 1
- 4\, 2022\,…\n\nAgenda: http://ens.lacity.org/pln/cityplnagenda/plncityp
- lnagenda285201776_12102026.pdf\nMore: https://peoplesvisionzero.org/urban
- ist-watch
-LOCATION:
+DESCRIPTION:Join on Zoom: https://planning-lacity-org.zoom.us/j/8836951651
+ 9 · Meeting ID 883 6951 6519 · Passcode 446679 · Call in (213) 978-129
+ 9\n\nTopics: Bike lanes & cycling\, Housing & transit-oriented developmen
+ t\, Parking\, Parklets\, outdoor dining & public space\n\n• …– Comp
+ leted October 28\, 2026 PROJECT SITE: 3251 – 3257 West 6th Street PROPO
+ SED PROJECT: A request for a General Plan Amendment and a Zone Change to 
+ allow the continued use and maintenance of office\, medical office\, and 
+ medical clinic uses within an existing four-story building. The project c
+ onsists of interior tenant…\n\n• 2. Pursuant to Charter Section 555 a
+ nd Chapter 1A Section 13B.1.1 of the Los Angeles Municipal Code (LAMC)\, 
+ a General Plan Amendment to the Wilshire Community Plan to change the lan
+ d use designation of the Project Site from High Medium Residential to Reg
+ ional Commercial\; and\n\n• 3. Pursuant to LAMC Chapter 1 Section 12.32
+  F and LAMC Chapter 1A Section 13B.1.4\, a Zone Change from R4-2 to (T)(Q
+ )C2-2D. Applicant: Mike Ascione and Ben Jarvis\, Integrity Property Group
+  Staff: Nashya Sadono-Jensen\, City Planning Associate nashya.sadono-jens
+ en@lacity.org (213) 978-1363\n\n• …orth Serrano Avenue\; 5433 – 549
+ 9 West Fernwood Avenue PROPOSED PROJECT: Demolition of an existing surfac
+ e parking lot and the construction\, use\, and maintenance of a new eight
+ -story\, 85-foot tall\, 244\,836 square-foot mixed-use building with 250 
+ residential units (of which 21 units will be reserved for Very Low-Income
+  H…\n\n• …o Chapter 1 Section 12.22 A.37 and Chapter 1A Section 13B
+ .2.3 of the Los Angeles Municipal Code (LAMC)\, a Density Bonus to allow 
+ a 35 percent density increase to allow the construction of a new mixed-us
+ e building with 250 dwelling units\, including 21 units (11 percent of ba
+ se density) reserved for Very Low Income House…\n\n• …3B.2.4\, a Pr
+ oject Review for a development project which creates\, or results in an i
+ ncrease of 50 or more dwelling units. Applicant: Georgetown 1350 Western\
+ , LLC Representative: Kyndra Casper\, DLA Piper\, LLP Staff: Michelle Car
+ ter\, City Planner michelle.carter@lacity.org (213) 978-1262\n\n• …26
+  PROJECT SITE: Citywide PROPOSED CODE AMENDMENT: Citywide Objective Desig
+ n Standards (ODS) for eligible multi-family residential developments in H
+ istoric Preservation Overlay Zones (HPOZ)\; citywide ODS for Accessory Dw
+ elling Units (ADUs) in HPOZs\; and a code amendment to Chapter 1A of the 
+ Los Angeles Municipal Code t…\n\n• …hat the proposed ODS for HPOZs 
+ and accompanying code amendments were assessed in the previously certifie
+ d Housing Element Environmental Impact Report No. ENV-2020-6762-EIR (SCH 
+ No. 2021010130)\, certified on November 29\, 2021\, and the previously ad
+ opted Addendum No. 1 (ENV-2020- 6762-EIR-ADD1) adopted on June 14\, 2022\
+ ,…\n\nAgenda: http://ens.lacity.org/pln/cityplnagenda/plncityplnagenda2
+ 85201776_12102026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://planning-lacity-org.zoom.us/j/88369516519
 URL:http://ens.lacity.org/pln/cityplnagenda/plncityplnagenda285201776_1210
  2026.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:nc-725539@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;TZID=America/Los_Angeles:20261210T083000
-DTEND;TZID=America/Los_Angeles:20261210T103000
-SUMMARY:City of Los Angeles: City Planning Commission
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\, Parklets\, outdoor dining & public space\n\n• …
- – Completed October 28\, 2026 PROJECT SITE: 3251 – 3257 West 6th Stre
- et PROPOSED PROJECT: A request for a General Plan Amendment and a Zone Ch
- ange to allow the continued use and maintenance of office\, medical offic
- e\, and medical clinic uses within an existing four-story building. The p
- roject consists of interior tenant…\n\n• 2. Pursuant to Charter Secti
- on 555 and Chapter 1A Section 13B.1.1 of the Los Angeles Municipal Code (
- LAMC)\, a General Plan Amendment to the Wilshire Community Plan to change
-  the land use designation of the Project Site from High Medium Residentia
- l to Regional Commercial\; and\n\n• 3. Pursuant to LAMC Chapter 1 Secti
- on 12.32 F and LAMC Chapter 1A Section 13B.1.4\, a Zone Change from R4-2 
- to (T)(Q)C2-2D. Applicant: Mike Ascione and Ben Jarvis\, Integrity Proper
- ty Group Staff: Nashya Sadono-Jensen\, City Planning Associate nashya.sad
- ono-jensen@lacity.org (213) 978-1363\n\n• …orth Serrano Avenue\; 5433
-  – 5499 West Fernwood Avenue PROPOSED PROJECT: Demolition of an existin
- g surface parking lot and the construction\, use\, and maintenance of a n
- ew eight-story\, 85-foot tall\, 244\,836 square-foot mixed-use building w
- ith 250 residential units (of which 21 units will be reserved for Very Lo
- w-Income H…\n\n• …o Chapter 1 Section 12.22 A.37 and Chapter 1A Sec
- tion 13B.2.3 of the Los Angeles Municipal Code (LAMC)\, a Density Bonus t
- o allow a 35 percent density increase to allow the construction of a new 
- mixed-use building with 250 dwelling units\, including 21 units (11 perce
- nt of base density) reserved for Very Low Income House…\n\n• …3B.2.
- 4\, a Project Review for a development project which creates\, or results
-  in an increase of 50 or more dwelling units. Applicant: Georgetown 1350 
- Western\, LLC Representative: Kyndra Casper\, DLA Piper\, LLP Staff: Mich
- elle Carter\, City Planner michelle.carter@lacity.org (213) 978-1262\n\n
- • …26 PROJECT SITE: Citywide PROPOSED CODE AMENDMENT: Citywide Object
- ive Design Standards (ODS) for eligible multi-family residential developm
- ents in Historic Preservation Overlay Zones (HPOZ)\; citywide ODS for Acc
- essory Dwelling Units (ADUs) in HPOZs\; and a code amendment to Chapter 1
- A of the Los Angeles Municipal Code t…\n\n• …hat the proposed ODS f
- or HPOZs and accompanying code amendments were assessed in the previously
-  certified Housing Element Environmental Impact Report No. ENV-2020-6762-
- EIR (SCH No. 2021010130)\, certified on November 29\, 2021\, and the prev
- iously adopted Addendum No. 1 (ENV-2020- 6762-EIR-ADD1) adopted on June 1
- 4\, 2022\,…\n\nAgenda: https://lacity.gov/government/subscribe-agendas\
- nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:
-URL:https://lacity.gov/government/subscribe-agendas
 END:VEVENT
 END:VCALENDAR

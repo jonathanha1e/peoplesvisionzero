@@ -26,9 +26,9 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTAMP:20261201T235433Z
+DTSTART;TZID=America/Los_Angeles:20261202T183000
+DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
  ee Meeting Agenda 정기회의 의제
 DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/92827811179 · Meeting
@@ -48,29 +48,5 @@ LOCATION:419 N. Larchmont Blvd.\, #331\, Los Angeles\, CA 90004 / https://
  us02web.zoom.us/j/92827811179
 URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
  6.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:nc-1714850@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
- ee Meeting Agenda 정기회의 의제
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/92827811179 · Meeting
-  ID 928 2781 1179 · Call in (669) 900-6833\n\nTopics: Parklets\, outdoor
-  dining & public space\, Street safety & redesign\n\n• …the GWNC's le
- tters on reducing cosmetic pesticide use on City property and on compost 
- and mulch for City street trees. If the committee is interested in pursui
- ng this step\, we will look for specific members to contact designated su
- stainability committee chairs.\n\n• …on Plans – Reports from the ac
- tion plan leads: tree care (MJ Anderson)\; maintenance of parks\, medians
-  and sidewalks (Andy Galan)\; pesticides (Anders Waalen)\; and gas-powere
- d garden equipment\, including distribution of the Board-approved handout
-  at GWNC event tables (Aysie Bowers). Possible assignment of a lead for a
- cce…\n\nAgenda: https://lacity.gov/government/subscribe-agendas\nMore: 
- https://peoplesvisionzero.org/urbanist-watch
-LOCATION:419 N. Larchmont Blvd.\, #331\, Los Angeles\, CA 90004 / https://
- us02web.zoom.us/j/92827811179
-URL:https://lacity.gov/government/subscribe-agendas
 END:VEVENT
 END:VCALENDAR

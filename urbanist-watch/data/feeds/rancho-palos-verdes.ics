@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5091@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261105T180000
 DTEND;TZID=America/Los_Angeles:20261105T200000
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -41,7 +41,7 @@ URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5095@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261118T184500
 DTEND;TZID=America/Los_Angeles:20261118T204500
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -58,7 +58,7 @@ URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-event_id3139@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261130T174000
 DTEND;TZID=America/Los_Angeles:20261130T194000
 SUMMARY:Rancho Palos Verdes: City Council Meeting

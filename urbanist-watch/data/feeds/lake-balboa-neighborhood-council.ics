@@ -23,4 +23,17 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T235433Z
+DTSTART;TZID=America/Los_Angeles:20261202T210000
+DTEND;TZID=America/Los_Angeles:20261202T230000
+SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
+DESCRIPTION:Topics: Parking\, Transit & bus lanes\n\n• 2. METRO housing 
+ project of 248 units at Balboa/Victory @ G Line parking lot (East of Balb
+ oa)\n\nAgenda: https://lacity.gov/government/subscribe-agendas\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:17000 Gault Street Lake Balboa CA
+URL:https://lacity.gov/government/subscribe-agendas
+END:VEVENT
 END:VCALENDAR

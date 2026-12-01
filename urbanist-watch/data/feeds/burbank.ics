@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:burbank-clip_id11461@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261105T170000
 DTEND;TZID=America/Los_Angeles:20261105T190000
 SUMMARY:Burbank: BWP Board Meeting
@@ -42,7 +42,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11461
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -92,7 +92,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -109,7 +109,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-event_id5963@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261124T144100
 DTEND;TZID=America/Los_Angeles:20261124T164100
 SUMMARY:Burbank: BWP Board Meeting
@@ -159,7 +159,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-event_id9774@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261201T104100
 DTEND;TZID=America/Los_Angeles:20261201T124100
 SUMMARY:Burbank: Landlord Tenant Commission

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:39:48+00:00",
+ "generated_at": "2026-12-01T23:47:41+00:00",
  "window": {
   "start": "2026-11-01",
   "end": "2027-03-31"
@@ -551,8 +551,8 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 11,
-   "flagged": 4
+   "checked": 12,
+   "flagged": 5
   },
   {
    "name": "Rosemead",
@@ -704,8 +704,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 10,
-   "flagged": 10
+   "checked": 5,
+   "flagged": 5
   },
   {
    "name": "West Hollywood",
@@ -7183,96 +7183,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "nc-hireensncgwilshire1024201783_12022026pdf",
-   "agency": "Greater Wilshire NC",
-   "body": "Area 13 - Wilshire Park: John Gresham Committee Meeting Agenda 정기회의 의제",
-   "region": "City of Los Angeles",
-   "subregion": "Central LA & Hollywood",
-   "start": "2026-12-01",
-   "location": "419 N. Larchmont Blvd., #331, Los Angeles, CA 90004",
-   "online": {
-    "url": "https://us02web.zoom.us/j/92827811179",
-    "service": "Zoom",
-    "meeting_id": "928 2781 1179",
-    "phone": "(669) 900-6833"
-   },
-   "url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_12022026.pdf",
-   "agenda_url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_12022026.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "street trees"
-     ],
-     "snippet": "…the GWNC's letters on reducing cosmetic pesticide use on City property and on compost and mulch for City street trees. If the committee is interested in pursuing this step, we will look for specific members to contact designated sustainability committee chairs."
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalks"
-     ],
-     "snippet": "…on Plans – Reports from the action plan leads: tree care (MJ Anderson); maintenance of parks, medians and sidewalks (Andy Galan); pesticides (Anders Waalen); and gas-powered garden equipment, including distribution of the Board-approved handout at GWNC event tables (Aysie Bowers). Possible assignment of a lead for acce…"
-    }
-   ],
-   "topics": [
-    "publicspace",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "nc-1714850",
-   "agency": "Greater Wilshire NC",
-   "body": "Area 13 - Wilshire Park: John Gresham Committee Meeting Agenda 정기회의 의제",
-   "region": "City of Los Angeles",
-   "subregion": "Central LA & Hollywood",
-   "start": "2026-12-01",
-   "location": "419 N. Larchmont Blvd., #331, Los Angeles, CA 90004",
-   "online": {
-    "url": "https://us02web.zoom.us/j/92827811179",
-    "service": "Zoom",
-    "meeting_id": "928 2781 1179",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://lacity.gov/government/subscribe-agendas",
-   "agenda_url": null,
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "street trees"
-     ],
-     "snippet": "…the GWNC's letters on reducing cosmetic pesticide use on City property and on compost and mulch for City street trees. If the committee is interested in pursuing this step, we will look for specific members to contact designated sustainability committee chairs."
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalks"
-     ],
-     "snippet": "…on Plans – Reports from the action plan leads: tree care (MJ Anderson); maintenance of parks, medians and sidewalks (Andy Galan); pesticides (Anders Waalen); and gas-powered garden equipment, including distribution of the Board-approved handout at GWNC event tables (Aysie Bowers). Possible assignment of a lead for acce…"
-    }
-   ],
-   "topics": [
-    "publicspace",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "burbank-event_id9774",
    "body": "Landlord Tenant Commission",
    "start": "2026-12-01T10:41:00",
@@ -7741,72 +7651,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "nc-sncensncwesthillsnc770201684_12012026pdf",
-   "agency": "West Hills Neighborhood Councils",
-   "body": "COMMITTEE MEETING AGENDA",
-   "region": "City of Los Angeles",
-   "subregion": "San Fernando Valley",
-   "start": "2026-12-01T19:00:00",
-   "location": "23241 W. Cohasset Street, West Hills, CA 91304",
-   "online": {
-    "url": "https://us02web.zoom.us/j/84321090352",
-    "service": "Zoom",
-    "phone": "(669) 900-6833"
-   },
-   "url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770201684_12012026.pdf",
-   "agenda_url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770201684_12012026.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…nter Chaminade through the Cohasset Street entrance between Woodlake and Platt Avenues. Drive through the parking lot, bear left and continue over the hill until you see the Condon Family Technology Center on the left. Park in the nearest lot. In conformity with the January 1, 2026, enactment of California Senate Bill…"
-    }
-   ],
-   "topics": [
-    "parking"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "nc-127443",
-   "agency": "West Hills Neighborhood Councils",
-   "body": "COMMITTEE MEETING AGENDA",
-   "region": "City of Los Angeles",
-   "subregion": "San Fernando Valley",
-   "start": "2026-12-01T19:00:00",
-   "location": "23241 W. Cohasset Street, West Hills, CA 91304",
-   "online": {
-    "url": "https://us02web.zoom.us/j/84321090352",
-    "service": "Zoom",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://lacity.gov/government/subscribe-agendas",
-   "agenda_url": null,
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…nter Chaminade through the Cohasset Street entrance between Woodlake and Platt Avenues. Drive through the parking lot, bear left and continue over the hill until you see the Condon Family Technology Center on the left. Park in the nearest lot. In conformity with the January 1, 2026, enactment of California Senate Bill…"
-    }
-   ],
-   "topics": [
-    "parking"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "westlakevillage-498",
    "body": "Development Impact Fees Annual Review - Fiscal Year 2025-2026 Report (CC1) - Advance",
    "start": "2026-12-02",
@@ -7862,98 +7706,6 @@
    "topics": [
     "housing",
     "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "nc-uysncensncvannuysnc808201778_12022026pdf",
-   "agency": "Van Nuys NC",
-   "body": "Brian Edelman SPECIAL MEETING Van Nuys",
-   "region": "City of Los Angeles",
-   "subregion": "San Fernando Valley",
-   "start": "2026-12-02",
-   "location": "",
-   "online": {
-    "url": "https://us02web.zoom.us/j/81081618471",
-    "service": "Zoom",
-    "phone": "(669) 444-9171"
-   },
-   "url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026.pdf",
-   "agenda_url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezoning"
-     ],
-     "snippet": "4. Future Plans. a. Should we ask Council Member Padilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD Captain for January or February. c. Van Nuys Airport is processing lease agreements even before rezoning issues are heard by City Planning."
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing",
-      "transit"
-     ],
-     "terms": [
-      "community plan",
-      "sepulveda transit corridor"
-     ],
-     "snippet": "12. PLUM Committee report a. Concerns related to Draft SE Valley Community Plan Update. b. Concerns related to Sepulveda Transit Corridor proposed options for location of Management and Storage Facility (MSF) c. Input regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 13. Dalilah report on East Va…"
-    }
-   ],
-   "topics": [
-    "housing",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "nc-1010083",
-   "agency": "Van Nuys NC",
-   "body": "Brian Edelman SPECIAL MEETING Van Nuys",
-   "region": "City of Los Angeles",
-   "subregion": "San Fernando Valley",
-   "start": "2026-12-02",
-   "location": "",
-   "online": {
-    "url": "https://us02web.zoom.us/j/81081618471",
-    "service": "Zoom",
-    "phone": "(669) 444-9171"
-   },
-   "url": "https://lacity.gov/government/subscribe-agendas",
-   "agenda_url": null,
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezoning"
-     ],
-     "snippet": "4. Future Plans. a. Should we ask Council Member Padilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD Captain for January or February. c. Van Nuys Airport is processing lease agreements even before rezoning issues are heard by City Planning."
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing",
-      "transit"
-     ],
-     "terms": [
-      "community plan",
-      "sepulveda transit corridor"
-     ],
-     "snippet": "12. PLUM Committee report a. Concerns related to Draft SE Valley Community Plan Update. b. Concerns related to Sepulveda Transit Corridor proposed options for location of Management and Storage Facility (MSF) c. Input regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 13. Dalilah report on East Va…"
-    }
-   ],
-   "topics": [
-    "housing",
-    "transit"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -8107,6 +7859,52 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
+   "id": "nc-uysncensncvannuysnc808201778_12022026pdf",
+   "agency": "Van Nuys NC",
+   "body": "Brian Edelman SPECIAL MEETING Van Nuys",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-02T18:15:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/81081618471",
+    "service": "Zoom",
+    "phone": "(669) 444-9171"
+   },
+   "url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezoning"
+     ],
+     "snippet": "4. Future Plans. a. Should we ask Council Member Padilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD Captain for January or February. c. Van Nuys Airport is processing lease agreements even before rezoning issues are heard by City Planning."
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "transit"
+     ],
+     "terms": [
+      "community plan",
+      "sepulveda transit corridor"
+     ],
+     "snippet": "12. PLUM Committee report a. Concerns related to Draft SE Valley Community Plan Update. b. Concerns related to Sepulveda Transit Corridor proposed options for location of Management and Storage Facility (MSF) c. Input regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 13. Dalilah report on East Va…"
+    }
+   ],
+   "topics": [
+    "housing",
+    "transit"
+   ],
+   "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
    "id": "montereypark-3082",
    "body": "City Council Regular Meeting - Amended",
    "start": "2026-12-02T18:30:00",
@@ -8192,6 +7990,51 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
+   "id": "nc-hireensncgwilshire1024201783_12022026pdf",
+   "agency": "Greater Wilshire NC",
+   "body": "Area 13 - Wilshire Park: John Gresham Committee Meeting Agenda 정기회의 의제",
+   "region": "City of Los Angeles",
+   "subregion": "Central LA & Hollywood",
+   "start": "2026-12-02T18:30:00",
+   "location": "419 N. Larchmont Blvd., #331, Los Angeles, CA 90004",
+   "online": {
+    "url": "https://us02web.zoom.us/j/92827811179",
+    "service": "Zoom",
+    "meeting_id": "928 2781 1179",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_12022026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_12022026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "street trees"
+     ],
+     "snippet": "…the GWNC's letters on reducing cosmetic pesticide use on City property and on compost and mulch for City street trees. If the committee is interested in pursuing this step, we will look for specific members to contact designated sustainability committee chairs."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalks"
+     ],
+     "snippet": "…on Plans – Reports from the action plan leads: tree care (MJ Anderson); maintenance of parks, medians and sidewalks (Andy Galan); pesticides (Anders Waalen); and gas-powered garden equipment, including distribution of the Board-approved handout at GWNC event tables (Aysie Bowers). Possible assignment of a lead for acce…"
+    }
+   ],
+   "topics": [
+    "publicspace",
+    "safety"
+   ],
+   "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
    "id": "baldwinpark-545",
    "body": "City Council Regular Meeting",
    "start": "2026-12-02T19:00:00",
@@ -8237,6 +8080,38 @@
     "transit"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "nc-1613843",
+   "agency": "Lake Balboa Neighborhood Council",
+   "body": "Special Board Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-02T21:00:00",
+   "location": "17000 Gault Street Lake Balboa CA",
+   "online": null,
+   "url": "https://lacity.gov/government/subscribe-agendas",
+   "agenda_url": null,
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking",
+      "transit"
+     ],
+     "terms": [
+      "g line",
+      "parking lot"
+     ],
+     "snippet": "2. METRO housing project of 248 units at Balboa/Victory @ G Line parking lot (East of Balboa)"
+    }
+   ],
+   "topics": [
+    "parking",
+    "transit"
+   ],
+   "first_seen": "2026-12-01T23:47:41+00:00"
   },
   {
    "id": "metro-3555",
@@ -8360,47 +8235,15 @@
    "region": "City of Los Angeles",
    "subregion": "San Fernando Valley",
    "start": "2026-12-03T18:30:00",
-   "location": "",
+   "location": "19040 Vanowen St, Reseda, CA 91335",
+   "online": {
+    "url": "https://us02web.zoom.us/j/85100868985",
+    "service": "Zoom",
+    "meeting_id": "851 0086 8985",
+    "phone": "(877) 853-5257"
+   },
    "url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.pdf",
    "agenda_url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "community plan"
-     ],
-     "snippet": "C. Southwest Community Plan Feedback Extension Request Discussion and possible action; review feedback for the Southwest Community Plan and propose an extension for community feedback in light of the transitions of CD3 councilperson. (Jill) Extension Request for Southwest Community Plan"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "community plan"
-     ],
-     "snippet": "C. Southwest Community Plan Feedback Extension Request: • Extension Request for Southwest Community Plan SB 707 UPDATES In the event of a disruption that prevents the eligible legislative body from broadcasting the meeting to members of the public using the call-in option or internet-based service option, or in the eve…"
-    }
-   ],
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T19:49:25+00:00"
-  },
-  {
-   "id": "nc-68973",
-   "agency": "Reseda NC",
-   "body": "AGENDA",
-   "region": "City of Los Angeles",
-   "subregion": "San Fernando Valley",
-   "start": "2026-12-03T18:30:00",
-   "location": "",
-   "url": "https://lacity.gov/government/subscribe-agendas",
-   "agenda_url": null,
    "has_agenda": true,
    "items": [
     {
@@ -8493,6 +8336,48 @@
    "subregion": "La Verne",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "pomona-3133",
+   "body": "City Council and Housing Authority",
+   "start": "2026-12-07T19:00:00",
+   "location": "Council Chambers and Online",
+   "online": null,
+   "url": "https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B",
+   "agenda_url": null,
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 1.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking lot"
+     ],
+     "snippet": "…a, CA, Assessor Parcel Numbers 8327-022-003 and 8327-022-004, Related to the Construction of an Accessory Parking Lot, (Council District 3) It is recommended that the City Council take the following actions: 1) Adopt the following Resolution: RESOLUTION NO. 2026-112 - A RESOLUTION OF THE CITY COUNCIL OF THE CITY OF POM…",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=12994&GUID=45C0C0BD-8963-4715-B730-C38BF27A8826"
+    },
+    {
+     "title": "Item 14.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "…proval of Appointment to Fill the District 6 Vacancy on the Board of Parking Place Commissioners (Vehicle Parking District) It is recommended that the City Council review the attached application and approve the appointment of Mr. Joseph Mladinov III to serve as the District 6 representative on the Board of Parking Pla…",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13246&GUID=5A38044D-C2D9-4FE4-BDBE-58CE3AE7C397"
+    }
+   ],
+   "pending": false,
+   "agency": "Pomona",
+   "region": "San Gabriel Valley",
+   "subregion": "Pomona",
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-01T23:47:41+00:00"
   },
   {
    "id": "hermosabeach-5a06c19d-15b",
@@ -8749,178 +8634,15 @@
    "subregion": "Citywide",
    "start": "2026-12-10T08:30:00",
    "location": "",
+   "online": {
+    "url": "https://planning-lacity-org.zoom.us/j/88369516519",
+    "service": "Zoom",
+    "meeting_id": "883 6951 6519",
+    "passcode": "446679",
+    "phone": "(213) 978-1299"
+   },
    "url": "http://ens.lacity.org/pln/cityplnagenda/plncityplnagenda285201776_12102026.pdf",
    "agenda_url": "http://ens.lacity.org/pln/cityplnagenda/plncityplnagenda285201776_12102026.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "general plan amendment",
-      "zone change"
-     ],
-     "snippet": "…– Completed October 28, 2026 PROJECT SITE: 3251 – 3257 West 6th Street PROPOSED PROJECT: A request for a General Plan Amendment and a Zone Change to allow the continued use and maintenance of office, medical office, and medical clinic uses within an existing four-story building. The project consists of interior tenant…"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "community plan",
-      "general plan amendment"
-     ],
-     "snippet": "2. Pursuant to Charter Section 555 and Chapter 1A Section 13B.1.1 of the Los Angeles Municipal Code (LAMC), a General Plan Amendment to the Wilshire Community Plan to change the land use designation of the Project Site from High Medium Residential to Regional Commercial; and"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zone change"
-     ],
-     "snippet": "3. Pursuant to LAMC Chapter 1 Section 12.32 F and LAMC Chapter 1A Section 13B.1.4, a Zone Change from R4-2 to (T)(Q)C2-2D. Applicant: Mike Ascione and Ben Jarvis, Integrity Property Group Staff: Nashya Sadono-Jensen, City Planning Associate nashya.sadono-jensen@lacity.org (213) 978-1363"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing",
-      "parking"
-     ],
-     "terms": [
-      "mixed-use",
-      "parking lot",
-      "parking structure",
-      "residential units"
-     ],
-     "snippet": "…orth Serrano Avenue; 5433 – 5499 West Fernwood Avenue PROPOSED PROJECT: Demolition of an existing surface parking lot and the construction, use, and maintenance of a new eight-story, 85-foot tall, 244,836 square-foot mixed-use building with 250 residential units (of which 21 units will be reserved for Very Low-Income H…"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "density bonus",
-      "dwelling units",
-      "mixed-use"
-     ],
-     "snippet": "…o Chapter 1 Section 12.22 A.37 and Chapter 1A Section 13B.2.3 of the Los Angeles Municipal Code (LAMC), a Density Bonus to allow a 35 percent density increase to allow the construction of a new mixed-use building with 250 dwelling units, including 21 units (11 percent of base density) reserved for Very Low Income House…"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "dwelling units"
-     ],
-     "snippet": "…3B.2.4, a Project Review for a development project which creates, or results in an increase of 50 or more dwelling units. Applicant: Georgetown 1350 Western, LLC Representative: Kyndra Casper, DLA Piper, LLP Staff: Michelle Carter, City Planner michelle.carter@lacity.org (213) 978-1262"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adus",
-      "dwelling units",
-      "multi-family"
-     ],
-     "snippet": "…26 PROJECT SITE: Citywide PROPOSED CODE AMENDMENT: Citywide Objective Design Standards (ODS) for eligible multi-family residential developments in Historic Preservation Overlay Zones (HPOZ); citywide ODS for Accessory Dwelling Units (ADUs) in HPOZs; and a code amendment to Chapter 1A of the Los Angeles Municipal Code t…"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "housing element"
-     ],
-     "snippet": "…hat the proposed ODS for HPOZs and accompanying code amendments were assessed in the previously certified Housing Element Environmental Impact Report No. ENV-2020-6762-EIR (SCH No. 2021010130), certified on November 29, 2021, and the previously adopted Addendum No. 1 (ENV-2020- 6762-EIR-ADD1) adopted on June 14, 2022,…"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adus"
-     ],
-     "snippet": "…Council adopt: a. The proposed ODS for Eligible Projects in HPOZs (Exhibit A-1) and the proposed ODS for ADUs in HPOZs (Exhibit A-2); and b. The proposed amendments to Chapters 1 and 1A of the Los Angeles Municipal Code, including revisions to Section 13B.8 and Article 14 of Chapter 1A (Exhibit B);"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike",
-      "parking",
-      "publicspace"
-     ],
-     "terms": [
-      "bicycle parking",
-      "parking spaces",
-      "street trees"
-     ],
-     "snippet": "…The Project is not required to provide parking under Assembly Bill 2097, but will voluntarily provide 24 parking spaces at the first floor. Vehicular access to the Project Site is proposed off of a driveway on Virgil Avenue and a driveway off of Westmoreland Avenue. The Project will also provide 25 short-term and 25 l…"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "community plan",
-      "general plan amendment"
-     ],
-     "snippet": "2. Pursuant to Charter Section 555, and Chapter 1 Section 11.5.6, Chapter 1A Section 13B.1.1 of the Los Angeles Municipal Code (LAMC), a General Plan Amendment to the Wilshire Community Plan to change the land use designation of the Project Site from Community Commercial to Regional Commercial;"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "dwelling units",
-      "mixed use",
-      "mixed-use"
-     ],
-     "snippet": "…sting commercial building and the construction, use, and maintenance of a seven-story, 31,896 square-foot mixed-use building, consisting of 24 dwelling units and 698 square feet of retail floor area within Subarea B (Mixed Use Boulevards) of the Vermont/Western Station Neighborhood Area Plan (SNAP) Specific Plan. APPEA…"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "affordable housing",
-      "dwelling units",
-      "transit oriented communities"
-     ],
-     "snippet": "…ved with Conditions, pursuant to Chapter 1 Section 12.22 A.31 of the Los Angeles Municipal Code (LAMC), a Transit Oriented Communities (TOC) Affordable Housing Incentive Program Tier 3 project reserving four dwelling units, equal to 14 percent of the total units, for Very-Low Income Household Occupancy for a period of…"
-    }
-   ],
-   "topics": [
-    "bike",
-    "housing",
-    "parking",
-    "publicspace"
-   ],
-   "first_seen": "2026-12-01T19:49:25+00:00"
-  },
-  {
-   "id": "nc-725539",
-   "agency": "City of Los Angeles",
-   "body": "City Planning Commission",
-   "region": "City of Los Angeles",
-   "subregion": "Citywide",
-   "start": "2026-12-10T08:30:00",
-   "location": "",
-   "url": "https://lacity.gov/government/subscribe-agendas",
-   "agenda_url": null,
    "has_agenda": true,
    "items": [
     {

@@ -23,43 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:nc-sncensncwesthillsnc770201684_12012026pdf@urbanist-watch.peoplesvisi
- onzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;TZID=America/Los_Angeles:20261201T190000
-DTEND;TZID=America/Los_Angeles:20261201T210000
-SUMMARY:West Hills Neighborhood Councils: COMMITTEE MEETING AGENDA
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84321090352 · Call in
-  (669) 900-6833\n\nTopics: Parking\n\n• …nter Chaminade through the C
- ohasset Street entrance between Woodlake and Platt Avenues. Drive through
-  the parking lot\, bear left and continue over the hill until you see the
-  Condon Family Technology Center on the left. Park in the nearest lot. In
-  conformity with the January 1\, 2026\, enactment of California Senate Bi
- ll…\n\nAgenda: http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc
- 770201684_12012026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watc
- h
-LOCATION:23241 W. Cohasset Street\, West Hills\, CA 91304 / https://us02we
- b.zoom.us/j/84321090352
-URL:http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770201684_1201
- 2026.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:nc-127443@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
-DTSTART;TZID=America/Los_Angeles:20261201T190000
-DTEND;TZID=America/Los_Angeles:20261201T210000
-SUMMARY:West Hills Neighborhood Councils: COMMITTEE MEETING AGENDA
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84321090352 · Call in
-  (669) 900-6833\n\nTopics: Parking\n\n• …nter Chaminade through the C
- ohasset Street entrance between Woodlake and Platt Avenues. Drive through
-  the parking lot\, bear left and continue over the hill until you see the
-  Condon Family Technology Center on the left. Park in the nearest lot. In
-  conformity with the January 1\, 2026\, enactment of California Senate Bi
- ll…\n\nAgenda: https://lacity.gov/government/subscribe-agendas\nMore: h
- ttps://peoplesvisionzero.org/urbanist-watch
-LOCATION:23241 W. Cohasset Street\, West Hills\, CA 91304 / https://us02we
- b.zoom.us/j/84321090352
-URL:https://lacity.gov/government/subscribe-agendas
-END:VEVENT
 END:VCALENDAR

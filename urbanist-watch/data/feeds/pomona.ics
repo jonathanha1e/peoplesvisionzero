@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pomona-3215@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261112T180000
 DTEND;TZID=America/Los_Angeles:20261112T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
@@ -48,7 +48,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3132@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261116T190000
 DTEND;TZID=America/Los_Angeles:20261116T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -81,7 +81,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261118T150000
 DTEND;TZID=America/Los_Angeles:20261118T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -100,7 +100,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T234624Z
+DTSTAMP:20261201T235433Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Pomona: Planning Commission
@@ -115,6 +115,28 @@ DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
 LOCATION:Council Chambers & Commissioner Philip Chu will be teleconferenci
  ng from 5 Quail Summit Circle\, Pomona\, CA 91766
 URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3133@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T235433Z
+DTSTART;TZID=America/Los_Angeles:20261207T190000
+DTEND;TZID=America/Los_Angeles:20261207T210000
+SUMMARY:Pomona: City Council and Housing Authority
+DESCRIPTION:Topics: Parking\n\n• …a\, CA\, Assessor Parcel Numbers 832
+ 7-022-003 and 8327-022-004\, Related to the Construction of an Accessory 
+ Parking Lot\, (Council District 3) It is recommended that the City Counci
+ l take the following actions: 1) Adopt the following Resolution: RESOLUTI
+ ON NO. 2026-112 - A RESOLUTION OF THE CITY COUNCIL OF THE CITY OF POM…\
+ n\n• …proval of Appointment to Fill the District 6 Vacancy on the Boa
+ rd of Parking Place Commissioners (Vehicle Parking District) It is recomm
+ ended that the City Council review the attached application and approve t
+ he appointment of Mr. Joseph Mladinov III to serve as the District 6 repr
+ esentative on the Board of Parking Pla…\n\nAgenda: https://pomona.legis
+ tar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7C284AA-7536-4467-80FE-E
+ 5FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers and Online
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 END:VCALENDAR
