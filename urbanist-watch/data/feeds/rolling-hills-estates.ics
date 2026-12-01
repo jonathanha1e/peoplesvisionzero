@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Rolling Hills Estates
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:rollinghillsestates-2093@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261102T190000
+DTEND;TZID=America/Los_Angeles:20261102T210000
+SUMMARY:Rolling Hills Estates: Planning Commission
+DESCRIPTION:Topics: Street safety & redesign\n\n• …enclosing an existi
+ ng niche on the south façade to match the surrounding wall\, and repairi
+ ng the existing sidewalk. The Project was reviewed in accordance with the
+  California Environmental Quality Act (Public Resources Code § 21000 and
+  following: “CEQA”) and the State CEQA Guidelines (14 CCR § 15000 an
+ d following) and…\n\nAgenda: https://rollinghillsestatesca.legistar.com
+ /MeetingDetail.aspx?LEGID=2093&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61
+ A6B8\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chamber
+URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
+ 93&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8
+END:VEVENT
+BEGIN:VEVENT
+UID:rollinghillsestates-2095@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T170000
+DTEND;TZID=America/Los_Angeles:20261110T190000
+SUMMARY:Rolling Hills Estates: City Council
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81230087615?pwd=UEH27A
+ umElOrSbrvK4zWDSM4Y4PmAf.1 · Meeting ID 812 3008 7615 · Passcode 052440
+  · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented developm
+ ent\n\n• NAVIGATING STATE AND LOCAL DENSITY BONUS LAWS AND EXPLORING NE
+ W CEQA EXEMPTIONS FOR INFILL HOUSING DEVELOPMENT LOCATION: CITYWIDE\n\nAg
+ enda: https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID
+ =2095&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8\nMore: https://peopl
+ esvisionzero.org/urbanist-watch
+LOCATION:Council Chamber / https://us02web.zoom.us/j/81230087615?pwd=UEH27
+ AumElOrSbrvK4zWDSM4Y4PmAf.1
+URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
+ 95&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8
+END:VEVENT
+BEGIN:VEVENT
+UID:rollinghillsestates-2094@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Rolling Hills Estates: City Council
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81230087615?pwd=UEH27A
+ umElOrSbrvK4zWDSM4Y4PmAf.1 · Meeting ID 812 3008 7615 · Passcode 052440
+  · Call in (669) 900-6833\n\nTopics: Street safety & redesign\n\n• SEC
+ OND READING AND ADOPTION OF ORDINANCE NO. 765 ADOPTING SPEED LIMITS IN SP
+ ECIAL SPEED ZONES ON PALOS VERDES DRIVE EAST AND UPDATING THE CITY’S SP
+ ECIAL SPEED ZONE TABLE\n\nAgenda: https://rollinghillsestatesca.legistar.
+ com/MeetingDetail.aspx?LEGID=2094&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183F
+ C61A6B8\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chamber / https://us02web.zoom.us/j/81230087615?pwd=UEH27
+ AumElOrSbrvK4zWDSM4Y4PmAf.1
+URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
+ 94&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8
+END:VEVENT
+END:VCALENDAR

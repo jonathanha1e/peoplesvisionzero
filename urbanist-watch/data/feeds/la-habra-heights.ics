@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: La Habra Heights
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lahabraheights-clip_id1185@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261109T184500
+DTEND;TZID=America/Los_Angeles:20261109T204500
+SUMMARY:La Habra Heights: Regular City Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• PROPOSED
+  ORDINANCE REGULATING LOT SPLITS AND NEW ADU’S IN VERY HIGH FIRE HAZARD
+  SEVERITY ZONES\n\nAgenda: https://la-habra-heights.granicus.com/AgendaVi
+ ewer.php?view_id=2&clip_id=1185\nMore: https://peoplesvisionzero.org/urba
+ nist-watch
+LOCATION:1225 North Hacienda Road La Habra Heights\, California 90631
+URL:https://la-habra-heights.granicus.com/AgendaViewer.php?view_id=2&clip_
+ id=1185
+END:VEVENT
+END:VCALENDAR

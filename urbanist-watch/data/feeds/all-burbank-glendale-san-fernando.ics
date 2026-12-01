@@ -1,0 +1,255 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: All Burbank\, Glendale & San Fernando
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:glendale-10864@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T170000
+DTEND;TZID=America/Los_Angeles:20261104T190000
+SUMMARY:Glendale: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …squar
+ e-foot (SF) interior\, vacant lot into two parcels to allow the developme
+ nt of two new single-family dwelling units in the "R1-I" - Low Density Re
+ sidential) Zone\, Floor Area Ratio District I. Both Parcel A and Parcel B
+  will be a 7\,500 square feet\, regularly shaped\, rectangular lot\, fron
+ ting Valley View Road. The p…\n\nAgenda: https://glendaleca.primegov.co
+ m/Portal/Meeting?meetingTemplateId=41135\nMore: https://peoplesvisionzero
+ .org/urbanist-watch
+LOCATION:613 E. Broadway\, 2nd Floor
+URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41135
+END:VEVENT
+BEGIN:VEVENT
+UID:burbank-clip_id11461@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261105T170000
+DTEND;TZID=America/Los_Angeles:20261105T190000
+SUMMARY:Burbank: BWP Board Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …eptem
+ ber 03\, 2026. END OF CONSENT CALENDAR PRESENTATIONS UPDATE ON THE CITY O
+ F BURBANK’S DOWNTOWN BURBANK TRANSIT ORIENTED DEVELOPMENT SPECIFIC PLAN
+  Mr. Bechet presented an update on the City of Burbank’s Downtown Burba
+ nk Transit Oriented Development Specific Plan. Mr. Bechet\, Mr. Sleiman\,
+  Mr. Clark\, and Mr. Wilson res…\n\nAgenda: https://burbank.granicus.co
+ m/AgendaViewer.php?view_id=2&clip_id=11461\nMore: https://peoplesvisionze
+ ro.org/urbanist-watch
+LOCATION:164 West Magnolia Boulevard\, Burbank\, California.
+URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11461
+END:VEVENT
+BEGIN:VEVENT
+UID:glendale-11067@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T180000
+DTEND;TZID=America/Los_Angeles:20261110T200000
+SUMMARY:Glendale: City Council
+DESCRIPTION:Join on Zoom: https://glendaleca.zoomgov.com/j/1659278910 · M
+ eeting ID 165 927 8910\n\nTopics: Housing & transit-oriented development\
+ n\n• Councilmember Brotman’s Request for a Report on an Ordinance Imp
+ lementing Earthquake Retrofit Standards and Related Policies for Multifam
+ ily Soft Story Buildings and Other Pre-1976 Structures b.\n\nAgenda: http
+ s://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247\nMore:
+  https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://glendaleca.zoomgov.com/j/1659278910
+URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247
+END:VEVENT
+BEGIN:VEVENT
+UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261116T170000
+DTEND;TZID=America/Los_Angeles:20261116T190000
+SUMMARY:Burbank: Sustainable Burbank Commission
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parklets\, outdoor dining & public space\, Street safety & rede
+ sign\, Transit & bus lanes\n\n• …nity Garden Presentation by Parks & 
+ Recreation – TBD • SB868 Plug and Play Solar Act Presentation – TBD
+  • Urban Forest Master Plan Presentation by Parks and Recreation – TB
+ D • AB 3074 Zone 0 – Mandatory 5-foot ember-resistant defensible spac
+ e zone - TBD K:\\.Field Services - Recycle Center\\Sustainability\\SUSTAI
+ NABLE BUR…\n\n• …construction of the old Hollywood Burbank Airport 
+ Terminal and clearing for the Burbank Central Library & Public Plaza Proj
+ ect - TBD XIII. ADJOURNMENT To December 14\, 2026\, at 5:00 p.m.\, at the
+  Community Services Building\, Room 104 150 N. Third St.\, Burbank CA 915
+ 02. K:\\.Field Services - Recycle Center\\Sustainability\\S…\n\n• …
+ tablishes a vision for an active\, transit-oriented district that accommo
+ dates approximately 4\,000 net new residential units\, including affordab
+ le and workforce housing\, and approximately 1.45 million square feet of 
+ net new non-residential development by 2035. The Plan also prioritizes th
+ e retention and strengthening of…\n\n• …l Authority - Planning Gran
+ t Program • Los Angeles County Metropolitan Transportation Authority (M
+ etro) - Transit Oriented Development Planning Grant Program • Californi
+ a Department of Housing and Community Development (HCD) - Local Early Act
+ ion Planning (LEAP) Grant Program • City General Fund (previously autho
+ rized b…\n\n• 4. Public Realm Provides policies and strategies to cre
+ ate a connected\, walkable\, and multimodal transportation network throug
+ h improvements to streets\, sidewalks\, bicycle facilities\, transit acce
+ ss\, parks\, open spaces\, and other public realm enhancements.\n\n• 
+ …ity\, and transportation and circulation impacts. Because the City is 
+ preparing the Golden State\, Downtown Transit Oriented Development\, and 
+ Media District Specific Plans concurrently\, the studies also include cum
+ ulative analysis of all three planning efforts. The analyses will help id
+ entify infrastructure improvements…\n\n• …tation within the distric
+ t\, landscape and open space improvements (including parks\, private gree
+ n spaces\, streetscape\, and tree canopy)\, improved sidewalks and bicycl
+ e infrastructure\, and infrastructure upgrades. The goal of this update i
+ s to inform the Commission of the planning effort and the anticipated gro
+ wth and i…\n\n• …uated on City of Burbank land to avoid those lengt
+ hy delays. Existing garden sites are along the Chandler Bikeway and in Ma
+ gnolia Park. To serve residents throughout the city\, the next garden sit
+ e might preferably be located east of the 5 freeway. We have scouted a fe
+ w possible locations\, but we also encourage the Coun…\n\nAgenda: https
+ ://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468\nMore: h
+ ttps://peoplesvisionzero.org/urbanist-watch
+LOCATION:104 150 N. Third St.\, Burbank\, California 91502
+URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
+END:VEVENT
+BEGIN:VEVENT
+UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T180000
+DTEND;TZID=America/Los_Angeles:20261117T200000
+SUMMARY:Glendale: City Council
+DESCRIPTION:Join on Zoom: https://glendaleca.zoomgov.com/j/1659278910 · M
+ eeting ID 165 927 8910\n\nTopics: Housing & transit-oriented development\
+ , Parking\n\n• …eal Case No. PAPP-007054-2026 – Public Hearing on A
+ ppeal of Planning Commission’s Conditional Approval of Density Bonus Ca
+ se No. PDBP-005269-2025 to construct a new 5-story\, 87-unit multi-family
+  residential development with 151 parking spaces for the property located
+  at 3411–3427 Foothill Boulevard (Moved 10/20/2026)\n\n• 1. Motion to
+  sustain Planning Commission’s decision to sustain the Planning Hearing
+  Officer’s granting with conditions of Density Bonus Case No. PDBP-0052
+ 69-2025 for 3411-3427 Foothill Boulevard\;\n\n• …the Planning Commiss
+ ion’s decision to sustain the Planning Hearing Officer’s granting wit
+ h conditions of Density Bonus Case No. PDBP-005269-2025 for 3411-3427 Foo
+ thill Boulevard CC_11172026_Staff Report CC 10202026_Staff Report_11b CC 
+ 10202026_Motion_11b1 CC 10202026_Motion_11b2 CC_10202026_Exhibit 1_11b CC
+ _10202026_E…\n\nAgenda: https://glendaleca.primegov.com/Portal/Meeting?
+ meetingTemplateId=42256\nMore: https://peoplesvisionzero.org/urbanist-wat
+ ch
+LOCATION:https://glendaleca.zoomgov.com/j/1659278910
+URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
+END:VEVENT
+BEGIN:VEVENT
+UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261124T060000
+DTEND;TZID=America/Los_Angeles:20261124T080000
+SUMMARY:Burbank: Police Commission Meeting
+DESCRIPTION:Topics: Bike lanes & cycling\n\n• …ce Reserve Program. •
+  Status update report regarding the implementation and enforcement of mun
+ icipal code e-bike regulations and potential buyback programs (scheduled 
+ for City Council review in 2027). • Presentation regarding the Communit
+ y Service Officer (CSO) Program\, including operational status\, program 
+ development…\n\nAgenda: https://burbank.granicus.com/AgendaViewer.php?v
+ iew_id=2&clip_id=11475\nMore: https://peoplesvisionzero.org/urbanist-watc
+ h
+LOCATION:200 North Third Street.
+URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
+END:VEVENT
+BEGIN:VEVENT
+UID:burbank-event_id5963@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261124T144100
+DTEND;TZID=America/Los_Angeles:20261124T164100
+SUMMARY:Burbank: BWP Board Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
+  & redesign\n\n• B. RECOMMEND THE ACCEPTANCE OF GRANT FUNDS IN THE AMOU
+ NT OF $105\,838 FROM THE MULTIFAMILY LOW-INCOME WEATHERIZATION PROGRAM IN
+  FURTHERANCE OF THE CITY’S AFFORDABLE HOUSING ELECTRIFICATION PROGRAM R
+ odney Hupalo\, Marketing Associate\, will present on the acceptance of gr
+ ant funds from the Multifamily Low-Income Weatheriza…\n\n• …nduits 
+ (p) — price per linear ft. Includes potholing and restoration of pothol
+ e/bore pits Parkway Parkway Sidewalk Sidewalk Street/Alley Street/Alley P
+ arkway Parkway Sidewalk Sidewalk Street/Alley Street/Alley Item / Quantit
+ y Trench Boring Trench Boring Trench Boring Trench Boring Trench Boring T
+ rench Boring 1" PVC Sch…\n\n• …arbelite\, Octaflute 24" x 24" x (De
+ pth) with rebar reinforcement per BWP specifications\; includes parkway/s
+ idewalk restoration Parkway Parkway Sidewalk Sidewalk Parkway Parkway Sid
+ ewalk Sidewalk Item / Quantity 4' deep 5' deep 4' deep 5' deep 4' deep 5'
+  deep 4' deep 5' deep 1-3 units $3\,881.90 $4\,061.91 $4\,810.54 $4\,95
+ …\n\n• …100% 0.0% 9.0% 14.0% 77.0% 100.0% Service Cabinets (m) — 
+ Contractor to provide per S-0459 Parkway Parkway Sidewalk Sidewalk Parkwa
+ y Parkway Sidewalk Sidewalk Item / Quantity 100 AMP 200 AMP 100 AMP 200 A
+ MP 100 AMP 200 AMP 100 AMP 200 AMP 1-2 units $4\,307.47 $4\,965.96 $4\,30
+ 7.47 $4\,965.96 $10\,886.13 $11\,543.38 $10\,886.13…\n\n• …% 52% 10
+ 0% 6.3% 9.4% 7.4% 77.0% 100.1% Pull Boxes — lid marked per BWP specs In
+ cludes 2.5' x 2.5' parkway/sidewalk/asphalt replacement Street/Alle Item 
+ / Quantity Parkway Sidewalk Street/Alley Parkway Sidewalk y 11"x21"x12" A
+ rmorcast AG1121B100\, skid- resistant bolt-down lid (p) — per BSL-403 [
+ Lids: AG1121CV0WBM6 / AG1…\n\n• …% 42.0% 58.0% 100.0% Concrete Inst
+ allation/Replacement (c) Per BWP Specifications Item / Quantity Parkway S
+ idewalk Parkway Sidewalk Concrete Square Foundation 24"x24"x6" — for se
+ rvice cabinets 1-2 units $2\,047.48 $2\,047.48 $3\,211.04 $3\,800.82 3-5 
+ units $1\,583.87 $1\,583.87 $2\,914.26 $3\,459.52 Above 5 units $1\,398.4
+ 4 $1\,…\n\n• …0.0% 0.0% 0.0% 100.0% 100.0% Foundation Core Drilling
+  Includes restoration: parkway with soil and grass\, sidewalk with concre
+ te\, alley/street with asphalt Alley/Stree Item / Quantity Parkway Sidewa
+ lk Alley/Street Parkway Sidewalk t 1-2 units $763.67 $799.48 $799.48 $955
+ .20 $1\,063.65 $1\,014.35 3-10 units $298.31 $334.1…\n\n• …0% 0.5% 
+ 0.6% 12.5% 86.4% 100.0% Abandon / Removal / Adjustments Restoration: park
+ way with soil and grass\, sidewalk with concrete\, alley/street with asph
+ alt Alley/Stree Item / Quantity Parkway Sidewalk Alley/Street Parkway Sid
+ ewalk t Remove Pull Box 1-2 units $1\,381.62 $1\,381.62 $1\,442.21 $1\,18
+ 8.52 $3\,782.85 $3\,519.95 3…\n\nAgenda: https://burbank.granicus.com/A
+ gendaViewer.php?view_id=2&event_id=5963\nMore: https://peoplesvisionzero.
+ org/urbanist-watch
+LOCATION:164 West Magnolia Boulevard\, Burbank\, California.
+URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963
+END:VEVENT
+BEGIN:VEVENT
+UID:burbank-event_id9774@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261201T104100
+DTEND;TZID=America/Los_Angeles:20261201T124100
+SUMMARY:Burbank: Landlord Tenant Commission
+DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/83815336927?pwd=cjdU
+ N0tFa1AxcERHL3hQSmU3aEl5QT09 · Meeting ID 838 1533 6927 · Passcode 6457
+ 47 · Call in (669) 444-9171\n\nTopics: Housing & transit-oriented develo
+ pment\n\n• 3. NEW LANDLORD-TENANT FORMS 2026-14 Tenant Form – Commiss
+ ioner Nahabedian and Gill Address: 1451 N Catalina St\, Burbank\, CA 9150
+ 5 Issue: Mediation regarding the reimbursement of utility charges for the
+  neighbor’s ADU.\n\nAgenda: https://burbank.granicus.com/AgendaViewer.p
+ hp?view_id=2&event_id=9774\nMore: https://peoplesvisionzero.org/urbanist-
+ watch
+LOCATION:1451 N Catalina St\, Burbank\, CA 91505 / https://burbankca.zoom.
+ us/j/83815336927?pwd=cjdUN0tFa1AxcERHL3hQSmU3aEl5QT09
+URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9774
+END:VEVENT
+BEGIN:VEVENT
+UID:glendale-10873@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261202T170000
+DTEND;TZID=America/Los_Angeles:20261202T190000
+SUMMARY:Glendale: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …squar
+ e-foot (SF) interior\, vacant lot into two parcels to allow the developme
+ nt of two new single-family dwelling units in the "R1- I" - (Low Density 
+ Residential) Zone\, Floor Area Ratio District I. Both Parcel A and Parcel
+  B will be a 7\,500 square-foot\, regularly shaped\, rectangular lot\, fr
+ onting Valley View Road. The…\n\nAgenda: https://glendaleca.primegov.co
+ m/Portal/Meeting?meetingTemplateId=41171\nMore: https://peoplesvisionzero
+ .org/urbanist-watch
+LOCATION:613 E. Broadway\, 2nd Floor
+URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41171
+END:VEVENT
+END:VCALENDAR

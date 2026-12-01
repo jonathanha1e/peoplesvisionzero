@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Lakewood
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lakewood-3917a43d-e5c@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261105T173044
+DTEND;TZID=America/Los_Angeles:20261105T193044
+SUMMARY:Lakewood: Committee Meeting
+DESCRIPTION:Join on Webex: https://signin.webex.com/join\n\nTopics: Bike l
+ anes & cycling\, Street safety & redesign\n\n• …on Of The Township Of
+  Lakewood\, County Of Ocean\, State Of New Jersey Authorizing The Townshi
+ p Of Lakewood Safe Routes To School Project And The Application For Safe 
+ Routes To School Funding To Make Infrastructure Improvements That Will Im
+ prove The Walking Environment For Students 1. 2026-362 Safe Sidewalk Gran
+ t Applica…\n\n• 2026-363 Resolution Of The Township Of Lakewood\, Cou
+ nty Of Ocean\, State Of New Jersey\, Authorizing The Approval To Submit A
+ n Award Extension For 2024-Bike-00003 - LA-2024 Bike Lakewood Township La
+ ke Carasaljo Bike Path 15 To The New Jersey Department Of Transportation\
+ n\n• 1. 2026-363 Resolution NJDOT Extention Lake Carasaljo Bike Path.pd
+ f E.18\n\n• 1. 2026-361 Resolution Shared Service Agreement For FY27 Ch
+ ild Restraint Grant Program.pdf 1. 2026-362 Safe Sidewalk Grant Applicati
+ on.pdf\n\n• 1. 2026-363 Resolution NJDOT Extention Lake Carasaljo Bike 
+ Path.pdf\n\nAgenda: https://pub-lakewood.escribemeetings.com/MeetingsCale
+ ndarView.aspx/Meeting?Id=3917a43d-e5cd-40a3-a167-643e02a9794c\nMore: http
+ s://peoplesvisionzero.org/urbanist-watch
+LOCATION:Virtual / https://signin.webex.com/join
+URL:https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Mee
+ ting?Id=3917a43d-e5cd-40a3-a167-643e02a9794c
+END:VEVENT
+END:VCALENDAR

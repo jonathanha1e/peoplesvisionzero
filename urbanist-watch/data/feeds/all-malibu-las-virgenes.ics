@@ -1,0 +1,288 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: All Malibu & Las Virgenes
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:malibu-2813@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261103T100000
+DTEND;TZID=America/Los_Angeles:20261103T120000
+SUMMARY:Malibu: November 3\, 2026 Special Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …or Ve
+ ry Limited Growth in Housing Stock – While many communities following a
+  disaster may see significant upzoning because of state housing laws\, th
+ at does not apply in Malibu. Malibu has strictly incentivized a like-for-
+ like rebuild of destroyed properties. There may be some modest additional
+  housing stock from an inc…\n\nAgenda: https://malibucity.org/AgendaCen
+ ter/ViewFile/Agenda/_11032026-2813\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:23825 Stuart Ranch Road
+URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11032026-2813
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-491@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T153000
+DTEND;TZID=America/Los_Angeles:20261104T173000
+SUMMARY:Westlake Village: Land Use Committee
+DESCRIPTION:Topics: Parking\n\n• …ovements include interior remodeling
+ \, new exterior openings and building façades\, new fence/gate\, revised
+  parking lot striping\, new concrete curbs\, and landscaping.\n\nAgenda: 
+ https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:31293\, 31283 Via Colinas
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491
+END:VEVENT
+BEGIN:VEVENT
+UID:malibu-2814@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T170000
+DTEND;TZID=America/Los_Angeles:20261104T190000
+SUMMARY:Malibu: November 4\, 2026 Regular Meeting
+DESCRIPTION:Topics: Parking\, Street safety & redesign\n\n• …up tablet
+ op exercise with school officials. He reported that the Pacific Coast Hig
+ hway (PCH) quick-build roundabout project\, led by the Public Works Depar
+ tment\, has been appealed and is expected to be considered by the\n\n• 
+ …n either January 26 or February 9. He expressed concern regarding the 
+ potential impacts of the project on traffic safety and emergency evacuati
+ on operations along PCH. He stated that emergency response agencies were 
+ not represented during the Planning Commission's meeting to discuss the p
+ roject in December and emphasiz…\n\n• …___ Public Safety Director D
+ ueñas updates regarding the General Plan Safety Element Update and the C
+ ity's Speed Safety Camera Program. She reported that staff are currently 
+ conducting interviews to select a vendor for the speed camera system and 
+ anticipates executing a contract within the coming month. She explained t
+ h…\n\n• …enforcement presence and traffic controls in the area are 
+ intended to enhance the safety of children and pedestrians. She also rela
+ yed concerns from female employees of who reportedly feel unsafe walking 
+ to their vehicles late at night due to inadequate lighting in the parking
+  lot. She stated that residents have reque…\n\n• …by the City Counc
+ il on Monday. She also reported that staff are finalizing a contract with
+  the vendor for speed cameras\, with the contract expected to go to the C
+ ity Council in March. Emergency Services Coordinator Flores reported that
+  in January\, Public Safety conducted Emergency Operations Center (EOC) t
+ raining for C…\n\n• …any years. She adds that she has advocated for
+  the installation of guardrails\, K-rails\, and other roadway safety impr
+ ovements where feasible\, and urged continued coordination among the mult
+ iple jurisdictions that are responsible for the canyon passages. She also
+  encouraged the City and partner agencies to pursue safety…\n\n• …p
+ orted that the traffic signal synchronization project is complete\, with 
+ related adaptive signal work and speed camera installation underway. She 
+ also discussed upcoming construction for Latigo Canyon Road retaining wal
+ l repairs and Westward Beach Road shoulder repairs\; ongoing and planned 
+ Pacific Coast Highway safety…\n\n• …n with the Fire Safety Liaisons
+  on Home Wildfire Assessments. Commissioner Aria asked whether an overhea
+ d pedestrian crossing had been considered as an alternative to an undergr
+ ound facility. Commissioner Aria also cited reports concerning potential 
+ safety hazards associated with underground crossings\, including one fr
+ …\n\nAgenda: https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042
+ 026-2814\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:
+URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814
+END:VEVENT
+BEGIN:VEVENT
+UID:calabasas-360@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Calabasas: City Council Special Meeting
+DESCRIPTION:Join on Zoom: https://cityofcalabasas.zoom.us/webinar/register
+ /WN_fETwlGydQlCCHHOMayrfLA · Meeting ID 863 9021 0128 · Passcode 775861
+  · Call in (669) 900-9128\n\nTopics: Housing & transit-oriented developm
+ ent\n\n• Provide direction on whether to pursue: (a) a comprehensive Ge
+ neral Plan update coordinated with the 7th Cycle RHNA process\; or (b) a 
+ focused Housing Element update with only the related amendments necessary
+  for legal compliance and internal consistency.\n\nAgenda: https://calaba
+ sas.primegov.com/Portal/Meeting?meetingTemplateId=1857\nMore: https://peo
+ plesvisionzero.org/urbanist-watch
+LOCATION:https://cityofcalabasas.zoom.us/webinar/register/WN_fETwlGydQlCCH
+ HOMayrfLA
+URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857
+END:VEVENT
+BEGIN:VEVENT
+UID:malibu-2822@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261116T143000
+DTEND;TZID=America/Los_Angeles:20261116T163000
+SUMMARY:Malibu: November 16\, 2026 Special Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Malibu C
+ ity Council Zoning Ordinance Revisions and Code Enforcement Subcommittee 
+ (ZORACES) Special Meeting Agenda Monday\, November 16\, 2026 2:30 P.M. Ci
+ ty Hall – Multipurpose Room 23825 Stuart Ranch Road Mayor Pro Tem Steve
+  Uhring Councilmember Marianne Riggins Call to Order Roll Call Report on 
+ Posting of the Agenda –…\n\n• Zoning Ordinance Revisions and Code E
+ nforcement Subcommittee November 16\, 2026 Special Meeting Page 2 of 2 3.
+  New Business\n\n• …ior Colors\, Materials\, and Non-Glare Glass) Rec
+ ommended Action: Review the proposed interpretation to the Zoning Code (M
+ alibu Municipal Code [MMC] Title 17) to ensure that scenic resource prote
+ ctions in the General Plan and MMC are implemented for types of developme
+ nt exempt from a Coastal Development Permit (CDP) and…\n\n• Zoning Or
+ dinance Revisions & Code Enforcement Subcommittee Meeting 11-16-26 Item 3
+ .A. Zoning Ordinance Revisions and Code Enforcement Subcommittee Agenda R
+ eport To: Councilmember Riggins and Mayor Pro Tem Uhring Prepared by: Tyl
+ er Eaton\, AICP\, Assistant Community Development Director and Joseph Smi
+ th\, AICP\, Contract Pr…\n\n• …ccupancy inspection (MMC Section 17.
+ 04.040). Later changes to colors or materials would be reviewed under Zon
+ ing Code Policy 2 (Substantial Conformance). General Plan and MMC Referen
+ ces Authority for implementing the City’s scenic resource protection re
+ quirements is provided in the General Plan and MMC\, as summarized b…\n
+ \n• …terpretation to be presented to the Planning Commission (or City
+  Council) for adoption. Attachment: Draft Zoning Code Interpretation 16 P
+ age 5 of 5 Item No. 3.A.\n\n• DRAFT Zoning Code Interpretation (Interpr
+ etation of the provisions of the Malibu Municipal Code as approved by the
+  Planning Commission of the City of Malibu) Number: _ 16__ Dated: _XXXXXX
+ X XX\, 2026____ Amended: _______________ Community Development Director: 
+ Yolanda Bundy Planning Manager: Tyler Eaton\, Assistant Commun…\n\nAgen
+ da: https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:23825 Stuart Ranch Road
+URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-495@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T183000
+DTEND;TZID=America/Los_Angeles:20261118T203000
+SUMMARY:Westlake Village: City Council
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
+  ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Housing & transit-
+ oriented development\n\n• …AN ORDINANCE AMENDING SECTIONS 9.14.070 AN
+ D 9.14.080 OF THE WESTLAKE VILLAGE MUNICIPAL CODE PERTAINING TO ACCESSORY
+  DWELLING UNITS\; ORDINANCE NO. 318-26 - Introduce Ordinance No. 318-26 b
+ e by title only\, that the full reading of the ordinance be waived\, dete
+ rmine that the ordinance is exempt from the California Environ…\n\nAgen
+ da: https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:30 31200 Oak Crest Drive / https://us02web.zoom.us/j/82426409976
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-497@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261119T153000
+DTEND;TZID=America/Los_Angeles:20261119T173000
+SUMMARY:Westlake Village: Public Safety Committee
+DESCRIPTION:Topics: Street safety & redesign\n\n• 4. Lindero Canyon Comp
+ lete Street Project – Staff to provide a project update and seek design
+  direction.\n\nAgenda: https://wlv.org/AgendaCenter/ViewFile/Agenda/_1119
+ 2026-497\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:31200 Oak Crest Drive
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497
+END:VEVENT
+BEGIN:VEVENT
+UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Malibu: PDF
+DESCRIPTION:Topics: Street safety & redesign\n\n• 4. Item 1B4 Cooperativ
+ e Agreement with the State of California for the Pedestrian Crossing at M
+ alibu Seafood Project Documents: CC261123_ITEM 1B4.PDF\n\nAgenda: https:/
+ /malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823\nMore: https:
+ //peoplesvisionzero.org/urbanist-watch
+LOCATION:
+URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
+END:VEVENT
+BEGIN:VEVENT
+UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261201T170000
+DTEND;TZID=America/Los_Angeles:20261201T190000
+SUMMARY:Calabasas: City Council Special Meeting
+DESCRIPTION:Join on Zoom: https://cityofcalabasas.zoom.us/webinar/register
+ /WN_mqKIjErJTOmKdtLWVFM59g · Meeting ID 862 0829 2176 · Passcode 290432
+  · Call in (669) 900-9128\n\nTopics: Parking\, Street safety & redesign\
+ n\n• Introduce and conduct the first reading\, waiving reading of the f
+ ull text\, of Ordinance No. 2026-430\, adding Chapter 10.06 (Speed Limits
+ ) and amending Chapter 10.08 (Preferential Parking) of Title 10 of the Ca
+ labasas Municipal Code.\n\nAgenda: https://calabasas.primegov.com/Portal/
+ Meeting?meetingTemplateId=1845\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:https://cityofcalabasas.zoom.us/webinar/register/WN_mqKIjErJTOmKd
+ tLWVFM59g
+URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
+ ear 2025-2026 Report (CC1) - Advance
+DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
+  & redesign\n\n• …pital assets and park land acquisition. • General
+  Government Capital Facilities - government buildings. • Sidewalk and P
+ edestrian Safety Facilities - sidewalk construction\, pedestrian path lig
+ hting\, and pedestrian hybrid beacons. • Intelligent Transportation Sys
+ tem Masterplan - traffic signal controllers\, Advanced Traf…\n\n• 6. 
+ The construction or addition of an accessory dwelling unit.\n\n• …an 
+ be collected on qualifying projects. Summary of Maximum Allowable Fees pe
+ r Square Foot Parks & General Sidewalk & Intelligent Police Parkways Gove
+ rnment Pedestrian Transportation Protection Safety System Facilities Resi
+ dential Uses (per square foot) Multifamily $16.777 $1.471 $3.886 $0.094 $
+ 0.106 Non-Residential Use…\n\nAgenda: https://wlv.org/AgendaCenter/View
+ File/Agenda/_12022026-498\nMore: https://peoplesvisionzero.org/urbanist-w
+ atch
+LOCATION:
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261202T183000
+DTEND;TZID=America/Los_Angeles:20261202T203000
+SUMMARY:Westlake Village: City Council (Special Meeting)
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
+  ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Parking\, Street s
+ afety & redesign\n\n• …RVEMENTS SUCH AS INTERIOR REMODELING\, NEW EXT
+ ERIOR OPENINGS AND BUILDING FACADES\, NEW FENCE/GATE\, REVISED PARKING LO
+ T STRIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKI
+ NG GARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MON
+ THLY IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department…\n\n• 2
+ . LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IMPROVEMENTS PROJECT - AMENDMENT
+  NO. 1 TO THE PROFESSIONAL SERVICES AGREEMENT WITH STANTEC CONSULTING SER
+ VICES - Approve Amendment No. 1 to the Professional Services Agreement wi
+ th Stantec Consulting Services for professional engineering services for 
+ the Lakeview Canyon Road Pe…\n\nAgenda: https://wlv.org/AgendaCenter/Vi
+ ewFile/Agenda/_12022026-501\nMore: https://peoplesvisionzero.org/urbanist
+ -watch
+LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
+ eb.zoom.us/j/82426409976
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
+END:VEVENT
+BEGIN:VEVENT
+UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Malibu: PDF
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 8. Item 
+ 5A Local Coastal Program Amendment No. 25-003 / Housing Element Implement
+ ation Code Amendments Documents: PC261207_ITEM 5A.PDF\n\nAgenda: https://
+ malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:3822 Cross Creek Road
+URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831
+END:VEVENT
+END:VCALENDAR

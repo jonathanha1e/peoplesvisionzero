@@ -23,4 +23,49 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81081618471 · Call in
+  (669) 444-9171\n\nTopics: Housing & transit-oriented development\, Trans
+ it & bus lanes\n\n• 4. Future Plans. a. Should we ask Council Member Pa
+ dilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD 
+ Captain for January or February. c. Van Nuys Airport is processing lease 
+ agreements even before rezoning issues are heard by City Planning.\n\n•
+  12. PLUM Committee report a. Concerns related to Draft SE Valley Communi
+ ty Plan Update. b. Concerns related to Sepulveda Transit Corridor propose
+ d options for location of Management and Storage Facility (MSF) c. Input 
+ regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 
+ 13. Dalilah report on East Va…\n\nAgenda: http://ens.lacity.org/ensnc/v
+ annuysnc/ensncvannuysnc808201778_12022026.pdf\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/81081618471
+URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
+ .pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-1010083@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81081618471 · Call in
+  (669) 444-9171\n\nTopics: Housing & transit-oriented development\, Trans
+ it & bus lanes\n\n• 4. Future Plans. a. Should we ask Council Member Pa
+ dilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD 
+ Captain for January or February. c. Van Nuys Airport is processing lease 
+ agreements even before rezoning issues are heard by City Planning.\n\n•
+  12. PLUM Committee report a. Concerns related to Draft SE Valley Communi
+ ty Plan Update. b. Concerns related to Sepulveda Transit Corridor propose
+ d options for location of Management and Storage Facility (MSF) c. Input 
+ regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 
+ 13. Dalilah report on East Va…\n\nAgenda: https://lacity.gov/government
+ /subscribe-agendas\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/81081618471
+URL:https://lacity.gov/government/subscribe-agendas
+END:VEVENT
 END:VCALENDAR

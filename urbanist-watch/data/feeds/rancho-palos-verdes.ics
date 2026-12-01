@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Rancho Palos Verdes
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ranchopalosverdes-clip_id5091@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261105T180000
+DTEND;TZID=America/Los_Angeles:20261105T200000
+SUMMARY:Rancho Palos Verdes: City Council Meeting
+DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
+ ike lanes & cycling\n\n• …lan thereby consolidating and updating the 
+ Trails Network Plan (1984)\, Conceptual Trails Plan\, Conceptual Bikeways
+  Plan\, and Preserve Public Use Master Plan into one planning document. A
+ genda Report PowerPoint Presentation\n\nAgenda: https://rpv.granicus.com/
+ AgendaViewer.php?view_id=1&clip_id=5091\nMore: https://peoplesvisionzero.
+ org/urbanist-watch
+LOCATION:https://rpvca.zoom.us/j/81973489719
+URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091
+END:VEVENT
+BEGIN:VEVENT
+UID:ranchopalosverdes-clip_id5095@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T184500
+DTEND;TZID=America/Los_Angeles:20261118T204500
+SUMMARY:Rancho Palos Verdes: City Council Meeting
+DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: P
+ arking\n\n• …uthorize waiving the following fees totaling $2\,727: a.
+  Special Event Permit fee of $257\, b. Civic Center parking lot fee of $4
+ 23\, c. Point Vicente Interpretive Center (PVIC) parking fee of $423\, d.
+  PVIC lawn fee of $1\,624 at $203 per hour for 8 hours\; and\, 3) Approve
+  a Revenue appropriation of donated proceeds resulti…\n\nAgenda: https:
+ //rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:https://rpvca.zoom.us/j/81973489719
+URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095
+END:VEVENT
+BEGIN:VEVENT
+UID:ranchopalosverdes-event_id3139@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261130T174000
+DTEND;TZID=America/Los_Angeles:20261130T194000
+SUMMARY:Rancho Palos Verdes: City Council Meeting
+DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
+ ike lanes & cycling\, Street safety & redesign\n\n• …ntribution)\, $9
+ 15 (CDBG)\, $1\,044\,999 (Capital Infrastructure Program)\, $467\,501 (Fe
+ deral Grants)\, $3\,117 (Bicycle/Pedestrian Access)\, and $38\,703 (Measu
+ re W)\; and b. Increasing FY 2026-27 Revised Budget for the same amounts 
+ listed in 2(a). 3) Approve Continuing Appropriations for previously appro
+ ved projects (started b…\n\nAgenda: https://rpv.granicus.com/AgendaView
+ er.php?view_id=1&event_id=3139\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:https://rpvca.zoom.us/j/81973489719
+URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3139
+END:VEVENT
+END:VCALENDAR

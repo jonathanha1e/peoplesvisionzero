@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Palos Verdes Estates
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:palosverdesestates-clip_id2352@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261112T184500
+DTEND;TZID=America/Los_Angeles:20261112T204500
+SUMMARY:Palos Verdes Estates: Parklands Committee Meeting
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• 3. PC-
+ 610-26\; APPLICATION PLANT TWO UNDESIGNATED STREET TREES ADJACENT TO 2416
+  VIA RAMON\n\nAgenda: https://pvestates.granicus.com/AgendaViewer.php?vie
+ w_id=1&clip_id=2352\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:340 Palos Verdes Drive
+URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2352
+END:VEVENT
+BEGIN:VEVENT
+UID:palosverdesestates-clip_id2353@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T180000
+DTEND;TZID=America/Los_Angeles:20261117T200000
+SUMMARY:Palos Verdes Estates: Planning Commission Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …e ado
+ pting Zoning Text Amendment to amend the Palos Verdes Estates Municipal C
+ ode Chapter 18.45 Accessory Dwelling Units regarding Accessory Dwelling U
+ nits (ADU) and Junior Accessory Units (JADU) to comply with recent change
+ s in states law and finding the action to be statutorily exempt from CEQA
+  under Section 21080.17…\n\n• …adopt the proposed Ordinance No. 774
+  amending Palos Verdes Estates Municipal Code Chapter 18.45 Accessory Dwe
+ lling Units regarding accessory dwelling units (ADUs) and junior accessor
+ y dwelling units (JADUs) to comply with recent changes in state law and f
+ ind that the adoption of the proposed ordinance is statutorily ex…\n\nA
+ genda: https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=
+ 2353\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:340 Palos Verdes Drive
+URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2353
+END:VEVENT
+BEGIN:VEVENT
+UID:palosverdesestates-clip_id2354@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261124T183000
+DTEND;TZID=America/Los_Angeles:20261124T203000
+SUMMARY:Palos Verdes Estates: Regular City Council Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85399749482 · Meeting
+  ID 853 9974 9482 · Call in (669) 900-9128\n\nTopics: Housing & transit-
+ oriented development\n\n• …NG ZONING TEXT AMENDMENT (ZTA-003-26) TO A
+ MEND PLOS VERDES ESTATES MUNICIPAL CODE CHAPTER 18.45 ACCESSORY DWELLING 
+ UNITS REGARDING ACCESSORY DWELLING UNITS (ADU) AND JUNIOR ACCESSORY DWELL
+ ING UNITS (JADU) TO COMPLY WITH RECENT CHANGES IN STATE LAW AND FINDING T
+ HE ACTION TO BE SATISFACTORILY EXEMPT FROM CEQA UNDER SECTI…\n\n• …
+ OF THE CITY OF PALOS VERDES ESTATES AMENDING PALOS VERDES ESTATES MUNICIP
+ AL CODE CHAPTER 18.45 (ACCESSORY DWELLING UNITS) REGARDING ACCESSORY DWEL
+ LING UNITS (ADU) AND JUNIOR ACCESSORY DWELLING UNITS (JADU) AND FINDING T
+ HE ORDINANCE TO BE EXEMPT FROM CEQA." AND b. Find that the adoption of th
+ e proposed ordinances are st…\n\nAgenda: https://pvestates.granicus.com
+ /AgendaViewer.php?view_id=1&clip_id=2354\nMore: https://peoplesvisionzero
+ .org/urbanist-watch
+LOCATION:340 Palos Verdes Drive / https://us02web.zoom.us/j/85399749482
+URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2354
+END:VEVENT
+END:VCALENDAR

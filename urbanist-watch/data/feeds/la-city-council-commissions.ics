@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -76,7 +76,7 @@ URL:http://ens.lacity.org/pln/cityplnagenda/plncityplnagenda285201776_1210
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-725539@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission

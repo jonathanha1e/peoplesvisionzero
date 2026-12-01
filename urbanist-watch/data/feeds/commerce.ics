@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Commerce
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:commerce-4714@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261103T180000
+DTEND;TZID=America/Los_Angeles:20261103T200000
+SUMMARY:Commerce: Planning Commission
+DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_NSOFht
+ i2QVC_mM_Zme83Mg\n\nTopics: Housing & transit-oriented development\n\n•
+  Legislative Rezone\n\n• ORD 2811: AN ORDINANCE REPEALING AND REENACTIN
+ G THE CITY OF COMMERCE CITY OFFICIAL ZONING MAP AND REZONING PROPERTIES T
+ HEREBY.\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?LEGID
+ =4714&GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://peopl
+ esvisionzero.org/urbanist-watch
+LOCATION:Council Chambers\, 7887 E. 60th Ave Commerce City\, CO 80022. Thi
+ s hybrid meeting can be viewed on the cities YouTube Channel and the publ
+ ic can participate by registering at: https://c3gov.zoom.us/webinar/regis
+ ter/WN_NSOFhti2QVC_mM_Zme83Mg / https://c3gov.zoom.us/webinar/register/WN
+ _NSOFhti2QVC_mM_Zme83Mg
+URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4714&GID=213&G=
+ 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
+END:VEVENT
+BEGIN:VEVENT
+UID:commerce-4660@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261116T180000
+DTEND;TZID=America/Los_Angeles:20261116T200000
+SUMMARY:Commerce: City Council
+DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_jqdmfL
+ q9SyKZVYKAxcKWaw\n\nTopics: Housing & transit-oriented development\, Stre
+ et safety & redesign\n\n• AN ORDINANCE AMENDING THE 2026 BUDGET OF THE 
+ CITY OF COMMERCE CITY\, COLORADO BY THE RECOGNITION OF GRANT FUNDING IN T
+ HE AMOUNT OF $45\,000 FROM THE DEPARTMENT OF LOCAL AFFAIRS TO DEVELOP PRE
+ -APPROVED ACCESSORY DWELLING UNIT PLANS AND THE AUTHORIZATION OF THE EXPE
+ NDITURE THEREOF\n\n• AN ORDINANCE AMENDING THE ZONING ORDINANCE AND ZON
+ ING MAP OF THE CITY OF COMMERCE CITY\, COLORADO BY REZONING THE PROPERTIE
+ S GENERALLY LOCATED AT THE SOUTHWEST CORNER OF EAST 52 AVENUE AND IVY STR
+ EET FROM MEDIUM INTENSITY INDUSTRIAL ZONING DISTRICT (I-2) TO HIGH INTENS
+ ITY INDUSTRIAL ZONING DISTRICT (I-3) AS DEFINED BY T…\n\n• A RESOLUTI
+ ON DECLARING SUPPORT OF PUBLIC ART INSTALLATION FOR 96TH AVENUE PEDESTRIA
+ N UNDERPASS\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?L
+ EGID=4660&GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://p
+ eoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers\, 7887 E 60th Ave\, Commerce City\, CO 80022. Th
+ e meeting will also be conducted in a hybrid format via Zoom. Registratio
+ n link: https://c3gov.zoom.us/webinar/register/WN_jqdmfLq9SyKZVYKAxcKWaw 
+ / https://c3gov.zoom.us/webinar/register/WN_jqdmfLq9SyKZVYKAxcKWaw
+URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4660&GID=213&G=
+ 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
+END:VEVENT
+END:VCALENDAR

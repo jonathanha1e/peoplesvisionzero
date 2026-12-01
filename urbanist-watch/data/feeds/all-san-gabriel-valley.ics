@@ -24,8 +24,447 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:diamondbar-1354@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261103T183000
+DTEND;TZID=America/Los_Angeles:20261103T203000
+SUMMARY:Diamond Bar: City Council Meeting
+DESCRIPTION:Topics: Parking\n\n• …ica Recycles Day - November 14\, 202
+ 6\, 9:00 a.m. - 12:00 p.m.\, South Coast Air Quality Management District 
+ Parking Lot\, 21865 Copley Dr. 5.9 Windmill Lighting Ceremony - November 
+ 14\, 2026\, 5:00 - 6:00 p.m.\, Intersection of Diamond Bar Blvd. and Gran
+ d Ave. _________________________________________________________________
+ …\n\nAgenda: https://diamondbarca.portal.civicclerk.com/event/1354/file
+ s\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\, 
+ Diamond Bar
+URL:https://diamondbarca.portal.civicclerk.com/event/1354/files
+END:VEVENT
+BEGIN:VEVENT
+UID:irwindale-1271@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T180000
+DTEND;TZID=America/Los_Angeles:20261104T200000
+SUMMARY:Irwindale: Parks & Recreation Commission Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83373897360 · Meeting
+  ID 833 7389 7360 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• …or residents in need. Special thanks to Sandro Olivares 
+ and Jose Marin for taking the lead on pouring the sidewalk at the new lib
+ rary to prevent foot traffic through the planters—your work is greatly 
+ appreciated! Attachments: None Page 17 of 47\n\nAgenda: https://irwindale
+ ca.portal.civicclerk.com/event/1271/files\nMore: https://peoplesvisionzer
+ o.org/urbanist-watch
+LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
+ tps://us02web.zoom.us/j/83373897360
+URL:https://irwindaleca.portal.civicclerk.com/event/1271/files
+END:VEVENT
+BEGIN:VEVENT
+UID:baldwinpark-544@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T190000
+DTEND;TZID=America/Los_Angeles:20261104T210000
+SUMMARY:Baldwin Park: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
+ \nTopics: Housing & transit-oriented development\n\n• 5. Appeal from Pl
+ anning Commission denial of a project for development of a 5.22-acre prop
+ erty for a multi-family residential project comprised of 20 two-story bui
+ ldings and totaling 104 townhome apartment units. The project\, if approv
+ ed\, would require a General Plan Amendment\, Zone Change\, Design Review
+ \, and Administr…\n\n• …Adopt Resolution No. 2026-030 APPROVING THE
+  PROJECT FOR THE CONSTRUCTION OF 104 TOWNHOME APARTMENT UNITS\, GENERAL P
+ LAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SPACE TO RESID
+ ENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FROM OPEN SPACE (OS) TO HIGH-
+ DENSITY RESIDENTIAL (R-3)\, AN ADMINISTRATIVE ADJUSTMENT TO A…\n\n• C
+ . Adopt Resolution No. 2026-031 AMENDING THE LAND USE DESIGNATION IN THE 
+ GENERAL PLAN FROM OPEN SPACE TO MULTI-FAMILY RESIDENTIAL FOR THE PROPERTY
+  LOCATED AT 1314 LEBORGNE AVENUE\, ASSESSOR PARCEL NOS. 8558- 023-905\, 8
+ 558-023-910\, AND 8558-015-900.\n\n• …adopt Resolution No. 2026-032 D
+ ENYING THE PROJECT FOR THE CONSTRUCTION OF 104 TOWNHOME APARTMENT UNITS\,
+  A GENERAL PLAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SP
+ ACE TO MULTI-FAMILY RESIDENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FROM
+  OPEN SPACE (OS) TO HIGH-DENSITY RESIDENTIAL (R-3)\, AN ADMINISTRATIVE AD
+ …\n\nAgenda: https://baldwinparkca.portal.civicclerk.com/event/544/file
+ s\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:4640 Maine Ave.\, Baldwin Park Performing Art Center\, Baldwin Pa
+ rk / https://baldwinparkca.zoomgov.com/j/1654054143
+URL:https://baldwinparkca.portal.civicclerk.com/event/544/files
+END:VEVENT
+BEGIN:VEVENT
+UID:claremont-2260@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T190000
+DTEND;TZID=America/Los_Angeles:20261104T210000
+SUMMARY:Claremont: Community and Human Services Commission
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• SEMI-A
+ NNUAL REPORTING OF URBAN FOREST ACTIVITIES: JANUARY-JUNE 2026\n\nAgenda: 
+ https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2260&GID=453&G=
+ FC08F05C-69D9-462D-A515-E7142BC634E7\nMore: https://peoplesvisionzero.org
+ /urbanist-watch
+LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711
+URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2260&GID=453
+ &G=FC08F05C-69D9-462D-A515-E7142BC634E7
+END:VEVENT
+BEGIN:VEVENT
+UID:templecity-172@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T190000
+DTEND;TZID=America/Los_Angeles:20261104T210000
+SUMMARY:Temple City: Regular Meeting Agenda (PDF)
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
+  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Parking\, Street s
+ afety & redesign\n\n• …OVERNIGHT PARKING ENFORCEMENT DURING THE HOLID
+ AY SEASON The City Council is requested to relax overnight permit parking
+  enforcement during the Thanksgiving and Christmas holiday season. Recomm
+ endation: Relax overnight permit parking enforcement from 12:00 a.m. on S
+ unday\, November 22\, 2026\, to 11:59 p.m. on Sunday\, Nov…\n\n• F. L
+ AS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro Tem Chen and Counc
+ ilmember Yu) – Formed 5/16/23\n\nAgenda: https://templecity.us/AgendaCe
+ nter/ViewFile/Agenda/_11042026-172\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
+ b.zoom.us/j/82314933364
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11042026-172
+END:VEVENT
+BEGIN:VEVENT
+UID:rosemead-clip_id3696@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261105T190000
+DTEND;TZID=America/Los_Angeles:20261105T210000
+SUMMARY:Rosemead: Traffic Commission Meeting
+DESCRIPTION:Join on Zoom: https://zoom.us/j/87382231729 · Meeting ID 873 
+ 8223 1729 · Passcode 710971 · Call in (669) 900-9128\n\nTopics: Street 
+ safety & redesign\n\n• A. CITY’S SPEED HUMP POLICY UPDATE SUMMARY In 
+ response to the Council’s direction\, staff conducted a review of the p
+ olicy and identified several proposed modifications intended to provide g
+ reater flexibility while maintaining appropriate engineering and safety c
+ onsiderations. Staff Report 5. COMMISSIONER REPORTS\n\nAgenda: https://ci
+ tyofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id=3696\nMore: 
+ https://peoplesvisionzero.org/urbanist-watch
+LOCATION:8838 E. Valley Boulevard / https://zoom.us/j/87382231729
+URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id
+ =3696
+END:VEVENT
+BEGIN:VEVENT
+UID:alhambra-1657@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Alhambra: City Council
+DESCRIPTION:Join on Zoom: https://cityofalhambra-org.zoom.us/j/89728524160
+ ?pwd=FywrmCCa1W2HJlly0sTXiDyUvAtwyf.1 · Meeting ID 897 2852 4160 · Pass
+ code 278338 · Call in (877) 853-5257\n\nTopics: Bike lanes & cycling\, S
+ treet safety & redesign\, Transit & bus lanes\n\n• …tics. The Develop
+ ment Agreement includes: 1. A Community Benefits Plan with a landscaped c
+ ommunity plaza\, streetscape improvements\, and a flexible creative space
+  managed by a non-profit hosting at least 12 annual events\, supported by
+  a $150\,000 startup fund. Failure to meet event minimums triggers penalt
+ ies or City tak…\n\n• 14. ACCEPTANCE OF GRANT FUNDS FROM THE LOS ANGE
+ LES METROPOLITAN TRANSPORTATION UNDER MEASURE M ACTIVE TRANSPORTATION (MA
+ T) FOR BIKE ALHAMBRA PHASE 1 — F2M22–33\,F2M26-18\, M2M26–170 On Ma
+ rch 11\, 2024\, the City Council adopted the “Walk\, Bike\, Move Alhamb
+ ra!” Bicycle and Pedestrian Improvement Plan (ATP Plan)\, setting a l
+ …\n\nAgenda: https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_1
+ 1092026-1657\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:111 South First Street / https://cityofalhambra-org.zoom.us/j/897
+ 28524160?pwd=FywrmCCa1W2HJlly0sTXiDyUvAtwyf.1
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11092026-1657
+END:VEVENT
+BEGIN:VEVENT
+UID:sangabriel-1592@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261109T183000
+DTEND;TZID=America/Los_Angeles:20261109T203000
+SUMMARY:San Gabriel: 11/9/2026 Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …CANT:
+  CITY OF SAN GABRIEL The proposed project is a Zone Text Amendment (ZTA26
+ -002) to amend Chapter 153 (Zoning Code) of the San Gabriel Municipal Cod
+ e relating to the Historic Preservation and Cultural Resource Ordinance. 
+ This project is exempt from the requirements of California Environmental 
+ Quality Act (CEQA)\, pur…\n\nAgenda: https://sangabrielcity.com/AgendaC
+ enter/ViewFile/Agenda/_11092026-1592\nMore: https://peoplesvisionzero.org
+ /urbanist-watch
+LOCATION:425 South Mission Drive San Gabriel\, California 91776
+URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11092026-1592
+END:VEVENT
+BEGIN:VEVENT
+UID:industry-299@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T113000
+DTEND;TZID=America/Los_Angeles:20261110T133000
+SUMMARY:Industry: Planning Commission
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\, Street safety & redesign\n\n• …to the existing wa
+ ter tank\, the Project Site contains a well known as “Well 2A”\, and 
+ is improved with two parking spaces\, and landscaping around the perimete
+ r. The El Monte portion of the Bassett Reservoir has additional water tre
+ atment infrastructure that supports the overall operations as a water tre
+ atment facility.…\n\n• …in supporting the economic viability of the
+  San Gabriel Valley through the management of water resources. Zoning Cod
+ e Consistency: The Project Site has an Industrial (M) zoning designation\
+ , and pursuant to Section 17.16.025.11 of the City’s Code\, the operati
+ ons base of a utility is permitted in the Industrial Zone with…\n\n• 
+ …cape Coverage 12% 12.2% Yes Required 21\,850 sf 22\,214 sf Minimum Dri
+ ve Aisle Width 26’ 26-30’ Yes Minimum Parking Spaces 1 2 Yes Building
+  Coverage: Per Section 17.36.060.W of the City’s Code\, the maximum lot
+  coverage permitted on any lot or parcel of land for industrial zoned sit
+ es consisting of sixty thousand square f…\n\n• parking space. There a
+ re two existing parking spaces at the Project Site\, therefore parking re
+ quirements are met. Access to the Project site will continue from Gilman 
+ Road to the west\, through an existing chain link gate and via the access
+  drive aisles that currently connect the existing wells and tanks. It is 
+ anticipa…\n\n• …h a program\, plan\, or ordinance\, or policy addre
+ ssing the circulation system\, including transit\, roadway\, bicycle\, an
+ d pedestrian facilities. As set forth below\, conditions of approval are 
+ incorporated to prevent the Project from having any adverse effects on th
+ e public health\, safety\, and general welfare of neighborin…\n\n• 
+ …other than during installation and for periodic maintenance. Per Secti
+ on 17.36.060.K of the City’s Code\, parking spaces must be provided for
+  every building. As set forth above\, the Property is developed with a 38
+ 8 square foot building\, which requires one parking space. There are two 
+ existing parking spaces at the Proj…\n\n• …ts of the Industry Munic
+ ipal Code and Industry General Plan. The proposed water tank conforms wit
+ h City’s Zoning Code because the Project complies with all development 
+ standards regarding building setbacks\, building height\, parking\, acces
+ s\, and landscaping. The setbacks will remain within zoning limitations. 
+ Further\, a…\n\nAgenda: https://industryca.portal.civicclerk.com/event/
+ 299/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:15651 Mayor Dave Way
+URL:https://industryca.portal.civicclerk.com/event/299/files
+END:VEVENT
+BEGIN:VEVENT
+UID:claremont-2254@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T183000
+DTEND;TZID=America/Los_Angeles:20261110T203000
+SUMMARY:Claremont: City Council
+DESCRIPTION:Join on Zoom: https://zoom.us/j/256208090 · Meeting ID 256 20
+  8090 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\n\n
+ • …evard Southern CA Gas Company Easement Through City Right-of-Way a
+ t 1700 Danbury Road Claremont Boulevard Complete Streets Project - Foothi
+ ll Blvd. to 9th Street Agreement for Gold Line Extension Engineering Supp
+ ort Services Agreement for Colby Circle Storm Drain Improvement Project C
+ ontract for Citywide Street Sweepin…\n\nAgenda: https://claremontca.leg
+ istar.com/MeetingDetail.aspx?LEGID=2254&GID=453&G=FC08F05C-69D9-462D-A515
+ -E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
+ ps://zoom.us/j/256208090
+URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2254&GID=453
+ &G=FC08F05C-69D9-462D-A515-E7142BC634E7
+END:VEVENT
+BEGIN:VEVENT
+UID:montereypark-3321@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T183000
+DTEND;TZID=America/Los_Angeles:20261110T203000
+SUMMARY:Monterey Park: Planning Commission Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …anges
+  occur which are not otherwise exempt. The project proposes the conversio
+ n of an existing four-unit\, multi-family dwelling structure into four co
+ ndominiums. The Project also includes interior remodeling\, exterior fini
+ sh updates\, and like-for-like window replacements\, which qualify as min
+ or alterations to an existi…\n\nAgenda: https://montereyparkca.portal.c
+ ivicclerk.com/event/3321/files\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
+ ark
+URL:https://montereyparkca.portal.civicclerk.com/event/3321/files
+END:VEVENT
+BEGIN:VEVENT
+UID:alhambra-1655@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Alhambra: Design Review Board
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\, Par
+ klets\, outdoor dining & public space\n\n• …nt: Seongjun Park • Req
+ uest: This is an application for the construction of a new 325 SF detache
+ d covered outdoor dining patio in the rear parking lot of an existing res
+ taurant known as “Kopan Sushi & Ramen.” • Recommended Action: APPRO
+ VE. The proposed project is approved without conditions. MOTION: • Move
+ d to approve…\n\n• …P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT 
+ Drawing Scale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUI
+ LDING "A" - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY
+ / PATIOS F.H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING "B" - CSC PACE
+  ADULT DAYCARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…\n\nAgenda: https:
+ //cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655\nMore: h
+ ttps://peoplesvisionzero.org/urbanist-watch
+LOCATION:111 South First Street
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655
+END:VEVENT
+BEGIN:VEVENT
+UID:covina-a0ea7e0d-2e0@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Covina: Planning Commission Regular Meeting
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• …bli
+ sh a food hall within an existing 7\,500-square-foot commercial building\
+ , including a 2\,750-square-foot outdoor dining area featuring four (4) A
+ irstream trailers\, approval of a “Type 47” ABC license for the onsit
+ e sale and service of beer\, wine\, and distilled spirits\, and associate
+ d site improvements\, located at 138-…\n\nAgenda: https://pub-covinaca.
+ escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a0ea7e0d-2e0a-48
+ e9-a881-2e68f61e6070\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:125 E. College Street\, Covina\, California \, Council Chamber of
+  City Hall
+URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
+ ting?Id=a0ea7e0d-2e0a-48e9-a881-2e68f61e6070
+END:VEVENT
+BEGIN:VEVENT
+UID:duarte-664@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Duarte: Joint City Council/Financing/Housing Authorities Regular M
+ eeting | 6:00 PM Closed Session
+DESCRIPTION:Join on Zoom: https://zoom.us/j/82437395412 · Meeting ID 824 
+ 3739 5412 · Call in (646) 558-8656\n\nTopics: Housing & transit-oriented
+  development\, Street safety & redesign\, Transit & bus lanes\n\n• A. G
+ eneral Plan Amendment (GPA) 26-01\; A City-initiated request to amend the
+  Safety Element of the General Plan updating phrasing related to Duarte
+ ’s 2020 Hazard Mitigation Plan (HMP) to reflect the recent adoption of 
+ the newest HMP (adopted in 2026) Recommended Action: Approve Resolution N
+ o. 26-30 approving General Pl…\n\n• …ion of Discontinuation of the 
+ Duarte EBus and Award of Contract to Via Transportation\, Inc. for On-Dem
+ and Microtransit Service Recommended Action: 1) Request that Foothill Tra
+ nsit initiate the process to discontinue Line 861 (Duarte EBus) and autho
+ rize the City Manager to terminate the City’s Memorandum of Understandi
+ n…\n\n• …enance Services Agreement with Precision Concrete Cutting 
+ in the amount of $34\,728 to expand the scope of sidewalk repairs to incl
+ ude City Parks & Facilities.\n\nAgenda: https://duarteca.portal.civiccler
+ k.com/event/664/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chambers\, 1600 Huntington Drive\, Duarte / https://
+ zoom.us/j/82437395412
+URL:https://duarteca.portal.civicclerk.com/event/664/files
+END:VEVENT
+BEGIN:VEVENT
+UID:elmonte-1434@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:El Monte: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
+ • …ne ending in September of 2026. The project consists of a 5-story 
+ building\, 212 units\, and a subterranean parking lot. There’s 3200 sq 
+ ft of open space in the center courtyard. This area features a podium dec
+ k with sunshades\, BBQ facilities\, fireplace with seating\, and a swimmi
+ ng pool. The project is currently finalizi…\n\n• 9. Code Amendment (A
+ MEND) No. 4-2026: Title 17 (Zoning Code) of the El Monte Municipal Code A
+ ddress/Location: Citywide Request: Code Amendment (AMEND) No. 4-2026 prop
+ oses to modify existing language to demonstrate compliance with the imple
+ mentation of Program No. 1 of the 2021-2029 General Plan Housing Element 
+ Update.…\n\n• …background on this amendment. On February 1st 2022\,
+  the city council approved the 2021-2029 general plan housing element upd
+ ate. In May of 2023\, city council adopted ordinance no. 3023 to implemen
+ t program no. 5 of the housing element. In May 2025\, city council adopte
+ d ordinance no. 3053 to implement Program no. 1. Pr…\n\n• …right wi
+ thout a conditional use permit\; it also creates a planned residential de
+ velopment chapter in the zoning code\, and it allows for projects with 20
+ % or more of the units reserved for low income to not require a discretio
+ nary permit. In 2026\, the Planning Division received a letter of technic
+ al assistance for the…\n\n• …ses have at least 1 sign to facilitate
+  the location of the business. The slide for Division 10 highlights affor
+ dable housing. Wording was added that established owner-occupied and rent
+ al multi-family uses are allowed by right. Division 11 addresses the adde
+ d standards consistent with the tobacco ordinance. Subsection 1…\n\n•
+  …El Monte City School District Commercial) warehouse South: R-3 (Mediu
+ m-Density Medium-Density Residential parking lot Multiple-Family Resident
+ ial associated with apartment Dwelling) building West: R-3 (Medium-Densit
+ y Medium-Density Apartment building Multiple-Family Residential Dwelling)
+  ZONING & AERIAL PHOTO: DR NO. 1…\n\n• …structures occupied by the 
+ West San Gabriel Valley Special Education Local Plan Area (SELPA) and a l
+ arge parking lot. DR NO. 19-2025 & DA NO. 4-2025 | 11204 Asher Street | 4
+ \n\n• …e west and approximately 46 feet from residential zoning to th
+ e south. The existing use to the south is a parking lot. The closest parc
+ el to the south within a residential zoning district that includes a resi
+ dential use is approximately 146 feet from the closest edge of the propos
+ ed billboard location. A Photometric An…\n\nAgenda: https://elmonteca.g
+ ov/AgendaCenter/ViewFile/Agenda/_11102026-1434\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:
+URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434
+END:VEVENT
+BEGIN:VEVENT
+UID:rosemead-clip_id3701@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Rosemead: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://zoom.us/j/81150179931 · Meeting ID 811 
+ 5017 9931 · Passcode 120146 · Call in (669) 900-9128\n\nTopics: Street 
+ safety & redesign\n\n• A. Overview and Discussion on Proposed Changes t
+ o City’s Speed Hump Policy\n\nAgenda: https://cityofrosemead.granicus.c
+ om/AgendaViewer.php?view_id=2&clip_id=3701\nMore: https://peoplesvisionze
+ ro.org/urbanist-watch
+LOCATION:8838 E. Valley Boulevard / https://zoom.us/j/81150179931
+URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id
+ =3701
+END:VEVENT
+BEGIN:VEVENT
+UID:templecity-175@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Temple City: Regular Meeting Agenda
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …he st
+ udio will operate seven days a week from 6 :00 A.M. to 10:00 P.M. The pro
+ perty is located within the Mixed -Use Medium (MU-M) zoning district . Pr
+ oject Planner: Patrick Smith \, Assistant Planner Address: 5934 Temple Ci
+ ty Boulevard Recommendation: Adopt the attached Resolution finding that t
+ he project is exempt fro…\n\nAgenda: https://templecity.us/AgendaCenter
+ /ViewFile/Agenda/_11102026-175\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:5934 Temple City Boulevard
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11102026-175
+END:VEVENT
+BEGIN:VEVENT
+UID:industry-285@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261112T090000
+DTEND;TZID=America/Los_Angeles:20261112T110000
+SUMMARY:Industry: City Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 8. PUBLI
+ C HEARINGS 8.1. Consideration of Resolutions Adopting a Mitigated Negativ
+ e Declaration\, General Plan Amendment No. 24-03\, Zoning Code Amendment 
+ No. 24-09\, and Development Plan No. 24-01\, for the CRP IV Valley Center
+ \, LLC Project\, Located at 184 S. 6th Avenue and 14436 Valley Boulevard\
+ , City of Industry\, Califor…\n\n• 2. Adopt Resolution No. CC 2026-34
+  approving General Plan Amendment No. 24-03\;\n\nAgenda: https://industry
+ ca.portal.civicclerk.com/event/285/files\nMore: https://peoplesvisionzero
+ .org/urbanist-watch
+LOCATION:City Hall\, 15651 Mayor Dave Way\, City of Industry
+URL:https://industryca.portal.civicclerk.com/event/285/files
+END:VEVENT
+BEGIN:VEVENT
+UID:industry-369@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261112T090000
+DTEND;TZID=America/Los_Angeles:20261112T110000
+SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
+ nt
+DESCRIPTION:Topics: Street safety & redesign\, Transit & bus lanes\n\n• 
+ …rovements at Grand Avenue at La Puente Road which comprised of relocat
+ ing utilities\, median improvements\, bus shelter relocation and reconstr
+ uction\, curb\, gutter and sidewalk\, storm drain improvements\, concrete
+  and AC pavement reconstruction and resurfacing\, trail restoration\, ret
+ aining wall\, traffic signal upgrades\, s…\n\n• …y bid item. • Ch
+ ange Order No. 75.7 – The total cost for change order 7 is $8\,540.31 f
+ or added standalone pedestrian pushbutton as a result of relocating the t
+ raffic signal pole. This cost has been paid under Contingency bid item. 
+ • Change Order No. 75.8 – The total cost for change order 8 is $8\,85
+ 0.00 for replacing on…\n\n• …583\,478.74) Total amount of underruns
+ \, Deductive Change Order No. 10 is ($855\,413.62). Fiscal Impact: The st
+ reet improvements have been reviewed and coordinated with RKA Engineering
+  and the City of Walnut and have been satisfactorily completed. Table 1 -
+  Summary of Costs Contract (CT&T Concrete Paving) including $4\,046…\n\
+ nAgenda: https://industryca.portal.civicclerk.com/event/369/files\nMore: 
+ https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers\, City Hall\, 15651 Mayor Dave Way\, Industry
+URL:https://industryca.portal.civicclerk.com/event/369/files
+END:VEVENT
+BEGIN:VEVENT
 UID:pomona-3215@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261112T180000
 DTEND;TZID=America/Los_Angeles:20261112T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
@@ -47,39 +486,192 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 BEGIN:VEVENT
+UID:azusa-clip_id1658@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261116T183000
+DTEND;TZID=America/Los_Angeles:20261116T203000
+SUMMARY:Azusa: City Council Meeting
+DESCRIPTION:Join on Teams: https://teams.microsoft.com/meet/26234401256153
+ 45?p=BfcBPMZ4P1DJE4VpAb · Meeting ID 887 02 7355\n\nTopics: Housing & tr
+ ansit-oriented development\n\n• 3. PUBLIC HEARING - CONSIDERATION OF A 
+ GENERAL PLAN AMENDMENT\, ZONE CHANGE\, TENTATIVE TRACT MAP\, DESIGN REVIE
+ W\, AND VARIANCES FOR THE REDEVELOPMENT OF THE 9.77-ACRE FORMER POWELL EL
+ EMENTARY SCHOOL SITE INTO A RESIDENTIAL COMMUNITY WITH 128 UNITS\, INTERN
+ AL STREETS\, PARKING\, OPEN SPACE\, AND OTHER ASSOCIATED IMPROVEMENTS…\
+ n\n• 2) Adopt Resolution No. C70 to approve General Plan Amendment No. 
+ GPA-2025-01 to redesignate the Delaney Square property from Institutional
+ /School to Medium Density Residential (RM)\, consistent with the proposed
+  development plan and Final EIR\;\n\n• 3) Introduce an Ordinance to ado
+ pt Zone Change No. Z-2025-01 to rezone the property from Institutional/Sc
+ hool (INS) to Neighborhood General 3 - Medium (NG3-MED)\, consistent with
+  the proposed development plan and Final EIR\; and\n\nAgenda: https://azu
+ sa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658\nMore: https://pe
+ oplesvisionzero.org/urbanist-watch
+LOCATION:https://teams.microsoft.com/meet/2623440125615345?p=BfcBPMZ4P1DJE
+ 4VpAb
+URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658
+END:VEVENT
+BEGIN:VEVENT
 UID:pomona-3132@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261116T190000
 DTEND;TZID=America/Los_Angeles:20261116T210000
 SUMMARY:Pomona: City Council and Housing Authority
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Street safety & redesign\, Transit & bus lanes\n\n• Approval 
- of Construction and Maintenance Agreements for “Pomona Safe and Active 
- - Bicycle and Pedestrian Safety Improvements\,” FD428 CIP Project Fund 
- | CC2590 CIP | Project No. 68585 Including Maintenance Agreement with Uni
- on Pacific Railroad It is recommended that the City Council take the foll
- owing actions: 1) Approv…\n\n• …to the 2022 Agreement with Base Hil
- l\, Inc. (Base Hill) for janitorial services at the City Yard\, Regional 
- Transit Center\, and Pomona Police Department Facilities to authorize a 3
- % rate increase\, in the amount of $6\,175.92\, for the final one-year ex
- tension period\, effective retroactive to October 1\, 2026\, through Sept
- em…\n\n• Public Meeting for a Multifamily Housing Project Pursuing St
- reamlined Ministerial Housing Review under Government Code Section 65913.
- 4 (SB 35/423) located at 1600 W. Holt Avenue\n\n• …d Projects\; Adopt
-  a Resolution Accepting and Appropriating Metro Funding for “Legacy Oly
- mpics Project FLM Pedestrian Bus Improvements - North Station Arrow at Fu
- lton\,” FD428 | CC2590 | PRJ-00007 and Approve a Sole Source Profession
- al Services Agreement with HR Green Pacific\, Inc. for Design\, Construct
- ion Management\, an…\n\nAgenda: https://pomona.legistar.com/MeetingDeta
- il.aspx?LEGID=3132&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B\nMore: 
- https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chambers and Online
+DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1652050327?pwd=7d0H2gU
+ bJjFkeuAuPKLaVWmO6tuGTU.1\n\nTopics: Bike lanes & cycling\, Housing & tra
+ nsit-oriented development\, Street safety & redesign\, Transit & bus lane
+ s\n\n• Approval of Construction and Maintenance Agreements for “Pomon
+ a Safe and Active - Bicycle and Pedestrian Safety Improvements\,” FD428
+  CIP Project Fund | CC2590 CIP | Project No. 68585 Including Maintenance 
+ Agreement with Union Pacific Railroad It is recommended that the City Cou
+ ncil take the following actions: 1) Approv…\n\n• …to the 2022 Agree
+ ment with Base Hill\, Inc. (Base Hill) for janitorial services at the Cit
+ y Yard\, Regional Transit Center\, and Pomona Police Department Facilitie
+ s to authorize a 3% rate increase\, in the amount of $6\,175.92\, for the
+  final one-year extension period\, effective retroactive to October 1\, 2
+ 026\, through Septem…\n\n• Public Meeting for a Multifamily Housing P
+ roject Pursuing Streamlined Ministerial Housing Review under Government C
+ ode Section 65913.4 (SB 35/423) located at 1600 W. Holt Avenue\n\n• …
+ d Projects\; Adopt a Resolution Accepting and Appropriating Metro Funding
+  for “Legacy Olympics Project FLM Pedestrian Bus Improvements - North S
+ tation Arrow at Fulton\,” FD428 | CC2590 | PRJ-00007 and Approve a Sole
+  Source Professional Services Agreement with HR Green Pacific\, Inc. for 
+ Design\, Construction Management\, an…\n\nAgenda: https://pomona.legist
+ ar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7C284AA-7536-4467-80FE-E5
+ FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers and Online / https://www.zoomgov.com/j/165205032
+ 7?pwd=7d0H2gUbJjFkeuAuPKLaVWmO6tuGTU.1
 URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 BEGIN:VEVENT
+UID:covina-a66e2738-b7a@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T183000
+DTEND;TZID=America/Los_Angeles:20261117T203000
+SUMMARY:Covina: Regular City Council Joint Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81196095705 · Meeting
+  ID 811 9609 5705 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• CC 6. City-Wide Speed Hump Installation Project (Elspeth Wa
+ y\, Armel Drive\, Calvados Avenue\, and Fenimore Avenue) – Final Accept
+ ance and Filing Notice of Completion 1. City-Wide Speed Hump Installation
+  Project - NOC.pdf 2. Attachment A - Notice of Completion.pdf Staff Recom
+ mendation:\n\n• Authorize the City Clerk to file a Notice of Completion
+  for the City-Wide Speed Hump Installation Project (Elspeth Way\, Armel D
+ rive\, Calvados Avenue\, and Fenimore Avenue).\n\n• NB 1. Covina Town C
+ enter Pedestrian Bridge Feasibility Report & General Project Update\n\n
+ • 1. 2026 1117 - CTC Pedestrian Bridge Feasibility Report Recieve and F
+ ile and General Project Update.pdf\n\n• 2. Attachment A - CTC Pedestria
+ n Bridge Feasibility Report.pdf Staff Recommendation:\n\n• 2. Attachmen
+ t A - City of Covina Investment Report for the Month Ended October 31\, 2
+ 026.pdf 1. City-Wide Speed Hump Installation Project - NOC.pdf 2. Attachm
+ ent A - Notice of Completion.pdf 1. Agenda Report - Covina FY2026 Prop A 
+ Incentive.pdf 2. Attachment A - Prop A Incentive Voluntary.pdf\n\n• 2. 
+ Attachment A - CTC Pedestrian Bridge Feasibility Report.pdf 1. Covina Met
+ rolink Access Connectivity Project - Award.pdf\n\nAgenda: https://pub-cov
+ inaca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a66e2738-b
+ 7a7-4cef-89bc-2b869bf9336c\nMore: https://peoplesvisionzero.org/urbanist-
+ watch
+LOCATION:125 E. College Street\, Covina\, California \, Council Chamber of
+  City Hall / https://us02web.zoom.us/j/81196095705
+URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
+ ting?Id=a66e2738-b7a7-4cef-89bc-2b869bf9336c
+END:VEVENT
+BEGIN:VEVENT
+UID:diamondbar-1368@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T183000
+DTEND;TZID=America/Los_Angeles:20261117T203000
+SUMMARY:Diamond Bar: City Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 7. PUBLI
+ C HEARINGS: 7.1 General Plan Amendment\, Zone Change\, Conditional Use Pe
+ rmit\, Tentative Tract Map (TTM) No. 84946\, Development Review and Devel
+ opment Agreement for the 1400 Montefino Project\, located at 1400 Montefi
+ no Avenue\, Diamond Bar\, California (APN: 8293-044-015 and 8293-044-016)
+  - Planning Case No. PL2025…\n\n• …ding and adoption at the Decembe
+ r 1\, 2026 City Council meeting. • Adopt Resolution No. 2026-35: Approv
+ ing General Plan Amendment to change the existing land use designation fr
+ om General Commercial (C) to Medium High Residential (RMH). • Approve f
+ or first reading by title only\, waive full reading of Ordinance No. 07 (
+ 20…\n\nAgenda: https://diamondbarca.portal.civicclerk.com/event/1368/fi
+ les\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\, 
+ Diamond Bar
+URL:https://diamondbarca.portal.civicclerk.com/event/1368/files
+END:VEVENT
+BEGIN:VEVENT
+UID:sangabriel-1593@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T183000
+DTEND;TZID=America/Los_Angeles:20261117T203000
+SUMMARY:San Gabriel: AGENDA 11/17/2026 - AMENDED 11/13/2026
+DESCRIPTION:Join on Zoom: https://zoom.us/j/98165191661 · Meeting ID 981 
+ 6519 1661 · Call in (669) 900-6833\n\nTopics: Transit & bus lanes\n\n•
+  …APPROPRIATIONS IN THE AMOUNT OF $233\,350 The City of San Gabriel has
+  operated RideSG\, an on-demand micro-transit service that allows residen
+ ts and visitors alike to travel anywhere within the City of San Gabriel\,
+  since 2022. The City contracted with a new service provider\, LAZ Parkin
+ g California\, LLC with the transiti…\n\nAgenda: https://sangabrielcity
+ .com/AgendaCenter/ViewFile/Agenda/_11172026-1593\nMore: https://peoplesvi
+ sionzero.org/urbanist-watch
+LOCATION:425 South Mission Drive\, San Gabriel\, California 91776 / https:
+ //zoom.us/j/98165191661
+URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11172026-1593
+END:VEVENT
+BEGIN:VEVENT
+UID:templecity-176@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T190000
+DTEND;TZID=America/Los_Angeles:20261117T210000
+SUMMARY:Temple City: City Council
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
+  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• …ESOLUTION NO. 2
+ 6-5905 ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR QUALIFYING HIGH-DENSIT
+ Y RESIDENTIAL AND MIXED-USE DEVELOPMENTS The City Council is requested to
+  implement non-discretionary review procedures and establish Objective De
+ sign Standards for qualifying high-density residential and mixed-use deve
+ lopments. Rec…\n\n• F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (
+ Mayor Pro Tem Chen and Councilmember Yu) – Formed 5/16/23\n\nAgenda: ht
+ tps://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
+ b.zoom.us/j/82314933364
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176
+END:VEVENT
+BEGIN:VEVENT
+UID:sandimas-1058@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T093000
+DTEND;TZID=America/Los_Angeles:20261118T113000
+SUMMARY:San Dimas: Traffic Safety Committee Meeting
+DESCRIPTION:Topics: Parking\, Street safety & redesign\, Transit & bus lan
+ es\n\n• …ancel Subscribe Success You will now receive updates related
+  to this item Close Hide Video Show Video --> TRAFFIC SAFETY COMMITTEE ME
+ ETING AGENDA WEDNESDAY NOVEMBER 18\, 2026 9:30 AM SAN DIMAS COUNCIL CHAMB
+ ER CONFERENCE ROOM 245 EAST BONITA AVENUE\n\n• PLEASE NOTE: Traffic Saf
+ ety Committee is an Advisory Committee which is open to the public. In or
+ der to conduct the meeting effectively and fairly\, participants will be 
+ given an opportunity to discuss their concerns within a 3-minute time all
+ otment. This timing has been instituted to ensure everyone wishing to spe
+ ak ha…\n\n• 11-26-01 Gladstone and Walnut and review current speed li
+ mit and consider red curb installation\n\n• Request from resident\, req
+ uest for red curb and to review current speed limit 11-26-02 Calle Alto L
+ ine of Sight Concern GOGOV Request\n\n• Request from resident\, to revi
+ ew a line of sight concern at 1780 Calle Alto 11-26-03 Line of Sight Conc
+ ern at Lodi Creek\n\n• Request from resident\, to review a line of sigh
+ t concern at Lodi Creek and Foothill Blvd.\n\n• 11-26-05 Review pedestr
+ ian signal timing at San Dimas Canyon Road and Bonita Ave\n\n• Request 
+ from resident\, to review pedestrian signal timing at San Dimas Canyon Ro
+ ad and Bonita Ave\n\nAgenda: https://sandimasca.primegov.com/Portal/Meeti
+ ng?meetingTemplateId=6250\nMore: https://peoplesvisionzero.org/urbanist-w
+ atch
+LOCATION:10 Valley Center Ave
+URL:https://sandimasca.primegov.com/Portal/Meeting?meetingTemplateId=6250
+END:VEVENT
+BEGIN:VEVENT
 UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261118T150000
 DTEND;TZID=America/Los_Angeles:20261118T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -97,8 +689,167 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 BEGIN:VEVENT
+UID:elmonte-1438@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T180000
+DTEND;TZID=America/Los_Angeles:20261118T200000
+SUMMARY:El Monte: City Council Regular Meeting for November 18\, 2026
+DESCRIPTION:Join on Zoom: https://zoom.us/j/89596408208 · Meeting ID 895 
+ 9640 8208 · Passcode 902762 · Call in (669) 444-9171\n\nTopics: Bike la
+ nes & cycling\, Street safety & redesign\n\n• …Approval of the Grant 
+ Agreement By and Between the City of El Monte and the State of California
+  Office of Traffic Safety for Federal Fiscal Year 2027 (Grant Agreement P
+ T27050). RECOMMENDATION OF BUSINESS ITEM UNDER CONSIDERATION: It is recom
+ mended that the City Council:\n\n• 1. Consider and approve the Selectiv
+ e Traffic Enforcement Program Grant Agreement (PT27050) with the State of
+  California\, Office of Traffic Safety\;\n\n• …City Manager\, or Chie
+ f of Police\, to execute the Grant Agreement with the State of California
+ \, Office of Traffic Safety\, and all amendments thereof. Total Cost: N/A
+  Account No: N/A Is the cost of this item budgeted? N/A 12.9 Consideratio
+ n and Approval of the Grant Agreement By and Between the City of El Monte
+  and the…\n\n• 1. Consider and approve the Pedestrian and Bicycle Saf
+ ety Program Grant Agreement (PT27014) with the State of California\, Offi
+ ce of Traffic Safety\;\n\n• 2. Instruct the Finance Department to appro
+ priate the total amount of the awarded grant funds of $44\,000 for the Fi
+ scal Year 2026-2027 Municipal Budget to designated expenditure account nu
+ mbers and authorize the use of OTS Pedestrian and Bicycle Safety Program 
+ grant monies for this budget amendment\; and\n\n• …e City Manager\, o
+ r Chief of Police\, to execute the Grant Agreement with the State of Cali
+ fornia Office of Traffic Safety\, and all amendments thereof. Total Cost:
+  N/A Account No: N/A Is the cost of this item budgeted? N/A El Monte City
+  Council ♦ El Monte Housing Authority ♦ El Monte Financing Authority 
+ ♦ El Monte Parkin…\n\n• …ide free used bicyles to residents in Pa
+ sadena\, Pomona and El Monte. If you are interested in receiving a bicycl
+ e please complete the form at bit.ly/DOadoptabike. Bikes will be distribu
+ ted on a first-come\, first-served basis. Priorty will be given to low-in
+ come individuals and families. For more information about the M…\n\nAge
+ nda: https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:2026 11333 Valley Boulevard / https://zoom.us/j/89596408208
+URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438
+END:VEVENT
+BEGIN:VEVENT
+UID:irwindale-1288@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T180000
+DTEND;TZID=America/Los_Angeles:20261118T200000
+SUMMARY:Irwindale: Planning Commission
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81317638249 · Meeting
+  ID 813 1763 8249 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …
+ construction or after? Uh it depends on how much space they PALMER requir
+ e. It is currently located in a parking lot for the building\, a warehous
+ e\, over at the Park at Live Oak Specific Plan. Plans for construction wi
+ ll be reviewed by various city departments\, including how they will posi
+ tion equipment and where new m…\n\n• …tober 21\, 2026 REGULAR MEETI
+ NG PAGE 26 COMMISSIONER This construction area looks like there's not as 
+ much parking lot ACOSTA available to use for the maneuvering of vehicles 
+ and storage of materials. I'm just concerned that there may be some obstr
+ uctions to that traffic on Live Oak. ASSOCIATE PLANNER In regards to that
+ …\n\nAgenda: https://irwindaleca.portal.civicclerk.com/event/1288/files
+ \nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
+ tps://us02web.zoom.us/j/81317638249
+URL:https://irwindaleca.portal.civicclerk.com/event/1288/files
+END:VEVENT
+BEGIN:VEVENT
+UID:sanmarino-1439@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T180000
+DTEND;TZID=America/Los_Angeles:20261118T200000
+SUMMARY:San Marino: Adjourned Regular Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• City Man
+ ager’s Report and Operational Dashboard November 18\, 2026 Community De
+ velopment ADU Permits Issued 6 4 3 2 4 2 3 0 Jul Aug Sept Oct Nov Dec Jan
+  Feb Mar Apr May Jun FY 25-26 FY 26-27 Fiscal Year 25-26 Total: 34 Curren
+ t Year-to-Date Total: 12 ADU Applications Submitted 10 6 5 5 2 8 0 Jul Au
+ g Sept Oct Nov Dec Jan…\n\nAgenda: https://cityofsanmarino.primegov.com
+ /Portal/Meeting?meetingTemplateId=9251\nMore: https://peoplesvisionzero.o
+ rg/urbanist-watch
+LOCATION:2200 Huntington Drive
+URL:https://cityofsanmarino.primegov.com/Portal/Meeting?meetingTemplateId=
+ 9251
+END:VEVENT
+BEGIN:VEVENT
+UID:southelmonte-665@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T180000
+DTEND;TZID=America/Los_Angeles:20261118T200000
+SUMMARY:South El Monte: Special Planning Commission Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/86581711880 · Meeting
+  ID 865 8171 1880 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\n\n• …NG\, ACTIVE OPEN SPACE\, LANDSCAPING\, AND
+  FLEX SPACE\, AND RECOMMEND THE CITY COUNCIL APPROVE THE ASSOCIATED DENSI
+ TY BONUS AGREEMENT IN ACCORDANCE WITH GOVERNMENT CODE SECTION 65915-65918
+  AND SOUTH EL MONTE MUNICIPAL CODE CHAPTER 17.13. THE PROJECT SITE INVOLV
+ ES TWO PARCELS ADDRESSED 9622 GARVEY AVE AND 2740 CHICO AVE\, SO…\n\nAg
+ enda: https://southelmonteca.portal.civicclerk.com/event/665/files\nMore:
+  https://peoplesvisionzero.org/urbanist-watch
+LOCATION:1415 Santa Anita Avenue\, South El Monte\, CA 91733 / https://us0
+ 2web.zoom.us/j/86581711880
+URL:https://southelmonteca.portal.civicclerk.com/event/665/files
+END:VEVENT
+BEGIN:VEVENT
+UID:montereypark-3093@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T183000
+DTEND;TZID=America/Los_Angeles:20261118T203000
+SUMMARY:Monterey Park: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/83333642600 · Meeting
+  ID 833 3364 2600 · Call in (669) 444-9171\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• 2. Taking such add
+ itional\, related\, action that may be desirable. 10.B. Resolution adopti
+ ng the City of Monterey Park Vision Zero Action Plan It is recommended th
+ at the City Council consider\n\n• 1. Adopting a Resolution approving th
+ e Vision Zero Action Plan\; and\n\n• …to projects which have the pote
+ ntial for causing a significant effect on the environment. Adoption of th
+ e Vision Zero Action Plan does not have the potential for causing a signi
+ ficant effect on the environment because the Action Plan provides policy 
+ guidance and does not approve or authorize any specific construction p…
+ \n\n• 11. Public Hearing 11.A. Public Hearing and First Reading for the
+  Deerfield Mixed-Use Development at 740-780\n\n• …Attachment 1\; and 
+ (2) adopting a resolution approving Tentative Map No. 24-03 (County Map N
+ o. 84680) and Density Bonus No. 26-01\, as conditioned and attached as At
+ tachment 2\; and\n\nAgenda: https://montereyparkca.portal.civicclerk.com/
+ event/3093/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
+ ark / https://us06web.zoom.us/j/83333642600
+URL:https://montereyparkca.portal.civicclerk.com/event/3093/files
+END:VEVENT
+BEGIN:VEVENT
+UID:baldwinpark-569@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T190000
+DTEND;TZID=America/Los_Angeles:20261118T210000
+SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting
+DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
+ \nTopics: Housing & transit-oriented development\n\n• …tative Tract M
+ ap (TTM 85185) to combine five existing lots and subdivide them for condo
+ minium purposes\, a General Plan Amendment (GPA 26-01) to change the land
+  use from Single-Family Residential to Multi-Family Residential\, a Zone 
+ Change (Z 26-01) to change the zoning classification for the subject prop
+ erty from Single…\n\n• …he criteria defined in Section 15183 of the
+  CEQA Guidelines\, wherein projects which are consistent with a Community
+  Plan\, General Plan\, or Zoning for which an environmental impact report
+  (EIR) has been certified shall not require additional environmental revi
+ ew\, except as might be necessary to examine whether there are…\n\n• 
+ …. Adopt Resolution No. 2026-033 APPROVING THE PROJECT FOR THE CONSTRUC
+ TION OF 13 FOR-SALE TOWNHOME UNITS\, GENERAL PLAN AMENDMENT TO CHANGE THE
+  LAND USE DESIGNATION FROM SINGLE FAMILY RESIDENTIAL TO MULTIPLE FAMILY R
+ ESIDENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FROM SINGLE-FAMILY RESIDE
+ NTIAL (R-1) TO HIGH-DENSITY RESID…\n\n• 4. Adopt Resolution No. 2026-
+ 034 AMENDING THE LAND USE DESIGNATION IN THE GENERAL PLAN FROM SINGLE FAM
+ ILY RESIDENTIAL TO MULTI-FAMILY RESIDENTIAL FOR THE PROPERTY LOCATED AT 1
+ 2769-12779 TORCH STREET\, ASSESSOR PARCEL NOS. 8550-020-079\, 8550-020-08
+ 8\, 8550-020-089\, 8550-020-080\, AND 8550-020-081.\n\nAgenda: https://ba
+ ldwinparkca.portal.civicclerk.com/event/569/files\nMore: https://peoplesv
+ isionzero.org/urbanist-watch
+LOCATION:5121 Lante Street\, Valley County Water District\, Baldwin Park /
+  https://baldwinparkca.zoomgov.com/j/1654054143
+URL:https://baldwinparkca.portal.civicclerk.com/event/569/files
+END:VEVENT
+BEGIN:VEVENT
 UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Pomona: Planning Commission
@@ -114,5 +865,200 @@ LOCATION:Council Chambers & Commissioner Philip Chu will be teleconferenci
  ng from 5 Quail Summit Circle\, Pomona\, CA 91766
 URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:claremont-2267@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261119T190000
+DTEND;TZID=America/Los_Angeles:20261119T210000
+SUMMARY:Claremont: Traffic and Transportation Commission
+DESCRIPTION:Join on Zoom: https://zoom.us/j/97473747561 · Meeting ID 974 
+ 7374 7561 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\n
+ \n• EAST SAN GABRIEL VALLEY SUSTAINABLE MULTIMODAL IMPROVEMENTS PROJECT
+  - ARROW HIGHWAY (INDIAN HILL BOULEVARD TO CAMBRIDGE AVENUE) AND CAMBRIDG
+ E AVENUE (ARROW HIGHWAY TO BONITA AVENUE) ACTIVE TRANSPORTATION PROJECT S
+ IXTY PERCENT PLAN UPDATE\n\nAgenda: https://claremontca.legistar.com/Meet
+ ingDetail.aspx?LEGID=2267&GID=453&G=FC08F05C-69D9-462D-A515-E7142BC634E7\
+ nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
+ ps://zoom.us/j/97473747561
+URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2267&GID=453
+ &G=FC08F05C-69D9-462D-A515-E7142BC634E7
+END:VEVENT
+BEGIN:VEVENT
+UID:irwindale-1267@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261123T170000
+DTEND;TZID=America/Los_Angeles:20261123T190000
+SUMMARY:Irwindale: City Council Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/87104592389 · Meeting
+  ID 871 0459 2389 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• J. Acceptance of California Office of Traffic Safety (OTS) 
+ Federal Grant Funds in the amount of $135\,000 for Traffic Records Improv
+ ement Project. (TRIP) Department: Police Recommendation: That the City Co
+ uncil adopt Resolution No. 2026-94-3904 entitled: “A RESOLUTION OF THE 
+ CITY COUNCIL OF THE CITY OF IRWINDALE APPROVI…\n\nAgenda: https://irwin
+ daleca.portal.civicclerk.com/event/1267/files\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
+LOCATION:Irwindale City Council Chambers\, 5050 N. Irwindale Avenue\, Irwi
+ ndale / https://us02web.zoom.us/j/87104592389
+URL:https://irwindaleca.portal.civicclerk.com/event/1267/files
+END:VEVENT
+BEGIN:VEVENT
+UID:claremont-2255@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261124T183000
+DTEND;TZID=America/Los_Angeles:20261124T203000
+SUMMARY:Claremont: City Council
+DESCRIPTION:Join on Zoom: https://zoom.us/j/256208090 · Meeting ID 256 20
+  8090 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\, Tra
+ nsit & bus lanes\n\n• …2026 General Municipal Election Districts 2\, 
+ 3\, and 4 Appointment of a Mayor and Mayor Pro Tem/Vice Mayor A Line Upda
+ te by Habib Balian\, CEO\, Metro Gold Lind Foothill Extension Constructio
+ n Authority Resolution Approving the City Warrant Register Dated December
+  3\, 2026 Draft Minutes of the November 24\, 2026 Regular Cit…\n\n• A
+ WARD OF CONTRACT TO LCR EARTHWORK AND ENGINEERING CORPORATION AND AGREEME
+ NT WITH EGIS GROUP FOR THE CLAREMONT BOULEVARD COMPLETE STREETS IMPROVEME
+ NT PROJECT (FUNDING SOURCE: STATE GAS TAX)\n\nAgenda: https://claremontca
+ .legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453&G=FC08F05C-69D9-462D-
+ A515-E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
+ ps://zoom.us/j/256208090
+URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453
+ &G=FC08F05C-69D9-462D-A515-E7142BC634E7
+END:VEVENT
+BEGIN:VEVENT
+UID:alhambra-1664@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261124T190000
+DTEND;TZID=America/Los_Angeles:20261124T210000
+SUMMARY:Alhambra: Design Review Board
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\, Street safety & redesign\n\n• …plication for the 
+ demolition of an existing 1-story commercial structure and the expansion 
+ of an existing parking lot and fuel facility located on the same property
+ \, which is occupied by the business known as “Costco Wholesale.” Rec
+ ommended Action: APPROVE - The proposed project is approved without condi
+ tions.\n\n• …ion for the new construction of a 1\,200 SF\, 2-story se
+ cond dwelling unit and new detached 800 SF\, 1-story ADU located in the r
+ ear of an existing residential property. Recommended Action: APPROVE WITH
+  CONDITIONS - The proposed project is approved with the following Conditi
+ ons of Approval:\n\n• 5. Project Type: Expansion of Existing Parking Lo
+ t and Fuel Facility 6. Zoning: CMU - Commercial Mixed Use\n\n• …ROANP
+  GNIKROANP GNIKROANP GNIKROANP NAV PNAORKING GNIKROANP VAN VAN C DAP .F.S
+  124\,5 LOADING DOCK STRIPED CROSSWALK RECEIVING FIRE RISERS STORAGE FOOD
+  SERVICE E C N A R NT E TIRE CENTER EUNEVA SSERPYC EUNEVA MLAP 23 19 16 1
+ 0 COMPACTOR STORAGE FREEZER ELECTRICAL ROOM ( ELECTRICAL SERVICE PANEL) M
+ ACHINE ROOM 26 5 GAS MET…\n\n• …Y GNIOKNRAP PARNKOING GNIOKNRAP PAR
+ NKOING GNIOKNRAP NOITUAC CAUTION C DAP .F.S 124\,5 LOADING DOCK STRIPED C
+ ROSSWALK RECEIVING FIRE RISERS STORAGE FOOD SERVICE E C N A R NT E TIRE C
+ ENTER EUNEVA SSERPYC EUNEVA MLAP COMPACTOR STORAGE FREEZER ELECTRICAL ROO
+ M ( ELECTRICAL SERVICE PANEL) MACHINE ROOM GAS METER PRODUCE COOLER…\n\
+ nAgenda: https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_1124202
+ 6-1664\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:111 South First Street
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664
+END:VEVENT
+BEGIN:VEVENT
+UID:diamondbar-1355@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261201T183000
+DTEND;TZID=America/Los_Angeles:20261201T203000
+SUMMARY:Diamond Bar: City Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ing o
+ f Ordinance No. 07 (2026)\, and adopt: AN ORDINANCE OF THE CITY OF DIAMON
+ D BAR\, CALIFORNIA\, APPROVING ZONE CHANGE CASE NO. PL2025-29 AMENDING TH
+ E ZONING FROM COMMERCIAL OFFICE TO MEDIUM HIGH RESIDENTIAL PLANNED DEVELO
+ PMENT OVERLAY (RMH-PD) FOR PROPERTY LOCATED AT 1400 MONTEFINO AVENUE\, DI
+ AMOND BAR\, CALIFORNIA (ASSE…\n\nAgenda: https://diamondbarca.portal.ci
+ vicclerk.com/event/1355/files\nMore: https://peoplesvisionzero.org/urbani
+ st-watch
+LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\, 
+ Diamond Bar
+URL:https://diamondbarca.portal.civicclerk.com/event/1355/files
+END:VEVENT
+BEGIN:VEVENT
+UID:templecity-181@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261201T190000
+DTEND;TZID=America/Los_Angeles:20261201T210000
+SUMMARY:Temple City: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
+  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro 
+ Tem Chen and Councilmember Yu) – Formed 5/16/23\n\nAgenda: https://temp
+ lecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181\nMore: https://peopl
+ esvisionzero.org/urbanist-watch
+LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
+ b.zoom.us/j/82314933364
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181
+END:VEVENT
+BEGIN:VEVENT
+UID:irwindale-1272@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261202T180000
+DTEND;TZID=America/Los_Angeles:20261202T200000
+SUMMARY:Irwindale: Parks & Recreation Commission Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83373897360 · Meeting
+  ID 833 7389 7360 · Call in (669) 900-6833\n\nTopics: Parking\, Transit 
+ & bus lanes\n\n• …driguez advised that it depends on the trip. Trips 
+ that do not have an admission fee normally do not have a line\, but more 
+ popular trips\, such as those to sporting events\, do. She stated that pe
+ ople sometimes arrive very early\, and some call to ask whether anyone is
+  in line\, which also happens at the Senior Center\, whe…\n\n• …sor
+ t after staff make their calls and stated that she agreed with the no-sho
+ w consequence and with adding a line to initial so that participants are 
+ aware of the change. A motion was made by Chair Fraijo\, seconded by Vice
+  Chair Roman\, to amend Item F of the policy (cancellation after the dead
+ line/no-shows) by removing…\n\n• companies to place signage on the Ir
+ windale Aquatics Center\, Irwindale Community Center\, and add additional
+  signage entering from the parking lot into the Irwindale Community and S
+ enior Center breezeway. Attachments: None Page 26 of 26\n\nAgenda: https:
+ //irwindaleca.portal.civicclerk.com/event/1272/files\nMore: https://peopl
+ esvisionzero.org/urbanist-watch
+LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
+ tps://us02web.zoom.us/j/83373897360
+URL:https://irwindaleca.portal.civicclerk.com/event/1272/files
+END:VEVENT
+BEGIN:VEVENT
+UID:montereypark-3082@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261202T183000
+DTEND;TZID=America/Los_Angeles:20261202T203000
+SUMMARY:Monterey Park: City Council Regular Meeting - Amended
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/83333642600 · Meeting
+  ID 833 3364 2600 · Call in (669) 444-9171\n\nTopics: Housing & transit-
+ oriented development\n\n• 2. Taking such additional\, related\, action 
+ that may be desirable. 10.B. Second Reading for the Deerfield Mixed-Use D
+ evelopment at 740-780 W. Garvey Avenue and 220 S. Atlantic Boulevard It i
+ s recommended that the City Council consider:\n\nAgenda: https://monterey
+ parkca.portal.civicclerk.com/event/3082/files\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
+LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
+ ark / https://us06web.zoom.us/j/83333642600
+URL:https://montereyparkca.portal.civicclerk.com/event/3082/files
+END:VEVENT
+BEGIN:VEVENT
+UID:baldwinpark-545@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261202T190000
+DTEND;TZID=America/Los_Angeles:20261202T210000
+SUMMARY:Baldwin Park: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
+ \nTopics: Housing & transit-oriented development\, Transit & bus lanes\n\
+ n• …9620 with the Los Angeles County Metropolitan Transportation Auth
+ ority (LACMTA) for Grant Funding for the First/Last Mile Connections Proj
+ ect for the Baldwin Park Transit Center It is recommended that the City C
+ ouncil approve and authorize the Mayor to execute Amendment No. 7 to Fund
+ ing Agreement No. F9620 with the LAC…\n\n• …rdinance No. 1532 Amend
+ ing the Land Use Designation in the General Plan from Single-Family Resid
+ ential to Multi-Family Residential For Five Parcels Located at 12769-1277
+ 9 Torch Street\, APN No’s. 8550-020-079\, 8550-020-088\, 8550-020-089\,
+  8550-020-080\, and 8550-020-081 It is recommended that the City Council 
+ waive furthe…\n\nAgenda: https://baldwinparkca.portal.civicclerk.com/ev
+ ent/545/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:5121 Lante Street\, Valley County Water District\, Baldwin Park /
+  https://baldwinparkca.zoomgov.com/j/1654054143
+URL:https://baldwinparkca.portal.civicclerk.com/event/545/files
 END:VEVENT
 END:VCALENDAR

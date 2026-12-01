@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Westlake Village
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:westlakevillage-491@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T153000
+DTEND;TZID=America/Los_Angeles:20261104T173000
+SUMMARY:Westlake Village: Land Use Committee
+DESCRIPTION:Topics: Parking\n\n• …ovements include interior remodeling
+ \, new exterior openings and building façades\, new fence/gate\, revised
+  parking lot striping\, new concrete curbs\, and landscaping.\n\nAgenda: 
+ https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:31293\, 31283 Via Colinas
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-495@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T183000
+DTEND;TZID=America/Los_Angeles:20261118T203000
+SUMMARY:Westlake Village: City Council
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
+  ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Housing & transit-
+ oriented development\n\n• …AN ORDINANCE AMENDING SECTIONS 9.14.070 AN
+ D 9.14.080 OF THE WESTLAKE VILLAGE MUNICIPAL CODE PERTAINING TO ACCESSORY
+  DWELLING UNITS\; ORDINANCE NO. 318-26 - Introduce Ordinance No. 318-26 b
+ e by title only\, that the full reading of the ordinance be waived\, dete
+ rmine that the ordinance is exempt from the California Environ…\n\nAgen
+ da: https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:30 31200 Oak Crest Drive / https://us02web.zoom.us/j/82426409976
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-497@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261119T153000
+DTEND;TZID=America/Los_Angeles:20261119T173000
+SUMMARY:Westlake Village: Public Safety Committee
+DESCRIPTION:Topics: Street safety & redesign\n\n• 4. Lindero Canyon Comp
+ lete Street Project – Staff to provide a project update and seek design
+  direction.\n\nAgenda: https://wlv.org/AgendaCenter/ViewFile/Agenda/_1119
+ 2026-497\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:31200 Oak Crest Drive
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
+ ear 2025-2026 Report (CC1) - Advance
+DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
+  & redesign\n\n• …pital assets and park land acquisition. • General
+  Government Capital Facilities - government buildings. • Sidewalk and P
+ edestrian Safety Facilities - sidewalk construction\, pedestrian path lig
+ hting\, and pedestrian hybrid beacons. • Intelligent Transportation Sys
+ tem Masterplan - traffic signal controllers\, Advanced Traf…\n\n• 6. 
+ The construction or addition of an accessory dwelling unit.\n\n• …an 
+ be collected on qualifying projects. Summary of Maximum Allowable Fees pe
+ r Square Foot Parks & General Sidewalk & Intelligent Police Parkways Gove
+ rnment Pedestrian Transportation Protection Safety System Facilities Resi
+ dential Uses (per square foot) Multifamily $16.777 $1.471 $3.886 $0.094 $
+ 0.106 Non-Residential Use…\n\nAgenda: https://wlv.org/AgendaCenter/View
+ File/Agenda/_12022026-498\nMore: https://peoplesvisionzero.org/urbanist-w
+ atch
+LOCATION:
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261202T183000
+DTEND;TZID=America/Los_Angeles:20261202T203000
+SUMMARY:Westlake Village: City Council (Special Meeting)
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
+  ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Parking\, Street s
+ afety & redesign\n\n• …RVEMENTS SUCH AS INTERIOR REMODELING\, NEW EXT
+ ERIOR OPENINGS AND BUILDING FACADES\, NEW FENCE/GATE\, REVISED PARKING LO
+ T STRIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKI
+ NG GARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MON
+ THLY IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department…\n\n• 2
+ . LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IMPROVEMENTS PROJECT - AMENDMENT
+  NO. 1 TO THE PROFESSIONAL SERVICES AGREEMENT WITH STANTEC CONSULTING SER
+ VICES - Approve Amendment No. 1 to the Professional Services Agreement wi
+ th Stantec Consulting Services for professional engineering services for 
+ the Lakeview Canyon Road Pe…\n\nAgenda: https://wlv.org/AgendaCenter/Vi
+ ewFile/Agenda/_12022026-501\nMore: https://peoplesvisionzero.org/urbanist
+ -watch
+LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
+ eb.zoom.us/j/82426409976
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
+END:VEVENT
+END:VCALENDAR

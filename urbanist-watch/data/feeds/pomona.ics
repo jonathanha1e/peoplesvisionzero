@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pomona-3215@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261112T180000
 DTEND;TZID=America/Los_Angeles:20261112T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
@@ -48,38 +48,40 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3132@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261116T190000
 DTEND;TZID=America/Los_Angeles:20261116T210000
 SUMMARY:Pomona: City Council and Housing Authority
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Street safety & redesign\, Transit & bus lanes\n\n• Approval 
- of Construction and Maintenance Agreements for “Pomona Safe and Active 
- - Bicycle and Pedestrian Safety Improvements\,” FD428 CIP Project Fund 
- | CC2590 CIP | Project No. 68585 Including Maintenance Agreement with Uni
- on Pacific Railroad It is recommended that the City Council take the foll
- owing actions: 1) Approv…\n\n• …to the 2022 Agreement with Base Hil
- l\, Inc. (Base Hill) for janitorial services at the City Yard\, Regional 
- Transit Center\, and Pomona Police Department Facilities to authorize a 3
- % rate increase\, in the amount of $6\,175.92\, for the final one-year ex
- tension period\, effective retroactive to October 1\, 2026\, through Sept
- em…\n\n• Public Meeting for a Multifamily Housing Project Pursuing St
- reamlined Ministerial Housing Review under Government Code Section 65913.
- 4 (SB 35/423) located at 1600 W. Holt Avenue\n\n• …d Projects\; Adopt
-  a Resolution Accepting and Appropriating Metro Funding for “Legacy Oly
- mpics Project FLM Pedestrian Bus Improvements - North Station Arrow at Fu
- lton\,” FD428 | CC2590 | PRJ-00007 and Approve a Sole Source Profession
- al Services Agreement with HR Green Pacific\, Inc. for Design\, Construct
- ion Management\, an…\n\nAgenda: https://pomona.legistar.com/MeetingDeta
- il.aspx?LEGID=3132&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B\nMore: 
- https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chambers and Online
+DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1652050327?pwd=7d0H2gU
+ bJjFkeuAuPKLaVWmO6tuGTU.1\n\nTopics: Bike lanes & cycling\, Housing & tra
+ nsit-oriented development\, Street safety & redesign\, Transit & bus lane
+ s\n\n• Approval of Construction and Maintenance Agreements for “Pomon
+ a Safe and Active - Bicycle and Pedestrian Safety Improvements\,” FD428
+  CIP Project Fund | CC2590 CIP | Project No. 68585 Including Maintenance 
+ Agreement with Union Pacific Railroad It is recommended that the City Cou
+ ncil take the following actions: 1) Approv…\n\n• …to the 2022 Agree
+ ment with Base Hill\, Inc. (Base Hill) for janitorial services at the Cit
+ y Yard\, Regional Transit Center\, and Pomona Police Department Facilitie
+ s to authorize a 3% rate increase\, in the amount of $6\,175.92\, for the
+  final one-year extension period\, effective retroactive to October 1\, 2
+ 026\, through Septem…\n\n• Public Meeting for a Multifamily Housing P
+ roject Pursuing Streamlined Ministerial Housing Review under Government C
+ ode Section 65913.4 (SB 35/423) located at 1600 W. Holt Avenue\n\n• …
+ d Projects\; Adopt a Resolution Accepting and Appropriating Metro Funding
+  for “Legacy Olympics Project FLM Pedestrian Bus Improvements - North S
+ tation Arrow at Fulton\,” FD428 | CC2590 | PRJ-00007 and Approve a Sole
+  Source Professional Services Agreement with HR Green Pacific\, Inc. for 
+ Design\, Construction Management\, an…\n\nAgenda: https://pomona.legist
+ ar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7C284AA-7536-4467-80FE-E5
+ FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers and Online / https://www.zoomgov.com/j/165205032
+ 7?pwd=7d0H2gUbJjFkeuAuPKLaVWmO6tuGTU.1
 URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261118T150000
 DTEND;TZID=America/Los_Angeles:20261118T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -98,7 +100,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T194945Z
+DTSTAMP:20261201T234624Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Pomona: Planning Commission

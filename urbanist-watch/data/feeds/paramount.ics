@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Paramount
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:paramount-198@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T180000
+DTEND;TZID=America/Los_Angeles:20261110T200000
+SUMMARY:Paramount: City Council Meeting
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/89366891403%20\\o%20ht
+ tps://us06web.zoom.us/j/89366891403 · Meeting ID 893 6689 1403 · Call i
+ n (669) 444-9171\n\nTopics: Bike lanes & cycling\, Housing & transit-orie
+ nted development\, Parking\, Street safety & redesign\, Transit & bus lan
+ es\n\n• AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF PARAMOUNT APPRO
+ VING ZONING ORDINANCE TEXT AMENDMENT NO. 44\, AMENDING THE PARAMOUNT MUNI
+ CIPAL CODE REGARDING ACCESSORY DWELLING UNIT (ADU) AND JUNIOR ACCESSORY D
+ WELLING UNIT (JADU) REGULATIONS\; AND MAKING A FINDING OF EXEMPTION UNDER
+  THE CALIFORNIA ENVIRONMENTAL QUALITY AC…\n\n• AN ORDINANCE OF THE CI
+ TY COUNCIL OF THE CITY OF PARAMOUNT ESTABLISHING 20 MILES PER HOUR (MPH) 
+ SPEED LIMIT IN SCHOOL ZONES Recommended Action: Adopt Ordinance No. 1221.
+  Agenda Report Agenda Report 2026_10_27 Combine item's attachments into o
+ ne PDF and view 15. Resolution 26:030\n\n• UPDATE TO THE NEIGHBORHOOD P
+ ERMIT PARKING PROGRAM FOR THE 15100 BLOCK OF COLORADO AVENUE\n\n• Recom
+ mended Action: Approve the proposed modification to the Neighborhood Perm
+ it Parking Program for the 15100 block of Colorado Avenue by removing the
+  permit parking restriction on the east side between Somerset Boulevard a
+ nd Adams Street\, while retaining the restriction on the west side. Agend
+ a Report Resolution No.…\n\n• AUTHORIZATION AND REIMBURSEMENT AGREEME
+ NT WITH UNION PACIFIC RAILROAD COMPANY FOR PUBLIC ROAD CROSSING IMPROVEME
+ NTS – SURFACE\, SIGNAL\, AND SIGNAL INTERCONNECT – RELATED TO THE WES
+ T SANTA ANA BRANCH (WSAB) PHASE 2 PROJECT (CITY PROJECT NO. 9932)\n\n• 
+ Recommended Action: Authorize the City Manager to execute the Authorizati
+ on and Reimbursement Agreement for Public Road Crossing Improvements with
+  Union Pacific Railroad\, for work related to the West Santa Ana Branch B
+ ikeway Trail project\, in a form approved by the City Attorney. Agenda Re
+ port\n\n• CONSIDERATION OF AN ORDINANCE APPROVING ZONING ORDINANCE TEXT
+  AMENDMENT NO. 43\, A REQUEST BY TODD SHORT C/O WALMART REAL ESTATE BUSIN
+ ESS TRUST FOR AN ORDINANCE TO ALLOW COMMERCIAL DRONE DELIVERY AS A USE PE
+ RMITTED SUBJECT TO CONDITIONAL USE PERMIT IN THE C-3 (GENERAL COMMERCIAL)
+  ZONE\; AND MAKING A FINDING OF EXEMPTION…\n\n• AGREEMENT WITH SOUTHE
+ RN CALIFORNIA PRECISION CONCRETE INC. DBA PRECISION CONCRETE CUTTING FOR 
+ CITYWIDE SIDEWALK INSPECTION AND REPAIRS\n\nAgenda: https://paramountcity
+ .primegov.com/Portal/Meeting?meetingTemplateId=953\nMore: https://peoples
+ visionzero.org/urbanist-watch
+LOCATION:16400 Colorado Avenue Paramount\, CA 90723 / https://us06web.zoom
+ .us/j/89366891403%20\\o%20https://us06web.zoom.us/j/89366891403
+URL:https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=95
+ 3
+END:VEVENT
+END:VCALENDAR

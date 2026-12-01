@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Hermosa Beach
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hermosabeach-fb6dfa09-9d3@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T170000
+DTEND;TZID=America/Los_Angeles:20261110T190000
+SUMMARY:Hermosa Beach: City Council
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89968207828 · Meeting
+  ID 899 6820 7828 · Passcode 472825\n\nTopics: Parking\, Parklets\, outd
+ oor dining & public space\n\n• …\, visitors\, and local businesses lo
+ ok forward to every year. Seeing those iconic red bags placed over the pa
+ rking meters signals the start of the holiday season. It creates a sense 
+ of community\, encourages people to shop and dine locally\, and sends a m
+ eaningful message that our city stands behind its small businesses.\n\n
+ • Although we are fortunate enough to have access to one parking space 
+ behind our shop through our landlord\, we make an effort to give that spa
+ ce to our employee whenever possible. To do that\, my husband and I typic
+ ally purchase an additional couple of parking permits for ourselves so th
+ at we have somewhere to park when…\n\n• …-limit fine over the 124-d
+ ay seasonal period (May 15 to September 15) but even if their are only ha
+ lf the parking spaces the numbers are still quite favorable.\n\n• …t 
+ clear standards for community benefit\, economic impact\, financial need\
+ , sponsorships\, costs\, and use of public space\, how can Council explai
+ n different outcomes?\n\n• 1. ADOPT AN ORDINANCE AMENDING HERMOSA BEACH
+  MUNICIPAL CODE 10.36.010 PARKING METER ZONES ESTABLISHED - 26-CMO-061.pd
+ f 2. Attachment 1 - Green Curb Parking Zones Map.pdf 3. Attachment 2 - Or
+ dinance.pdf\n\nAgenda: https://pub-hermosabeach.escribemeetings.com/Meeti
+ ngsCalendarView.aspx/Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a\nMor
+ e: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers\, 1315 Valley Drive\, Hermosa Beach\, CA 90254 /
+  https://us02web.zoom.us/j/89968207828
+URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
+ /Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a
+END:VEVENT
+BEGIN:VEVENT
+UID:hermosabeach-ea2a02b8-5c5@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T170000
+DTEND;TZID=America/Los_Angeles:20261117T190000
+SUMMARY:Hermosa Beach: Planning Commission
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82539742028?pwd=OUNTRD
+ Nvd2I6TzBpTDIjc2x6bGFwdz09 · Meeting ID 825 3974 2028 · Passcode 207860
+  · Call in (253) 974-2028\n\nTopics: Housing & transit-oriented developm
+ ent\n\n• Receive and file a presentation on the Comprehensive Zoning Co
+ de Update\; and\n\nAgenda: https://pub-hermosabeach.escribemeetings.com/M
+ eetingsCalendarView.aspx/Meeting?Id=ea2a02b8-5c57-4b04-99c0-cd4d18f35467\
+ nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers\, 1315 Valley Drive\, Hermosa Beach\, CA 90254 /
+  https://us02web.zoom.us/j/82539742028?pwd=OUNTRDNvd2I6TzBpTDIjc2x6bGFwdz
+ 09
+URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
+ /Meeting?Id=ea2a02b8-5c57-4b04-99c0-cd4d18f35467
+END:VEVENT
+END:VCALENDAR

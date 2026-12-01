@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Beverly Hills
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:beverlyhills-481@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Beverly Hills: LA28 Standing Committee Special Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ast M
+ onth Last 6 Months Last Year Start Date End Date Enter Search Terms Selec
+ t a Category All Categories Affordable Housing Ad Hoc Committee Arts & Cu
+ lture Commission Liaison Committee\n\nAgenda: https://beverlyhills.org/Ag
+ endaCenter/ViewFile/Agenda/_11062026-481\nMore: https://peoplesvisionzero
+ .org/urbanist-watch
+LOCATION:455 North Rexford Drive Beverly Hills\, CA 90210
+URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11062026-481
+END:VEVENT
+BEGIN:VEVENT
+UID:beverlyhills-484@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261112T090000
+DTEND;TZID=America/Los_Angeles:20261112T110000
+SUMMARY:Beverly Hills: Small Business Assistance Task Force Committee
+DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
+ 91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Street saf
+ ety & redesign\n\n• 7) Information Sharing & Discussion a. Small Busine
+ ss Owners Updates b. Sharing Ideas on Enhancing the Business Climate and 
+ Streetscape 8) Upcoming City and Civic Events\n\nAgenda: https://beverlyh
+ ills.org/AgendaCenter/ViewFile/Agenda/_11122026-484\nMore: https://people
+ svisionzero.org/urbanist-watch
+LOCATION:455 N. Rexford Drive / https://zoom.us/j/5161912424
+URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484
+END:VEVENT
+BEGIN:VEVENT
+UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T160000
+DTEND;TZID=America/Los_Angeles:20261118T180000
+SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
+DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
+ 91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Bike lanes
+  & cycling\, Housing & transit-oriented development\, Street safety & red
+ esign\n\n• …iction or developer.  Support legislation where the st
+ ate provides funding to jurisdictions to construct affordable housing esp
+ ecially when the state passes new legislation increasing density regardle
+ ss of local zoning codes.  Support legislation that increases the tran
+ sparency of public utility franchises\, such as S…\n\n• …o they can
+  better voice their concerns.  Support legislation that protects areas
+  developed with existing multi-family housing subject to a rent stabiliza
+ tion ordinance (rent control) as the City recognizes and wants to protect
+  existing affordable housing.  Support legislation which would allow C
+ ity Attorneys to prose…\n\n• …nds (e.g. unfunded state mandates). 
+  Support legislation\, which authorizes tax incremental financing for 
+ affordable housing projects.  Support legislation that provides fundin
+ g to local government for declared natural disasters/emergencies\, includ
+ ing infrastructure projects related to the declared disaster. Electoral
+ …\n\n• …elated to violent crime\, property crimes\, cyber-crime\, d
+ rugs\, gang violence\, mental illness\, and improved pedestrian safety an
+ d protection of vulnerable road users.  Support evidence-based studies
+  that seek to improve law enforcement tactics and non-lethal force option
+ s that ensure both the safety of the public and pe…\n\n• …opulation
+ s and prevent homelessness. Transportation  Support legislation that a
+ llows setting appropriate speed limits based on safety for all road users
+  while maintaining local control.  Support legislation which would all
+ ow local jurisdictions to install speed enforcement cameras.  Support 
+ legislation which would a…\n\n• …nclude an increasingly multi-modal
+  perspective focusing on transit\, alternative fuel vehicles and fleets\,
+  pedestrian ways\, bikeways\, multi-use trails and parking.  Support m
+ easures which provide the City’s fair share of funding from the state
+ ’s cap and trade funding sources.  Support legislation to provide mo
+ re tools…\n\n• …efforts to provide infrastructure that enhances the
+  health and safety of vulnerable populations\, such as streetscape enhanc
+ ements.  Monitor opportunities to expand the City’s ordinances to re
+ gulate smoking to other communities or through state legislation.  Sup
+ port legislative efforts to regulate the smoking of any…\n\n• …lifo
+ rnians for physical activity\, proper nutrition and healthy lifestyle opt
+ ions through the promotion of active transportation\, complete street imp
+ lementation\, healthy foods\, youth programming and maximizing the usage 
+ of green space.  Support legislation that encourages policies and prog
+ ramming that promote healthy l…\n\nAgenda: https://beverlyhills.org/Age
+ ndaCenter/ViewFile/Agenda/_11182026-487\nMore: https://peoplesvisionzero.
+ org/urbanist-watch
+LOCATION:455 N. Rexford Drive / https://zoom.us/j/5161912424
+URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
+END:VEVENT
+BEGIN:VEVENT
+UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261120T153000
+DTEND;TZID=America/Los_Angeles:20261120T173000
+SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
+DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
+ 91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Housing & 
+ transit-oriented development\, Parking\n\n• …ate operating reserves. 
+ The City currently provides solid waste collection services for single-fa
+ mily and multi-family properties using carts\, while Athens Services (Ath
+ ens)\, under the City’s franchise agreement\, provides commercial and m
+ ulti-family collection using metal bins\, as well as all processing and d
+ isposal se…\n\n• …ts for mixed (curbside lots with at waste and org
+ anics\; serviced weekly least 40% unusable hillside area) Multi-Family 
+ – Curbside Square foot of lot* and Up to six 96-gallon carts for mixed 
+ waste building size and organics\; serviced weekly Multi-Family – Alley
+  Per dwelling unit Shared mixed waste and organics container…\n\n• Th
+ ese properties include single-family residences\, duplexes\, and applicab
+ le multi-family properties. Attachment 1 compares current and proposed ra
+ tes\, and Attachment 2 illustrates bimonthly bill impacts across property
+  sizes and service categories. Rates for commercial and multi-family prop
+ erties served by Athens refle…\n\n• ….01624 $ 0 .01691 [3\,4] Duple
+ x Duplex $ 145.38 $ 155.26 $ 165.82 $ 177.10 $ 189.14 $ 202.00 $ 215.74 [
+ 1] Multi-Family Residential with Curbside Container Collection Square foo
+ t of lot area and $ 0 .01660 $ 0 .01728 $ 0 .01799 $ 0 .01873 $ 0 .01950 
+ $ 0 .02030 $ 0 .02113 [4] Multi-Family Residential with Alley Container
+ …\n\n• DRAFT Proposed Monthly Commercial Refuse Collection Rates (Ser
+ viced by Franchise Hauler) Commercial & Multi-Family Existing Rate Propos
+ ed Rate Proposed Rate Proposed Rate Proposed Rate Proposed Rate Proposed 
+ Rate Fee Unit Type Service Effective Effective Effective Effective Effect
+ ive Effective Effective (Per) July 1\, 2…\n\n• ….26 $11.21 $422.60 
+ $16.60 $845.20 $33.20 Overall Bimonthly Increase $29.45 $61.16 $90.60 $18
+ 1.20 Table 2: Multi-Family Residential Customer Bimonthly Rate Impacts Re
+ sidential Multi-Family Residential Multi-Family Residential Alley Residen
+ tial Multi-Family Residential Multi-Family for Curbside for 12\,500 sq. f
+ t. per Dup…\n\n• …review process during the coming year. DISCUSSION
+  Approximately 48% of single family residential\, 10% of multifamily resi
+ dential\, and 17% of commercial water use in Beverly Hills occurs outdoor
+ s. Collectively\, this outdoor use is consistent with the state-wide aver
+ age of 40-50% of all water consumption for outdoor lan…\n\n• …of im
+ plementation in January 2028 for commercial\, institutional\, and industr
+ ial properties and applicable multifamily residential properties with com
+ mon areas managed by homeowner’s associations or similar entities. Outr
+ each To support implementation of the Nonfunctional Turf Ordinance\, staf
+ f will conduct a coordinated…\n\nAgenda: https://beverlyhills.org/Agend
+ aCenter/ViewFile/Agenda/_11202026-488\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:455 N. Rexford Drive Room 280A Beverly Hills\, CA 90210 / https:/
+ /zoom.us/j/5161912424
+URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
+END:VEVENT
+END:VCALENDAR

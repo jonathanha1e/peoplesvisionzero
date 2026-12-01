@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Vernon
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:vernon-535@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261103T160000
+DTEND;TZID=America/Los_Angeles:20261103T180000
+SUMMARY:Vernon: Special City Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …utine
+  repair and maintenance work orders\, with an estimated cost under $5\,00
+ 0 each\, for the 26 City-owned residential units. Agenda Report Combine i
+ tem's attachments into one PDF and view 8.\n\nAgenda: https://cityofverno
+ n.primegov.com/Portal/Meeting?meetingTemplateId=2932\nMore: https://peopl
+ esvisionzero.org/urbanist-watch
+LOCATION:4305 S. Santa Fe Avenue\, Vernon\, California
+URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=293
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:vernon-519@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T090000
+DTEND;TZID=America/Los_Angeles:20261117T110000
+SUMMARY:Vernon: Regular City Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …3 4. 
+ Notice of Public Hearing - Proof of Publication Combine item's attachment
+ s into one PDF and view 13. Zoning Code Amendments – Data Center Uses R
+ ecommendation:\n\nAgenda: https://cityofvernon.primegov.com/Portal/Meetin
+ g?meetingTemplateId=2840\nMore: https://peoplesvisionzero.org/urbanist-wa
+ tch
+LOCATION:4305 S. Santa Fe Avenue\, Vernon\, California
+URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=284
+ 0
+END:VEVENT
+END:VCALENDAR

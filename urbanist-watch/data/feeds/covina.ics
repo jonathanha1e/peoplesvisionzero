@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Covina
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:covina-a0ea7e0d-2e0@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Covina: Planning Commission Regular Meeting
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• …bli
+ sh a food hall within an existing 7\,500-square-foot commercial building\
+ , including a 2\,750-square-foot outdoor dining area featuring four (4) A
+ irstream trailers\, approval of a “Type 47” ABC license for the onsit
+ e sale and service of beer\, wine\, and distilled spirits\, and associate
+ d site improvements\, located at 138-…\n\nAgenda: https://pub-covinaca.
+ escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a0ea7e0d-2e0a-48
+ e9-a881-2e68f61e6070\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:125 E. College Street\, Covina\, California \, Council Chamber of
+  City Hall
+URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
+ ting?Id=a0ea7e0d-2e0a-48e9-a881-2e68f61e6070
+END:VEVENT
+BEGIN:VEVENT
+UID:covina-a66e2738-b7a@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T183000
+DTEND;TZID=America/Los_Angeles:20261117T203000
+SUMMARY:Covina: Regular City Council Joint Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81196095705 · Meeting
+  ID 811 9609 5705 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• CC 6. City-Wide Speed Hump Installation Project (Elspeth Wa
+ y\, Armel Drive\, Calvados Avenue\, and Fenimore Avenue) – Final Accept
+ ance and Filing Notice of Completion 1. City-Wide Speed Hump Installation
+  Project - NOC.pdf 2. Attachment A - Notice of Completion.pdf Staff Recom
+ mendation:\n\n• Authorize the City Clerk to file a Notice of Completion
+  for the City-Wide Speed Hump Installation Project (Elspeth Way\, Armel D
+ rive\, Calvados Avenue\, and Fenimore Avenue).\n\n• NB 1. Covina Town C
+ enter Pedestrian Bridge Feasibility Report & General Project Update\n\n
+ • 1. 2026 1117 - CTC Pedestrian Bridge Feasibility Report Recieve and F
+ ile and General Project Update.pdf\n\n• 2. Attachment A - CTC Pedestria
+ n Bridge Feasibility Report.pdf Staff Recommendation:\n\n• 2. Attachmen
+ t A - City of Covina Investment Report for the Month Ended October 31\, 2
+ 026.pdf 1. City-Wide Speed Hump Installation Project - NOC.pdf 2. Attachm
+ ent A - Notice of Completion.pdf 1. Agenda Report - Covina FY2026 Prop A 
+ Incentive.pdf 2. Attachment A - Prop A Incentive Voluntary.pdf\n\n• 2. 
+ Attachment A - CTC Pedestrian Bridge Feasibility Report.pdf 1. Covina Met
+ rolink Access Connectivity Project - Award.pdf\n\nAgenda: https://pub-cov
+ inaca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a66e2738-b
+ 7a7-4cef-89bc-2b869bf9336c\nMore: https://peoplesvisionzero.org/urbanist-
+ watch
+LOCATION:125 E. College Street\, Covina\, California \, Council Chamber of
+  City Hall / https://us02web.zoom.us/j/81196095705
+URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
+ ting?Id=a66e2738-b7a7-4cef-89bc-2b869bf9336c
+END:VEVENT
+END:VCALENDAR

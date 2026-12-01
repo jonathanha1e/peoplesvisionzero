@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Duarte
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:duarte-664@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Duarte: Joint City Council/Financing/Housing Authorities Regular M
+ eeting | 6:00 PM Closed Session
+DESCRIPTION:Join on Zoom: https://zoom.us/j/82437395412 · Meeting ID 824 
+ 3739 5412 · Call in (646) 558-8656\n\nTopics: Housing & transit-oriented
+  development\, Street safety & redesign\, Transit & bus lanes\n\n• A. G
+ eneral Plan Amendment (GPA) 26-01\; A City-initiated request to amend the
+  Safety Element of the General Plan updating phrasing related to Duarte
+ ’s 2020 Hazard Mitigation Plan (HMP) to reflect the recent adoption of 
+ the newest HMP (adopted in 2026) Recommended Action: Approve Resolution N
+ o. 26-30 approving General Pl…\n\n• …ion of Discontinuation of the 
+ Duarte EBus and Award of Contract to Via Transportation\, Inc. for On-Dem
+ and Microtransit Service Recommended Action: 1) Request that Foothill Tra
+ nsit initiate the process to discontinue Line 861 (Duarte EBus) and autho
+ rize the City Manager to terminate the City’s Memorandum of Understandi
+ n…\n\n• …enance Services Agreement with Precision Concrete Cutting 
+ in the amount of $34\,728 to expand the scope of sidewalk repairs to incl
+ ude City Parks & Facilities.\n\nAgenda: https://duarteca.portal.civiccler
+ k.com/event/664/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chambers\, 1600 Huntington Drive\, Duarte / https://
+ zoom.us/j/82437395412
+URL:https://duarteca.portal.civicclerk.com/event/664/files
+END:VEVENT
+END:VCALENDAR

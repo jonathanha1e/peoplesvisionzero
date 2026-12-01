@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Torrance
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:torrance-549@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261103T170000
+DTEND;TZID=America/Los_Angeles:20261103T190000
+SUMMARY:Torrance: City Council Meeting
+DESCRIPTION:Topics: Parking\, Transit & bus lanes\n\n• General Services 
+ – Approve Change Order No. 1 to Design-Build Contract for Parking Struc
+ ture at Torrance Regional Transit Center. Expenditure: None.\n\nAgenda: h
+ ttps://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2749\nMor
+ e: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:LeRoy J. Jackson Council Chamber
+URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2749
+END:VEVENT
+BEGIN:VEVENT
+UID:torrance-550@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T170000
+DTEND;TZID=America/Los_Angeles:20261117T190000
+SUMMARY:Torrance: City Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Planning
+  Commission and Community Development - Conduct Public Hearing to Conside
+ r Proposed Focused General Plan Amendment for Land Use Element\, Safety E
+ lement and Community Resources Element to Address Consistency with the 20
+ 22 Housing Element and Compliance with Recent State Legislation\, Adopt a
+  Negative Declaration…\n\n• …lan Land Use Element\, Safety Element 
+ and Community Resources Element to address consistency with the 2022 Hous
+ ing Element and compliance with recent State legislation. Agenda Item 9A 
+ (Limited Distribution) Agenda Item 9A - Supplemental Material Presentatio
+ n - Torrance GPA City Council Hearing Agenda Item 9A - Public Co…\n\nAg
+ enda: https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=27
+ 54\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:LeRoy J. Jackson Council Chamber
+URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2754
+END:VEVENT
+BEGIN:VEVENT
+UID:torrance-551@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261201T170000
+DTEND;TZID=America/Los_Angeles:20261201T190000
+SUMMARY:Torrance: City Council Meeting
+DESCRIPTION:Topics: Transit & bus lanes\n\n• …Measure R Transit Invest
+ ment Funding Agreement MR524.09 with LACMTA for the purchase of vehicles 
+ for the microtransit expansion of the Torrance Community Transit Program 
+ (C2022-163) to extend the term through December 31\, 2026. Agenda Item 8F
+  Combine item's attachments into one PDF and view View Item Details Share
+  on…\n\nAgenda: https://torranceca.primegov.com/Portal/Meeting?meetingT
+ emplateId=2759\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:LeRoy J. Jackson Council Chamber
+URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2759
+END:VEVENT
+END:VCALENDAR

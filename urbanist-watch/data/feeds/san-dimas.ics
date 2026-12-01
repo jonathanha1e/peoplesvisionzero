@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: San Dimas
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sandimas-1058@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T093000
+DTEND;TZID=America/Los_Angeles:20261118T113000
+SUMMARY:San Dimas: Traffic Safety Committee Meeting
+DESCRIPTION:Topics: Parking\, Street safety & redesign\, Transit & bus lan
+ es\n\n• …ancel Subscribe Success You will now receive updates related
+  to this item Close Hide Video Show Video --> TRAFFIC SAFETY COMMITTEE ME
+ ETING AGENDA WEDNESDAY NOVEMBER 18\, 2026 9:30 AM SAN DIMAS COUNCIL CHAMB
+ ER CONFERENCE ROOM 245 EAST BONITA AVENUE\n\n• PLEASE NOTE: Traffic Saf
+ ety Committee is an Advisory Committee which is open to the public. In or
+ der to conduct the meeting effectively and fairly\, participants will be 
+ given an opportunity to discuss their concerns within a 3-minute time all
+ otment. This timing has been instituted to ensure everyone wishing to spe
+ ak ha…\n\n• 11-26-01 Gladstone and Walnut and review current speed li
+ mit and consider red curb installation\n\n• Request from resident\, req
+ uest for red curb and to review current speed limit 11-26-02 Calle Alto L
+ ine of Sight Concern GOGOV Request\n\n• Request from resident\, to revi
+ ew a line of sight concern at 1780 Calle Alto 11-26-03 Line of Sight Conc
+ ern at Lodi Creek\n\n• Request from resident\, to review a line of sigh
+ t concern at Lodi Creek and Foothill Blvd.\n\n• 11-26-05 Review pedestr
+ ian signal timing at San Dimas Canyon Road and Bonita Ave\n\n• Request 
+ from resident\, to review pedestrian signal timing at San Dimas Canyon Ro
+ ad and Bonita Ave\n\nAgenda: https://sandimasca.primegov.com/Portal/Meeti
+ ng?meetingTemplateId=6250\nMore: https://peoplesvisionzero.org/urbanist-w
+ atch
+LOCATION:10 Valley Center Ave
+URL:https://sandimasca.primegov.com/Portal/Meeting?meetingTemplateId=6250
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Alhambra
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:alhambra-1657@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Alhambra: City Council
+DESCRIPTION:Join on Zoom: https://cityofalhambra-org.zoom.us/j/89728524160
+ ?pwd=FywrmCCa1W2HJlly0sTXiDyUvAtwyf.1 · Meeting ID 897 2852 4160 · Pass
+ code 278338 · Call in (877) 853-5257\n\nTopics: Bike lanes & cycling\, S
+ treet safety & redesign\, Transit & bus lanes\n\n• …tics. The Develop
+ ment Agreement includes: 1. A Community Benefits Plan with a landscaped c
+ ommunity plaza\, streetscape improvements\, and a flexible creative space
+  managed by a non-profit hosting at least 12 annual events\, supported by
+  a $150\,000 startup fund. Failure to meet event minimums triggers penalt
+ ies or City tak…\n\n• 14. ACCEPTANCE OF GRANT FUNDS FROM THE LOS ANGE
+ LES METROPOLITAN TRANSPORTATION UNDER MEASURE M ACTIVE TRANSPORTATION (MA
+ T) FOR BIKE ALHAMBRA PHASE 1 — F2M22–33\,F2M26-18\, M2M26–170 On Ma
+ rch 11\, 2024\, the City Council adopted the “Walk\, Bike\, Move Alhamb
+ ra!” Bicycle and Pedestrian Improvement Plan (ATP Plan)\, setting a l
+ …\n\nAgenda: https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_1
+ 1092026-1657\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:111 South First Street / https://cityofalhambra-org.zoom.us/j/897
+ 28524160?pwd=FywrmCCa1W2HJlly0sTXiDyUvAtwyf.1
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11092026-1657
+END:VEVENT
+BEGIN:VEVENT
+UID:alhambra-1655@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Alhambra: Design Review Board
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\, Par
+ klets\, outdoor dining & public space\n\n• …nt: Seongjun Park • Req
+ uest: This is an application for the construction of a new 325 SF detache
+ d covered outdoor dining patio in the rear parking lot of an existing res
+ taurant known as “Kopan Sushi & Ramen.” • Recommended Action: APPRO
+ VE. The proposed project is approved without conditions. MOTION: • Move
+ d to approve…\n\n• …P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT 
+ Drawing Scale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUI
+ LDING "A" - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY
+ / PATIOS F.H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING "B" - CSC PACE
+  ADULT DAYCARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…\n\nAgenda: https:
+ //cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655\nMore: h
+ ttps://peoplesvisionzero.org/urbanist-watch
+LOCATION:111 South First Street
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655
+END:VEVENT
+BEGIN:VEVENT
+UID:alhambra-1664@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261124T190000
+DTEND;TZID=America/Los_Angeles:20261124T210000
+SUMMARY:Alhambra: Design Review Board
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\, Street safety & redesign\n\n• …plication for the 
+ demolition of an existing 1-story commercial structure and the expansion 
+ of an existing parking lot and fuel facility located on the same property
+ \, which is occupied by the business known as “Costco Wholesale.” Rec
+ ommended Action: APPROVE - The proposed project is approved without condi
+ tions.\n\n• …ion for the new construction of a 1\,200 SF\, 2-story se
+ cond dwelling unit and new detached 800 SF\, 1-story ADU located in the r
+ ear of an existing residential property. Recommended Action: APPROVE WITH
+  CONDITIONS - The proposed project is approved with the following Conditi
+ ons of Approval:\n\n• 5. Project Type: Expansion of Existing Parking Lo
+ t and Fuel Facility 6. Zoning: CMU - Commercial Mixed Use\n\n• …ROANP
+  GNIKROANP GNIKROANP GNIKROANP NAV PNAORKING GNIKROANP VAN VAN C DAP .F.S
+  124\,5 LOADING DOCK STRIPED CROSSWALK RECEIVING FIRE RISERS STORAGE FOOD
+  SERVICE E C N A R NT E TIRE CENTER EUNEVA SSERPYC EUNEVA MLAP 23 19 16 1
+ 0 COMPACTOR STORAGE FREEZER ELECTRICAL ROOM ( ELECTRICAL SERVICE PANEL) M
+ ACHINE ROOM 26 5 GAS MET…\n\n• …Y GNIOKNRAP PARNKOING GNIOKNRAP PAR
+ NKOING GNIOKNRAP NOITUAC CAUTION C DAP .F.S 124\,5 LOADING DOCK STRIPED C
+ ROSSWALK RECEIVING FIRE RISERS STORAGE FOOD SERVICE E C N A R NT E TIRE C
+ ENTER EUNEVA SSERPYC EUNEVA MLAP COMPACTOR STORAGE FREEZER ELECTRICAL ROO
+ M ( ELECTRICAL SERVICE PANEL) MACHINE ROOM GAS METER PRODUCE COOLER…\n\
+ nAgenda: https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_1124202
+ 6-1664\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:111 South First Street
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664
+END:VEVENT
+END:VCALENDAR

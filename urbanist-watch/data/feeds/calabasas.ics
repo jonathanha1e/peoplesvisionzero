@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Calabasas
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:calabasas-360@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Calabasas: City Council Special Meeting
+DESCRIPTION:Join on Zoom: https://cityofcalabasas.zoom.us/webinar/register
+ /WN_fETwlGydQlCCHHOMayrfLA · Meeting ID 863 9021 0128 · Passcode 775861
+  · Call in (669) 900-9128\n\nTopics: Housing & transit-oriented developm
+ ent\n\n• Provide direction on whether to pursue: (a) a comprehensive Ge
+ neral Plan update coordinated with the 7th Cycle RHNA process\; or (b) a 
+ focused Housing Element update with only the related amendments necessary
+  for legal compliance and internal consistency.\n\nAgenda: https://calaba
+ sas.primegov.com/Portal/Meeting?meetingTemplateId=1857\nMore: https://peo
+ plesvisionzero.org/urbanist-watch
+LOCATION:https://cityofcalabasas.zoom.us/webinar/register/WN_fETwlGydQlCCH
+ HOMayrfLA
+URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857
+END:VEVENT
+BEGIN:VEVENT
+UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261201T170000
+DTEND;TZID=America/Los_Angeles:20261201T190000
+SUMMARY:Calabasas: City Council Special Meeting
+DESCRIPTION:Join on Zoom: https://cityofcalabasas.zoom.us/webinar/register
+ /WN_mqKIjErJTOmKdtLWVFM59g · Meeting ID 862 0829 2176 · Passcode 290432
+  · Call in (669) 900-9128\n\nTopics: Parking\, Street safety & redesign\
+ n\n• Introduce and conduct the first reading\, waiving reading of the f
+ ull text\, of Ordinance No. 2026-430\, adding Chapter 10.06 (Speed Limits
+ ) and amending Chapter 10.08 (Preferential Parking) of Title 10 of the Ca
+ labasas Municipal Code.\n\nAgenda: https://calabasas.primegov.com/Portal/
+ Meeting?meetingTemplateId=1845\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:https://cityofcalabasas.zoom.us/webinar/register/WN_mqKIjErJTOmKd
+ tLWVFM59g
+URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
+END:VEVENT
+END:VCALENDAR

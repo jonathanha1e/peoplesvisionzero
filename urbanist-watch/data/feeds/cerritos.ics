@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Cerritos
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cerritos-clip_id6010@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261109T191500
+DTEND;TZID=America/Los_Angeles:20261109T211500
+SUMMARY:Cerritos: City Council Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89786911692 · Meeting
+  ID 897 8691 1692 · Call in (669) 900-6833\n\nTopics: Transit & bus lane
+ s\n\n• 9A. Review of a study assessing the feasibility of a Cerritos Tr
+ ansit Station along Metro’s Southeast Gateway Line and consideration of
+  potential next steps for inclusion in Metro’s project scope (COUNCIL).
+  Agenda Report 9A - PowerPoint\n\nAgenda: https://cerritos.granicus.com/A
+ gendaViewer.php?view_id=8&clip_id=6010\nMore: https://peoplesvisionzero.o
+ rg/urbanist-watch
+LOCATION:18125 Bloomfield Avenue / https://us02web.zoom.us/j/89786911692
+URL:https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6010
+END:VEVENT
+END:VCALENDAR

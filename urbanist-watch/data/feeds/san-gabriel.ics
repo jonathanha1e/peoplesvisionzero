@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: San Gabriel
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sangabriel-1592@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261109T183000
+DTEND;TZID=America/Los_Angeles:20261109T203000
+SUMMARY:San Gabriel: 11/9/2026 Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …CANT:
+  CITY OF SAN GABRIEL The proposed project is a Zone Text Amendment (ZTA26
+ -002) to amend Chapter 153 (Zoning Code) of the San Gabriel Municipal Cod
+ e relating to the Historic Preservation and Cultural Resource Ordinance. 
+ This project is exempt from the requirements of California Environmental 
+ Quality Act (CEQA)\, pur…\n\nAgenda: https://sangabrielcity.com/AgendaC
+ enter/ViewFile/Agenda/_11092026-1592\nMore: https://peoplesvisionzero.org
+ /urbanist-watch
+LOCATION:425 South Mission Drive San Gabriel\, California 91776
+URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11092026-1592
+END:VEVENT
+BEGIN:VEVENT
+UID:sangabriel-1593@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T183000
+DTEND;TZID=America/Los_Angeles:20261117T203000
+SUMMARY:San Gabriel: AGENDA 11/17/2026 - AMENDED 11/13/2026
+DESCRIPTION:Join on Zoom: https://zoom.us/j/98165191661 · Meeting ID 981 
+ 6519 1661 · Call in (669) 900-6833\n\nTopics: Transit & bus lanes\n\n•
+  …APPROPRIATIONS IN THE AMOUNT OF $233\,350 The City of San Gabriel has
+  operated RideSG\, an on-demand micro-transit service that allows residen
+ ts and visitors alike to travel anywhere within the City of San Gabriel\,
+  since 2022. The City contracted with a new service provider\, LAZ Parkin
+ g California\, LLC with the transiti…\n\nAgenda: https://sangabrielcity
+ .com/AgendaCenter/ViewFile/Agenda/_11172026-1593\nMore: https://peoplesvi
+ sionzero.org/urbanist-watch
+LOCATION:425 South Mission Drive\, San Gabriel\, California 91776 / https:
+ //zoom.us/j/98165191661
+URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11172026-1593
+END:VEVENT
+END:VCALENDAR

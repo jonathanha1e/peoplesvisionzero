@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Santa Monica
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:santamonica-1496@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T173000
+DTEND;TZID=America/Los_Angeles:20261117T193000
+SUMMARY:Santa Monica: City Council
+DESCRIPTION:Join on Zoom: https://zoom.us/j/97882903006 · Meeting ID 978 
+ 8290 3006 · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented
+  development\, Parking\, Street safety & redesign\n\n• 2. Award RFP #47
+ 5 to Arcadis\, Inc. for technology solutions for Smart Curb Management fo
+ r the Public Works Department\;\n\n• …and Negotiate the Potential Dis
+ position and Development of the City-Owned Properties at 1636 5th Street 
+ (Parking Lot 29)\; 1636 5th Street (Apple Building)\; and the Kiss And Ri
+ de/Expo Terminus Lot Recommended Action Staff recommends that the City Co
+ uncil:\n\n• …aring a Local Emergency on Homelessness. 4.O. Authorizat
+ ion to Accept Grant from the California Office of Traffic Safety for the 
+ Selective Traffic Enforcement Program for the Police Department - New Ite
+ m Received. 11/12/2026 Recommended Action Staff recommends that the City 
+ Council:\n\n• 2. Authorize the City Manager to accept a Selective Traff
+ ic Enforcement Program (“STEP”) grant awarded in the amount of $257\,
+ 500 from the California Office of Traffic Safety for the Police Departmen
+ t and to accept all grant renewals\;\n\n• …to License Agreements for 
+ Upcoming Major Events\, including MERMATES USA LLC (Brazil House) for the
+  use of Parking Lot 4 South Overflow Lot and CESKÁ OLYMPIJSKÁ A.S. (Cze
+ ch Republic House) for use of the Miles Playhouse\, Reed Park and Joslyn 
+ Hall during the LA28 Summer Olympic Games - New Item Received. 11/12/2026
+  City…\n\n• 2. Authorize the City Manager to negotiate and execute a 
+ license agreement with MERMATES USA LLC in connection with the use of Par
+ king Lot 4 South Overflow Lot during the 2028 Summer Olympic Games from J
+ une 13 through August 21\, 2028\, and\n\n• …ations and Refinements to
+  the Santa Monica Municipal Code Concerning the Procedures for Amendments
+  to the Zoning Ordinance and Map and Other Procedural Clarifications Purs
+ uant to City Council Direction on September 22\, 2026 Recommended Action 
+ Staff recommends that the City Council:\n\n• …EXPO Line serve City Ha
+ ll. Parking is available on Main Street\, on Olympic Drive\, and in the C
+ ivic Center Parking Structure (validation free). City of Santa Monica Gen
+ erated: 11/18/2026 3:07 PM Page 15\n\nAgenda: https://santamonicacityca.i
+ qm2.com/Citizens/Detail_Meeting.aspx?ID=1496\nMore: https://peoplesvision
+ zero.org/urbanist-watch
+LOCATION:https://zoom.us/j/97882903006
+URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=149
+ 6
+END:VEVENT
+END:VCALENDAR

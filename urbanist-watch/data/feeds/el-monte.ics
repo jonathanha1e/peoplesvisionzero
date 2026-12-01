@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: El Monte
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:elmonte-1434@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:El Monte: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
+ • …ne ending in September of 2026. The project consists of a 5-story 
+ building\, 212 units\, and a subterranean parking lot. There’s 3200 sq 
+ ft of open space in the center courtyard. This area features a podium dec
+ k with sunshades\, BBQ facilities\, fireplace with seating\, and a swimmi
+ ng pool. The project is currently finalizi…\n\n• 9. Code Amendment (A
+ MEND) No. 4-2026: Title 17 (Zoning Code) of the El Monte Municipal Code A
+ ddress/Location: Citywide Request: Code Amendment (AMEND) No. 4-2026 prop
+ oses to modify existing language to demonstrate compliance with the imple
+ mentation of Program No. 1 of the 2021-2029 General Plan Housing Element 
+ Update.…\n\n• …background on this amendment. On February 1st 2022\,
+  the city council approved the 2021-2029 general plan housing element upd
+ ate. In May of 2023\, city council adopted ordinance no. 3023 to implemen
+ t program no. 5 of the housing element. In May 2025\, city council adopte
+ d ordinance no. 3053 to implement Program no. 1. Pr…\n\n• …right wi
+ thout a conditional use permit\; it also creates a planned residential de
+ velopment chapter in the zoning code\, and it allows for projects with 20
+ % or more of the units reserved for low income to not require a discretio
+ nary permit. In 2026\, the Planning Division received a letter of technic
+ al assistance for the…\n\n• …ses have at least 1 sign to facilitate
+  the location of the business. The slide for Division 10 highlights affor
+ dable housing. Wording was added that established owner-occupied and rent
+ al multi-family uses are allowed by right. Division 11 addresses the adde
+ d standards consistent with the tobacco ordinance. Subsection 1…\n\n•
+  …El Monte City School District Commercial) warehouse South: R-3 (Mediu
+ m-Density Medium-Density Residential parking lot Multiple-Family Resident
+ ial associated with apartment Dwelling) building West: R-3 (Medium-Densit
+ y Medium-Density Apartment building Multiple-Family Residential Dwelling)
+  ZONING & AERIAL PHOTO: DR NO. 1…\n\n• …structures occupied by the 
+ West San Gabriel Valley Special Education Local Plan Area (SELPA) and a l
+ arge parking lot. DR NO. 19-2025 & DA NO. 4-2025 | 11204 Asher Street | 4
+ \n\n• …e west and approximately 46 feet from residential zoning to th
+ e south. The existing use to the south is a parking lot. The closest parc
+ el to the south within a residential zoning district that includes a resi
+ dential use is approximately 146 feet from the closest edge of the propos
+ ed billboard location. A Photometric An…\n\nAgenda: https://elmonteca.g
+ ov/AgendaCenter/ViewFile/Agenda/_11102026-1434\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:
+URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434
+END:VEVENT
+BEGIN:VEVENT
+UID:elmonte-1438@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T180000
+DTEND;TZID=America/Los_Angeles:20261118T200000
+SUMMARY:El Monte: City Council Regular Meeting for November 18\, 2026
+DESCRIPTION:Join on Zoom: https://zoom.us/j/89596408208 · Meeting ID 895 
+ 9640 8208 · Passcode 902762 · Call in (669) 444-9171\n\nTopics: Bike la
+ nes & cycling\, Street safety & redesign\n\n• …Approval of the Grant 
+ Agreement By and Between the City of El Monte and the State of California
+  Office of Traffic Safety for Federal Fiscal Year 2027 (Grant Agreement P
+ T27050). RECOMMENDATION OF BUSINESS ITEM UNDER CONSIDERATION: It is recom
+ mended that the City Council:\n\n• 1. Consider and approve the Selectiv
+ e Traffic Enforcement Program Grant Agreement (PT27050) with the State of
+  California\, Office of Traffic Safety\;\n\n• …City Manager\, or Chie
+ f of Police\, to execute the Grant Agreement with the State of California
+ \, Office of Traffic Safety\, and all amendments thereof. Total Cost: N/A
+  Account No: N/A Is the cost of this item budgeted? N/A 12.9 Consideratio
+ n and Approval of the Grant Agreement By and Between the City of El Monte
+  and the…\n\n• 1. Consider and approve the Pedestrian and Bicycle Saf
+ ety Program Grant Agreement (PT27014) with the State of California\, Offi
+ ce of Traffic Safety\;\n\n• 2. Instruct the Finance Department to appro
+ priate the total amount of the awarded grant funds of $44\,000 for the Fi
+ scal Year 2026-2027 Municipal Budget to designated expenditure account nu
+ mbers and authorize the use of OTS Pedestrian and Bicycle Safety Program 
+ grant monies for this budget amendment\; and\n\n• …e City Manager\, o
+ r Chief of Police\, to execute the Grant Agreement with the State of Cali
+ fornia Office of Traffic Safety\, and all amendments thereof. Total Cost:
+  N/A Account No: N/A Is the cost of this item budgeted? N/A El Monte City
+  Council ♦ El Monte Housing Authority ♦ El Monte Financing Authority 
+ ♦ El Monte Parkin…\n\n• …ide free used bicyles to residents in Pa
+ sadena\, Pomona and El Monte. If you are interested in receiving a bicycl
+ e please complete the form at bit.ly/DOadoptabike. Bikes will be distribu
+ ted on a first-come\, first-served basis. Priorty will be given to low-in
+ come individuals and families. For more information about the M…\n\nAge
+ nda: https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:2026 11333 Valley Boulevard / https://zoom.us/j/89596408208
+URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Monterey Park
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:montereypark-3321@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T183000
+DTEND;TZID=America/Los_Angeles:20261110T203000
+SUMMARY:Monterey Park: Planning Commission Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …anges
+  occur which are not otherwise exempt. The project proposes the conversio
+ n of an existing four-unit\, multi-family dwelling structure into four co
+ ndominiums. The Project also includes interior remodeling\, exterior fini
+ sh updates\, and like-for-like window replacements\, which qualify as min
+ or alterations to an existi…\n\nAgenda: https://montereyparkca.portal.c
+ ivicclerk.com/event/3321/files\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
+ ark
+URL:https://montereyparkca.portal.civicclerk.com/event/3321/files
+END:VEVENT
+BEGIN:VEVENT
+UID:montereypark-3093@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T183000
+DTEND;TZID=America/Los_Angeles:20261118T203000
+SUMMARY:Monterey Park: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/83333642600 · Meeting
+  ID 833 3364 2600 · Call in (669) 444-9171\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• 2. Taking such add
+ itional\, related\, action that may be desirable. 10.B. Resolution adopti
+ ng the City of Monterey Park Vision Zero Action Plan It is recommended th
+ at the City Council consider\n\n• 1. Adopting a Resolution approving th
+ e Vision Zero Action Plan\; and\n\n• …to projects which have the pote
+ ntial for causing a significant effect on the environment. Adoption of th
+ e Vision Zero Action Plan does not have the potential for causing a signi
+ ficant effect on the environment because the Action Plan provides policy 
+ guidance and does not approve or authorize any specific construction p…
+ \n\n• 11. Public Hearing 11.A. Public Hearing and First Reading for the
+  Deerfield Mixed-Use Development at 740-780\n\n• …Attachment 1\; and 
+ (2) adopting a resolution approving Tentative Map No. 24-03 (County Map N
+ o. 84680) and Density Bonus No. 26-01\, as conditioned and attached as At
+ tachment 2\; and\n\nAgenda: https://montereyparkca.portal.civicclerk.com/
+ event/3093/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
+ ark / https://us06web.zoom.us/j/83333642600
+URL:https://montereyparkca.portal.civicclerk.com/event/3093/files
+END:VEVENT
+BEGIN:VEVENT
+UID:montereypark-3082@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261202T183000
+DTEND;TZID=America/Los_Angeles:20261202T203000
+SUMMARY:Monterey Park: City Council Regular Meeting - Amended
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/83333642600 · Meeting
+  ID 833 3364 2600 · Call in (669) 444-9171\n\nTopics: Housing & transit-
+ oriented development\n\n• 2. Taking such additional\, related\, action 
+ that may be desirable. 10.B. Second Reading for the Deerfield Mixed-Use D
+ evelopment at 740-780 W. Garvey Avenue and 220 S. Atlantic Boulevard It i
+ s recommended that the City Council consider:\n\nAgenda: https://monterey
+ parkca.portal.civicclerk.com/event/3082/files\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
+LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
+ ark / https://us06web.zoom.us/j/83333642600
+URL:https://montereyparkca.portal.civicclerk.com/event/3082/files
+END:VEVENT
+END:VCALENDAR

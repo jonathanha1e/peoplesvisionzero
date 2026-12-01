@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Diamond Bar
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:diamondbar-1354@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261103T183000
+DTEND;TZID=America/Los_Angeles:20261103T203000
+SUMMARY:Diamond Bar: City Council Meeting
+DESCRIPTION:Topics: Parking\n\n• …ica Recycles Day - November 14\, 202
+ 6\, 9:00 a.m. - 12:00 p.m.\, South Coast Air Quality Management District 
+ Parking Lot\, 21865 Copley Dr. 5.9 Windmill Lighting Ceremony - November 
+ 14\, 2026\, 5:00 - 6:00 p.m.\, Intersection of Diamond Bar Blvd. and Gran
+ d Ave. _________________________________________________________________
+ …\n\nAgenda: https://diamondbarca.portal.civicclerk.com/event/1354/file
+ s\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\, 
+ Diamond Bar
+URL:https://diamondbarca.portal.civicclerk.com/event/1354/files
+END:VEVENT
+BEGIN:VEVENT
+UID:diamondbar-1368@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T183000
+DTEND;TZID=America/Los_Angeles:20261117T203000
+SUMMARY:Diamond Bar: City Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 7. PUBLI
+ C HEARINGS: 7.1 General Plan Amendment\, Zone Change\, Conditional Use Pe
+ rmit\, Tentative Tract Map (TTM) No. 84946\, Development Review and Devel
+ opment Agreement for the 1400 Montefino Project\, located at 1400 Montefi
+ no Avenue\, Diamond Bar\, California (APN: 8293-044-015 and 8293-044-016)
+  - Planning Case No. PL2025…\n\n• …ding and adoption at the Decembe
+ r 1\, 2026 City Council meeting. • Adopt Resolution No. 2026-35: Approv
+ ing General Plan Amendment to change the existing land use designation fr
+ om General Commercial (C) to Medium High Residential (RMH). • Approve f
+ or first reading by title only\, waive full reading of Ordinance No. 07 (
+ 20…\n\nAgenda: https://diamondbarca.portal.civicclerk.com/event/1368/fi
+ les\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\, 
+ Diamond Bar
+URL:https://diamondbarca.portal.civicclerk.com/event/1368/files
+END:VEVENT
+BEGIN:VEVENT
+UID:diamondbar-1355@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261201T183000
+DTEND;TZID=America/Los_Angeles:20261201T203000
+SUMMARY:Diamond Bar: City Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ing o
+ f Ordinance No. 07 (2026)\, and adopt: AN ORDINANCE OF THE CITY OF DIAMON
+ D BAR\, CALIFORNIA\, APPROVING ZONE CHANGE CASE NO. PL2025-29 AMENDING TH
+ E ZONING FROM COMMERCIAL OFFICE TO MEDIUM HIGH RESIDENTIAL PLANNED DEVELO
+ PMENT OVERLAY (RMH-PD) FOR PROPERTY LOCATED AT 1400 MONTEFINO AVENUE\, DI
+ AMOND BAR\, CALIFORNIA (ASSE…\n\nAgenda: https://diamondbarca.portal.ci
+ vicclerk.com/event/1355/files\nMore: https://peoplesvisionzero.org/urbani
+ st-watch
+LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\, 
+ Diamond Bar
+URL:https://diamondbarca.portal.civicclerk.com/event/1355/files
+END:VEVENT
+END:VCALENDAR

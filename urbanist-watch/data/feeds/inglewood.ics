@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Inglewood
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:inglewood-4639@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T190000
+DTEND;TZID=America/Los_Angeles:20261104T210000
+SUMMARY:Inglewood: 2026 11 04 November PC
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 7. PUBLI
+ C HEARINGS: a. A public hearing to consider Zoning Code Amendment No. 26-
+ 00002 (ZCA26-00002) to modify the regulations in Chapter 12 of the Inglew
+ ood Municipal Code (IMC) related to Accessory Dwelling Units (ADUs)\, Cit
+ ywide. A Notice of Exemption (EA-CE-2026-016) has been prepared finding t
+ hat the proposed proj…\n\n• …a. Take the appropriate actions and ma
+ ke the findings. Item 7a Documents b. A Public Hearing to consider Zoning
+  Code Amendment No. 26-00003 (ZCA26-00003) to establish Inclusionary Zoni
+ ng Regulations to Chapter 12 of the Inglewood Municipal Code. A Notice of
+  Exemption (EA-CE-2026-080) has been prepared stating that the…\n\n• 
+ …ory commercial building that is part of an existing shopping center on
+  a C-2 (General Commercial)/ MU-1A (Mixed-Use 1A Overlay) zoned property 
+ at 2876 West Imperial Highway. A Notice of Exemption (EA-CE-2026-118) has
+  been prepared finding that the proposed project is categorically exempt 
+ from the California Environment…\n\nAgenda: https://www.cityofinglewood
+ .org/AgendaCenter/ViewFile/Agenda/_11042026-4639\nMore: https://peoplesvi
+ sionzero.org/urbanist-watch
+LOCATION:739 East Hyde Park Boulevard.
+URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11042026
+ -4639
+END:VEVENT
+BEGIN:VEVENT
+UID:inglewood-4671@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T130000
+DTEND;TZID=America/Los_Angeles:20261117T150000
+SUMMARY:Inglewood: 11-17-2026 CITY COUNCIL
+DESCRIPTION:Join on Zoom: https://zoom.us/j/84834759584 · Meeting ID 848 
+ 3475 9584 · Passcode 90301 · Call in (669) 444-9171\n\nTopics: Street s
+ afety & redesign\n\n• 8. Alvaro Hernandez for alleged personal injury\;
+  fell due to uneven sidewalk on February 1\, 2026.\n\n• 13. Andres Mart
+ inez for alleged personal injury\; fall on uneven sidewalk (location outs
+ ide of City’s jurisdiction) on August 29\, 2025.\n\n• 17. Bernadette 
+ Nunez for alleged personal injury\; trip and fall caused by tree/brush br
+ anch extending into sidewalk on September 9\, 2025.\n\nAgenda: https://ww
+ w.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026-4671\nMore: 
+ https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://zoom.us/j/84834759584
+URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026
+ -4671
+END:VEVENT
+BEGIN:VEVENT
+UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261124T140000
+DTEND;TZID=America/Los_Angeles:20261124T160000
+SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL
+DESCRIPTION:Join on Zoom: https://zoom.us/j/84834759584 · Meeting ID 848 
+ 3475 9584 · Passcode 90301 · Call in (669) 444-9171\n\nTopics: Housing 
+ & transit-oriented development\, Street safety & redesign\, Transit & bus
+  lanes\n\n• 1. Bernadette Nunez for alleged personal injury\; trip and 
+ fall caused by tree/brush branch extending into sidewalk on September 19\
+ , 2025.\n\n• …EPARTMENT Staff report recommending the Mayor and Counc
+ il Members approve Amendment No. 3 to the Crenshaw Light Rail Transit Pro
+ ject Measure R Local Match Financial Contribution Agreement to extend the
+  deadline to expend funds to December 31\, 2027. Recommendation: 1. Appro
+ ve Amendment No. 3. Documents: 6.PDF\n\n• …00 for proposed acquisitio
+ n of the Property. (General Fund) Documents: DR-1.PDF DR-2\, H-2. HUD PRO
+ GRAMS & AFFORDABLE HOUSING DEPARTMENT Staff report recommending the Mayor
+ /Chairman and Council/Housing Authority Members authorize and approve tra
+ nsactions and agreements for the transfer of ownership and the assumption
+  of…\n\n• 1. Receive and file. Documents: 1\, CSA-1\, H-1.PDF H-2\, D
+ R-2. HUD PROGRAMS & AFFORDABLE HOUSING DEPARTMENT Staff report recommendi
+ ng the Mayor/Chairman and Council/Housing Authority Members authorize and
+  approve transactions and agreements for the transfer of ownership and th
+ e assumption of the HOME loan\, for the proper…\n\nAgenda: https://www.
+ cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026-4678\nMore: ht
+ tps://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://zoom.us/j/84834759584
+URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026
+ -4678
+END:VEVENT
+END:VCALENDAR

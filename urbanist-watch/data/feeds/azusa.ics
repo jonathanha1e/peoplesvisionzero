@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Azusa
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:azusa-clip_id1658@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261116T183000
+DTEND;TZID=America/Los_Angeles:20261116T203000
+SUMMARY:Azusa: City Council Meeting
+DESCRIPTION:Join on Teams: https://teams.microsoft.com/meet/26234401256153
+ 45?p=BfcBPMZ4P1DJE4VpAb · Meeting ID 887 02 7355\n\nTopics: Housing & tr
+ ansit-oriented development\n\n• 3. PUBLIC HEARING - CONSIDERATION OF A 
+ GENERAL PLAN AMENDMENT\, ZONE CHANGE\, TENTATIVE TRACT MAP\, DESIGN REVIE
+ W\, AND VARIANCES FOR THE REDEVELOPMENT OF THE 9.77-ACRE FORMER POWELL EL
+ EMENTARY SCHOOL SITE INTO A RESIDENTIAL COMMUNITY WITH 128 UNITS\, INTERN
+ AL STREETS\, PARKING\, OPEN SPACE\, AND OTHER ASSOCIATED IMPROVEMENTS…\
+ n\n• 2) Adopt Resolution No. C70 to approve General Plan Amendment No. 
+ GPA-2025-01 to redesignate the Delaney Square property from Institutional
+ /School to Medium Density Residential (RM)\, consistent with the proposed
+  development plan and Final EIR\;\n\n• 3) Introduce an Ordinance to ado
+ pt Zone Change No. Z-2025-01 to rezone the property from Institutional/Sc
+ hool (INS) to Neighborhood General 3 - Medium (NG3-MED)\, consistent with
+  the proposed development plan and Final EIR\; and\n\nAgenda: https://azu
+ sa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658\nMore: https://pe
+ oplesvisionzero.org/urbanist-watch
+LOCATION:https://teams.microsoft.com/meet/2623440125615345?p=BfcBPMZ4P1DJE
+ 4VpAb
+URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658
+END:VEVENT
+END:VCALENDAR

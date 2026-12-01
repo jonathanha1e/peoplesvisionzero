@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Lomita
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lomita-1659@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261109T180000
+DTEND;TZID=America/Los_Angeles:20261109T200000
+SUMMARY:Lomita: Lomita Planning Commission Meeting
+DESCRIPTION:Topics: Parking\n\n• 4. PUBLIC HEARINGS a. DISCUSSION AND CO
+ NSIDERATION OF MINOR CONDITIONAL USE PERMIT NO. 9 TO ALLOW REDUCED PARKIN
+ G FROM THE PARKING REQUIREMENTS FOR AN EXPANSION OF AN EXISTING COFFEE SH
+ OP (KARAK HOUSE COFFEE CO.) Presented by Ben Johnson\, Assistant Planner 
+ RECOMMENDED ACTION: Adopt a resolution approving Minor Conditio…\n\nAge
+ nda: https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=434
+ 7\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:24300 Narbonne Avenue
+URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4347
+END:VEVENT
+BEGIN:VEVENT
+UID:lomita-1661@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261119T180000
+DTEND;TZID=America/Los_Angeles:20261119T200000
+SUMMARY:Lomita: Lomita Planning Commission Special Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ERATI
+ ON OF ZONING TEXT AMENDMENT NO. 2026-07 – AN UPDATE TO THE LOMITA MUNIC
+ IPAL CODE REGARDING ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLIN
+ G UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW Presented by Adrian Fe
+ rnandez\, Community and Economic Development Director RECOMMENDED ACTION:
+  Adopt a resolution recomm…\n\nAgenda: https://lomitacity.primegov.com/
+ Portal/Meeting?meetingTemplateId=4357\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:24300 Narbonne Avenue Steve
+URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4357
+END:VEVENT
+BEGIN:VEVENT
+UID:lomita-1656@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261201T180000
+DTEND;TZID=America/Los_Angeles:20261201T200000
+SUMMARY:Lomita: Lomita City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81565553581?pwd=iLx4Rj
+ acZZngBr2yvVIig78eO6ZVPr.1 · Meeting ID 815 6555 3581 · Passcode 192195
+  · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented developm
+ ent\n\n• 9. PUBLIC HEARINGS a. CONSIDERATION OF URGENCY AND REGULAR ORD
+ INANCES RELATED TO ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING
+  UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW Presented by Adrian Fer
+ nandez\, Community and Economic Development Director RECOMMENDED ACTION: 
+ Waive full reading and adopt by title an…\n\nAgenda: https://lomitacity
+ .primegov.com/Portal/Meeting?meetingTemplateId=4326\nMore: https://people
+ svisionzero.org/urbanist-watch
+LOCATION:24300 Narbonne Avenue / https://us02web.zoom.us/j/81565553581?pwd
+ =iLx4RjacZZngBr2yvVIig78eO6ZVPr.1
+URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4326
+END:VEVENT
+END:VCALENDAR

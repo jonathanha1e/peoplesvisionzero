@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: San Marino
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sanmarino-1439@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261118T180000
+DTEND;TZID=America/Los_Angeles:20261118T200000
+SUMMARY:San Marino: Adjourned Regular Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• City Man
+ ager’s Report and Operational Dashboard November 18\, 2026 Community De
+ velopment ADU Permits Issued 6 4 3 2 4 2 3 0 Jul Aug Sept Oct Nov Dec Jan
+  Feb Mar Apr May Jun FY 25-26 FY 26-27 Fiscal Year 25-26 Total: 34 Curren
+ t Year-to-Date Total: 12 ADU Applications Submitted 10 6 5 5 2 8 0 Jul Au
+ g Sept Oct Nov Dec Jan…\n\nAgenda: https://cityofsanmarino.primegov.com
+ /Portal/Meeting?meetingTemplateId=9251\nMore: https://peoplesvisionzero.o
+ rg/urbanist-watch
+LOCATION:2200 Huntington Drive
+URL:https://cityofsanmarino.primegov.com/Portal/Meeting?meetingTemplateId=
+ 9251
+END:VEVENT
+END:VCALENDAR

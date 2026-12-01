@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Temple City
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:templecity-172@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261104T190000
+DTEND;TZID=America/Los_Angeles:20261104T210000
+SUMMARY:Temple City: Regular Meeting Agenda (PDF)
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
+  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Parking\, Street s
+ afety & redesign\n\n• …OVERNIGHT PARKING ENFORCEMENT DURING THE HOLID
+ AY SEASON The City Council is requested to relax overnight permit parking
+  enforcement during the Thanksgiving and Christmas holiday season. Recomm
+ endation: Relax overnight permit parking enforcement from 12:00 a.m. on S
+ unday\, November 22\, 2026\, to 11:59 p.m. on Sunday\, Nov…\n\n• F. L
+ AS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro Tem Chen and Counc
+ ilmember Yu) – Formed 5/16/23\n\nAgenda: https://templecity.us/AgendaCe
+ nter/ViewFile/Agenda/_11042026-172\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
+ b.zoom.us/j/82314933364
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11042026-172
+END:VEVENT
+BEGIN:VEVENT
+UID:templecity-175@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261110T190000
+DTEND;TZID=America/Los_Angeles:20261110T210000
+SUMMARY:Temple City: Regular Meeting Agenda
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …he st
+ udio will operate seven days a week from 6 :00 A.M. to 10:00 P.M. The pro
+ perty is located within the Mixed -Use Medium (MU-M) zoning district . Pr
+ oject Planner: Patrick Smith \, Assistant Planner Address: 5934 Temple Ci
+ ty Boulevard Recommendation: Adopt the attached Resolution finding that t
+ he project is exempt fro…\n\nAgenda: https://templecity.us/AgendaCenter
+ /ViewFile/Agenda/_11102026-175\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:5934 Temple City Boulevard
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11102026-175
+END:VEVENT
+BEGIN:VEVENT
+UID:templecity-176@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261117T190000
+DTEND;TZID=America/Los_Angeles:20261117T210000
+SUMMARY:Temple City: City Council
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
+  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• …ESOLUTION NO. 2
+ 6-5905 ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR QUALIFYING HIGH-DENSIT
+ Y RESIDENTIAL AND MIXED-USE DEVELOPMENTS The City Council is requested to
+  implement non-discretionary review procedures and establish Objective De
+ sign Standards for qualifying high-density residential and mixed-use deve
+ lopments. Rec…\n\n• F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (
+ Mayor Pro Tem Chen and Councilmember Yu) – Formed 5/16/23\n\nAgenda: ht
+ tps://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
+ b.zoom.us/j/82314933364
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176
+END:VEVENT
+BEGIN:VEVENT
+UID:templecity-181@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T234624Z
+DTSTART;TZID=America/Los_Angeles:20261201T190000
+DTEND;TZID=America/Los_Angeles:20261201T210000
+SUMMARY:Temple City: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
+  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro 
+ Tem Chen and Councilmember Yu) – Formed 5/16/23\n\nAgenda: https://temp
+ lecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181\nMore: https://peopl
+ esvisionzero.org/urbanist-watch
+LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
+ b.zoom.us/j/82314933364
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181
+END:VEVENT
+END:VCALENDAR
