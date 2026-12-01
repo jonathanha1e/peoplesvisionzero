@@ -23,4 +23,47 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261201T194945Z
+DTSTART;TZID=America/Los_Angeles:20261203T183000
+DTEND;TZID=America/Los_Angeles:20261203T203000
+SUMMARY:Reseda NC: AGENDA
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• C. South
+ west Community Plan Feedback Extension Request Discussion and possible ac
+ tion\; review feedback for the Southwest Community Plan and propose an ex
+ tension for community feedback in light of the transitions of CD3 council
+ person. (Jill) Extension Request for Southwest Community Plan\n\n• C. S
+ outhwest Community Plan Feedback Extension Request: • Extension Request
+  for Southwest Community Plan SB 707 UPDATES In the event of a disruption
+  that prevents the eligible legislative body from broadcasting the meetin
+ g to members of the public using the call-in option or internet-based ser
+ vice option\, or in the eve…\n\nAgenda: http://ens.lacity.org/ensnc/res
+ edanc/ensncresedanc820201775_12032026.pdf\nMore: https://peoplesvisionzer
+ o.org/urbanist-watch
+LOCATION:
+URL:http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.p
+ df
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-68973@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194945Z
+DTSTART;TZID=America/Los_Angeles:20261203T183000
+DTEND;TZID=America/Los_Angeles:20261203T203000
+SUMMARY:Reseda NC: AGENDA
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• C. South
+ west Community Plan Feedback Extension Request Discussion and possible ac
+ tion\; review feedback for the Southwest Community Plan and propose an ex
+ tension for community feedback in light of the transitions of CD3 council
+ person. (Jill) Extension Request for Southwest Community Plan\n\n• C. S
+ outhwest Community Plan Feedback Extension Request: • Extension Request
+  for Southwest Community Plan SB 707 UPDATES In the event of a disruption
+  that prevents the eligible legislative body from broadcasting the meetin
+ g to members of the public using the call-in option or internet-based ser
+ vice option\, or in the eve…\n\nAgenda: https://lacity.gov/government/s
+ ubscribe-agendas\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:
+URL:https://lacity.gov/government/subscribe-agendas
+END:VEVENT
 END:VCALENDAR
