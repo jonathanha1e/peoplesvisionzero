@@ -56,12 +56,12 @@ def meeting_html(m) -> str:
             f'<a href="{e(m["url"])}" style="font-size:13px;color:#1b1b1f">Read the agenda →</a></div>')
 
 
-def wrap(m, block: str) -> str:
-    """Mailchimp conditions: (area group OR my-NC field) AND topic group AND look-ahead."""
+def wrap(m, block: str, monthly: bool = False) -> str:
+    """Mailchimp conditions: (area group OR my-NC field) AND topic group AND look-ahead (weekly only)."""
     ac, tc, lc = PREFS["areas_category"], PREFS["topics_category"], PREFS["lookahead_category"]
     topics = ",".join(PREFS["topics"][t] for t in m["topics"])
     out = f"*|INTERESTED:{tc}:{topics}|*{block}*|END:INTERESTED|*"
-    if m["days_out"] > 7:
+    if m["days_out"] > 7 and not monthly:
         out = f"*|INTERESTED:{lc}:{PREFS['lookahead']['30']}|*{out}*|END:INTERESTED|*"
     area = area_of(m)
     nc_test = ""
@@ -76,11 +76,11 @@ def matches(m, p) -> bool:
     return area_ok and any(t in p["topics"] for t in m["topics"]) and m["days_out"] <= int(p["lookahead"])
 
 
-def build(meetings, preview_prefs=None) -> str:
+def build(meetings, preview_prefs=None, monthly=False) -> str:
     body = []
     for m in meetings:
         if preview_prefs is None:
-            body.append(wrap(m, meeting_html(m)))
+            body.append(wrap(m, meeting_html(m), monthly))
         elif matches(m, preview_prefs):
             body.append(meeting_html(m))
     if preview_prefs is not None and not body:
@@ -95,7 +95,8 @@ def build(meetings, preview_prefs=None) -> str:
   <p style="font-size:14px;margin:18px 0"><a href="{SITE}" style="color:#1b1b1f;font-weight:700">See every meeting on the map and calendar →</a></p>
   <p style="font-size:12.5px;color:#5d6068;line-height:1.6">You're getting this because you signed up for Urbanist Watch alerts from Peoples Vision Zero.
   Meetings are flagged by searching official agendas for keywords — always check the agenda before you go.<br>
-  <a href="*|UPDATE_PROFILE|*" style="color:#1b1b1f">Change your areas, topics or look-ahead</a> · <a href="*|UNSUB|*" style="color:#5d6068">Unsubscribe</a></p>
+  <a href="*|UPDATE_PROFILE|*" style="color:#1b1b1f">Change your areas, topics, how often, or the PVZ newsletter</a> ·
+  <a href="*|UPDATE_PROFILE|*" style="color:#5d6068">Stop Urbanist Watch emails</a> · <a href="*|UNSUB|*" style="color:#5d6068">Unsubscribe from everything</a></p>
 </div></body></html>"""
 
 
@@ -112,27 +113,38 @@ class Mailchimp:
         return r.json() if r.text else {}
 
 
-def send_to_mailchimp(html_body, n, send: bool):
+def interest_id(mc, list_id, category, name):
+    cats = mc("GET", f"/lists/{list_id}/interest-categories", params={"count": 60})["categories"]
+    cat = next(c for c in cats if c["title"] == category)
+    ints = mc("GET", f"/lists/{list_id}/interest-categories/{cat['id']}/interests", params={"count": 60})["interests"]
+    return cat["id"], next(i["id"] for i in ints if i["name"] == name)
+
+
+def send_to_mailchimp(html_body, n, send: bool, monthly: bool):
+    """Recipients: everyone whose 'Urbanist Watch emails' choice is Weekly (or Monthly for the monthly edition)."""
     mc = Mailchimp(os.environ["MAILCHIMP_API_KEY"])
     list_id = os.environ.get("MAILCHIMP_LIST_ID") or mc("GET", "/lists", params={"count": 1})["lists"][0]["id"]
-    tags = mc("GET", f"/lists/{list_id}/segments", params={"type": "static", "count": 1000})["segments"]
-    tag = next((t for t in tags if t["name"] == PREFS["subscriber_tag"]), None)
-    if not tag:
-        raise RuntimeError(f"No '{PREFS['subscriber_tag']}' tag in the Mailchimp audience yet.")
+    freq = PREFS["frequency"]["monthly" if monthly else "weekly"]
+    cat_id, int_id = interest_id(mc, list_id, PREFS["frequency_category"], freq)
     today = date.today()
+    when = f"{today:%B}" if monthly else f"week of {today:%b %-d}"
     camp = mc("POST", "/campaigns", json={
         "type": "regular",
-        "recipients": {"list_id": list_id, "segment_opts": {"saved_segment_id": tag["id"]}},
-        "settings": {"subject_line": f"Urbanist Watch: meetings coming up (week of {today:%b %-d})",
+        "recipients": {"list_id": list_id, "segment_opts": {"match": "all", "conditions": [
+            {"condition_type": "Interests", "field": f"interests-{cat_id}", "op": "interestcontains", "value": [int_id]}]}},
+        "settings": {"subject_line": f"Urbanist Watch: meetings coming up ({when})",
                      "preview_text": "Bike lanes, street safety, transit and housing on upcoming agendas near you.",
-                     "title": f"Urbanist Watch {today.isoformat()}", "from_name": FROM_NAME, "reply_to": REPLY_TO},
+                     "title": f"Urbanist Watch {'monthly' if monthly else 'weekly'} {today.isoformat()}",
+                     "from_name": FROM_NAME, "reply_to": REPLY_TO},
     })
     mc("PUT", f"/campaigns/{camp['id']}/content", json={"html": html_body})
-    if send:
+    count = mc("GET", f"/campaigns/{camp['id']}", params={"fields": "recipients.recipient_count"})["recipients"].get("recipient_count", 0)
+    if send and count:
         mc("POST", f"/campaigns/{camp['id']}/actions/send")
-        print(f"Sent campaign {camp['id']} ({n} meetings) to the '{tag['name']}' tag.")
+        print(f"Sent {freq.lower()} campaign {camp['id']} ({n} meetings) to {count} subscribers.")
     else:
-        print(f"Created DRAFT campaign {camp['id']} ({n} meetings). Review and send it in Mailchimp.")
+        print(f"Created DRAFT {freq.lower()} campaign {camp['id']} ({n} meetings, {count} recipients right now). "
+              "Review and send it in Mailchimp.")
 
 
 def main():
@@ -140,6 +152,7 @@ def main():
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--mailchimp", action="store_true")
     ap.add_argument("--send", action="store_true")
+    ap.add_argument("--monthly", action="store_true", help="the monthly edition (30 days, for 'Monthly' subscribers)")
     ap.add_argument("--data", default=os.path.join(DATA, "meetings.json"))
     a = ap.parse_args()
 
@@ -159,7 +172,7 @@ def main():
         if not meetings:
             print("No upcoming flagged meetings; not creating an email this week.")
             return
-        send_to_mailchimp(build(meetings), len(meetings), a.send)
+        send_to_mailchimp(build(meetings, monthly=a.monthly), len(meetings), a.send, a.monthly)
 
 
 if __name__ == "__main__":

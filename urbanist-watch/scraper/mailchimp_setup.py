@@ -35,6 +35,8 @@ def main():
         (PREFS["areas_category"], "checkboxes", list(PREFS["areas"])),
         (PREFS["topics_category"], "checkboxes", list(PREFS["topics"].values())),
         (PREFS["lookahead_category"], "radio", list(PREFS["lookahead"].values())),
+        (PREFS["frequency_category"], "radio", list(PREFS["frequency"].values())),
+        (PREFS["newsletter_category"], "radio", list(PREFS["newsletter"].values())),
     ]
     for title, kind, options in wanted:
         cat = next((c for c in cats if c["title"] == title), None)

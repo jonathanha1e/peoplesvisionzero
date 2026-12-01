@@ -1,19 +1,55 @@
 {
-  "_help": "Email preference options. These names must match the Mailchimp group names exactly (Audience → Manage contacts → Groups). Mailchimp allows at most 60 options in total, so areas are grouped. Avoid commas in names.",
+  "_help": "Email preference options. These names must match the Mailchimp group names exactly (Audience → Manage contacts → Groups). Mailchimp allows at most 60 options in total, so areas are grouped. Avoid commas in names. 'Urbanist Watch emails' (Weekly/Monthly/None) and 'Peoples Vision Zero newsletter' (Yes/No) are the opt-outs. For the monthly newsletter, send to a segment where 'Peoples Vision Zero newsletter' is NONE OF 'No' (that keeps everyone who never chose, too).",
   "areas_category": "Areas",
   "areas": {
-    "Countywide (Metro & LA County)": {"subregions": ["LA Metro", "LA County"]},
-    "LA City Council & commissions": {"la_city_boards": true},
-    "San Fernando Valley NCs": {"nc_subregion": "San Fernando Valley"},
-    "Central LA & Hollywood NCs": {"nc_subregion": "Central LA & Hollywood"},
-    "East & Northeast LA NCs": {"nc_subregion": "East & Northeast LA"},
-    "South LA NCs": {"nc_subregion": "South LA"},
-    "Westside NCs": {"nc_subregion": "Westside (City of LA)"},
-    "Harbor NCs": {"nc_subregion": "Harbor"},
-    "Culver City": {"subregions": ["Culver City"]},
-    "South Bay (Redondo & Manhattan Beach)": {"subregions": ["Redondo Beach", "Manhattan Beach"]},
-    "Long Beach": {"subregions": ["Long Beach"]},
-    "Pomona": {"subregions": ["Pomona"]}
+    "Countywide (Metro & LA County)": {
+      "subregions": [
+        "LA Metro",
+        "LA County"
+      ]
+    },
+    "LA City Council & commissions": {
+      "la_city_boards": true
+    },
+    "San Fernando Valley NCs": {
+      "nc_subregion": "San Fernando Valley"
+    },
+    "Central LA & Hollywood NCs": {
+      "nc_subregion": "Central LA & Hollywood"
+    },
+    "East & Northeast LA NCs": {
+      "nc_subregion": "East & Northeast LA"
+    },
+    "South LA NCs": {
+      "nc_subregion": "South LA"
+    },
+    "Westside NCs": {
+      "nc_subregion": "Westside (City of LA)"
+    },
+    "Harbor NCs": {
+      "nc_subregion": "Harbor"
+    },
+    "Culver City": {
+      "subregions": [
+        "Culver City"
+      ]
+    },
+    "South Bay (Redondo & Manhattan Beach)": {
+      "subregions": [
+        "Redondo Beach",
+        "Manhattan Beach"
+      ]
+    },
+    "Long Beach": {
+      "subregions": [
+        "Long Beach"
+      ]
+    },
+    "Pomona": {
+      "subregions": [
+        "Pomona"
+      ]
+    }
   },
   "topics_category": "Topics",
   "topics": {
@@ -25,7 +61,21 @@
     "publicspace": "Parklets and public space"
   },
   "lookahead_category": "Look-ahead",
-  "lookahead": {"7": "Next 7 days", "30": "Next 30 days"},
+  "lookahead": {
+    "7": "Next 7 days",
+    "30": "Next 30 days"
+  },
   "nc_merge_field": "MYNC",
-  "subscriber_tag": "Urbanist Watch"
+  "subscriber_tag": "Urbanist Watch",
+  "frequency_category": "Urbanist Watch emails",
+  "frequency": {
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "none": "None"
+  },
+  "newsletter_category": "Peoples Vision Zero newsletter",
+  "newsletter": {
+    "yes": "Yes",
+    "no": "No"
+  }
 }

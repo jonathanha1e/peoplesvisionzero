@@ -257,7 +257,7 @@
 
   <section class="subscribe" id="subscribe">
     <h2>Get a weekly email of upcoming meetings</h2>
-    <p>Pick the areas and topics you care about. Every week we'll email you what's coming up — you can change these anytime from a link in the email.</p>
+    <p>Pick the areas and topics you care about and we'll email you what's coming up every Sunday. Change it anytime from the link in each email.</p>
     <form id="subForm" novalidate>
       <div class="prefs" id="prefs"></div>
       <div class="subrow">
@@ -858,9 +858,13 @@ function renderPrefs() {
       <div class="quick"><button type="button" data-all="topic">All</button><button type="button" data-none="topic">None</button></div>
       ${Object.entries(EPREFS.topics).map(([k, label]) => `<label><input type="checkbox" name="topic" value="${k}" ${topics.has(k) ? "checked" : ""}> ${esc(label)}</label>`).join("")}
     </fieldset>
-    <fieldset><legend>Look ahead</legend>
+    <fieldset><legend>How often</legend>
+      <label><input type="radio" name="freq" value="weekly" checked> Weekly <span class="tiny" style="margin:0">(Sundays)</span></label>
+      <label><input type="radio" name="freq" value="monthly"> Monthly <span class="tiny" style="margin:0">(next 30 days)</span></label>
+      <legend style="margin-top:10px;display:block">Look ahead</legend>
       ${Object.entries(EPREFS.lookahead).map(([k, label]) => `<label><input type="radio" name="look" value="${k}" ${k === "7" ? "checked" : ""}> ${esc(label)}</label>`).join("")}
-      <p class="tiny">Sent weekly. “Next 7 days” covers the coming week; “Next 30 days” gives you more time to plan.</p>
+      <div class="mync"><label><input type="checkbox" name="newsletter" checked> Also send me the Peoples Vision Zero newsletter (about once a month)</label></div>
+      <p class="tiny">Change any of this — or switch either email off — from the link at the bottom of every email.</p>
     </fieldset>`;
 }
 
@@ -876,12 +880,13 @@ function setupSubscribe() {
     e.preventDefault();
     const email = $("#email").value.trim();
     const pick = (n) => [...form.querySelectorAll(`input[name=${n}]:checked`)].map((c) => c.value);
-    const areas = pick("area"), topics = pick("topic"), look = pick("look")[0] || "7";
+    const areas = pick("area"), topics = pick("topic"), look = pick("look")[0] || "7", freq = pick("freq")[0] || "weekly";
+    const newsletter = !!form.querySelector("input[name=newsletter]:checked");
     const nc = form.querySelector("input[name=mync]:checked") ? myNC() : "";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Please enter a valid email address."; return; }
     if (!areas.length && !nc) { msg.textContent = "Pick at least one area."; return; }
     if (!topics.length) { msg.textContent = "Pick at least one topic."; return; }
-    if (DEMO) { msg.textContent = `Almost done — check your inbox to confirm. (demo, nothing sent: ${areas.length} areas, ${topics.length} topics, next ${look} days${nc ? ", plus " + nc : ""})`; return; }
+    if (DEMO) { msg.textContent = `Almost done — check your inbox to confirm. (demo, nothing sent: ${freq}, ${areas.length} areas, ${topics.length} topics, next ${freq === "monthly" ? 30 : look} days${nc ? ", plus " + nc : ""}${newsletter ? ", + newsletter" : ""})`; return; }
     if (!MAILCHIMP_FORM_URL) { msg.textContent = "Email sign-up is almost ready — check back soon! In the meantime, use “Add to my calendar.”"; return; }
     const cb = "mc_cb_" + Date.now();
     const u = new URL(MAILCHIMP_FORM_URL.replace("/post?", "/post-json?"));
@@ -889,7 +894,9 @@ function setupSubscribe() {
     if (MAILCHIMP_TAG_ID) u.searchParams.set("tags", MAILCHIMP_TAG_ID);
     if (nc) u.searchParams.set(EPREFS.nc_merge_field, nc);
     // Each preference is a Mailchimp group checkbox: MAILCHIMP_GROUPS maps label -> [field name, value].
-    for (const label of [...areas, ...topics.map((t) => EPREFS.topics[t]), EPREFS.lookahead[look]]) {
+    const choices = [...areas, ...topics.map((t) => EPREFS.topics[t]), EPREFS.lookahead[freq === "monthly" ? "30" : look],
+      EPREFS.frequency[freq], EPREFS.newsletter[newsletter ? "yes" : "no"]];
+    for (const label of choices) {
       const f = MAILCHIMP_GROUPS[label]; if (f) u.searchParams.set(f[0], f[1]);
     }
     u.searchParams.set("c", cb);

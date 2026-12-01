@@ -1,6 +1,7 @@
 name: Urbanist Watch weekly email
 
-# Every Sunday morning: build the personalised weekly email and put it in Mailchimp.
+# Every Sunday morning: build the personalised weekly email (for subscribers who chose Weekly,
+# the default) and, on the first Sunday of the month, the monthly edition (for those who chose Monthly).
 # By default it's created as a DRAFT for review. To send automatically, add a repository
 # *variable* (Settings → Secrets and variables → Actions → Variables) MAILCHIMP_AUTOSEND = true.
 on:
@@ -25,4 +26,6 @@ jobs:
           MAILCHIMP_LIST_ID: ${{ vars.MAILCHIMP_LIST_ID }}
         run: |
           if [ -z "$MAILCHIMP_API_KEY" ]; then echo "No MAILCHIMP_API_KEY secret yet; skipping."; exit 0; fi
-          if [ "${{ vars.MAILCHIMP_AUTOSEND }}" = "true" ]; then python digest.py --mailchimp --send; else python digest.py --mailchimp; fi
+          SEND=""; if [ "${{ vars.MAILCHIMP_AUTOSEND }}" = "true" ]; then SEND="--send"; fi
+          python digest.py --mailchimp $SEND
+          if [ "$(date -u +%d)" -le 7 ]; then python digest.py --mailchimp --monthly $SEND; fi
