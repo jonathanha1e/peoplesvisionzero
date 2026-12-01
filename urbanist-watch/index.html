@@ -398,7 +398,9 @@ function render() {
   out.innerHTML = state.view === "cal" ? renderCal(list) : renderList(list);
   const n = list.filter((m) => !m.pending).length, items = list.reduce((a, m) => a + m.items.filter(itemVisible).length, 0);
   const whenTxt = state.view === "cal" ? "" : { 7: " in the next 7 days", 30: " in the next 30 days", all: " coming up", past: " in the past 30 days" }[state.when];
-  $("#summary").textContent = `${n} meeting${n === 1 ? "" : "s"}${whenTxt} · ${items} flagged agenda item${items === 1 ? "" : "s"}`;
+  const pend = list.length - n;
+  $("#summary").textContent = `${n} meeting${n === 1 ? "" : "s"}${whenTxt} · ${items} flagged agenda item${items === 1 ? "" : "s"}` +
+    (pend ? ` · ${pend} more scheduled, agenda not posted yet` : "");
 }
 
 document.addEventListener("click", (e) => {
