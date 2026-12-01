@@ -1,7 +1,8 @@
 """PrimeGov public portal API — used by the City of LA, Long Beach and others."""
 from datetime import date, datetime
 
-from fetch import get, html_to_text, pdf_to_text
+from fetch import get, html_links, html_to_text, pdf_links, pdf_to_text
+from online import find_in_person, find_online
 from tagger import split_blocks, tag_blocks
 
 BASE = "https://{client}.primegov.com"
@@ -45,15 +46,16 @@ def scan_meeting(src, m) -> dict:
     page = f"{base}/Portal/Meeting?meetingTemplateId={doc['templateId']}" if doc else f"{base}/public/portal"
     pdf_url = (f"{base}/Public/CompiledDocument?meetingTemplateId={pdf_doc['templateId']}&compileOutputType=1"
                if pdf_doc else None)
-    items = []
+    items, online, links, text = [], None, [], ""
     try:
         if html_doc:
-            text = html_to_text(get(page).text)
+            raw = get(page).text
+            text, links = html_to_text(raw), html_links(raw)
         elif pdf_url:
-            text = pdf_to_text(get(pdf_url).content)
-        else:
-            text = ""
+            blob = get(pdf_url).content
+            text, links = pdf_to_text(blob), pdf_links(blob)
         items = tag_blocks(split_blocks(text))
+        online = find_online(text[:15000], links)
     except Exception as e:
         print(f"   ! agenda failed for {m.get('title')}: {e}")
     for it in items:
@@ -62,7 +64,8 @@ def scan_meeting(src, m) -> dict:
         "id": f"{src['id']}-{m['id']}",
         "body": (m.get("title") or "").strip(),
         "start": m["dateTime"],
-        "location": " ".join((m.get("location") or "").split()),
+        "location": " ".join((m.get("location") or "").split()) or find_in_person(text),
+        "online": online,
         "url": page,
         "agenda_url": pdf_url,
         "has_agenda": bool(doc),

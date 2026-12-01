@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Peoples Vision Zero//Urbanist Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urbanist Watch: Pomona
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pomona-3215@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261112T180000
+DTEND;TZID=America/Los_Angeles:20261112T200000
+SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
+DESCRIPTION:Topics: Parking\n\n• Approval of the September 10\, 2026 Veh
+ icle Parking District Board of Parking Place Commissioners Regular Meetin
+ g Minutes\n\n• Approval of the Vehicle Parking District Revenue and Exp
+ enditure Report for October 2026\n\n• Receive and File the Vehicle Park
+ ing District Board of Parking Place Commissioners Attendance Report for S
+ eptember 2026\n\n• Cancellation of the December 12\, 2026 Vehicle Parki
+ ng District (VPD) Board of Parking Place Commission Meeting\n\n• Receiv
+ e and File an Update on the VPD Parking Lots ADA Project\n\n• Appointme
+ nt of the Vehicle Parking District (VPD) Board of Parking Place Commissio
+ ners Downtown Pomona Owners’ Association Board Member Representative to
+  Complete the Term Ending February 2027\n\nAgenda: https://pomona.legista
+ r.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7C284AA-7536-4467-80FE-E5F
+ B5B4AA15B\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3132@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261116T190000
+DTEND;TZID=America/Los_Angeles:20261116T210000
+SUMMARY:Pomona: City Council and Housing Authority
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Street safety & redesign\, Transit & bus lanes\n\n• Approval 
+ of Construction and Maintenance Agreements for “Pomona Safe and Active 
+ - Bicycle and Pedestrian Safety Improvements\,” FD428 CIP Project Fund 
+ | CC2590 CIP | Project No. 68585 Including Maintenance Agreement with Uni
+ on Pacific Railroad It is recommended that the City Council take the foll
+ owing actions: 1) Approv…\n\n• …to the 2022 Agreement with Base Hil
+ l\, Inc. (Base Hill) for janitorial services at the City Yard\, Regional 
+ Transit Center\, and Pomona Police Department Facilities to authorize a 3
+ % rate increase\, in the amount of $6\,175.92\, for the final one-year ex
+ tension period\, effective retroactive to October 1\, 2026\, through Sept
+ em…\n\n• Public Meeting for a Multifamily Housing Project Pursuing St
+ reamlined Ministerial Housing Review under Government Code Section 65913.
+ 4 (SB 35/423) located at 1600 W. Holt Avenue\n\n• …d Projects\; Adopt
+  a Resolution Accepting and Appropriating Metro Funding for “Legacy Oly
+ mpics Project FLM Pedestrian Bus Improvements - North Station Arrow at Fu
+ lton\,” FD428 | CC2590 | PRJ-00007 and Approve a Sole Source Profession
+ al Services Agreement with HR Green Pacific\, Inc. for Design\, Construct
+ ion Management\, an…\n\nAgenda: https://pomona.legistar.com/MeetingDeta
+ il.aspx?LEGID=3132&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B\nMore: 
+ https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers and Online
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261118T150000
+DTEND;TZID=America/Los_Angeles:20261118T170000
+SUMMARY:Pomona: Zoning Administrator
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\n\n• …Assistant Planner Council District: CC Distri
+ ct No. 2 A request of a Development Plan Review (DPR) for a Mixed-Use Dev
+ elopment Project consisting of a 5-story mixed-used commercial and apartm
+ ent complex with 64 rental units and 2 commercial rental units on a 0.66-
+ acre lot. The project includes on-site and off-site imp…\n\nAgenda: htt
+ ps://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7C284AA
+ -7536-4467-80FE-E5FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanis
+ t-watch
+LOCATION:Council Chambers
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261201T194453Z
+DTSTART;TZID=America/Los_Angeles:20261118T190000
+DTEND;TZID=America/Los_Angeles:20261118T210000
+SUMMARY:Pomona: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
+ • …and architectural features up to 80-feet in height. The proposed a
+ ddition is 38\,573 square feet with 199 parking spaces on a 9.36-acre sit
+ e in the Phillips Ranch Specific Plan\, Multiple Family Residential Distr
+ ict. Pursuant to the Guidelines for Implementation of the California Envi
+ ronmental Quality Act (CEQA)\, the pr…\n\nAgenda: https://pomona.legist
+ ar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7C284AA-7536-4467-80FE-E5
+ FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers & Commissioner Philip Chu will be teleconferenci
+ ng from 5 Quail Summit Circle\, Pomona\, CA 91766
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+END:VCALENDAR

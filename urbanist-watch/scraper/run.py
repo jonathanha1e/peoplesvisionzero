@@ -109,6 +109,11 @@ def write_ics(meetings, path, calname="Urbanist Watch (LA County)"):
         topics = ", ".join(TOPIC_LABELS[t] for t in m["topics"])
         desc = f"Topics: {topics}\n\n" + "\n\n".join(f"• {it['snippet']}" for it in m["items"][:8])
         desc += f"\n\nAgenda: {m['url']}\nMore: {SITE_URL}"
+        o = m.get("online")
+        if o:
+            join = " · ".join(filter(None, [f"Join on {o['service']}: {o['url']}", o.get("meeting_id") and f"Meeting ID {o['meeting_id']}",
+                                            o.get("passcode") and f"Passcode {o['passcode']}", o.get("phone") and f"Call in {o['phone']}"]))
+            desc = join + "\n\n" + desc
         lines += ["BEGIN:VEVENT", f"UID:{m['id']}@urbanist-watch.peoplesvisionzero.org", f"DTSTAMP:{stamp}"]
         if "T" in s:
             st = datetime.fromisoformat(s)
@@ -119,7 +124,7 @@ def write_ics(meetings, path, calname="Urbanist Watch (LA County)"):
             lines += [f"DTSTART;VALUE=DATE:{d:%Y%m%d}", f"DTEND;VALUE=DATE:{d + timedelta(days=1):%Y%m%d}"]
         lines += [f"SUMMARY:{_ics_escape(m['agency'] + ': ' + m['body'])}",
                   f"DESCRIPTION:{_ics_escape(desc)}",
-                  f"LOCATION:{_ics_escape(m['location'])}",
+                  f"LOCATION:{_ics_escape(' / '.join(filter(None, [m['location'], (m.get('online') or {}).get('url')])))}",
                   f"URL:{m['url']}", "END:VEVENT"]
     lines.append("END:VCALENDAR")
     with open(path, "w", encoding="utf-8", newline="") as f:

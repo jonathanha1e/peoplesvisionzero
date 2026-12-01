@@ -35,6 +35,24 @@ def html_to_text(h: str) -> str:
     return re.sub(r"\n\s*\n\s*(\n\s*)+", "\n\n", t)
 
 
+def pdf_links(data: bytes, max_pages: int = 6) -> list[str]:
+    """URLs behind clickable links in the first pages of a PDF (e.g. "Join via Zoom")."""
+    import pdfplumber
+
+    out = []
+    try:
+        with pdfplumber.open(io.BytesIO(data)) as pdf:
+            for page in pdf.pages[:max_pages]:
+                out += [h.get("uri") for h in (page.hyperlinks or []) if h.get("uri")]
+    except Exception:
+        pass
+    return out
+
+
+def html_links(html: str) -> list[str]:
+    return re.findall(r'href=["\']([^"\']+)', html or "")
+
+
 def pdf_to_text(data: bytes, max_pages: int = 60) -> str:
     import pdfplumber
 

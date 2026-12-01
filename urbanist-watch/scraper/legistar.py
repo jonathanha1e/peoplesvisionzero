@@ -4,7 +4,8 @@ Docs: https://webapi.legistar.com/Help
 """
 from datetime import date, datetime
 
-from fetch import get, pdf_to_text
+from fetch import get, pdf_links, pdf_to_text
+from online import find_online
 from tagger import _CLOSED, split_blocks, tag_blocks, tag_text, snippet
 
 API = "https://webapi.legistar.com/v1/{client}"
@@ -62,11 +63,17 @@ def scan_meeting(src, ev) -> dict:
             "topics": sorted(hits), "terms": terms, "snippet": snippet(title, terms), "url": url,
         })
 
-    # Some agencies only post a PDF, without itemised data. Fall back to it.
-    if not raw and ev.get("EventAgendaFile"):
+    # Online link: event comment/location first, then the agenda PDF's first pages.
+    # Some agencies only post a PDF, without itemised data; then we tag items from it too.
+    head = " ".join(filter(None, [ev.get("EventLocation"), ev.get("EventComment")]))
+    online = find_online(head)
+    if ev.get("EventAgendaFile") and (not raw or not online):
         try:
-            text = pdf_to_text(get(ev["EventAgendaFile"]).content)
-            items = tag_blocks(split_blocks(text))
+            blob = get(ev["EventAgendaFile"]).content
+            text = pdf_to_text(blob, max_pages=None if not raw else 4)
+            online = online or find_online(text[:15000], pdf_links(blob))
+            if not raw:
+                items = tag_blocks(split_blocks(text))
         except Exception as e:  # a bad PDF shouldn't stop the run
             print(f"   ! PDF failed for {ev['EventBodyName']}: {e}")
 
@@ -75,6 +82,7 @@ def scan_meeting(src, ev) -> dict:
         "body": ev.get("EventBodyName", "").strip(),
         "start": _start(ev),
         "location": " ".join((ev.get("EventLocation") or "").split()),
+        "online": online,
         "url": ev.get("EventInSiteURL") or f"https://{client}.legistar.com/Calendar.aspx",
         "agenda_url": ev.get("EventAgendaFile"),
         "has_agenda": bool(raw or ev.get("EventAgendaFile")),

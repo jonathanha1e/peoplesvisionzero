@@ -20,7 +20,8 @@ from datetime import date, datetime
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlparse
 
-from fetch import get, pdf_to_text
+from fetch import get, html_links, pdf_links, pdf_to_text
+from online import find_in_person, find_online
 from tagger import split_blocks, tag_blocks
 
 HERE = os.path.dirname(__file__)
@@ -175,9 +176,10 @@ def collect(data_dir: str) -> list[dict]:
         for link, blob, page in pdfs:
             try:
                 if link == "__body__":
-                    text = blob.decode("utf-8")
+                    text, links = blob.decode("utf-8"), html_links(body_text)
                 else:
-                    text = pdf_to_text(blob if blob is not None else get(link).content)
+                    data = blob if blob is not None else get(link).content
+                    text, links = pdf_to_text(data), pdf_links(data) + html_links(body_text)
             except Exception as e:
                 print(f"   ! NC PDF failed ({link}): {e}")
                 continue
@@ -194,7 +196,8 @@ def collect(data_dir: str) -> list[dict]:
                 "region": "City of Los Angeles",
                 "subregion": council["subregion"],
                 "start": _meeting_start(text, received),
-                "location": "",
+                "location": find_in_person(text),
+                "online": find_online(text[:15000], links),
                 "url": page or "https://lacity.gov/government/subscribe-agendas",
                 "agenda_url": page,
                 "has_agenda": True,

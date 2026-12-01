@@ -40,12 +40,20 @@ ITEMS = [
 ]
 BODIES = ["City Council", "Planning Commission", "Transportation Committee", "Board Meeting", "Land Use Committee",
           "Public Works Committee", "Mobility & Sustainability Committee", "Special Board Meeting"]
-LOCS = ["City Hall, Council Chambers", "Community Center, Room B", "Zoom (link on agenda)", "Public Library Meeting Room", ""]
+LOCS = ["City Hall, Council Chambers", "Community Center, Room B", "Public Library Meeting Room", ""]
 
 today = date.today()
 meetings = []
 nc = json.load(open(os.path.join(HERE, "nc_councils.json")))
 nc_names = list(nc.values())
+
+
+def online():
+    if random.random() < 0.45:
+        return None
+    mid = "".join(random.choice("0123456789") for _ in range(11))
+    return {"url": f"https://us02web.zoom.us/j/{mid}", "service": "Zoom",
+            "meeting_id": f"{mid[:3]} {mid[3:7]} {mid[7:]}", "passcode": str(random.randint(100000, 999999))}
 
 
 def add(agency, region, subregion, body, day, pending=False):
@@ -57,7 +65,7 @@ def add(agency, region, subregion, body, day, pending=False):
         "id": f"demo-{len(meetings)}", "agency": agency, "body": body, "region": region, "subregion": subregion,
         "start": f"{(today + timedelta(days=day)).isoformat()}T{h:02d}:{random.choice(['00', '30'])}:00",
         "location": random.choice(LOCS), "url": "https://example.com/demo-agenda", "agenda_url": None,
-        "has_agenda": not pending, "pending": pending, "items": items,
+        "has_agenda": not pending, "pending": pending, "items": items, "online": online(),
         "topics": sorted({i["topics"][0] for i in items}),
         "first_seen": (datetime.now(timezone.utc) - timedelta(days=random.choice([0, 1, 5, 9]))).isoformat(timespec="seconds"),
     })

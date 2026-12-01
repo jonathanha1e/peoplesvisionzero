@@ -48,6 +48,17 @@ def area_of(m) -> str | None:
     return None
 
 
+def where_html(m) -> str:
+    """In-person place and/or online join link."""
+    o, parts = m.get("online"), []
+    if m.get("location") and not m["location"].lower().startswith("zoom"):
+        parts.append(f"📍 {e(m['location'])}")
+    if o:
+        extra = " · ".join(filter(None, [o.get("meeting_id") and f"ID {o['meeting_id']}", o.get("passcode") and f"passcode {o['passcode']}"]))
+        parts.append(f'💻 <a href="{e(o["url"])}" style="font-weight:700;{pvz.A}">Join on {e(o["service"])}</a>' + (f" ({e(extra)})" if extra else ""))
+    return f'<div style="font-size:14px;color:{pvz.TEXT};margin:-4px 0 10px">{" &nbsp;·&nbsp; ".join(parts)}</div>' if parts else ""
+
+
 def meeting_html(m) -> str:
     st = datetime.fromisoformat(m["start"]) if "T" in m["start"] else datetime.fromisoformat(m["start"][:10])
     when = st.strftime("%a %b %-d") + (st.strftime(" · %-I:%M %p") if "T" in m["start"] else "")
@@ -59,6 +70,7 @@ def meeting_html(m) -> str:
             f'<div style="font-size:14px;color:{pvz.TEXT}"><span style="background:{pvz.YELLOW};color:{pvz.INK};font-weight:700;padding:1px 6px">{e(when)}</span>'
             f' &nbsp;{e(m["agency"])}</div>'
             f'<div style="font-size:19px;font-weight:700;color:{pvz.INK};margin:6px 0 8px">{e(m["body"])}</div>'
+            + where_html(m) +
             f'<ul style="list-style:none;padding:0;margin:0 0 10px;font-size:15px;line-height:1.5;color:{pvz.TEXT}">{items}</ul>'
             f'<a href="{e(m["url"])}" style="font-size:15px;font-weight:700;{pvz.A}">Read the agenda →</a>'
             f'</td></tr></table>')

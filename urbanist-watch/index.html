@@ -136,9 +136,12 @@
   .place { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); padding: 0 6px; }
   .new { background: var(--accent); color: var(--ink); border: 1.5px solid var(--ink); padding: 0 6px; }
   .items { list-style: none; padding: 0; margin: 10px 0 8px; display: grid; gap: 8px; }
-  .items li { border-left: 4px solid var(--c, #ccc); padding: 2px 0 2px 10px; font-size: 15px; color: var(--text); }
+  .items li { padding: 2px 0; font-size: 15px; color: var(--text); }
   .items li .itags { display: inline-flex; gap: 4px; margin-right: 6px; vertical-align: 1px; }
   .items li a { font-size: 13.5px; color: var(--muted); margin-left: 4px; }
+  .card .meta .online a, .card .meta .loclink { color: var(--ink); font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+  .card .meta .loclink { font-weight: 400; color: var(--muted); }
+  .card .meta .online small { color: var(--muted); }
   .pending { font-size: 14.5px; color: var(--muted); margin: 8px 0; }
   mark { background: var(--accent); color: var(--ink); padding: 0 2px; }
   .more { font-size: 14px; border: 0; background: none; color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; cursor: pointer; padding: 0; font-weight: 700; }
@@ -677,8 +680,8 @@ function gcalLink(m) {
   let dates;
   if (hasTime(m)) { const e = new Date(s.getTime() + 2 * 36e5); dates = fmt(s) + "/" + fmt(e); }
   else { const e = new Date(s); e.setDate(e.getDate() + 1); dates = ymd(s).replace(/-/g, "") + "/" + ymd(e).replace(/-/g, ""); }
-  const details = m.items.slice(0, 5).map((i) => "• " + i.snippet).join("\n\n") + "\n\nAgenda: " + m.url;
-  const p = new URLSearchParams({ action: "TEMPLATE", text: `${m.agency}: ${m.body}`, dates, details, location: m.location || "", ctz: "America/Los_Angeles" });
+  const details = (m.online ? onlineText(m) + "\n\n" : "") + m.items.slice(0, 5).map((i) => "• " + i.snippet).join("\n\n") + "\n\nAgenda: " + m.url;
+  const p = new URLSearchParams({ action: "TEMPLATE", text: `${m.agency}: ${m.body}`, dates, details, location: [m.location, m.online?.url].filter(Boolean).join(" / "), ctz: "America/Los_Angeles" });
   return "https://calendar.google.com/calendar/render?" + p;
 }
 function downloadIcsMany(list, filename) {
@@ -692,8 +695,8 @@ function downloadIcsMany(list, filename) {
     if (hasTime(m)) when = [`DTSTART;TZID=America/Los_Angeles:${loc(s)}`, `DTEND;TZID=America/Los_Angeles:${loc(new Date(s.getTime() + 72e5))}`];
     else { const e = new Date(s); e.setDate(e.getDate() + 1); when = [`DTSTART;VALUE=DATE:${ymd(s).replace(/-/g, "")}`, `DTEND;VALUE=DATE:${ymd(e).replace(/-/g, "")}`]; }
     return ["BEGIN:VEVENT", `UID:${m.id}@urbanist-watch.peoplesvisionzero.org`, `DTSTAMP:${stamp}`, ...when,
-      `SUMMARY:${escI(m.agency + ": " + m.body)}`, `LOCATION:${escI(m.location)}`,
-      `DESCRIPTION:${escI(m.items.slice(0, 6).map((i) => "• " + i.snippet).join("\n\n") + "\n\nAgenda: " + m.url)}`, `URL:${m.url}`, "END:VEVENT"];
+      `SUMMARY:${escI(m.agency + ": " + m.body)}`, `LOCATION:${escI([m.location, m.online?.url].filter(Boolean).join(" / "))}`,
+      `DESCRIPTION:${escI((m.online ? onlineText(m) + "\n\n" : "") + m.items.slice(0, 6).map((i) => "• " + i.snippet).join("\n\n") + "\n\nAgenda: " + m.url)}`, `URL:${m.url}`, "END:VEVENT"];
   });
   const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Peoples Vision Zero//Urbanist Watch//EN", ...ev, "END:VCALENDAR"].join("\r\n");
   const a = document.createElement("a");
@@ -711,13 +714,30 @@ function downloadIcs(m) {
   else { const e = new Date(s); e.setDate(e.getDate() + 1); when = [`DTSTART;VALUE=DATE:${ymd(s).replace(/-/g, "")}`, `DTEND;VALUE=DATE:${ymd(e).replace(/-/g, "")}`]; }
   const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Peoples Vision Zero//Urbanist Watch//EN", "BEGIN:VEVENT",
     `UID:${m.id}@urbanist-watch.peoplesvisionzero.org`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`, ...when,
-    `SUMMARY:${escI(m.agency + ": " + m.body)}`, `LOCATION:${escI(m.location)}`,
-    `DESCRIPTION:${escI(m.items.slice(0, 6).map((i) => "• " + i.snippet).join("\n\n") + "\n\nAgenda: " + m.url)}`,
+    `SUMMARY:${escI(m.agency + ": " + m.body)}`, `LOCATION:${escI([m.location, m.online?.url].filter(Boolean).join(" / "))}`,
+    `DESCRIPTION:${escI((m.online ? onlineText(m) + "\n\n" : "") + m.items.slice(0, 6).map((i) => "• " + i.snippet).join("\n\n") + "\n\nAgenda: " + m.url)}`,
     `URL:${m.url}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
   a.download = (m.agency + " " + m.body).replace(/[^\w]+/g, "-").slice(0, 60) + ".ics";
   a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+/* In person and/or online. Online links are pulled from the agenda by the scraper. */
+function onlineText(m) {
+  const o = m.online; if (!o) return "";
+  return [`Join on ${o.service}: ${o.url}`, o.meeting_id && `Meeting ID ${o.meeting_id}`, o.passcode && `Passcode ${o.passcode}`,
+    o.phone && `Call in ${o.phone}`].filter(Boolean).join(" · ");
+}
+function whereHtml(m) {
+  const o = m.online, out = [];
+  const loc = (m.location || "").replace(/^zoom.*$/i, "").trim();
+  if (loc) out.push(`<span>📍 <a class="loclink" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(loc)}" target="_blank" rel="noopener">${esc(loc)}</a></span>`);
+  if (o) {
+    const extra = [o.meeting_id && `ID ${o.meeting_id}`, o.passcode && `passcode ${o.passcode}`, o.phone && `call ${o.phone}`].filter(Boolean).join(" · ");
+    out.push(`<span class="online">💻 ${loc ? "" : "Online · "}<a href="${esc(o.url)}" target="_blank" rel="noopener">Join on ${esc(o.service)} ↗</a>${extra ? ` <small>(${esc(extra)})</small>` : ""}</span>`);
+  } else if (m.location && !loc) out.push(`<span>💻 Online (link on agenda)</span>`);
+  return out.join("");
 }
 
 function card(m) {
@@ -733,7 +753,7 @@ function card(m) {
     <div class="meta"><span class="time">${esc(time)}</span>
       <span class="tag place">${esc(m.subregion === "by council" ? m.agency : m.subregion)}</span>
       ${isNew ? '<span class="tag new">NEW</span>' : ""}
-      ${m.location ? `<span>📍 ${esc(m.location)}</span>` : ""}</div>
+      ${whereHtml(m)}</div>
     <h3>${esc(m.body)} <small>· ${esc(m.agency)}</small></h3>
     ${m.pending ? `<p class="pending">🕒 Agenda not posted yet — agencies usually post 3–10 days before. We'll flag it here if it covers street safety, transit, parking or housing.</p>` : `<ul class="items">${items.map(li).join("")}</ul>`}
     ${items.length > shown ? `<button class="more" data-more>Show ${items.length - shown} more item${items.length - shown > 1 ? "s" : ""}</button>` : ""}
@@ -950,7 +970,7 @@ function footer() {
   const src = DATA.sources.map((s) => `<span class="src"><span class="dot" style="background:${s.ok ? "#2a9d55" : s.ok === false ? "#c0122f" : "#bbb"}"></span>${esc(s.name)}${s.ok === null ? " (coming soon)" : s.ok === false ? " (unavailable this update)" : ""}</span>`).join("");
   $("#footer").innerHTML = `<p><b>Agencies we check:</b> ${src}</p>
     <p>Updated ${esc(upd)}. Meetings are found by searching official agendas for keywords, so double-check the agenda before you go — times and items can change, and some relevant items may be worded in ways we miss.
-    Address lookup uses OpenStreetMap; boundaries from the City and County of Los Angeles.
+    Address lookup uses Esri and OpenStreetMap; boundaries from the City and County of Los Angeles.
     A project of <a href="https://peoplesvisionzero.org" target="_top">Peoples Vision Zero</a>.</p>`;
 }
 
