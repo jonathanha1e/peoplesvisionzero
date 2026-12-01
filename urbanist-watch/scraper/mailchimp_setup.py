@@ -68,6 +68,8 @@ def main():
         print(f"Created tag '{PREFS['subscriber_tag']}'")
     else:
         print(f"Tag '{PREFS['subscriber_tag']}' already exists")
+    info = mc("GET", f"/lists/{list_id}", params={"fields": "subscribe_url_long"})
+    print(f"\nPublic sign-up page: {info.get('subscribe_url_long')}")
     print("\nDone.")
 
 
