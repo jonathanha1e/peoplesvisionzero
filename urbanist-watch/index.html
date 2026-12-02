@@ -220,8 +220,10 @@
   footer .tiny { font-size: 12px; }
   .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; vertical-align: 1px; }
 
-  .embedded header .logo { display: none; }
-  .embedded header { padding-top: 10px; }
+  /* On the peoplesvisionzero.org page, the site already shows the logo, title and description. */
+  .embedded header .logo, .embedded header h1, .embedded header p { display: none; }
+  .embedded header { padding: 12px 20px; }
+  .embedded header .top { justify-content: flex-end; }
   @media (max-width: 640px) {
     header h1 { font-size: 24px; }
     header .logo img { width: 48px; height: 48px; }
