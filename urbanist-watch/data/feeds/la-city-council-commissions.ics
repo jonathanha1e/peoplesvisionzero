@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission

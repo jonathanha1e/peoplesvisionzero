@@ -24,41 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:glendale-10864@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261104T170000
-DTEND;TZID=America/Los_Angeles:20261104T190000
-SUMMARY:Glendale: Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …squar
- e-foot (SF) interior\, vacant lot into two parcels to allow the developme
- nt of two new single-family dwelling units in the "R1-I" - Low Density Re
- sidential) Zone\, Floor Area Ratio District I. Both Parcel A and Parcel B
-  will be a 7\,500 square feet\, regularly shaped\, rectangular lot\, fron
- ting Valley View Road. The p…\n\nAgenda: https://glendaleca.primegov.co
- m/Portal/Meeting?meetingTemplateId=41135\nMore: https://peoplesvisionzero
- .org/urbanist-watch
-LOCATION:613 E. Broadway\, 2nd Floor
-URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41135
-END:VEVENT
-BEGIN:VEVENT
-UID:glendale-11067@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261110T180000
-DTEND;TZID=America/Los_Angeles:20261110T200000
-SUMMARY:Glendale: City Council
-DESCRIPTION:Join on Zoom: https://glendaleca.zoomgov.com/j/1659278910 · M
- eeting ID 165 927 8910\n\nTopics: Housing & transit-oriented development\
- n\n• Councilmember Brotman’s Request for a Report on an Ordinance Imp
- lementing Earthquake Retrofit Standards and Related Policies for Multifam
- ily Soft Story Buildings and Other Pre-1976 Structures b.\n\nAgenda: http
- s://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247\nMore:
-  https://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://glendaleca.zoomgov.com/j/1659278910
-URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247
-END:VEVENT
-BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -81,22 +48,5 @@ DESCRIPTION:Join on Zoom: https://glendaleca.zoomgov.com/j/1659278910 · M
  ch
 LOCATION:https://glendaleca.zoomgov.com/j/1659278910
 URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
-END:VEVENT
-BEGIN:VEVENT
-UID:glendale-10873@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261202T170000
-DTEND;TZID=America/Los_Angeles:20261202T190000
-SUMMARY:Glendale: Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …squar
- e-foot (SF) interior\, vacant lot into two parcels to allow the developme
- nt of two new single-family dwelling units in the "R1- I" - (Low Density 
- Residential) Zone\, Floor Area Ratio District I. Both Parcel A and Parcel
-  B will be a 7\,500 square-foot\, regularly shaped\, rectangular lot\, fr
- onting Valley View Road. The…\n\nAgenda: https://glendaleca.primegov.co
- m/Portal/Meeting?meetingTemplateId=41171\nMore: https://peoplesvisionzero
- .org/urbanist-watch
-LOCATION:613 E. Broadway\, 2nd Floor
-URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41171
 END:VEVENT
 END:VCALENDAR

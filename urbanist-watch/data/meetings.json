@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T23:57:40+00:00",
+ "generated_at": "2026-12-02T00:26:52+00:00",
  "window": {
-  "start": "2026-11-01",
-  "end": "2027-03-31"
+  "start": "2026-11-02",
+  "end": "2027-04-01"
  },
  "regions": {
   "Countywide": [
@@ -174,7 +174,7 @@
    "how": "website",
    "ok": true,
    "checked": 11,
-   "flagged": 4
+   "flagged": 3
   },
   {
    "name": "Santa Monica",
@@ -201,7 +201,7 @@
    "how": "website",
    "ok": true,
    "checked": 9,
-   "flagged": 2
+   "flagged": 1
   },
   {
    "name": "Inglewood",
@@ -219,7 +219,7 @@
    "how": "website",
    "ok": true,
    "checked": 12,
-   "flagged": 3
+   "flagged": 1
   },
   {
    "name": "Manhattan Beach",
@@ -237,7 +237,7 @@
    "how": "website",
    "ok": true,
    "checked": 5,
-   "flagged": 3
+   "flagged": 1
   },
   {
    "name": "Rancho Palos Verdes",
@@ -246,7 +246,7 @@
    "how": "website",
    "ok": true,
    "checked": 7,
-   "flagged": 3
+   "flagged": 2
   },
   {
    "name": "Redondo Beach",
@@ -264,7 +264,7 @@
    "how": "website",
    "ok": true,
    "checked": 14,
-   "flagged": 1
+   "flagged": 0
   },
   {
    "name": "Rolling Hills Estates",
@@ -309,7 +309,7 @@
    "how": "website",
    "ok": true,
    "checked": 4,
-   "flagged": 2
+   "flagged": 1
   },
   {
    "name": "Huntington Park",
@@ -327,7 +327,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 1
+   "flagged": 0
   },
   {
    "name": "La Mirada",
@@ -354,7 +354,7 @@
    "how": "website",
    "ok": true,
    "checked": 36,
-   "flagged": 7
+   "flagged": 6
   },
   {
    "name": "Lynwood",
@@ -389,7 +389,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 25,
+   "checked": 26,
    "flagged": 3
   },
   {
@@ -426,7 +426,7 @@
    "how": "website",
    "ok": true,
    "checked": 5,
-   "flagged": 2
+   "flagged": 1
   },
   {
    "name": "Alhambra",
@@ -480,7 +480,7 @@
    "how": "website",
    "ok": true,
    "checked": 15,
-   "flagged": 3
+   "flagged": 2
   },
   {
    "name": "Duarte",
@@ -507,7 +507,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 3
+   "flagged": 2
   },
   {
    "name": "Irwindale",
@@ -516,7 +516,7 @@
    "how": "website",
    "ok": true,
    "checked": 9,
-   "flagged": 4
+   "flagged": 2
   },
   {
    "name": "La Puente",
@@ -543,7 +543,7 @@
    "how": "website",
    "ok": true,
    "checked": 10,
-   "flagged": 3
+   "flagged": 2
   },
   {
    "name": "Pomona",
@@ -579,7 +579,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 2
+   "flagged": 1
   },
   {
    "name": "San Marino",
@@ -588,7 +588,7 @@
    "how": "website",
    "ok": true,
    "checked": 7,
-   "flagged": 1
+   "flagged": 0
   },
   {
    "name": "South El Monte",
@@ -614,7 +614,7 @@
    "subregion": "Temple City",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 9,
    "flagged": 4
   },
   {
@@ -624,7 +624,7 @@
    "how": "website",
    "ok": true,
    "checked": 9,
-   "flagged": 4
+   "flagged": 3
   },
   {
    "name": "Glendale",
@@ -633,7 +633,7 @@
    "how": "website",
    "ok": true,
    "checked": 29,
-   "flagged": 4
+   "flagged": 1
   },
   {
    "name": "Lancaster",
@@ -660,7 +660,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 2
+   "flagged": 1
   },
   {
    "name": "Calabasas",
@@ -696,7 +696,7 @@
    "how": "website",
    "ok": true,
    "checked": 9,
-   "flagged": 5
+   "flagged": 4
   },
   {
    "name": "LA Neighborhood Councils & City commissions",
@@ -982,8 +982,6 @@
       "housing"
      ],
      "terms": [
-      "adus",
-      "dwelling units",
       "upzone",
       "upzoning"
      ],
@@ -1227,68 +1225,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "diamondbar-1354",
-   "body": "City Council Meeting",
-   "start": "2026-11-03T18:30:00",
-   "location": "South Coast Air Quality Management District, 21865 Copley Dr., Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/1354/files",
-   "agenda_url": "https://diamondbarca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7618,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…ica Recycles Day - November 14, 2026, 9:00 a.m. - 12:00 p.m., South Coast Air Quality Management District Parking Lot, 21865 Copley Dr. 5.9 Windmill Lighting Ceremony - November 14, 2026, 5:00 - 6:00 p.m., Intersection of Diamond Bar Blvd. and Grand Ave. _________________________________________________________________…",
-     "url": "https://diamondbarca.portal.civicclerk.com/event/1354/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [
-    "parking"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "westlakevillage-491",
-   "body": "Land Use Committee",
-   "start": "2026-11-04T15:30:00",
-   "location": "31293, 31283 Via Colinas",
-   "online": null,
-   "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491",
-   "agenda_url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…ovements include interior remodeling, new exterior openings and building façades, new fence/gate, revised parking lot striping, new concrete curbs, and landscaping.",
-     "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491"
-    }
-   ],
-   "pending": false,
-   "agency": "Westlake Village",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Westlake Village",
-   "topics": [
-    "parking"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "norwalk-1313",
    "body": "City Council Regular Meeting",
    "start": "2026-11-04T17:00:00",
@@ -1307,31 +1243,7 @@
       "housing"
      ],
      "terms": [
-      "dwelling units"
-     ],
-     "snippet": "ORDINANCE NO. 26-1770 - ZONING TEXT AMENDMENT NO. 2026-04 AMENDING TITLE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE AMENDING TITLE 17 OF THE NORWALK MUNICIPAL CODE AS IT PERTAINS TO ACCESSORY DWELLING UNITS, LOW BARRIER NAVIGATION CENTERS, AND SPECIAL NEEDS HOUSING Staff recommend City Council:",
-     "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu",
-      "dwelling units"
-     ],
-     "snippet": "…MENDMENT NO. 2026-04 AMENDING TITLE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE AS IT PERTAINS TO ACCESSORY DWELLING UNITS, LOW BARRIER NAVIGATION CENTERS, AND SPECIAL NEEDS HOUSING, and schedule for adoption. ZTA No. 2026-04 (ADU, LNBC, SNH) - Staff Report Ordinance No. 26-1770 View Item Details 10.",
-     "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "housing element",
-      "multi-family"
+      "housing element"
      ],
      "snippet": "…ARTICLE V - OBJECTIVE DESIGN STANDARDS TO TITLE 17 (“ZONING”) OF THE NORWALK MUNICIPAL CODE TO IMPLEMENT HOUSING ELEMENT PROGRAM 3.3 BY ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR ATTACHED MULTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENTS Staff recommend City Council:",
      "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781"
@@ -1342,8 +1254,7 @@
       "housing"
      ],
      "terms": [
-      "housing element",
-      "multi-family"
+      "housing element"
      ],
      "snippet": "…17.03.400 THROUGH 17.03.470 TO TITLE 17 (“ZONING”) OF THE NORWALK MUNICIPAL CODE RELATED TO IMPLEMENTING HOUSING ELEMENT PROGRAM 3.3 AND ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR QUALIFYING ATTACHED MULTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENT., and schedule for adoption. ZTA No. 2026-03 (Objective Design Stand…",
      "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781"
@@ -1354,7 +1265,6 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
       "housing element"
      ],
      "snippet": "RESOLUTION NO. 26-66 - GENERAL PLAN AMENDMENT NO. 2026-01 - AMENDING THE 2021-2029 HOUSING ELEMENT IN ACCORDANCE WITH THE OBLIGATIONS SET FORTH IN SECTION 22.A.IV OF THE STIPULATED FINAL JUDGMENT AND ORDER (CASE NO. 24STCP03551)",
@@ -1366,10 +1276,9 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
       "housing element"
      ],
-     "snippet": "…City Council adopt Resolution No. 26-66, A RESOLUTION OF THE CITY COUNCIL OF THE CITY OF NORWALK ADOPTING GENERAL PLAN AMENDMENT NO. 2026-01 - AN AMENDMENT TO THE 2021-2029 HOUSING ELEMENT IN ACCORDANCE WITH THE OBLIGATIONS SET FORTH IN SECTION 22.A.IV OF THE STIPULATED FINAL JUDGMENT AND ORDER (CASE NO. 24STCP03551).…",
+     "snippet": "…OUNCIL OF THE CITY OF NORWALK ADOPTING GENERAL PLAN AMENDMENT NO. 2026-01 - AN AMENDMENT TO THE 2021-2029 HOUSING ELEMENT IN ACCORDANCE WITH THE OBLIGATIONS SET FORTH IN SECTION 22.A.IV OF THE STIPULATED FINAL JUDGMENT AND ORDER (CASE NO. 24STCP03551). GPA 2026-01 - Staff Report Resolution No. 26-66 View Item Details O…",
      "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781"
     }
    ],
@@ -1377,37 +1286,6 @@
    "agency": "Norwalk",
    "region": "Gateway Cities",
    "subregion": "Norwalk",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "glendale-10864",
-   "body": "Planning Commission",
-   "start": "2026-11-04T17:00:00",
-   "location": "613 E. Broadway, 2nd Floor",
-   "online": null,
-   "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41135",
-   "agenda_url": "https://glendaleca.primegov.com/Public/CompiledDocument?meetingTemplateId=41135&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "dwelling units"
-     ],
-     "snippet": "…square-foot (SF) interior, vacant lot into two parcels to allow the development of two new single-family dwelling units in the \"R1-I\" - Low Density Residential) Zone, Floor Area Ratio District I. Both Parcel A and Parcel B will be a 7,500 square feet, regularly shaped, rectangular lot, fronting Valley View Road. The p…",
-     "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41135"
-    }
-   ],
-   "pending": false,
-   "agency": "Glendale",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Glendale",
    "topics": [
     "housing"
    ],
@@ -1461,11 +1339,9 @@
     {
      "title": null,
      "topics": [
-      "parking",
       "safety"
      ],
      "terms": [
-      "parking lot",
       "pedestrians"
      ],
      "snippet": "…enforcement presence and traffic controls in the area are intended to enhance the safety of children and pedestrians. She also relayed concerns from female employees of who reportedly feel unsafe walking to their vehicles late at night due to inadequate lighting in the parking lot. She stated that residents have reque…",
@@ -1565,7 +1441,6 @@
    "region": "Malibu & Las Virgenes",
    "subregion": "Malibu",
    "topics": [
-    "parking",
     "safety"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
@@ -1595,28 +1470,6 @@
      ],
      "snippet": "…rs and Time Limits of Paid Parking Enforcement for Paid Parking Zones on City-Owned or Controlled On- and Off-Street Parking Facilities in the City’s Coastal Zone; and b) A Resolution Establishing Paid Parking Zones and Setting the Days, Hours, and Time Limits of Paid Parking Enforcement for Paid Parking Zones on City-…",
      "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8482&GUID=13340345-363F-4923-B2F6-D4DE6D386841"
-    },
-    {
-     "title": "Item 5.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "Consideration of a Resolution Approving an Amended and Restated Ground Lease and Parking Lot Lease Between the City and Bay Club for the Manhattan Country Club Properties Located at 1330-1332-1334 Parkview Avenue (Partially Budgeted) (Finance Director Bretthauer). ADOPT RESOLUTION NO. 26-0109",
-     "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8477&GUID=C611701D-EF80-4A63-8976-2989BEFA26A1"
-    },
-    {
-     "title": "Item 5.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "Consideration of a Resolution Approving an Amended and Restated Ground Lease and Parking Lot Lease Between the City and Bay Club for the Manhattan Country Club Properties Located at 1330-1332-1334 Parkview Avenue (Partially Budgeted) (Finance Director Bretthauer). ADOPT RESOLUTION NO. 26-0109",
-     "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8477&GUID=C611701D-EF80-4A63-8976-2989BEFA26A1"
     }
    ],
    "pending": false,
@@ -1644,10 +1497,9 @@
       "housing"
      ],
      "terms": [
-      "adu",
-      "dwelling units"
+      "adu ordinance"
      ],
-     "snippet": "…roposed ordinance amending Section 18.90.080 of the Hawaiian Gardens Municipal Code relating to Accessory Dwelling Units and Junior Accessory Dwelling Units. SUGGESTED ACTION : Approve Recommendation. Staff Report Attachment 1 - Resolution 2026-002 Exhibit A to Resolution 2026-002 (ADU Ordinance) Exhibit A to ADU Ordin…",
+     "snippet": "…Approve Recommendation. Staff Report Attachment 1 - Resolution 2026-002 Exhibit A to Resolution 2026-002 (ADU Ordinance) Exhibit A to ADU Ordinance",
      "url": "https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4746"
     }
    ],
@@ -1712,30 +1564,6 @@
       "housing"
      ],
      "terms": [
-      "adus",
-      "dwelling units",
-      "zoning code"
-     ],
-     "snippet": "7. PUBLIC HEARINGS: a. A public hearing to consider Zoning Code Amendment No. 26-00002 (ZCA26-00002) to modify the regulations in Chapter 12 of the Inglewood Municipal Code (IMC) related to Accessory Dwelling Units (ADUs), Citywide. A Notice of Exemption (EA-CE-2026-016) has been prepared finding that the proposed proj…",
-     "url": "https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11042026-4639"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…a. Take the appropriate actions and make the findings. Item 7a Documents b. A Public Hearing to consider Zoning Code Amendment No. 26-00003 (ZCA26-00003) to establish Inclusionary Zoning Regulations to Chapter 12 of the Inglewood Municipal Code. A Notice of Exemption (EA-CE-2026-080) has been prepared stating that the…",
-     "url": "https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11042026-4639"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
       "mixed-use"
      ],
      "snippet": "…ory commercial building that is part of an existing shopping center on a C-2 (General Commercial)/ MU-1A (Mixed-Use 1A Overlay) zoned property at 2876 West Imperial Highway. A Notice of Exemption (EA-CE-2026-118) has been prepared finding that the proposed project is categorically exempt from the California Environment…",
@@ -1770,8 +1598,7 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
-      "multi-family",
+      "multi-family residential",
       "zone change"
      ],
      "snippet": "5. Appeal from Planning Commission denial of a project for development of a 5.22-acre property for a multi-family residential project comprised of 20 two-story buildings and totaling 104 townhome apartment units. The project, if approved, would require a General Plan Amendment, Zone Change, Design Review, and Administr…",
@@ -1783,10 +1610,9 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
       "zone change"
      ],
-     "snippet": "…Adopt Resolution No. 2026-030 APPROVING THE PROJECT FOR THE CONSTRUCTION OF 104 TOWNHOME APARTMENT UNITS, GENERAL PLAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SPACE TO RESIDENTIAL, A ZONE CHANGE TO CHANGE THE ZONING FROM OPEN SPACE (OS) TO HIGH-DENSITY RESIDENTIAL (R-3), AN ADMINISTRATIVE ADJUSTMENT TO A…",
+     "snippet": "…RTMENT UNITS, GENERAL PLAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SPACE TO RESIDENTIAL, A ZONE CHANGE TO CHANGE THE ZONING FROM OPEN SPACE (OS) TO HIGH-DENSITY RESIDENTIAL (R-3), AN ADMINISTRATIVE ADJUSTMENT TO ALLOW FOR A MINOR DEVIATION FROM THE BUILDING LENGTH STANDARDS, AND A DESIGN REVIEW APPLICATI…",
      "url": "https://baldwinparkca.portal.civicclerk.com/event/544/files"
     },
     {
@@ -1795,7 +1621,7 @@
       "housing"
      ],
      "terms": [
-      "multi-family"
+      "multi-family residential"
      ],
      "snippet": "C. Adopt Resolution No. 2026-031 AMENDING THE LAND USE DESIGNATION IN THE GENERAL PLAN FROM OPEN SPACE TO MULTI-FAMILY RESIDENTIAL FOR THE PROPERTY LOCATED AT 1314 LEBORGNE AVENUE, ASSESSOR PARCEL NOS. 8558- 023-905, 8558-023-910, AND 8558-015-900.",
      "url": "https://baldwinparkca.portal.civicclerk.com/event/544/files"
@@ -1806,11 +1632,10 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
-      "multi-family",
+      "multi-family residential",
       "zone change"
      ],
-     "snippet": "…adopt Resolution No. 2026-032 DENYING THE PROJECT FOR THE CONSTRUCTION OF 104 TOWNHOME APARTMENT UNITS, A GENERAL PLAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SPACE TO MULTI-FAMILY RESIDENTIAL, A ZONE CHANGE TO CHANGE THE ZONING FROM OPEN SPACE (OS) TO HIGH-DENSITY RESIDENTIAL (R-3), AN ADMINISTRATIVE AD…",
+     "snippet": "…TOWNHOME APARTMENT UNITS, A GENERAL PLAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SPACE TO MULTI-FAMILY RESIDENTIAL, A ZONE CHANGE TO CHANGE THE ZONING FROM OPEN SPACE (OS) TO HIGH-DENSITY RESIDENTIAL (R-3), AN ADMINISTRATIVE ADJUSTMENT TO ALLOW FOR A MINOR DEVIATION FROM THE BUILDING LENGTH STANDARDS, A…",
      "url": "https://baldwinparkca.portal.civicclerk.com/event/544/files"
     }
    ],
@@ -2201,18 +2026,7 @@
       "housing"
      ],
      "terms": [
-      "dwelling units"
-     ],
-     "snippet": "…DEN HILLS AMENDING TITLE 5, CHAPTER 2, ARTICLE P OF THE HIDDEN HILLS MUNICIPAL CODE RELATING TO ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW; AND FINDING THE ACTION TO BE STATUTORILY EXEMPT FROM CEQA UNDER PUBLIC RESOURCES CODE § 21080.17 INTRODUCTION AND FIRST…",
-     "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu"
+      "adu ordinance"
      ],
      "snippet": "…cle P of the Hidden Hills Municipal Code, by title only and waive full reading. Item 5.A - Staff Report - ADU Ordinance (new version).pdf Item 5.A - Attachment 1 - Urgency Ord 413.pdf Item 5.A - Attachment 2 - Ord 414.pdf Item 5.A - Exhibit B - ADU Code Redline.pdf",
      "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429"
@@ -2260,68 +2074,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "sangabriel-1592",
-   "body": "11/9/2026 Planning Commission",
-   "start": "2026-11-09T18:30:00",
-   "location": "425 South Mission Drive San Gabriel, California 91776",
-   "online": null,
-   "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11092026-1592",
-   "agenda_url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11092026-1592",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…CANT: CITY OF SAN GABRIEL The proposed project is a Zone Text Amendment (ZTA26-002) to amend Chapter 153 (Zoning Code) of the San Gabriel Municipal Code relating to the Historic Preservation and Cultural Resource Ordinance. This project is exempt from the requirements of California Environmental Quality Act (CEQA), pur…",
-     "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11092026-1592"
-    }
-   ],
-   "pending": false,
-   "agency": "San Gabriel",
-   "region": "San Gabriel Valley",
-   "subregion": "San Gabriel",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "lahabraheights-clip_id1185",
-   "body": "Regular City Council Meeting",
-   "start": "2026-11-09T18:45:00",
-   "location": "1225 North Hacienda Road La Habra Heights, California 90631",
-   "online": null,
-   "url": "https://la-habra-heights.granicus.com/AgendaViewer.php?view_id=2&clip_id=1185",
-   "agenda_url": "https://la-habra-heights.granicus.com/AgendaViewer.php?view_id=2&clip_id=1185",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu"
-     ],
-     "snippet": "PROPOSED ORDINANCE REGULATING LOT SPLITS AND NEW ADU’S IN VERY HIGH FIRE HAZARD SEVERITY ZONES",
-     "url": "https://la-habra-heights.granicus.com/AgendaViewer.php?view_id=2&clip_id=1185"
-    }
-   ],
-   "pending": false,
-   "agency": "La Habra Heights",
-   "region": "Gateway Cities",
-   "subregion": "La Habra Heights",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "culvercity-6002",
    "body": "City Council Meeting Agenda",
    "start": "2026-11-09T19:00:00",
@@ -2345,14 +2097,12 @@
     {
      "title": "Item PH-1.",
      "topics": [
-      "housing",
       "parking"
      ],
      "terms": [
-      "off-street parking",
-      "zoning code"
+      "off-street parking"
      ],
-     "snippet": "CC - PUBLIC HEARING: Introduction of an Ordinance Approving City-Initiated Zoning Code Amendment (P2026-0196-ZCA) to Adopt an Exemption Pursuant to CEQA Section 15183; and Amend the Culver City Municipal Code (CCMC) Chapter 17.320, Off-Street Parking and Loading, to Implement Citywide Maximum Parking Ratios for New Dev…",
+     "snippet": "…Exemption Pursuant to CEQA Section 15183; and Amend the Culver City Municipal Code (CCMC) Chapter 17.320, Off-Street Parking and Loading, to Implement Citywide Maximum Parking Ratios for New Development and Redevelopment Projects.",
      "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35446&GUID=F49225AB-465A-414C-ABA4-E88DCB3189A4"
     }
    ],
@@ -2362,7 +2112,6 @@
    "subregion": "Culver City",
    "topics": [
     "bike",
-    "housing",
     "parking"
    ],
    "first_seen": "2026-12-01T17:40:00+00:00"
@@ -2428,17 +2177,6 @@
     {
      "title": null,
      "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…in supporting the economic viability of the San Gabriel Valley through the management of water resources. Zoning Code Consistency: The Project Site has an Industrial (M) zoning designation, and pursuant to Section 17.16.025.11 of the City’s Code, the operations base of a utility is permitted in the Industrial Zone with…",
-     "url": "https://industryca.portal.civicclerk.com/event/299/files"
-    },
-    {
-     "title": null,
-     "topics": [
       "parking"
      ],
      "terms": [
@@ -2450,14 +2188,12 @@
     {
      "title": null,
      "topics": [
-      "housing",
       "parking"
      ],
      "terms": [
       "parking requirements",
       "parking space",
-      "parking spaces",
-      "zoning code"
+      "parking spaces"
      ],
      "snippet": "parking space. There are two existing parking spaces at the Project Site, therefore parking requirements are met. Access to the Project site will continue from Gilman Road to the west, through an existing chain link gate and via the access drive aisles that currently connect the existing wells and tanks. It is anticipa…",
      "url": "https://industryca.portal.civicclerk.com/event/299/files"
@@ -2488,17 +2224,6 @@
      ],
      "snippet": "…other than during installation and for periodic maintenance. Per Section 17.36.060.K of the City’s Code, parking spaces must be provided for every building. As set forth above, the Property is developed with a 388 square foot building, which requires one parking space. There are two existing parking spaces at the Proj…",
      "url": "https://industryca.portal.civicclerk.com/event/299/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…ts of the Industry Municipal Code and Industry General Plan. The proposed water tank conforms with City’s Zoning Code because the Project complies with all development standards regarding building setbacks, building height, parking, access, and landscaping. The setbacks will remain within zoning limitations. Further, a…",
-     "url": "https://industryca.portal.civicclerk.com/event/299/files"
     }
    ],
    "pending": false,
@@ -2507,7 +2232,6 @@
    "subregion": "Industry",
    "topics": [
     "bike",
-    "housing",
     "parking",
     "safety"
    ],
@@ -2738,17 +2462,6 @@
      ],
      "snippet": "…award a contract to Sully-Miller Contracting Company, of Brea, CA, for construction of the Pacific Avenue Corridor Improvements Project, in a total amount of $17,117,131, authorize a 15 percent contingency in the amount of $2,567,570, for a total contract amount not to exceed $19,684,701; authorize City Manager, or des…",
      "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…at 4:00 P.M., Civic Chambers. HEARING REMINDER Tuesday, December 1, 2026 – Hearing for Consideration of a Zoning Code Amendment and Local Coastal Program Amendment for changes to the Zoning Regulations for the Omnibus Housing Ordinance. (Citywide) Page 17 of 20",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
     }
    ],
    "pending": false,
@@ -2798,44 +2511,6 @@
    "first_seen": "2026-12-01T17:40:00+00:00"
   },
   {
-   "id": "hawaiiangardens-1008",
-   "body": "City Council Special Meeting",
-   "start": "2026-11-10T18:00:00",
-   "location": "[email protected] , or by e-comment on the City’s website, by no later than Tuesday, November 10, 2026 at 4:00pm. Note: Written corresponden",
-   "online": {
-    "url": "https://us02web.zoom.us/j/84396805805?pwd=b3dOSGJmdTdiVjZGQWR4VkxxalBidz09",
-    "service": "Zoom",
-    "meeting_id": "843 9680 5805",
-    "passcode": "146899",
-    "phone": "(669) 444-9171"
-   },
-   "url": "https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4751",
-   "agenda_url": null,
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu",
-      "dwelling units"
-     ],
-     "snippet": "…ce No. 2026-627U, amending Section 18.90.080 of the Hawaiian Gardens Municipal Code relating to Accessory Dwelling Units and Junior Accessory Dwelling Units to comply with recent changes in State law, and finding the action to be statutorily exempt from CEQA under Public Resources Code § 21080.17. SUGGESTED ACTION : Ap…",
-     "url": "https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4751"
-    }
-   ],
-   "pending": false,
-   "agency": "Hawaiian Gardens",
-   "region": "Gateway Cities",
-   "subregion": "Hawaiian Gardens",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "paramount-198",
    "body": "City Council Meeting",
    "start": "2026-11-10T18:00:00",
@@ -2857,7 +2532,6 @@
      ],
      "terms": [
       "accessory dwelling unit",
-      "adu",
       "zoning ordinance"
      ],
      "snippet": "AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF PARAMOUNT APPROVING ZONING ORDINANCE TEXT AMENDMENT NO. 44, AMENDING THE PARAMOUNT MUNICIPAL CODE REGARDING ACCESSORY DWELLING UNIT (ADU) AND JUNIOR ACCESSORY DWELLING UNIT (JADU) REGULATIONS; AND MAKING A FINDING OF EXEMPTION UNDER THE CALIFORNIA ENVIRONMENTAL QUALITY AC…",
@@ -2968,41 +2642,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "glendale-11067",
-   "body": "City Council",
-   "start": "2026-11-10T18:00:00",
-   "location": "",
-   "online": {
-    "url": "https://glendaleca.zoomgov.com/j/1659278910",
-    "service": "Zoom",
-    "meeting_id": "165 927 8910"
-   },
-   "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247",
-   "agenda_url": "https://glendaleca.primegov.com/Public/CompiledDocument?meetingTemplateId=42247&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multifamily"
-     ],
-     "snippet": "Councilmember Brotman’s Request for a Report on an Ordinance Implementing Earthquake Retrofit Standards and Related Policies for Multifamily Soft Story Buildings and Other Pre-1976 Structures b.",
-     "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247"
-    }
-   ],
-   "pending": false,
-   "agency": "Glendale",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Glendale",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "claremont-2254",
    "body": "City Council",
    "start": "2026-11-10T18:30:00",
@@ -3035,37 +2674,6 @@
    "subregion": "Claremont",
    "topics": [
     "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "montereypark-3321",
-   "body": "Planning Commission Meeting",
-   "start": "2026-11-10T18:30:00",
-   "location": "City Hall Council Chambers,, 320 W. Newmark Ave.,, Monterey Park",
-   "online": null,
-   "url": "https://montereyparkca.portal.civicclerk.com/event/3321/files",
-   "agenda_url": "https://montereyparkca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5667,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multi-family"
-     ],
-     "snippet": "…anges occur which are not otherwise exempt. The project proposes the conversion of an existing four-unit, multi-family dwelling structure into four condominiums. The Project also includes interior remodeling, exterior finish updates, and like-for-like window replacements, which qualify as minor alterations to an existi…",
-     "url": "https://montereyparkca.portal.civicclerk.com/event/3321/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Monterey Park",
-   "region": "San Gabriel Valley",
-   "subregion": "Monterey Park",
-   "topics": [
-    "housing"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -3155,12 +2763,10 @@
     {
      "title": null,
      "topics": [
-      "parking",
       "publicspace"
      ],
      "terms": [
-      "outdoor dining",
-      "parking lot"
+      "outdoor dining"
      ],
      "snippet": "…nt: Seongjun Park • Request: This is an application for the construction of a new 325 SF detached covered outdoor dining patio in the rear parking lot of an existing restaurant known as “Kopan Sushi & Ramen.” • Recommended Action: APPROVE. The proposed project is approved without conditions. MOTION: • Moved to approve…",
      "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655"
@@ -3183,7 +2789,6 @@
    "subregion": "Alhambra",
    "topics": [
     "housing",
-    "parking",
     "publicspace"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
@@ -3237,17 +2842,6 @@
     {
      "title": null,
      "topics": [
-      "housing"
-     ],
-     "terms": [
-      "general plan amendment"
-     ],
-     "snippet": "A. General Plan Amendment (GPA) 26-01; A City-initiated request to amend the Safety Element of the General Plan updating phrasing related to Duarte’s 2020 Hazard Mitigation Plan (HMP) to reflect the recent adoption of the newest HMP (adopted in 2026) Recommended Action: Approve Resolution No. 26-30 approving General Pl…",
-     "url": "https://duarteca.portal.civicclerk.com/event/664/files"
-    },
-    {
-     "title": null,
-     "topics": [
       "transit"
      ],
      "terms": [
@@ -3273,7 +2867,6 @@
    "region": "San Gabriel Valley",
    "subregion": "Duarte",
    "topics": [
-    "housing",
     "safety",
     "transit"
    ],
@@ -3292,26 +2885,12 @@
     {
      "title": null,
      "topics": [
-      "housing",
-      "parking"
-     ],
-     "terms": [
-      "parking lot",
-      "zoning code"
-     ],
-     "snippet": "…ne ending in September of 2026. The project consists of a 5-story building, 212 units, and a subterranean parking lot. There’s 3200 sq ft of open space in the center courtyard. This area features a podium deck with sunshades, BBQ facilities, fireplace with seating, and a swimming pool. The project is currently finalizi…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
       "housing"
      ],
      "terms": [
-      "housing element",
-      "zoning code"
+      "housing element"
      ],
-     "snippet": "9. Code Amendment (AMEND) No. 4-2026: Title 17 (Zoning Code) of the El Monte Municipal Code Address/Location: Citywide Request: Code Amendment (AMEND) No. 4-2026 proposes to modify existing language to demonstrate compliance with the implementation of Program No. 1 of the 2021-2029 General Plan Housing Element Update.…",
+     "snippet": "…language to demonstrate compliance with the implementation of Program No. 1 of the 2021-2029 General Plan Housing Element Update. Additionally, AMEND No. 4-2026 includes language to simplify and clarify information to improve readability. CEQA Recommendation: Categorical Exemption – The Amendment is exempt from the Cal…",
      "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
     },
     {
@@ -3335,15 +2914,11 @@
      ],
      "terms": [
       "100% affordable",
-      "dwelling units",
       "housing element",
       "mixed use",
-      "multi-family",
-      "multifamily",
-      "parking requirements",
-      "zoning code"
+      "parking requirements"
      ],
-     "snippet": "…right without a conditional use permit; it also creates a planned residential development chapter in the zoning code, and it allows for projects with 20% or more of the units reserved for low income to not require a discretionary permit. In 2026, the Planning Division received a letter of technical assistance for the…",
+     "snippet": "…uage that was previously adopted in the ordinance be further refined; the language used must specify that mixed use sites must permit 100% residential development and must require that a minimum of 50% of the total square footage be dedicated to residential uses. Refined language must also include that the site must pe…",
      "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
     },
     {
@@ -3355,7 +2930,6 @@
      "terms": [
       "affordable housing",
       "loss of parking",
-      "multi-family",
       "parking spaces"
      ],
      "snippet": "…ses have at least 1 sign to facilitate the location of the business. The slide for Division 10 highlights affordable housing. Wording was added that established owner-occupied and rental multi-family uses are allowed by right. Division 11 addresses the added standards consistent with the tobacco ordinance. Subsection 1…",
@@ -3364,34 +2938,12 @@
     {
      "title": null,
      "topics": [
-      "parking"
+      "housing"
      ],
      "terms": [
-      "parking lot"
+      "apartment building"
      ],
-     "snippet": "…El Monte City School District Commercial) warehouse South: R-3 (Medium-Density Medium-Density Residential parking lot Multiple-Family Residential associated with apartment Dwelling) building West: R-3 (Medium-Density Medium-Density Apartment building Multiple-Family Residential Dwelling) ZONING & AERIAL PHOTO: DR NO. 1…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…structures occupied by the West San Gabriel Valley Special Education Local Plan Area (SELPA) and a large parking lot. DR NO. 19-2025 & DA NO. 4-2025 | 11204 Asher Street | 4",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…e west and approximately 46 feet from residential zoning to the south. The existing use to the south is a parking lot. The closest parcel to the south within a residential zoning district that includes a residential use is approximately 146 feet from the closest edge of the proposed billboard location. A Photometric An…",
+     "snippet": "…-Family Residential associated with apartment Dwelling) building West: R-3 (Medium-Density Medium-Density Apartment building Multiple-Family Residential Dwelling) ZONING & AERIAL PHOTO: DR NO. 19-2025 & DA NO. 4-2025 | 11204 Asher Street | 2",
      "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
     },
     {
@@ -3400,8 +2952,7 @@
       "housing"
      ],
      "terms": [
-      "ed-1",
-      "zoning code"
+      "ed-1"
      ],
      "snippet": "…gh revitalization efforts, increasing business value, improving sales and generating new revenues; • Goal ED-1: Policy ED-1.5 – Funding. Explore, develop and use alternative funding sources to pay for and provide incentives for economic development activities for which the City lacks sufficient resources; and • Goal ED…",
      "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
@@ -3409,47 +2960,12 @@
     {
      "title": null,
      "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…use and development proposals for conformity with the provisions established in the City’s Municipal and Zoning Code. Additionally, the review process ensures that the proposal is designed to be compatible with any existing land uses and structures on-site and on neighboring properties. In this way, the quality and ec…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "C. The Design Review is consistent with purpose, goals and policies of the City’s General Plan, Zoning Code, any applicable Specific Plan and its Comprehensive Design Guidelines Finding of Fact: Objective CD-8.8 of the Community Design Element of the General Plan calls for signs to be of high quality and distinct style…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
       "parking"
      ],
      "terms": [
-      "parking lot"
+      "parking spaces"
      ],
-     "snippet": "…l structure occupied by the West San Gabriel Valley Special Education Local Plan Area (SELPA) and a large parking lot. The proposed billboard will be compatible with the surrounding area.",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing",
-      "parking"
-     ],
-     "terms": [
-      "parking spaces",
-      "zoning code"
-     ],
-     "snippet": "G. The proposed billboard would not interfere with onsite parking or landscaping required by the Zoning Code; Finding of Fact: The base of the billboard will impact two (2) onsite parking spaces, which are considered surplus parking spaces. No landscape areas will be impacted on the Subject Property. SECTION 4 – CONDIT…",
+     "snippet": "…caping required by the Zoning Code; Finding of Fact: The base of the billboard will impact two (2) onsite parking spaces, which are considered surplus parking spaces. No landscape areas will be impacted on the Subject Property. SECTION 4 – CONDITIONS OF APPROVAL. The Planning Commission does hereby recommend that the C…",
      "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
     }
    ],
@@ -3668,49 +3184,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "industry-285",
-   "body": "City Council Meeting",
-   "start": "2026-11-12T09:00:00",
-   "location": "City Hall, 15651 Mayor Dave Way, City of Industry",
-   "online": null,
-   "url": "https://industryca.portal.civicclerk.com/event/285/files",
-   "agenda_url": "https://industryca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2110,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "general plan amendment",
-      "zoning code"
-     ],
-     "snippet": "8. PUBLIC HEARINGS 8.1. Consideration of Resolutions Adopting a Mitigated Negative Declaration, General Plan Amendment No. 24-03, Zoning Code Amendment No. 24-09, and Development Plan No. 24-01, for the CRP IV Valley Center, LLC Project, Located at 184 S. 6th Avenue and 14436 Valley Boulevard, City of Industry, Califor…",
-     "url": "https://industryca.portal.civicclerk.com/event/285/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "general plan amendment"
-     ],
-     "snippet": "2. Adopt Resolution No. CC 2026-34 approving General Plan Amendment No. 24-03;",
-     "url": "https://industryca.portal.civicclerk.com/event/285/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Industry",
-   "region": "San Gabriel Valley",
-   "subregion": "Industry",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "industry-369",
    "body": "Special Successor Agency to the Industry Urban Development",
    "start": "2026-11-12T09:00:00",
@@ -3921,54 +3394,9 @@
       "housing"
      ],
      "terms": [
-      "zoning code"
-     ],
-     "snippet": "…ior Colors, Materials, and Non-Glare Glass) Recommended Action: Review the proposed interpretation to the Zoning Code (Malibu Municipal Code [MMC] Title 17) to ensure that scenic resource protections in the General Plan and MMC are implemented for types of development exempt from a Coastal Development Permit (CDP) and…",
-     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code",
       "zoning ordinance"
      ],
      "snippet": "Zoning Ordinance Revisions & Code Enforcement Subcommittee Meeting 11-16-26 Item 3.A. Zoning Ordinance Revisions and Code Enforcement Subcommittee Agenda Report To: Councilmember Riggins and Mayor Pro Tem Uhring Prepared by: Tyler Eaton, AICP, Assistant Community Development Director and Joseph Smith, AICP, Contract Pr…",
-     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…ccupancy inspection (MMC Section 17.04.040). Later changes to colors or materials would be reviewed under Zoning Code Policy 2 (Substantial Conformance). General Plan and MMC References Authority for implementing the City’s scenic resource protection requirements is provided in the General Plan and MMC, as summarized b…",
-     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…terpretation to be presented to the Planning Commission (or City Council) for adoption. Attachment: Draft Zoning Code Interpretation 16 Page 5 of 5 Item No. 3.A.",
-     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "DRAFT Zoning Code Interpretation (Interpretation of the provisions of the Malibu Municipal Code as approved by the Planning Commission of the City of Malibu) Number: _ 16__ Dated: _XXXXXXX XX, 2026____ Amended: _______________ Community Development Director: Yolanda Bundy Planning Manager: Tyler Eaton, Assistant Commun…",
      "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822"
     }
    ],
@@ -4113,37 +3541,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "culvercity-6186",
-   "body": "City Council Meeting Agenda",
-   "start": "2026-11-16T18:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575",
-   "agenda_url": "https://culver-city.legistar1.com/culver-city/meetings/2026/11/6186_A_City_Council_Meeting_Agenda_26-11-16_Meeting_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item A-3.",
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "CC - ACTION ITEM: Adoption of an Ordinance Approving City-Initiated Zoning Code Amendment (P2026-0196-ZCA) to Implement Citywide Maximum Parking Ratios for New Development and Redevelopment Projects.",
-     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35491&GUID=E9B0932F-7F03-44C2-9AD0-A2774F695DA7"
-    }
-   ],
-   "pending": false,
-   "agency": "Culver City",
-   "region": "Westside",
-   "subregion": "Culver City",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
    "id": "commerce-4660",
    "body": "City Council",
    "start": "2026-11-16T18:00:00",
@@ -4221,21 +3618,9 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
       "zone change"
      ],
      "snippet": "3. PUBLIC HEARING - CONSIDERATION OF A GENERAL PLAN AMENDMENT, ZONE CHANGE, TENTATIVE TRACT MAP, DESIGN REVIEW, AND VARIANCES FOR THE REDEVELOPMENT OF THE 9.77-ACRE FORMER POWELL ELEMENTARY SCHOOL SITE INTO A RESIDENTIAL COMMUNITY WITH 128 UNITS, INTERNAL STREETS, PARKING, OPEN SPACE, AND OTHER ASSOCIATED IMPROVEMENTS…",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "general plan amendment"
-     ],
-     "snippet": "2) Adopt Resolution No. C70 to approve General Plan Amendment No. GPA-2025-01 to redesignate the Delaney Square property from Institutional/School to Medium Density Residential (RM), consistent with the proposed development plan and Final EIR;",
      "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658"
     },
     {
@@ -4303,7 +3688,7 @@
       "housing"
      ],
      "terms": [
-      "multifamily",
+      "multifamily housing",
       "sb 35"
      ],
      "snippet": "Public Meeting for a Multifamily Housing Project Pursuing Streamlined Ministerial Housing Review under Government Code Section 65913.4 (SB 35/423) located at 1600 W. Holt Avenue",
@@ -4316,7 +3701,6 @@
       "transit"
      ],
      "terms": [
-      "a-line",
       "first/last mile",
       "pedestrian"
      ],
@@ -4335,37 +3719,6 @@
     "transit"
    ],
    "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "vernon-519",
-   "body": "Regular City Council Meeting",
-   "start": "2026-11-17T09:00:00",
-   "location": "4305 S. Santa Fe Avenue, Vernon, California",
-   "online": null,
-   "url": "https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=2840",
-   "agenda_url": "https://cityofvernon.primegov.com/Public/CompiledDocument?meetingTemplateId=2842&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…3 4. Notice of Public Hearing - Proof of Publication Combine item's attachments into one PDF and view 13. Zoning Code Amendments – Data Center Uses Recommendation:",
-     "url": "https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=2840"
-    }
-   ],
-   "pending": false,
-   "agency": "Vernon",
-   "region": "Gateway Cities",
-   "subregion": "Vernon",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
    "id": "inglewood-4671",
@@ -4462,90 +3815,6 @@
    "first_seen": "2026-12-01T23:57:40+00:00"
   },
   {
-   "id": "longbeach-7017",
-   "body": "City Council Special Meeting - Revised",
-   "start": "2026-11-17T16:30:00",
-   "location": "411 W. Ocean Boulevard",
-   "online": {
-    "url": "https://longbeach-gov.zoom.us/j/92878731826",
-    "service": "Zoom",
-    "meeting_id": "928 7873 1826",
-    "phone": "(213) 338-8477"
-   },
-   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576",
-   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37576&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…orting documentation into the record, conclude the public hearing, review and determine that the proposed Zoning Code Amendment and Local Coastal Program Amendment are exempt from the California Environmental Quality Act (CEQA) pursuant to Section 15061(b)(3) (Common Sense Exemption) of the State CEQA Guidelines, as it…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "…EVARD CIVIC CHAMBERS, 4:30 PM HEARING REMINDER Tuesday, December 1, 2026 – Hearing for Consideration of a Zoning Code Amendment and Local Coastal Program Amendment for changes to the Zoning Regulations for the Omnibus Housing Ordinance. (Citywide) ANNOUNCEMENTS ADJOURNMENT Page 14 of 17",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576"
-    }
-   ],
-   "pending": false,
-   "agency": "City of Long Beach",
-   "region": "Gateway Cities",
-   "subregion": "Long Beach",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "hermosabeach-ea2a02b8-5c5",
-   "body": "Planning Commission",
-   "start": "2026-11-17T17:00:00",
-   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
-   "online": {
-    "url": "https://us02web.zoom.us/j/82539742028?pwd=OUNTRDNvd2I6TzBpTDIjc2x6bGFwdz09",
-    "service": "Zoom",
-    "meeting_id": "825 3974 2028",
-    "passcode": "207860",
-    "phone": "(253) 974-2028"
-   },
-   "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=ea2a02b8-5c57-4b04-99c0-cd4d18f35467",
-   "agenda_url": "https://pub-hermosabeach.escribemeetings.com/Meeting.aspx?Id=ea2a02b8-5c57-4b04-99c0-cd4d18f35467&Agenda=Agenda&lang=English",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "Receive and file a presentation on the Comprehensive Zoning Code Update; and",
-     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=ea2a02b8-5c57-4b04-99c0-cd4d18f35467"
-    }
-   ],
-   "pending": false,
-   "agency": "Hermosa Beach",
-   "region": "South Bay",
-   "subregion": "Hermosa Beach",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "torrance-550",
    "body": "City Council Meeting",
    "start": "2026-11-17T17:00:00",
@@ -4561,10 +3830,9 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
       "housing element"
      ],
-     "snippet": "Planning Commission and Community Development - Conduct Public Hearing to Consider Proposed Focused General Plan Amendment for Land Use Element, Safety Element and Community Resources Element to Address Consistency with the 2022 Housing Element and Compliance with Recent State Legislation, Adopt a Negative Declaration…",
+     "snippet": "…for Land Use Element, Safety Element and Community Resources Element to Address Consistency with the 2022 Housing Element and Compliance with Recent State Legislation, Adopt a Negative Declaration Pursuant to CEQA, and Adopt RESOLUTION Amending General Plan. Expenditure: None.",
      "url": "https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2754"
     },
     {
@@ -4607,30 +3875,7 @@
       "housing"
      ],
      "terms": [
-      "dwelling units"
-     ],
-     "snippet": "ORDINANCE NO. 26-1770 – ZONING TEXT AMENDMENT NO. 2026-04 AMENDING TITLE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE AMENDING TITLE 17 OF THE NORWALK MUNICIPAL CODE (NMC) AS IT PERTAINS TO ACCESSORY DWELLING UNITS, LOW BARRIER NAVIGATION CENTERS, AND SPECIAL NEEDS HOUSING",
-     "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "dwelling units"
-     ],
-     "snippet": "…MENDMENT NO. 2026-04 AMENDING TITLE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE AS IT PERTAINS TO ACCESSORY DWELLING UNITS, LOW BARRIER NAVIGATION CENTERS, AND SPECIAL NEEDS HOUSING. Staff Report Background Doc 26-1770 - Zoning Text Amendment 2026-04 Title 17 View Item Details 6.",
-     "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "housing element",
-      "multi-family"
+      "housing element"
      ],
      "snippet": "…ARTICLE V - OBJECTIVE DESIGN STANDARDS TO TITLE 17 (“ZONING”) OF THE NORWALK MUNICIPAL CODE TO IMPLEMENT HOUSING ELEMENT PROGRAM 3.3 BY ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR ATTACHED MULTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENTS",
      "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885"
@@ -4641,8 +3886,7 @@
       "housing"
      ],
      "terms": [
-      "housing element",
-      "multi-family"
+      "housing element"
      ],
      "snippet": "…17.03.400 THROUGH 17.03.470 TO TITLE 17 (“ZONING”) OF THE NORWALK MUNICIPAL CODE RELATED TO IMPLEMENTING HOUSING ELEMENT PROGRAM 3.3 AND ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR QUALIFYING ATTACHED MULTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENT. Staff Report Background Doc Ordinance No. 26-1771 View Item Details…",
      "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885"
@@ -4686,17 +3930,6 @@
     {
      "title": null,
      "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…and Negotiate the Potential Disposition and Development of the City-Owned Properties at 1636 5th Street (Parking Lot 29); 1636 5th Street (Apple Building); and the Kiss And Ride/Expo Terminus Lot Recommended Action Staff recommends that the City Council:",
-     "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1496"
-    },
-    {
-     "title": null,
-     "topics": [
       "safety"
      ],
      "terms": [
@@ -4714,28 +3947,6 @@
       "traffic safety"
      ],
      "snippet": "2. Authorize the City Manager to accept a Selective Traffic Enforcement Program (“STEP”) grant awarded in the amount of $257,500 from the California Office of Traffic Safety for the Police Department and to accept all grant renewals;",
-     "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1496"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…to License Agreements for Upcoming Major Events, including MERMATES USA LLC (Brazil House) for the use of Parking Lot 4 South Overflow Lot and CESKÁ OLYMPIJSKÁ A.S. (Czech Republic House) for use of the Miles Playhouse, Reed Park and Joslyn Hall during the LA28 Summer Olympic Games - New Item Received. 11/12/2026 City…",
-     "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1496"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "2. Authorize the City Manager to negotiate and execute a license agreement with MERMATES USA LLC in connection with the use of Parking Lot 4 South Overflow Lot during the 2028 Summer Olympic Games from June 13 through August 21, 2028, and",
      "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1496"
     },
     {
@@ -4802,50 +4013,6 @@
     "housing"
    ],
    "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "palosverdesestates-clip_id2353",
-   "body": "Planning Commission Meeting",
-   "start": "2026-11-17T18:00:00",
-   "location": "340 Palos Verdes Drive",
-   "online": null,
-   "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2353",
-   "agenda_url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2353",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu",
-      "dwelling units"
-     ],
-     "snippet": "…e adopting Zoning Text Amendment to amend the Palos Verdes Estates Municipal Code Chapter 18.45 Accessory Dwelling Units regarding Accessory Dwelling Units (ADU) and Junior Accessory Units (JADU) to comply with recent changes in states law and finding the action to be statutorily exempt from CEQA under Section 21080.17…",
-     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2353"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adus",
-      "dwelling units"
-     ],
-     "snippet": "…adopt the proposed Ordinance No. 774 amending Palos Verdes Estates Municipal Code Chapter 18.45 Accessory Dwelling Units regarding accessory dwelling units (ADUs) and junior accessory dwelling units (JADUs) to comply with recent changes in state law and find that the adoption of the proposed ordinance is statutorily ex…",
-     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2353"
-    }
-   ],
-   "pending": false,
-   "agency": "Palos Verdes Estates",
-   "region": "South Bay",
-   "subregion": "Palos Verdes Estates",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
    "id": "redondo-2167",
@@ -4950,7 +4117,7 @@
      ],
      "terms": [
       "density bonus",
-      "multi-family",
+      "multi-family residential",
       "parking spaces"
      ],
      "snippet": "…eal Case No. PAPP-007054-2026 – Public Hearing on Appeal of Planning Commission’s Conditional Approval of Density Bonus Case No. PDBP-005269-2025 to construct a new 5-story, 87-unit multi-family residential development with 151 parking spaces for the property located at 3411–3427 Foothill Boulevard (Moved 10/20/2026)",
@@ -4986,37 +4153,6 @@
    "topics": [
     "housing",
     "parking"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "rollinghills-811",
-   "body": "Planning Commission Meeting",
-   "start": "2026-11-17T18:30:00",
-   "location": "2 Portuguese Bend Road, Rolling Hills",
-   "online": null,
-   "url": "https://rollinghillsca.portal.civicclerk.com/event/811/files",
-   "agenda_url": "https://rollinghillsca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6144,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "dwelling units"
-     ],
-     "snippet": "…deration of an Ordinance amending Chapter 17.28 of the Rolling Hills Municipal Code relating to Accessory Dwelling Units and Junior Accessory Dwelling Units, and finding the action to be statutorily exempt from CEQA under Public Resources Code § 21080.17. RECOMMENDATION: Staff recommends that the Planning Commission ad…",
-     "url": "https://rollinghillsca.portal.civicclerk.com/event/811/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Rolling Hills",
-   "region": "South Bay",
-   "subregion": "Rolling Hills",
-   "topics": [
-    "housing"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -5138,7 +4274,6 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
       "zone change"
      ],
      "snippet": "7. PUBLIC HEARINGS: 7.1 General Plan Amendment, Zone Change, Conditional Use Permit, Tentative Tract Map (TTM) No. 84946, Development Review and Development Agreement for the 1400 Montefino Project, located at 1400 Montefino Avenue, Diamond Bar, California (APN: 8293-044-015 and 8293-044-016) - Planning Case No. PL2025…",
@@ -5150,10 +4285,9 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
       "zone change"
      ],
-     "snippet": "…ding and adoption at the December 1, 2026 City Council meeting. • Adopt Resolution No. 2026-35: Approving General Plan Amendment to change the existing land use designation from General Commercial (C) to Medium High Residential (RMH). • Approve for first reading by title only, waive full reading of Ordinance No. 07 (20…",
+     "snippet": "…(RMH). • Approve for first reading by title only, waive full reading of Ordinance No. 07 (2026) adopting Zone Change to change the existing zoning from Commercial Office (CO) to Medium High Residential Planned Development Overlay (RMH-PD), and schedule the Second Reading for December 1, 2026. • Adopt Resolution No. 20…",
      "url": "https://diamondbarca.portal.civicclerk.com/event/1368/files"
     }
    ],
@@ -5311,28 +4445,6 @@
     {
      "title": null,
      "topics": [
-      "transit"
-     ],
-     "terms": [
-      "a line"
-     ],
-     "snippet": "Request from resident, to review a line of sight concern at 1780 Calle Alto 11-26-03 Line of Sight Concern at Lodi Creek",
-     "url": "https://sandimasca.primegov.com/Portal/Meeting?meetingTemplateId=6250"
-    },
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "a line"
-     ],
-     "snippet": "Request from resident, to review a line of sight concern at Lodi Creek and Foothill Blvd.",
-     "url": "https://sandimasca.primegov.com/Portal/Meeting?meetingTemplateId=6250"
-    },
-    {
-     "title": null,
-     "topics": [
       "safety"
      ],
      "terms": [
@@ -5392,8 +4504,7 @@
    "subregion": "San Dimas",
    "topics": [
     "parking",
-    "safety",
-    "transit"
+    "safety"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -5517,7 +4628,7 @@
      ],
      "terms": [
       "affordable housing",
-      "multi-family"
+      "multi-family housing"
      ],
      "snippet": "…o they can better voice their concerns.  Support legislation that protects areas developed with existing multi-family housing subject to a rent stabilization ordinance (rent control) as the City recognizes and wants to protect existing affordable housing.  Support legislation which would allow City Attorneys to prose…",
      "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487"
@@ -5571,11 +4682,9 @@
     {
      "title": null,
      "topics": [
-      "housing",
       "safety"
      ],
      "terms": [
-      "multi-family",
       "streetscape"
      ],
      "snippet": "…efforts to provide infrastructure that enhances the health and safety of vulnerable populations, such as streetscape enhancements.  Monitor opportunities to expand the City’s ordinances to regulate smoking to other communities or through state legislation.  Support legislative efforts to regulate the smoking of any…",
@@ -5711,84 +4820,6 @@
    "topics": [
     "bike",
     "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "irwindale-1288",
-   "body": "Planning Commission",
-   "start": "2026-11-18T18:00:00",
-   "location": "City Council Chambers, 5050 N. Irwindale Avenue, Irwindale",
-   "online": {
-    "url": "https://us02web.zoom.us/j/81317638249",
-    "service": "Zoom",
-    "meeting_id": "813 1763 8249",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://irwindaleca.portal.civicclerk.com/event/1288/files",
-   "agenda_url": "https://irwindaleca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2418,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…construction or after? Uh it depends on how much space they PALMER require. It is currently located in a parking lot for the building, a warehouse, over at the Park at Live Oak Specific Plan. Plans for construction will be reviewed by various city departments, including how they will position equipment and where new m…",
-     "url": "https://irwindaleca.portal.civicclerk.com/event/1288/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…tober 21, 2026 REGULAR MEETING PAGE 26 COMMISSIONER This construction area looks like there's not as much parking lot ACOSTA available to use for the maneuvering of vehicles and storage of materials. I'm just concerned that there may be some obstructions to that traffic on Live Oak. ASSOCIATE PLANNER In regards to that…",
-     "url": "https://irwindaleca.portal.civicclerk.com/event/1288/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Irwindale",
-   "region": "San Gabriel Valley",
-   "subregion": "Irwindale",
-   "topics": [
-    "parking"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "sanmarino-1439",
-   "body": "Adjourned Regular Meeting",
-   "start": "2026-11-18T18:00:00",
-   "location": "2200 Huntington Drive",
-   "online": null,
-   "url": "https://cityofsanmarino.primegov.com/Portal/Meeting?meetingTemplateId=9251",
-   "agenda_url": "https://cityofsanmarino.primegov.com/Public/CompiledDocument?meetingTemplateId=9251&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu"
-     ],
-     "snippet": "City Manager’s Report and Operational Dashboard November 18, 2026 Community Development ADU Permits Issued 6 4 3 2 4 2 3 0 Jul Aug Sept Oct Nov Dec Jan Feb Mar Apr May Jun FY 25-26 FY 26-27 Fiscal Year 25-26 Total: 34 Current Year-to-Date Total: 12 ADU Applications Submitted 10 6 5 5 2 8 0 Jul Aug Sept Oct Nov Dec Jan…",
-     "url": "https://cityofsanmarino.primegov.com/Portal/Meeting?meetingTemplateId=9251"
-    }
-   ],
-   "pending": false,
-   "agency": "San Marino",
-   "region": "San Gabriel Valley",
-   "subregion": "San Marino",
-   "topics": [
-    "housing"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -5930,8 +4961,7 @@
       "housing"
      ],
      "terms": [
-      "accessory dwelling unit",
-      "dwelling units"
+      "accessory dwelling unit"
      ],
      "snippet": "…AN ORDINANCE AMENDING SECTIONS 9.14.070 AND 9.14.080 OF THE WESTLAKE VILLAGE MUNICIPAL CODE PERTAINING TO ACCESSORY DWELLING UNITS; ORDINANCE NO. 318-26 - Introduce Ordinance No. 318-26 be by title only, that the full reading of the ordinance be waived, determine that the ordinance is exempt from the California Environ…",
      "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495"
@@ -5943,40 +4973,6 @@
    "subregion": "Westlake Village",
    "topics": [
     "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "ranchopalosverdes-clip_id5095",
-   "body": "City Council Meeting",
-   "start": "2026-11-18T18:45:00",
-   "location": "",
-   "online": {
-    "url": "https://rpvca.zoom.us/j/81973489719",
-    "service": "Zoom"
-   },
-   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095",
-   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…uthorize waiving the following fees totaling $2,727: a. Special Event Permit fee of $257, b. Civic Center parking lot fee of $423, c. Point Vicente Interpretive Center (PVIC) parking fee of $423, d. PVIC lawn fee of $1,624 at $203 per hour for 8 hours; and, 3) Approve a Revenue appropriation of donated proceeds resulti…",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095"
-    }
-   ],
-   "pending": false,
-   "agency": "Rancho Palos Verdes",
-   "region": "South Bay",
-   "subregion": "Rancho Palos Verdes",
-   "topics": [
-    "parking"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -5999,11 +4995,10 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
-      "multi-family",
+      "multi-family residential",
       "zone change"
      ],
-     "snippet": "…tative Tract Map (TTM 85185) to combine five existing lots and subdivide them for condominium purposes, a General Plan Amendment (GPA 26-01) to change the land use from Single-Family Residential to Multi-Family Residential, a Zone Change (Z 26-01) to change the zoning classification for the subject property from Single…",
+     "snippet": "…m purposes, a General Plan Amendment (GPA 26-01) to change the land use from Single-Family Residential to Multi-Family Residential, a Zone Change (Z 26-01) to change the zoning classification for the subject property from Single- Family Residential (R-1) to High Density Multi-Family Residential (R-3), and architectural…",
      "url": "https://baldwinparkca.portal.civicclerk.com/event/569/files"
     },
     {
@@ -6024,10 +5019,9 @@
       "housing"
      ],
      "terms": [
-      "general plan amendment",
       "zone change"
      ],
-     "snippet": "…. Adopt Resolution No. 2026-033 APPROVING THE PROJECT FOR THE CONSTRUCTION OF 13 FOR-SALE TOWNHOME UNITS, GENERAL PLAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM SINGLE FAMILY RESIDENTIAL TO MULTIPLE FAMILY RESIDENTIAL, A ZONE CHANGE TO CHANGE THE ZONING FROM SINGLE-FAMILY RESIDENTIAL (R-1) TO HIGH-DENSITY RESID…",
+     "snippet": "…DMENT TO CHANGE THE LAND USE DESIGNATION FROM SINGLE FAMILY RESIDENTIAL TO MULTIPLE FAMILY RESIDENTIAL, A ZONE CHANGE TO CHANGE THE ZONING FROM SINGLE-FAMILY RESIDENTIAL (R-1) TO HIGH-DENSITY RESIDENTIAL (R-3), A TENTATIVE TRACT MAP APPLICATION, AND A DESIGN REVIEW APPLICATION",
      "url": "https://baldwinparkca.portal.civicclerk.com/event/569/files"
     },
     {
@@ -6036,7 +5030,7 @@
       "housing"
      ],
      "terms": [
-      "multi-family"
+      "multi-family residential"
      ],
      "snippet": "4. Adopt Resolution No. 2026-034 AMENDING THE LAND USE DESIGNATION IN THE GENERAL PLAN FROM SINGLE FAMILY RESIDENTIAL TO MULTI-FAMILY RESIDENTIAL FOR THE PROPERTY LOCATED AT 12769-12779 TORCH STREET, ASSESSOR PARCEL NOS. 8550-020-079, 8550-020-088, 8550-020-089, 8550-020-080, AND 8550-020-081.",
      "url": "https://baldwinparkca.portal.civicclerk.com/event/569/files"
@@ -6267,38 +5261,6 @@
    "first_seen": "2026-12-01T17:40:00+00:00"
   },
   {
-   "id": "lomita-1661",
-   "body": "Lomita Planning Commission Special Meeting",
-   "start": "2026-11-19T18:00:00",
-   "location": "24300 Narbonne Avenue Steve",
-   "online": null,
-   "url": "https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4357",
-   "agenda_url": "https://lomitacity.primegov.com/Public/CompiledDocument?meetingTemplateId=4357&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adus",
-      "dwelling units"
-     ],
-     "snippet": "…ERATION OF ZONING TEXT AMENDMENT NO. 2026-07 – AN UPDATE TO THE LOMITA MUNICIPAL CODE REGARDING ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW Presented by Adrian Fernandez, Community and Economic Development Director RECOMMENDED ACTION: Adopt a resolution recomm…",
-     "url": "https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4357"
-    }
-   ],
-   "pending": false,
-   "agency": "Lomita",
-   "region": "South Bay",
-   "subregion": "Lomita",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "redondo-2170",
    "body": "Planning Commission",
    "start": "2026-11-19T18:30:00",
@@ -6390,41 +5352,7 @@
       "housing"
      ],
      "terms": [
-      "multi-family"
-     ],
-     "snippet": "…ate operating reserves. The City currently provides solid waste collection services for single-family and multi-family properties using carts, while Athens Services (Athens), under the City’s franchise agreement, provides commercial and multi-family collection using metal bins, as well as all processing and disposal se…",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multi-family"
-     ],
-     "snippet": "…ts for mixed (curbside lots with at waste and organics; serviced weekly least 40% unusable hillside area) Multi-Family – Curbside Square foot of lot* and Up to six 96-gallon carts for mixed waste building size and organics; serviced weekly Multi-Family – Alley Per dwelling unit Shared mixed waste and organics container…",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multi-family"
-     ],
-     "snippet": "These properties include single-family residences, duplexes, and applicable multi-family properties. Attachment 1 compares current and proposed rates, and Attachment 2 illustrates bimonthly bill impacts across property sizes and service categories. Rates for commercial and multi-family properties served by Athens refle…",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "dwelling units",
-      "multi-family"
+      "multi-family residential"
      ],
      "snippet": "….01624 $ 0 .01691 [3,4] Duplex Duplex $ 145.38 $ 155.26 $ 165.82 $ 177.10 $ 189.14 $ 202.00 $ 215.74 [1] Multi-Family Residential with Curbside Container Collection Square foot of lot area and $ 0 .01660 $ 0 .01728 $ 0 .01799 $ 0 .01873 $ 0 .01950 $ 0 .02030 $ 0 .02113 [4] Multi-Family Residential with Alley Container…",
      "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
@@ -6435,18 +5363,7 @@
       "housing"
      ],
      "terms": [
-      "multi-family"
-     ],
-     "snippet": "DRAFT Proposed Monthly Commercial Refuse Collection Rates (Serviced by Franchise Hauler) Commercial & Multi-Family Existing Rate Proposed Rate Proposed Rate Proposed Rate Proposed Rate Proposed Rate Proposed Rate Fee Unit Type Service Effective Effective Effective Effective Effective Effective Effective (Per) July 1, 2…",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multi-family"
+      "multi-family residential"
      ],
      "snippet": "….26 $11.21 $422.60 $16.60 $845.20 $33.20 Overall Bimonthly Increase $29.45 $61.16 $90.60 $181.20 Table 2: Multi-Family Residential Customer Bimonthly Rate Impacts Residential Multi-Family Residential Multi-Family Residential Alley Residential Multi-Family Residential Multi-Family for Curbside for 12,500 sq. ft. per Dup…",
      "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
@@ -6457,7 +5374,7 @@
       "housing"
      ],
      "terms": [
-      "multifamily"
+      "multifamily residential"
      ],
      "snippet": "…review process during the coming year. DISCUSSION Approximately 48% of single family residential, 10% of multifamily residential, and 17% of commercial water use in Beverly Hills occurs outdoors. Collectively, this outdoor use is consistent with the state-wide average of 40-50% of all water consumption for outdoor lan…",
      "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
@@ -6468,7 +5385,7 @@
       "housing"
      ],
      "terms": [
-      "multifamily"
+      "multifamily residential"
      ],
      "snippet": "…of implementation in January 2028 for commercial, institutional, and industrial properties and applicable multifamily residential properties with common areas managed by homeowner’s associations or similar entities. Outreach To support implementation of the Nonfunctional Turf Ordinance, staff will conduct a coordinated…",
      "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
@@ -6688,7 +5605,7 @@
      ],
      "terms": [
       "accessory dwelling unit",
-      "adu"
+      "adu ordinance"
      ],
      "snippet": "Master Case 26-130: Accessory Dwelling Unit Ordinance and Santa Clarita Municipal Code Amendments – First Reading 1. MC26-130 - ADU Ordinance and SCMC Amendments.pdf 2. CC Public Notice.pdf 3. Ordinance Update.pdf 4. SCMC Amendments- Clean Version.pdf 5. Notice of Exemption.pdf",
      "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=64d6cdbe-5376-4117-a238-327d7055dcee"
@@ -6699,9 +5616,7 @@
       "housing"
      ],
      "terms": [
-      "accessory dwelling unit",
-      "adu",
-      "adus"
+      "accessory dwelling unit"
      ],
      "snippet": "City Council consideration of amendments to the City’s Accessory Dwelling Unit (ADU) Ordinance to allow Class 2 ADUs, as required by state law, and amendments to the Santa Clarita Municipal Code (SCMC) Title 17 for accurate review of land use projects, related to residential accessory structure height, gating of reside…",
      "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=64d6cdbe-5376-4117-a238-327d7055dcee"
@@ -6712,21 +5627,9 @@
       "housing"
      ],
      "terms": [
-      "accessory dwelling unit",
-      "adu"
+      "accessory dwelling unit"
      ],
      "snippet": "F ind the Accessory Dwelling Unit (ADU) Ordinance and Santa Clarita Municipal Code (SCMC) amendments exempt from review under the California Environmental Quality Act (CEQA), pursuant to CEQA Guidelines Section 15061(b)(3), the common sense exemption.",
-     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=64d6cdbe-5376-4117-a238-327d7055dcee"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "dwelling units"
-     ],
-     "snippet": "…ON OF PRIVATE OUTDOOR SPACE; AS WELL AS ADDING SECTION 17.60 TO IMPLEMENT REGULATIONS GOVERNING ACCESSORY DWELLING UNITS.” 11. NEW BUSINESS 11.1 Fiscal Year 2026-2027 Mid-Year Budget Amendments 1. FISCAL YEAR 2026-2027 MID-YEAR BUDGET AMENDMENTS.pdf",
      "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=64d6cdbe-5376-4117-a238-327d7055dcee"
     },
     {
@@ -6779,7 +5682,7 @@
       "housing"
      ],
      "terms": [
-      "adu"
+      "adu ordinance"
      ],
      "snippet": "…olution No 91-194.pdf 1. Check Register No. 24-2026.pdf 2. Memo - Check Register No. 24.pdf 1. MC26-130 - ADU Ordinance and SCMC Amendments.pdf 2. CC Public Notice.pdf 3. Ordinance Update.pdf 4. SCMC Amendments- Clean Version.pdf 5. Notice of Exemption.pdf",
      "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=64d6cdbe-5376-4117-a238-327d7055dcee"
@@ -6843,55 +5746,6 @@
    "first_seen": "2026-12-01T23:57:40+00:00"
   },
   {
-   "id": "palosverdesestates-clip_id2354",
-   "body": "Regular City Council Meeting",
-   "start": "2026-11-24T18:30:00",
-   "location": "340 Palos Verdes Drive",
-   "online": {
-    "url": "https://us02web.zoom.us/j/85399749482",
-    "service": "Zoom",
-    "meeting_id": "853 9974 9482",
-    "phone": "(669) 900-9128"
-   },
-   "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2354",
-   "agenda_url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2354",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu",
-      "dwelling units"
-     ],
-     "snippet": "…NG ZONING TEXT AMENDMENT (ZTA-003-26) TO AMEND PLOS VERDES ESTATES MUNICIPAL CODE CHAPTER 18.45 ACCESSORY DWELLING UNITS REGARDING ACCESSORY DWELLING UNITS (ADU) AND JUNIOR ACCESSORY DWELLING UNITS (JADU) TO COMPLY WITH RECENT CHANGES IN STATE LAW AND FINDING THE ACTION TO BE SATISFACTORILY EXEMPT FROM CEQA UNDER SECTI…",
-     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2354"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu",
-      "dwelling units"
-     ],
-     "snippet": "…OF THE CITY OF PALOS VERDES ESTATES AMENDING PALOS VERDES ESTATES MUNICIPAL CODE CHAPTER 18.45 (ACCESSORY DWELLING UNITS) REGARDING ACCESSORY DWELLING UNITS (ADU) AND JUNIOR ACCESSORY DWELLING UNITS (JADU) AND FINDING THE ORDINANCE TO BE EXEMPT FROM CEQA.\" AND b. Find that the adoption of the proposed ordinances are st…",
-     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2354"
-    }
-   ],
-   "pending": false,
-   "agency": "Palos Verdes Estates",
-   "region": "South Bay",
-   "subregion": "Palos Verdes Estates",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "claremont-2255",
    "body": "City Council",
    "start": "2026-11-24T18:30:00",
@@ -6906,17 +5760,6 @@
    "agenda_url": "https://claremontca.legistar1.com/claremontca/meetings/2026/11/2255_A_City_Council__26-11-24_Meeting_Agenda.pdf",
    "has_agenda": true,
    "items": [
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "a line"
-     ],
-     "snippet": "…2026 General Municipal Election Districts 2, 3, and 4 Appointment of a Mayor and Mayor Pro Tem/Vice Mayor A Line Update by Habib Balian, CEO, Metro Gold Lind Foothill Extension Construction Authority Resolution Approving the City Warrant Register Dated December 3, 2026 Draft Minutes of the November 24, 2026 Regular Cit…",
-     "url": null
-    },
     {
      "title": "Item 8.",
      "topics": [
@@ -6934,8 +5777,7 @@
    "region": "San Gabriel Valley",
    "subregion": "Claremont",
    "topics": [
-    "safety",
-    "transit"
+    "safety"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -6952,36 +5794,23 @@
     {
      "title": null,
      "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…plication for the demolition of an existing 1-story commercial structure and the expansion of an existing parking lot and fuel facility located on the same property, which is occupied by the business known as “Costco Wholesale.” Recommended Action: APPROVE - The proposed project is approved without conditions.",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664"
-    },
-    {
-     "title": null,
-     "topics": [
       "housing"
      ],
      "terms": [
-      "adu"
+      "mixed use"
      ],
-     "snippet": "…ion for the new construction of a 1,200 SF, 2-story second dwelling unit and new detached 800 SF, 1-story ADU located in the rear of an existing residential property. Recommended Action: APPROVE WITH CONDITIONS - The proposed project is approved with the following Conditions of Approval:",
+     "snippet": "5. Project Type: Expansion of Existing Parking Lot and Fuel Facility 6. Zoning: CMU - Commercial Mixed Use",
      "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664"
     },
     {
      "title": null,
      "topics": [
-      "housing",
       "parking"
      ],
      "terms": [
-      "mixed use",
-      "parking lot"
+      "parking stalls"
      ],
-     "snippet": "5. Project Type: Expansion of Existing Parking Lot and Fuel Facility 6. Zoning: CMU - Commercial Mixed Use",
+     "snippet": "…d by the business known as “Costco Wholesale.” The proposed parking lot expansion will provide additional parking stalls within the area formerly occupied by the JoAnn retail building. Associated site improvements will include the installation of electric vehicle (EV) charging stations, parking lot light poles, landsca…",
      "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664"
     },
     {
@@ -7026,7 +5855,7 @@
   {
    "id": "ranchopalosverdes-event_id3139",
    "body": "City Council Meeting",
-   "start": "2026-11-30T17:40:00",
+   "start": "2026-12-01T16:21:00",
    "location": "",
    "online": {
     "url": "https://rpvca.zoom.us/j/81973489719",
@@ -7058,94 +5887,6 @@
     "bike",
     "safety"
    ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "burbank-event_id9774",
-   "body": "Landlord Tenant Commission",
-   "start": "2026-12-01T10:41:00",
-   "location": "1451 N Catalina St, Burbank, CA 91505",
-   "online": {
-    "url": "https://burbankca.zoom.us/j/83815336927?pwd=cjdUN0tFa1AxcERHL3hQSmU3aEl5QT09",
-    "service": "Zoom",
-    "meeting_id": "838 1533 6927",
-    "passcode": "645747",
-    "phone": "(669) 444-9171"
-   },
-   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9774",
-   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9774",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu"
-     ],
-     "snippet": "3. NEW LANDLORD-TENANT FORMS 2026-14 Tenant Form – Commissioner Nahabedian and Gill Address: 1451 N Catalina St, Burbank, CA 91505 Issue: Mediation regarding the reimbursement of utility charges for the neighbor’s ADU.",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9774"
-    }
-   ],
-   "pending": false,
-   "agency": "Burbank",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Burbank",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "elsegundo-1288",
-   "body": "City Council Meeting",
-   "start": "2026-12-01T16:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://elsegundoca.portal.civicclerk.com/event/1288/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "El Segundo",
-   "region": "South Bay",
-   "subregion": "El Segundo",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "elsegundo-1298",
-   "body": "City Council Meeting",
-   "start": "2026-12-01T16:00:00",
-   "location": "350 MAIN ST, EL SEGUNDO",
-   "online": null,
-   "url": "https://elsegundoca.portal.civicclerk.com/event/1298/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "El Segundo",
-   "region": "South Bay",
-   "subregion": "El Segundo",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "elsegundo-1310",
-   "body": "City Council Meeting",
-   "start": "2026-12-01T16:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://elsegundoca.portal.civicclerk.com/event/1310/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "El Segundo",
-   "region": "South Bay",
-   "subregion": "El Segundo",
-   "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
@@ -7200,32 +5941,9 @@
       "housing"
      ],
      "terms": [
-      "housing element",
-      "zoning code"
+      "housing element"
      ],
-     "snippet": "Declare ordinance adopting Zoning Code Amendment (ZCA24-004), adopting the proposed findings related thereto, to amend Title 21 of the Long Beach Municipal Code (Zoning Regulations) to implement the Housing Omnibus update which includes (1) adopting a number of Housing Element Implementation actions, (2) implementing p…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "Declare ordinance to amend Title 22 of the Long Beach Municipal Code (Transitional Zoning Code: Zone in Specified Areas), and adopt the proposed findings related thereto, to implement the Housing Omnibus Package, read the first time and laid over to the next regular meeting of the City Council for final reading; Office…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "Recommendation to declare ordinance approving a Zoning Code Amendment (ZCA26-003), and adopting the proposed findings related thereto, to amend Long Beach Municipal Code (LBMC) Chapters 21.25 of Title 21 (Zoning) by adding subsections 21.25.903(D), 21.25.903(E) and 21.25.904(H) to establish a local emergency coastal de…",
+     "snippet": "…Code (Zoning Regulations) to implement the Housing Omnibus update which includes (1) adopting a number of Housing Element Implementation actions, (2) implementing provisions from the City’s 2023 Emergency Declaration of Housing and Homelessness, (3) satisfying new State Housing Law requirements, and (4) changing techni…",
      "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725"
     }
    ],
@@ -7328,61 +6046,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "elsegundo-1322",
-   "body": "City Council Meeting",
-   "start": "2026-12-01T18:00:00",
-   "location": "350 MAIN ST, EL SEGUNDO",
-   "online": null,
-   "url": "https://elsegundoca.portal.civicclerk.com/event/1322/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "El Segundo",
-   "region": "South Bay",
-   "subregion": "El Segundo",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "lomita-1656",
-   "body": "Lomita City Council Regular Meeting",
-   "start": "2026-12-01T18:00:00",
-   "location": "24300 Narbonne Avenue",
-   "online": {
-    "url": "https://us02web.zoom.us/j/81565553581?pwd=iLx4RjacZZngBr2yvVIig78eO6ZVPr.1",
-    "service": "Zoom",
-    "meeting_id": "815 6555 3581",
-    "passcode": "192195",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4326",
-   "agenda_url": "https://lomitacity.primegov.com/Public/CompiledDocument?meetingTemplateId=4326&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu",
-      "dwelling units"
-     ],
-     "snippet": "9. PUBLIC HEARINGS a. CONSIDERATION OF URGENCY AND REGULAR ORDINANCES RELATED TO ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW Presented by Adrian Fernandez, Community and Economic Development Director RECOMMENDED ACTION: Waive full reading and adopt by title an…",
-     "url": "https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4326"
-    }
-   ],
-   "pending": false,
-   "agency": "Lomita",
-   "region": "South Bay",
-   "subregion": "Lomita",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "lynwood-428",
    "body": "City Council",
    "start": "2026-12-01T18:00:00",
@@ -7426,38 +6089,6 @@
    "subregion": "Lynwood",
    "topics": [
     "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "santaclarita-da5c3d27-431",
-   "body": "Planning Commission Regular Meeting",
-   "start": "2026-12-01T18:00:28",
-   "location": "City Council Chambers, 23920 Valencia Blvd., Santa Clarita, CA 91355",
-   "online": null,
-   "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=da5c3d27-4310-4bb2-ad38-29dfb4fa5ae6",
-   "agenda_url": "https://pub-santaclarita.escribemeetings.com/Meeting.aspx?Id=da5c3d27-4310-4bb2-ad38-29dfb4fa5ae6&Agenda=Agenda&lang=English",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "dwelling units",
-      "multifamily"
-     ],
-     "snippet": "…posal and mak e a recommendation to the City Council. If approved, the project would allow as many as 300 multifamily dwelling units and up to 1.5 million square feet of business park uses, as well as open space, roads, landscaping, and related infrastructure (Project) . The Draft Environmental Impact Report (EIR) cont…",
-     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=da5c3d27-4310-4bb2-ad38-29dfb4fa5ae6"
-    }
-   ],
-   "pending": false,
-   "agency": "Santa Clarita",
-   "region": "North County",
-   "subregion": "Santa Clarita",
-   "topics": [
-    "housing"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -7565,11 +6196,9 @@
     {
      "title": null,
      "topics": [
-      "housing",
       "safety"
      ],
      "terms": [
-      "multifamily",
       "pedestrian",
       "sidewalk"
      ],
@@ -7602,37 +6231,6 @@
    "region": "Burbank, Glendale & San Fernando",
    "subregion": "Glendale",
    "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "glendale-10873",
-   "body": "Planning Commission",
-   "start": "2026-12-02T17:00:00",
-   "location": "613 E. Broadway, 2nd Floor",
-   "online": null,
-   "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41171",
-   "agenda_url": "https://glendaleca.primegov.com/Public/CompiledDocument?meetingTemplateId=41171&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "dwelling units"
-     ],
-     "snippet": "…square-foot (SF) interior, vacant lot into two parcels to allow the development of two new single-family dwelling units in the \"R1- I\" - (Low Density Residential) Zone, Floor Area Ratio District I. Both Parcel A and Parcel B will be a 7,500 square-foot, regularly shaped, rectangular lot, fronting Valley View Road. The…",
-     "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41171"
-    }
-   ],
-   "pending": false,
-   "agency": "Glendale",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Glendale",
-   "topics": [
-    "housing"
-   ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
@@ -7674,65 +6272,6 @@
    "subregion": "Montebello",
    "topics": [
     "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "irwindale-1272",
-   "body": "Parks & Recreation Commission Meeting",
-   "start": "2026-12-02T18:00:00",
-   "location": "City Council Chambers, 5050 N. Irwindale Avenue, Irwindale",
-   "online": {
-    "url": "https://us02web.zoom.us/j/83373897360",
-    "service": "Zoom",
-    "meeting_id": "833 7389 7360",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://irwindaleca.portal.civicclerk.com/event/1272/files",
-   "agenda_url": "https://irwindaleca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2429,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "a line"
-     ],
-     "snippet": "…driguez advised that it depends on the trip. Trips that do not have an admission fee normally do not have a line, but more popular trips, such as those to sporting events, do. She stated that people sometimes arrive very early, and some call to ask whether anyone is in line, which also happens at the Senior Center, whe…",
-     "url": "https://irwindaleca.portal.civicclerk.com/event/1272/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "a line"
-     ],
-     "snippet": "…sort after staff make their calls and stated that she agreed with the no-show consequence and with adding a line to initial so that participants are aware of the change. A motion was made by Chair Fraijo, seconded by Vice Chair Roman, to amend Item F of the policy (cancellation after the deadline/no-shows) by removing…",
-     "url": "https://irwindaleca.portal.civicclerk.com/event/1272/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "companies to place signage on the Irwindale Aquatics Center, Irwindale Community Center, and add additional signage entering from the parking lot into the Irwindale Community and Senior Center breezeway. Attachments: None Page 26 of 26",
-     "url": "https://irwindaleca.portal.civicclerk.com/event/1272/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Irwindale",
-   "region": "San Gabriel Valley",
-   "subregion": "Irwindale",
-   "topics": [
-    "parking",
-    "transit"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -7839,10 +6378,9 @@
       "parking"
      ],
      "terms": [
-      "parking garage",
-      "parking lot"
+      "parking garage"
      ],
-     "snippet": "…RVEMENTS SUCH AS INTERIOR REMODELING, NEW EXTERIOR OPENINGS AND BUILDING FACADES, NEW FENCE/GATE, REVISED PARKING LOT STRIPING, NEW CONCRETE CURBS, AND LANDSCAPING FOR A NEW PRIVATE PARKING GARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293, 31283 VIA COLINAS MONTHLY IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department…",
+     "snippet": "…ADES, NEW FENCE/GATE, REVISED PARKING LOT STRIPING, NEW CONCRETE CURBS, AND LANDSCAPING FOR A NEW PRIVATE PARKING GARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293, 31283 VIA COLINAS MONTHLY IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department Report 2. Planning Department Report",
      "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501"
     },
     {
@@ -7943,7 +6481,7 @@
       "housing"
      ],
      "terms": [
-      "multi-family"
+      "multi-family residential"
      ],
      "snippet": "…rdinance No. 1532 Amending the Land Use Designation in the General Plan from Single-Family Residential to Multi-Family Residential For Five Parcels Located at 12769-12779 Torch Street, APN No’s. 8550-020-079, 8550-020-088, 8550-020-089, 8550-020-080, and 8550-020-081 It is recommended that the City Council waive furthe…",
      "url": "https://baldwinparkca.portal.civicclerk.com/event/545/files"
@@ -8226,17 +6764,6 @@
    "has_agenda": true,
    "items": [
     {
-     "title": "Item 1.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lot"
-     ],
-     "snippet": "…a, CA, Assessor Parcel Numbers 8327-022-003 and 8327-022-004, Related to the Construction of an Accessory Parking Lot, (Council District 3) It is recommended that the City Council take the following actions: 1) Adopt the following Resolution: RESOLUTION NO. 2026-112 - A RESOLUTION OF THE CITY COUNCIL OF THE CITY OF POM…",
-     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=12994&GUID=45C0C0BD-8963-4715-B730-C38BF27A8826"
-    },
-    {
      "title": "Item 14.",
      "topics": [
       "parking"
@@ -8306,21 +6833,9 @@
       "housing"
      ],
      "terms": [
-      "housing element",
-      "zoning code"
+      "housing element"
      ],
-     "snippet": "Recommendation to declare ordinance adopting Zoning Code Amendment (ZCA24-004), adopting the proposed findings related thereto, to amend Title 21 of the Long Beach Municipal Code (Zoning Regulations) to implement the Housing Omnibus update which includes (1) adopting a number of Housing Element Implementation actions,…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning code"
-     ],
-     "snippet": "Recommendation to declare ordinance to amend Title 22 of the Long Beach Municipal Code (Transitional Zoning Code: Zone in Specified Areas), and adopt the proposed findings related thereto, to implement the Housing Omnibus Package, read and adopted as read. (Citywide) Office or Department: Community Development Suggeste…",
+     "snippet": "…Code (Zoning Regulations) to implement the Housing Omnibus update which includes (1) adopting a number of Housing Element Implementation actions, (2) implementing provisions from the City’s 2023 Emergency Declaration of Housing and Homelessness, (3) satisfying new State Housing Law requirements, and (4) changing techni…",
      "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755"
     }
    ],

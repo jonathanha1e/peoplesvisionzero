@@ -25,34 +25,25 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:inglewood-4639@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Inglewood: 2026 11 04 November PC
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 7. PUBLI
- C HEARINGS: a. A public hearing to consider Zoning Code Amendment No. 26-
- 00002 (ZCA26-00002) to modify the regulations in Chapter 12 of the Inglew
- ood Municipal Code (IMC) related to Accessory Dwelling Units (ADUs)\, Cit
- ywide. A Notice of Exemption (EA-CE-2026-016) has been prepared finding t
- hat the proposed proj…\n\n• …a. Take the appropriate actions and ma
- ke the findings. Item 7a Documents b. A Public Hearing to consider Zoning
-  Code Amendment No. 26-00003 (ZCA26-00003) to establish Inclusionary Zoni
- ng Regulations to Chapter 12 of the Inglewood Municipal Code. A Notice of
-  Exemption (EA-CE-2026-080) has been prepared stating that the…\n\n• 
- …ory commercial building that is part of an existing shopping center on
-  a C-2 (General Commercial)/ MU-1A (Mixed-Use 1A Overlay) zoned property 
- at 2876 West Imperial Highway. A Notice of Exemption (EA-CE-2026-118) has
-  been prepared finding that the proposed project is categorically exempt 
- from the California Environment…\n\nAgenda: https://www.cityofinglewood
- .org/AgendaCenter/ViewFile/Agenda/_11042026-4639\nMore: https://peoplesvi
- sionzero.org/urbanist-watch
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ory c
+ ommercial building that is part of an existing shopping center on a C-2 (
+ General Commercial)/ MU-1A (Mixed-Use 1A Overlay) zoned property at 2876 
+ West Imperial Highway. A Notice of Exemption (EA-CE-2026-118) has been pr
+ epared finding that the proposed project is categorically exempt from the
+  California Environment…\n\nAgenda: https://www.cityofinglewood.org/Age
+ ndaCenter/ViewFile/Agenda/_11042026-4639\nMore: https://peoplesvisionzero
+ .org/urbanist-watch
 LOCATION:739 East Hyde Park Boulevard.
 URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11042026
  -4639
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T130000
 DTEND;TZID=America/Los_Angeles:20261117T150000
 SUMMARY:Inglewood: 11-17-2026 CITY COUNCIL
@@ -72,7 +63,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T140000
 DTEND;TZID=America/Los_Angeles:20261124T160000
 SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:claremont-2260@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Claremont: Community and Human Services Commission
@@ -40,7 +40,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2260&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2254@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T183000
 DTEND;TZID=America/Los_Angeles:20261110T203000
 SUMMARY:Claremont: City Council
@@ -60,7 +60,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2254&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T190000
 DTEND;TZID=America/Los_Angeles:20261119T210000
 SUMMARY:Claremont: Traffic and Transportation Commission
@@ -79,22 +79,18 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2267&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2255@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T183000
 DTEND;TZID=America/Los_Angeles:20261124T203000
 SUMMARY:Claremont: City Council
 DESCRIPTION:Join on Zoom: https://zoom.us/j/256208090 · Meeting ID 256 20
-  8090 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\, Tra
- nsit & bus lanes\n\n• …2026 General Municipal Election Districts 2\, 
- 3\, and 4 Appointment of a Mayor and Mayor Pro Tem/Vice Mayor A Line Upda
- te by Habib Balian\, CEO\, Metro Gold Lind Foothill Extension Constructio
- n Authority Resolution Approving the City Warrant Register Dated December
-  3\, 2026 Draft Minutes of the November 24\, 2026 Regular Cit…\n\n• A
- WARD OF CONTRACT TO LCR EARTHWORK AND ENGINEERING CORPORATION AND AGREEME
- NT WITH EGIS GROUP FOR THE CLAREMONT BOULEVARD COMPLETE STREETS IMPROVEME
- NT PROJECT (FUNDING SOURCE: STATE GAS TAX)\n\nAgenda: https://claremontca
- .legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453&G=FC08F05C-69D9-462D-
- A515-E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist-watch
+  8090 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\n\n
+ • AWARD OF CONTRACT TO LCR EARTHWORK AND ENGINEERING CORPORATION AND AG
+ REEMENT WITH EGIS GROUP FOR THE CLAREMONT BOULEVARD COMPLETE STREETS IMPR
+ OVEMENT PROJECT (FUNDING SOURCE: STATE GAS TAX)\n\nAgenda: https://clarem
+ ontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453&G=FC08F05C-69D9-
+ 462D-A515-E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist-watc
+ h
 LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
  ps://zoom.us/j/256208090
 URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453

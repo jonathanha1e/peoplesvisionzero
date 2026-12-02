@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:irwindale-1271@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Irwindale: Parks & Recreation Commission Meeting
@@ -42,31 +42,8 @@ LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
 URL:https://irwindaleca.portal.civicclerk.com/event/1271/files
 END:VEVENT
 BEGIN:VEVENT
-UID:irwindale-1288@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261118T180000
-DTEND;TZID=America/Los_Angeles:20261118T200000
-SUMMARY:Irwindale: Planning Commission
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81317638249 · Meeting
-  ID 813 1763 8249 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …
- construction or after? Uh it depends on how much space they PALMER requir
- e. It is currently located in a parking lot for the building\, a warehous
- e\, over at the Park at Live Oak Specific Plan. Plans for construction wi
- ll be reviewed by various city departments\, including how they will posi
- tion equipment and where new m…\n\n• …tober 21\, 2026 REGULAR MEETI
- NG PAGE 26 COMMISSIONER This construction area looks like there's not as 
- much parking lot ACOSTA available to use for the maneuvering of vehicles 
- and storage of materials. I'm just concerned that there may be some obstr
- uctions to that traffic on Live Oak. ASSOCIATE PLANNER In regards to that
- …\n\nAgenda: https://irwindaleca.portal.civicclerk.com/event/1288/files
- \nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
- tps://us02web.zoom.us/j/81317638249
-URL:https://irwindaleca.portal.civicclerk.com/event/1288/files
-END:VEVENT
-BEGIN:VEVENT
 UID:irwindale-1267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261123T170000
 DTEND;TZID=America/Los_Angeles:20261123T190000
 SUMMARY:Irwindale: City Council Meeting
@@ -82,32 +59,5 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/87104592389 · Meeting
 LOCATION:Irwindale City Council Chambers\, 5050 N. Irwindale Avenue\, Irwi
  ndale / https://us02web.zoom.us/j/87104592389
 URL:https://irwindaleca.portal.civicclerk.com/event/1267/files
-END:VEVENT
-BEGIN:VEVENT
-UID:irwindale-1272@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261202T180000
-DTEND;TZID=America/Los_Angeles:20261202T200000
-SUMMARY:Irwindale: Parks & Recreation Commission Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83373897360 · Meeting
-  ID 833 7389 7360 · Call in (669) 900-6833\n\nTopics: Parking\, Transit 
- & bus lanes\n\n• …driguez advised that it depends on the trip. Trips 
- that do not have an admission fee normally do not have a line\, but more 
- popular trips\, such as those to sporting events\, do. She stated that pe
- ople sometimes arrive very early\, and some call to ask whether anyone is
-  in line\, which also happens at the Senior Center\, whe…\n\n• …sor
- t after staff make their calls and stated that she agreed with the no-sho
- w consequence and with adding a line to initial so that participants are 
- aware of the change. A motion was made by Chair Fraijo\, seconded by Vice
-  Chair Roman\, to amend Item F of the policy (cancellation after the dead
- line/no-shows) by removing…\n\n• companies to place signage on the Ir
- windale Aquatics Center\, Irwindale Community Center\, and add additional
-  signage entering from the parking lot into the Irwindale Community and S
- enior Center breezeway. Attachments: None Page 26 of 26\n\nAgenda: https:
- //irwindaleca.portal.civicclerk.com/event/1272/files\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
- tps://us02web.zoom.us/j/83373897360
-URL:https://irwindaleca.portal.civicclerk.com/event/1272/files
 END:VEVENT
 END:VCALENDAR

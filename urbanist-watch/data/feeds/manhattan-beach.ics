@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:manhattanbeach-2307@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -35,18 +35,9 @@ DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1601321409 · Meeting
  ty-Owned or Controlled On- and Off-Street Parking Facilities in the City
  ’s Coastal Zone\; and b) A Resolution Establishing Paid Parking Zones a
  nd Setting the Days\, Hours\, and Time Limits of Paid Parking Enforcement
-  for Paid Parking Zones on City-…\n\n• Consideration of a Resolution 
- Approving an Amended and Restated Ground Lease and Parking Lot Lease Betw
- een the City and Bay Club for the Manhattan Country Club Properties Locat
- ed at 1330-1332-1334 Parkview Avenue (Partially Budgeted) (Finance Direct
- or Bretthauer). ADOPT RESOLUTION NO. 26-0109\n\n• Consideration of a Re
- solution Approving an Amended and Restated Ground Lease and Parking Lot L
- ease Between the City and Bay Club for the Manhattan Country Club Propert
- ies Located at 1330-1332-1334 Parkview Avenue (Partially Budgeted) (Finan
- ce Director Bretthauer). ADOPT RESOLUTION NO. 26-0109\n\nAgenda: https://
- manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=220&G=4737B
- 63A-EDCA-43AB-9027-7F6B835262A1\nMore: https://peoplesvisionzero.org/urba
- nist-watch
+  for Paid Parking Zones on City-…\n\nAgenda: https://manhattanbeach.leg
+ istar.com/MeetingDetail.aspx?LEGID=2307&GID=220&G=4737B63A-EDCA-43AB-9027
+ -7F6B835262A1\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:City Council Chambers and Zoom / https://www.zoomgov.com/j/160132
  1409
 URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=
@@ -54,7 +45,7 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=
 END:VEVENT
 BEGIN:VEVENT
 UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting

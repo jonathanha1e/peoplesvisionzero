@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -75,7 +75,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Burbank: City Council Meeting
@@ -94,7 +94,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -108,24 +108,5 @@ DESCRIPTION:Topics: Bike lanes & cycling\n\n• …ce Reserve Program. •
  h
 LOCATION:200 North Third Street.
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
-END:VEVENT
-BEGIN:VEVENT
-UID:burbank-event_id9774@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261201T104100
-DTEND;TZID=America/Los_Angeles:20261201T124100
-SUMMARY:Burbank: Landlord Tenant Commission
-DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/83815336927?pwd=cjdU
- N0tFa1AxcERHL3hQSmU3aEl5QT09 · Meeting ID 838 1533 6927 · Passcode 6457
- 47 · Call in (669) 444-9171\n\nTopics: Housing & transit-oriented develo
- pment\n\n• 3. NEW LANDLORD-TENANT FORMS 2026-14 Tenant Form – Commiss
- ioner Nahabedian and Gill Address: 1451 N Catalina St\, Burbank\, CA 9150
- 5 Issue: Mediation regarding the reimbursement of utility charges for the
-  neighbor’s ADU.\n\nAgenda: https://burbank.granicus.com/AgendaViewer.p
- hp?view_id=2&event_id=9774\nMore: https://peoplesvisionzero.org/urbanist-
- watch
-LOCATION:1451 N Catalina St\, Burbank\, CA 91505 / https://burbankca.zoom.
- us/j/83815336927?pwd=cjdUN0tFa1AxcERHL3hQSmU3aEl5QT09
-URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9774
 END:VEVENT
 END:VCALENDAR

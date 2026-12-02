@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:lomita-1659@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261109T180000
 DTEND;TZID=America/Los_Angeles:20261109T200000
 SUMMARY:Lomita: Lomita Planning Commission Meeting
@@ -38,42 +38,5 @@ DESCRIPTION:Topics: Parking\n\n• 4. PUBLIC HEARINGS a. DISCUSSION AND CO
  7\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:24300 Narbonne Avenue
 URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4347
-END:VEVENT
-BEGIN:VEVENT
-UID:lomita-1661@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261119T180000
-DTEND;TZID=America/Los_Angeles:20261119T200000
-SUMMARY:Lomita: Lomita Planning Commission Special Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ERATI
- ON OF ZONING TEXT AMENDMENT NO. 2026-07 – AN UPDATE TO THE LOMITA MUNIC
- IPAL CODE REGARDING ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLIN
- G UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW Presented by Adrian Fe
- rnandez\, Community and Economic Development Director RECOMMENDED ACTION:
-  Adopt a resolution recomm…\n\nAgenda: https://lomitacity.primegov.com/
- Portal/Meeting?meetingTemplateId=4357\nMore: https://peoplesvisionzero.or
- g/urbanist-watch
-LOCATION:24300 Narbonne Avenue Steve
-URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4357
-END:VEVENT
-BEGIN:VEVENT
-UID:lomita-1656@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261201T180000
-DTEND;TZID=America/Los_Angeles:20261201T200000
-SUMMARY:Lomita: Lomita City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81565553581?pwd=iLx4Rj
- acZZngBr2yvVIig78eO6ZVPr.1 · Meeting ID 815 6555 3581 · Passcode 192195
-  · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented developm
- ent\n\n• 9. PUBLIC HEARINGS a. CONSIDERATION OF URGENCY AND REGULAR ORD
- INANCES RELATED TO ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING
-  UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW Presented by Adrian Fer
- nandez\, Community and Economic Development Director RECOMMENDED ACTION: 
- Waive full reading and adopt by title an…\n\nAgenda: https://lomitacity
- .primegov.com/Portal/Meeting?meetingTemplateId=4326\nMore: https://people
- svisionzero.org/urbanist-watch
-LOCATION:24300 Narbonne Avenue / https://us02web.zoom.us/j/81565553581?pwd
- =iLx4RjacZZngBr2yvVIig78eO6ZVPr.1
-URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4326
 END:VEVENT
 END:VCALENDAR

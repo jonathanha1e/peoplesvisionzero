@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:lancaster-1680@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T133000
 DTEND;TZID=America/Los_Angeles:20261110T153000
 SUMMARY:Lancaster: City Council Regular Meeting
@@ -46,7 +46,7 @@ URL:https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateI
 END:VEVENT
 BEGIN:VEVENT
 UID:santaclarita-64d6cdbe-537@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T180002
 DTEND;TZID=America/Los_Angeles:20261124T200002
 SUMMARY:Santa Clarita: City Council - Regular Meeting
@@ -65,45 +65,26 @@ DESCRIPTION:Join on Zoom: https://santaclarita.zoomgov.com/j/1610783536 ·
   Unit (ADU) Ordinance and Santa Clarita Municipal Code (SCMC) amendments 
  exempt from review under the California Environmental Quality Act (CEQA)\
  , pursuant to CEQA Guidelines Section 15061(b)(3)\, the common sense exem
- ption.\n\n• …ON OF PRIVATE OUTDOOR SPACE\; AS WELL AS ADDING SECTION 
- 17.60 TO IMPLEMENT REGULATIONS GOVERNING ACCESSORY DWELLING UNITS.” 11.
-  NEW BUSINESS 11.1 Fiscal Year 2026-2027 Mid-Year Budget Amendments 1. FI
- SCAL YEAR 2026-2027 MID-YEAR BUDGET AMENDMENTS.pdf\n\n• Amendments to t
- he Santa Clarita Municipal Code Regarding E-Bikes and E-Motorcycles\n\n
- • 1. Santa Clarita Municipal Code Amendments for E-Bike and E-Motorcycl
- e Regulations.pdf 2. 11-24-26 Ordinance - Chapter 12.98.pdf\n\n• City C
- ouncil consider introducing an ordinance adding Chapter 12.98 to the Sant
- a Clarita Municipal Code to establish regulations and administrative fine
- s for unsafe e-bike operation and illegal use of off-highway electric mot
- orcycles. RECOMMENDED ACTION:\n\n• …THE SANTA CLARITA MUNICIPAL CODE 
- TO ESTABLISH ADMINISTRATIVE CITATIONS AND FINES FOR UNSAFE OPERATION OF E
- -BIKES AND FOR ILLEGAL USE OF OFF-HIGHWAY ELECTRIC MOTORCYCLES. ” 12.11
-  Purchase of One Passenger Van for Recreation 1. Purchase of One Passenge
- r Van for Recreation.pdf\n\nAgenda: https://pub-santaclarita.escribemeeti
- ngs.com/MeetingsCalendarView.aspx/Meeting?Id=64d6cdbe-5376-4117-a238-327d
- 7055dcee\nMore: https://peoplesvisionzero.org/urbanist-watch
+ ption.\n\n• Amendments to the Santa Clarita Municipal Code Regarding E-
+ Bikes and E-Motorcycles\n\n• 1. Santa Clarita Municipal Code Amendments
+  for E-Bike and E-Motorcycle Regulations.pdf 2. 11-24-26 Ordinance - Chap
+ ter 12.98.pdf\n\n• City Council consider introducing an ordinance addin
+ g Chapter 12.98 to the Santa Clarita Municipal Code to establish regulati
+ ons and administrative fines for unsafe e-bike operation and illegal use 
+ of off-highway electric motorcycles. RECOMMENDED ACTION:\n\n• …THE SA
+ NTA CLARITA MUNICIPAL CODE TO ESTABLISH ADMINISTRATIVE CITATIONS AND FINE
+ S FOR UNSAFE OPERATION OF E-BIKES AND FOR ILLEGAL USE OF OFF-HIGHWAY ELEC
+ TRIC MOTORCYCLES. ” 12.11 Purchase of One Passenger Van for Recreation 
+ 1. Purchase of One Passenger Van for Recreation.pdf\n\n• …olution No 
+ 91-194.pdf 1. Check Register No. 24-2026.pdf 2. Memo - Check Register No.
+  24.pdf 1. MC26-130 - ADU Ordinance and SCMC Amendments.pdf 2. CC Public 
+ Notice.pdf 3. Ordinance Update.pdf 4. SCMC Amendments- Clean Version.pdf 
+ 5. Notice of Exemption.pdf\n\nAgenda: https://pub-santaclarita.escribemee
+ tings.com/MeetingsCalendarView.aspx/Meeting?Id=64d6cdbe-5376-4117-a238-32
+ 7d7055dcee\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:City Council Chambers\, 23920 Valencia Blvd.\, Santa Clarita\, CA
   91355 / https://santaclarita.zoomgov.com/j/1610783536
 URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
  /Meeting?Id=64d6cdbe-5376-4117-a238-327d7055dcee
-END:VEVENT
-BEGIN:VEVENT
-UID:santaclarita-da5c3d27-431@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261201T180028
-DTEND;TZID=America/Los_Angeles:20261201T200028
-SUMMARY:Santa Clarita: Planning Commission Regular Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …posal
-  and mak e a recommendation to the City Council. If approved\, the projec
- t would allow as many as 300 multifamily dwelling units and up to 1.5 mil
- lion square feet of business park uses\, as well as open space\, roads\, 
- landscaping\, and related infrastructure (Project) . The Draft Environmen
- tal Impact Report (EIR) cont…\n\nAgenda: https://pub-santaclarita.escri
- bemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=da5c3d27-4310-4bb2-ad
- 38-29dfb4fa5ae6\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:City Council Chambers\, 23920 Valencia Blvd.\, Santa Clarita\, CA
-  91355
-URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
- /Meeting?Id=da5c3d27-4310-4bb2-ad38-29dfb4fa5ae6
 END:VEVENT
 END:VCALENDAR

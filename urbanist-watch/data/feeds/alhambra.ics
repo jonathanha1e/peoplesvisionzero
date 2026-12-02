@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:alhambra-1657@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Alhambra: City Council
@@ -50,55 +50,51 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11092026-1657
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1655@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Alhambra: Design Review Board
-DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\, Par
- klets\, outdoor dining & public space\n\n• …nt: Seongjun Park • Req
- uest: This is an application for the construction of a new 325 SF detache
- d covered outdoor dining patio in the rear parking lot of an existing res
- taurant known as “Kopan Sushi & Ramen.” • Recommended Action: APPRO
- VE. The proposed project is approved without conditions. MOTION: • Move
- d to approve…\n\n• …P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT 
- Drawing Scale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUI
- LDING "A" - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY
- / PATIOS F.H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING "B" - CSC PACE
-  ADULT DAYCARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…\n\nAgenda: https:
- //cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655\nMore: h
- ttps://peoplesvisionzero.org/urbanist-watch
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parklets\, ou
+ tdoor dining & public space\n\n• …nt: Seongjun Park • Request: This
+  is an application for the construction of a new 325 SF detached covered 
+ outdoor dining patio in the rear parking lot of an existing restaurant kn
+ own as “Kopan Sushi & Ramen.” • Recommended Action: APPROVE. The pr
+ oposed project is approved without conditions. MOTION: • Moved to appro
+ ve…\n\n• …P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT Drawing Sc
+ ale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUILDING "A" 
+ - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY/ PATIOS F
+ .H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING "B" - CSC PACE ADULT DAY
+ CARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…\n\nAgenda: https://cityofal
+ hambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655\nMore: https://peo
+ plesvisionzero.org/urbanist-watch
 LOCATION:111 South First Street
 URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1664@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T190000
 DTEND;TZID=America/Los_Angeles:20261124T210000
 SUMMARY:Alhambra: Design Review Board
 DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\, Street safety & redesign\n\n• …plication for the 
- demolition of an existing 1-story commercial structure and the expansion 
- of an existing parking lot and fuel facility located on the same property
- \, which is occupied by the business known as “Costco Wholesale.” Rec
- ommended Action: APPROVE - The proposed project is approved without condi
- tions.\n\n• …ion for the new construction of a 1\,200 SF\, 2-story se
- cond dwelling unit and new detached 800 SF\, 1-story ADU located in the r
- ear of an existing residential property. Recommended Action: APPROVE WITH
-  CONDITIONS - The proposed project is approved with the following Conditi
- ons of Approval:\n\n• 5. Project Type: Expansion of Existing Parking Lo
- t and Fuel Facility 6. Zoning: CMU - Commercial Mixed Use\n\n• …ROANP
-  GNIKROANP GNIKROANP GNIKROANP NAV PNAORKING GNIKROANP VAN VAN C DAP .F.S
-  124\,5 LOADING DOCK STRIPED CROSSWALK RECEIVING FIRE RISERS STORAGE FOOD
-  SERVICE E C N A R NT E TIRE CENTER EUNEVA SSERPYC EUNEVA MLAP 23 19 16 1
- 0 COMPACTOR STORAGE FREEZER ELECTRICAL ROOM ( ELECTRICAL SERVICE PANEL) M
- ACHINE ROOM 26 5 GAS MET…\n\n• …Y GNIOKNRAP PARNKOING GNIOKNRAP PAR
- NKOING GNIOKNRAP NOITUAC CAUTION C DAP .F.S 124\,5 LOADING DOCK STRIPED C
- ROSSWALK RECEIVING FIRE RISERS STORAGE FOOD SERVICE E C N A R NT E TIRE C
- ENTER EUNEVA SSERPYC EUNEVA MLAP COMPACTOR STORAGE FREEZER ELECTRICAL ROO
- M ( ELECTRICAL SERVICE PANEL) MACHINE ROOM GAS METER PRODUCE COOLER…\n\
- nAgenda: https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_1124202
- 6-1664\nMore: https://peoplesvisionzero.org/urbanist-watch
+ lopment\, Parking\, Street safety & redesign\n\n• 5. Project Type: Expa
+ nsion of Existing Parking Lot and Fuel Facility 6. Zoning: CMU - Commerci
+ al Mixed Use\n\n• …d by the business known as “Costco Wholesale.”
+  The proposed parking lot expansion will provide additional parking stall
+ s within the area formerly occupied by the JoAnn retail building. Associa
+ ted site improvements will include the installation of electric vehicle (
+ EV) charging stations\, parking lot light poles\, landsca…\n\n• …RO
+ ANP GNIKROANP GNIKROANP GNIKROANP NAV PNAORKING GNIKROANP VAN VAN C DAP .
+ F.S 124\,5 LOADING DOCK STRIPED CROSSWALK RECEIVING FIRE RISERS STORAGE F
+ OOD SERVICE E C N A R NT E TIRE CENTER EUNEVA SSERPYC EUNEVA MLAP 23 19 1
+ 6 10 COMPACTOR STORAGE FREEZER ELECTRICAL ROOM ( ELECTRICAL SERVICE PANEL
+ ) MACHINE ROOM 26 5 GAS MET…\n\n• …Y GNIOKNRAP PARNKOING GNIOKNRAP 
+ PARNKOING GNIOKNRAP NOITUAC CAUTION C DAP .F.S 124\,5 LOADING DOCK STRIPE
+ D CROSSWALK RECEIVING FIRE RISERS STORAGE FOOD SERVICE E C N A R NT E TIR
+ E CENTER EUNEVA SSERPYC EUNEVA MLAP COMPACTOR STORAGE FREEZER ELECTRICAL 
+ ROOM ( ELECTRICAL SERVICE PANEL) MACHINE ROOM GAS METER PRODUCE COOLER…
+ \n\nAgenda: https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_1124
+ 2026-1664\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:111 South First Street
 URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664
 END:VEVENT

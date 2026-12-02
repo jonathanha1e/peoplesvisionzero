@@ -25,29 +25,27 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\n\n• …ed Budget Amendment to Allocate and Appropria
- te the Grant Funds to CIP Projects PS029 (Overland-Playa Ped-Bicycle Imp)
-  and PZ923 (Fox Hills Parking Supply Augment). Accept CPF Grant for Overl
- and/Fox Hills\n\n• CC - PUBLIC HEARING: Introduction of an Ordinance Ap
- proving City-Initiated Zoning Code Amendment (P2026-0196-ZCA) to Adopt an
-  Exemption Pursuant to CEQA Section 15183\; and Amend the Culver City Mun
- icipal Code (CCMC) Chapter 17.320\, Off-Street Parking and Loading\, to I
- mplement Citywide Maximum Parking Ratios for New Dev…\n\nAgenda: https:
- //culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535&G=3B694A
- EB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisionzero.org/urban
- ist-watch
+DESCRIPTION:Topics: Bike lanes & cycling\, Parking\n\n• …ed Budget Ame
+ ndment to Allocate and Appropriate the Grant Funds to CIP Projects PS029 
+ (Overland-Playa Ped-Bicycle Imp) and PZ923 (Fox Hills Parking Supply Augm
+ ent). Accept CPF Grant for Overland/Fox Hills\n\n• …Exemption Pursuan
+ t to CEQA Section 15183\; and Amend the Culver City Municipal Code (CCMC)
+  Chapter 17.320\, Off-Street Parking and Loading\, to Implement Citywide 
+ Maximum Parking Ratios for New Development and Redevelopment Projects.\n\
+ nAgenda: https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&G
+ ID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
 LOCATION:
 URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -61,24 +59,8 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
 END:VEVENT
 BEGIN:VEVENT
-UID:culvercity-6186@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261116T180000
-DTEND;TZID=America/Los_Angeles:20261116T200000
-SUMMARY:Culver City: City Council Meeting Agenda
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• CC - ACT
- ION ITEM: Adoption of an Ordinance Approving City-Initiated Zoning Code A
- mendment (P2026-0196-ZCA) to Implement Citywide Maximum Parking Ratios fo
- r New Development and Redevelopment Projects.\n\nAgenda: https://culver-c
- ity.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535&G=3B694AEB-5377-43
- 5E-A801-C8AA214B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:
-URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535
- &G=3B694AEB-5377-435E-A801-C8AA214B3575
-END:VEVENT
-BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee

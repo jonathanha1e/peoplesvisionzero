@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:torrance-549@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261103T170000
 DTEND;TZID=America/Los_Angeles:20261103T190000
 SUMMARY:Torrance: City Council Meeting
@@ -39,28 +39,28 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2749
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-550@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Torrance: City Council Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Planning
-  Commission and Community Development - Conduct Public Hearing to Conside
- r Proposed Focused General Plan Amendment for Land Use Element\, Safety E
- lement and Community Resources Element to Address Consistency with the 20
- 22 Housing Element and Compliance with Recent State Legislation\, Adopt a
-  Negative Declaration…\n\n• …lan Land Use Element\, Safety Element 
- and Community Resources Element to address consistency with the 2022 Hous
- ing Element and compliance with recent State legislation. Agenda Item 9A 
- (Limited Distribution) Agenda Item 9A - Supplemental Material Presentatio
- n - Torrance GPA City Council Hearing Agenda Item 9A - Public Co…\n\nAg
- enda: https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=27
- 54\nMore: https://peoplesvisionzero.org/urbanist-watch
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …for L
+ and Use Element\, Safety Element and Community Resources Element to Addre
+ ss Consistency with the 2022 Housing Element and Compliance with Recent S
+ tate Legislation\, Adopt a Negative Declaration Pursuant to CEQA\, and Ad
+ opt RESOLUTION Amending General Plan. Expenditure: None.\n\n• …lan La
+ nd Use Element\, Safety Element and Community Resources Element to addres
+ s consistency with the 2022 Housing Element and compliance with recent St
+ ate legislation. Agenda Item 9A (Limited Distribution) Agenda Item 9A - S
+ upplemental Material Presentation - Torrance GPA City Council Hearing Age
+ nda Item 9A - Public Co…\n\nAgenda: https://torranceca.primegov.com/Por
+ tal/Meeting?meetingTemplateId=2754\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
 LOCATION:LeRoy J. Jackson Council Chamber
 URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2754
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-551@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Torrance: City Council Meeting

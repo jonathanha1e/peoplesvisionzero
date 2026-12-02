@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:westlakevillage-491@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261104T153000
-DTEND;TZID=America/Los_Angeles:20261104T173000
-SUMMARY:Westlake Village: Land Use Committee
-DESCRIPTION:Topics: Parking\n\n• …ovements include interior remodeling
- \, new exterior openings and building façades\, new fence/gate\, revised
-  parking lot striping\, new concrete curbs\, and landscaping.\n\nAgenda: 
- https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491\nMore: https:/
- /peoplesvisionzero.org/urbanist-watch
-LOCATION:31293\, 31283 Via Colinas
-URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491
-END:VEVENT
-BEGIN:VEVENT
 UID:westlakevillage-495@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Westlake Village: City Council
@@ -57,7 +43,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-497@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T153000
 DTEND;TZID=America/Los_Angeles:20261119T173000
 SUMMARY:Westlake Village: Public Safety Committee
@@ -70,7 +56,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
@@ -94,24 +80,23 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Westlake Village: City Council (Special Meeting)
 DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
   ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Parking\, Street s
- afety & redesign\n\n• …RVEMENTS SUCH AS INTERIOR REMODELING\, NEW EXT
- ERIOR OPENINGS AND BUILDING FACADES\, NEW FENCE/GATE\, REVISED PARKING LO
- T STRIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKI
- NG GARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MON
- THLY IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department…\n\n• 2
- . LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IMPROVEMENTS PROJECT - AMENDMENT
-  NO. 1 TO THE PROFESSIONAL SERVICES AGREEMENT WITH STANTEC CONSULTING SER
- VICES - Approve Amendment No. 1 to the Professional Services Agreement wi
- th Stantec Consulting Services for professional engineering services for 
- the Lakeview Canyon Road Pe…\n\nAgenda: https://wlv.org/AgendaCenter/Vi
- ewFile/Agenda/_12022026-501\nMore: https://peoplesvisionzero.org/urbanist
- -watch
+ afety & redesign\n\n• …ADES\, NEW FENCE/GATE\, REVISED PARKING LOT ST
+ RIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKING G
+ ARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MONTHLY
+  IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department Report 2. Plann
+ ing Department Report\n\n• 2. LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IM
+ PROVEMENTS PROJECT - AMENDMENT NO. 1 TO THE PROFESSIONAL SERVICES AGREEME
+ NT WITH STANTEC CONSULTING SERVICES - Approve Amendment No. 1 to the Prof
+ essional Services Agreement with Stantec Consulting Services for professi
+ onal engineering services for the Lakeview Canyon Road Pe…\n\nAgenda: h
+ ttps://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501\nMore: https://
+ peoplesvisionzero.org/urbanist-watch
 LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
  eb.zoom.us/j/82426409976
 URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501

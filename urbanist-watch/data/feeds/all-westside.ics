@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:beverlyhills-481@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Beverly Hills: LA28 Standing Committee Special Meeting
@@ -40,29 +40,27 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11062026-481
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\n\n• …ed Budget Amendment to Allocate and Appropria
- te the Grant Funds to CIP Projects PS029 (Overland-Playa Ped-Bicycle Imp)
-  and PZ923 (Fox Hills Parking Supply Augment). Accept CPF Grant for Overl
- and/Fox Hills\n\n• CC - PUBLIC HEARING: Introduction of an Ordinance Ap
- proving City-Initiated Zoning Code Amendment (P2026-0196-ZCA) to Adopt an
-  Exemption Pursuant to CEQA Section 15183\; and Amend the Culver City Mun
- icipal Code (CCMC) Chapter 17.320\, Off-Street Parking and Loading\, to I
- mplement Citywide Maximum Parking Ratios for New Dev…\n\nAgenda: https:
- //culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535&G=3B694A
- EB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisionzero.org/urban
- ist-watch
+DESCRIPTION:Topics: Bike lanes & cycling\, Parking\n\n• …ed Budget Ame
+ ndment to Allocate and Appropriate the Grant Funds to CIP Projects PS029 
+ (Overland-Playa Ped-Bicycle Imp) and PZ923 (Fox Hills Parking Supply Augm
+ ent). Accept CPF Grant for Overland/Fox Hills\n\n• …Exemption Pursuan
+ t to CEQA Section 15183\; and Amend the Culver City Municipal Code (CCMC)
+  Chapter 17.320\, Off-Street Parking and Loading\, to Implement Citywide 
+ Maximum Parking Ratios for New Development and Redevelopment Projects.\n\
+ nAgenda: https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&G
+ ID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
 LOCATION:
 URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -77,7 +75,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-484@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Beverly Hills: Small Business Assistance Task Force Committee
@@ -92,24 +90,8 @@ LOCATION:455 N. Rexford Drive / https://zoom.us/j/5161912424
 URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484
 END:VEVENT
 BEGIN:VEVENT
-UID:culvercity-6186@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261116T180000
-DTEND;TZID=America/Los_Angeles:20261116T200000
-SUMMARY:Culver City: City Council Meeting Agenda
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• CC - ACT
- ION ITEM: Adoption of an Ordinance Approving City-Initiated Zoning Code A
- mendment (P2026-0196-ZCA) to Implement Citywide Maximum Parking Ratios fo
- r New Development and Redevelopment Projects.\n\nAgenda: https://culver-c
- ity.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535&G=3B694AEB-5377-43
- 5E-A801-C8AA214B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:
-URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535
- &G=3B694AEB-5377-435E-A801-C8AA214B3575
-END:VEVENT
-BEGIN:VEVENT
 UID:santamonica-1496@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T173000
 DTEND;TZID=America/Los_Angeles:20261117T193000
 SUMMARY:Santa Monica: City Council
@@ -117,42 +99,30 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/97882903006 · Meeting ID 978
  8290 3006 · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented
   development\, Parking\, Street safety & redesign\n\n• 2. Award RFP #47
  5 to Arcadis\, Inc. for technology solutions for Smart Curb Management fo
- r the Public Works Department\;\n\n• …and Negotiate the Potential Dis
- position and Development of the City-Owned Properties at 1636 5th Street 
- (Parking Lot 29)\; 1636 5th Street (Apple Building)\; and the Kiss And Ri
- de/Expo Terminus Lot Recommended Action Staff recommends that the City Co
- uncil:\n\n• …aring a Local Emergency on Homelessness. 4.O. Authorizat
- ion to Accept Grant from the California Office of Traffic Safety for the 
- Selective Traffic Enforcement Program for the Police Department - New Ite
- m Received. 11/12/2026 Recommended Action Staff recommends that the City 
- Council:\n\n• 2. Authorize the City Manager to accept a Selective Traff
- ic Enforcement Program (“STEP”) grant awarded in the amount of $257\,
- 500 from the California Office of Traffic Safety for the Police Departmen
- t and to accept all grant renewals\;\n\n• …to License Agreements for 
- Upcoming Major Events\, including MERMATES USA LLC (Brazil House) for the
-  use of Parking Lot 4 South Overflow Lot and CESKÁ OLYMPIJSKÁ A.S. (Cze
- ch Republic House) for use of the Miles Playhouse\, Reed Park and Joslyn 
- Hall during the LA28 Summer Olympic Games - New Item Received. 11/12/2026
-  City…\n\n• 2. Authorize the City Manager to negotiate and execute a 
- license agreement with MERMATES USA LLC in connection with the use of Par
- king Lot 4 South Overflow Lot during the 2028 Summer Olympic Games from J
- une 13 through August 21\, 2028\, and\n\n• …ations and Refinements to
-  the Santa Monica Municipal Code Concerning the Procedures for Amendments
-  to the Zoning Ordinance and Map and Other Procedural Clarifications Purs
- uant to City Council Direction on September 22\, 2026 Recommended Action 
- Staff recommends that the City Council:\n\n• …EXPO Line serve City Ha
- ll. Parking is available on Main Street\, on Olympic Drive\, and in the C
- ivic Center Parking Structure (validation free). City of Santa Monica Gen
- erated: 11/18/2026 3:07 PM Page 15\n\nAgenda: https://santamonicacityca.i
- qm2.com/Citizens/Detail_Meeting.aspx?ID=1496\nMore: https://peoplesvision
- zero.org/urbanist-watch
+ r the Public Works Department\;\n\n• …aring a Local Emergency on Home
+ lessness. 4.O. Authorization to Accept Grant from the California Office o
+ f Traffic Safety for the Selective Traffic Enforcement Program for the Po
+ lice Department - New Item Received. 11/12/2026 Recommended Action Staff 
+ recommends that the City Council:\n\n• 2. Authorize the City Manager to
+  accept a Selective Traffic Enforcement Program (“STEP”) grant awarde
+ d in the amount of $257\,500 from the California Office of Traffic Safety
+  for the Police Department and to accept all grant renewals\;\n\n• …a
+ tions and Refinements to the Santa Monica Municipal Code Concerning the P
+ rocedures for Amendments to the Zoning Ordinance and Map and Other Proced
+ ural Clarifications Pursuant to City Council Direction on September 22\, 
+ 2026 Recommended Action Staff recommends that the City Council:\n\n• 
+ …EXPO Line serve City Hall. Parking is available on Main Street\, on Ol
+ ympic Drive\, and in the Civic Center Parking Structure (validation free)
+ . City of Santa Monica Generated: 11/18/2026 3:07 PM Page 15\n\nAgenda: h
+ ttps://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1496\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:https://zoom.us/j/97882903006
 URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=149
  6
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T160000
 DTEND;TZID=America/Los_Angeles:20261118T180000
 SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
@@ -204,7 +174,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -220,52 +190,36 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
 DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
  91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Housing & 
- transit-oriented development\, Parking\n\n• …ate operating reserves. 
- The City currently provides solid waste collection services for single-fa
- mily and multi-family properties using carts\, while Athens Services (Ath
- ens)\, under the City’s franchise agreement\, provides commercial and m
- ulti-family collection using metal bins\, as well as all processing and d
- isposal se…\n\n• …ts for mixed (curbside lots with at waste and org
- anics\; serviced weekly least 40% unusable hillside area) Multi-Family 
- – Curbside Square foot of lot* and Up to six 96-gallon carts for mixed 
- waste building size and organics\; serviced weekly Multi-Family – Alley
-  Per dwelling unit Shared mixed waste and organics container…\n\n• Th
- ese properties include single-family residences\, duplexes\, and applicab
- le multi-family properties. Attachment 1 compares current and proposed ra
- tes\, and Attachment 2 illustrates bimonthly bill impacts across property
-  sizes and service categories. Rates for commercial and multi-family prop
- erties served by Athens refle…\n\n• ….01624 $ 0 .01691 [3\,4] Duple
- x Duplex $ 145.38 $ 155.26 $ 165.82 $ 177.10 $ 189.14 $ 202.00 $ 215.74 [
- 1] Multi-Family Residential with Curbside Container Collection Square foo
- t of lot area and $ 0 .01660 $ 0 .01728 $ 0 .01799 $ 0 .01873 $ 0 .01950 
- $ 0 .02030 $ 0 .02113 [4] Multi-Family Residential with Alley Container
- …\n\n• DRAFT Proposed Monthly Commercial Refuse Collection Rates (Ser
- viced by Franchise Hauler) Commercial & Multi-Family Existing Rate Propos
- ed Rate Proposed Rate Proposed Rate Proposed Rate Proposed Rate Proposed 
- Rate Fee Unit Type Service Effective Effective Effective Effective Effect
- ive Effective Effective (Per) July 1\, 2…\n\n• ….26 $11.21 $422.60 
- $16.60 $845.20 $33.20 Overall Bimonthly Increase $29.45 $61.16 $90.60 $18
- 1.20 Table 2: Multi-Family Residential Customer Bimonthly Rate Impacts Re
- sidential Multi-Family Residential Multi-Family Residential Alley Residen
- tial Multi-Family Residential Multi-Family for Curbside for 12\,500 sq. f
- t. per Dup…\n\n• …review process during the coming year. DISCUSSION
-  Approximately 48% of single family residential\, 10% of multifamily resi
- dential\, and 17% of commercial water use in Beverly Hills occurs outdoor
- s. Collectively\, this outdoor use is consistent with the state-wide aver
- age of 40-50% of all water consumption for outdoor lan…\n\n• …of im
- plementation in January 2028 for commercial\, institutional\, and industr
- ial properties and applicable multifamily residential properties with com
- mon areas managed by homeowner’s associations or similar entities. Outr
- each To support implementation of the Nonfunctional Turf Ordinance\, staf
- f will conduct a coordinated…\n\nAgenda: https://beverlyhills.org/Agend
- aCenter/ViewFile/Agenda/_11202026-488\nMore: https://peoplesvisionzero.or
- g/urbanist-watch
+ transit-oriented development\, Parking\n\n• ….01624 $ 0 .01691 [3\,4]
+  Duplex Duplex $ 145.38 $ 155.26 $ 165.82 $ 177.10 $ 189.14 $ 202.00 $ 21
+ 5.74 [1] Multi-Family Residential with Curbside Container Collection Squa
+ re foot of lot area and $ 0 .01660 $ 0 .01728 $ 0 .01799 $ 0 .01873 $ 0 .
+ 01950 $ 0 .02030 $ 0 .02113 [4] Multi-Family Residential with Alley Conta
+ iner…\n\n• ….26 $11.21 $422.60 $16.60 $845.20 $33.20 Overall Bimont
+ hly Increase $29.45 $61.16 $90.60 $181.20 Table 2: Multi-Family Residenti
+ al Customer Bimonthly Rate Impacts Residential Multi-Family Residential M
+ ulti-Family Residential Alley Residential Multi-Family Residential Multi-
+ Family for Curbside for 12\,500 sq. ft. per Dup…\n\n• …review proce
+ ss during the coming year. DISCUSSION Approximately 48% of single family 
+ residential\, 10% of multifamily residential\, and 17% of commercial wate
+ r use in Beverly Hills occurs outdoors. Collectively\, this outdoor use i
+ s consistent with the state-wide average of 40-50% of all water consumpti
+ on for outdoor lan…\n\n• …of implementation in January 2028 for com
+ mercial\, institutional\, and industrial properties and applicable multif
+ amily residential properties with common areas managed by homeowner’s a
+ ssociations or similar entities. Outreach To support implementation of th
+ e Nonfunctional Turf Ordinance\, staff will conduct a coordinated…\n\n
+ • …urf means any Turf that is not Functional Turf\, and includes Turf
+  located within street rights-of-way and parking lots. Potable Water mean
+ s water that is suitable for human consumption. -2- B0785-0001\\3296885v2
+ .doc\n\nAgenda: https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11
+ 202026-488\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:455 N. Rexford Drive Room 280A Beverly Hills\, CA 90210 / https:/
  /zoom.us/j/5161912424
 URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488

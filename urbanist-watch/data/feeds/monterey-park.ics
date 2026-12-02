@@ -24,26 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:montereypark-3321@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261110T183000
-DTEND;TZID=America/Los_Angeles:20261110T203000
-SUMMARY:Monterey Park: Planning Commission Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …anges
-  occur which are not otherwise exempt. The project proposes the conversio
- n of an existing four-unit\, multi-family dwelling structure into four co
- ndominiums. The Project also includes interior remodeling\, exterior fini
- sh updates\, and like-for-like window replacements\, which qualify as min
- or alterations to an existi…\n\nAgenda: https://montereyparkca.portal.c
- ivicclerk.com/event/3321/files\nMore: https://peoplesvisionzero.org/urban
- ist-watch
-LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
- ark
-URL:https://montereyparkca.portal.civicclerk.com/event/3321/files
-END:VEVENT
-BEGIN:VEVENT
 UID:montereypark-3093@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Monterey Park: City Council Regular Meeting
@@ -70,7 +52,7 @@ URL:https://montereyparkca.portal.civicclerk.com/event/3093/files
 END:VEVENT
 BEGIN:VEVENT
 UID:montereypark-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Monterey Park: City Council Regular Meeting - Amended

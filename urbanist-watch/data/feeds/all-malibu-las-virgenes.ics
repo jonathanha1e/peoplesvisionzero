@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:malibu-2813@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261103T100000
 DTEND;TZID=America/Los_Angeles:20261103T120000
 SUMMARY:Malibu: November 3\, 2026 Special Meeting
@@ -41,85 +41,66 @@ LOCATION:23825 Stuart Ranch Road
 URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11032026-2813
 END:VEVENT
 BEGIN:VEVENT
-UID:westlakevillage-491@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261104T153000
-DTEND;TZID=America/Los_Angeles:20261104T173000
-SUMMARY:Westlake Village: Land Use Committee
-DESCRIPTION:Topics: Parking\n\n• …ovements include interior remodeling
- \, new exterior openings and building façades\, new fence/gate\, revised
-  parking lot striping\, new concrete curbs\, and landscaping.\n\nAgenda: 
- https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491\nMore: https:/
- /peoplesvisionzero.org/urbanist-watch
-LOCATION:31293\, 31283 Via Colinas
-URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491
-END:VEVENT
-BEGIN:VEVENT
 UID:malibu-2814@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Malibu: November 4\, 2026 Regular Meeting
-DESCRIPTION:Topics: Parking\, Street safety & redesign\n\n• …up tablet
- op exercise with school officials. He reported that the Pacific Coast Hig
- hway (PCH) quick-build roundabout project\, led by the Public Works Depar
- tment\, has been appealed and is expected to be considered by the\n\n• 
- …n either January 26 or February 9. He expressed concern regarding the 
- potential impacts of the project on traffic safety and emergency evacuati
- on operations along PCH. He stated that emergency response agencies were 
- not represented during the Planning Commission's meeting to discuss the p
- roject in December and emphasiz…\n\n• …___ Public Safety Director D
- ueñas updates regarding the General Plan Safety Element Update and the C
- ity's Speed Safety Camera Program. She reported that staff are currently 
- conducting interviews to select a vendor for the speed camera system and 
- anticipates executing a contract within the coming month. She explained t
- h…\n\n• …enforcement presence and traffic controls in the area are 
- intended to enhance the safety of children and pedestrians. She also rela
- yed concerns from female employees of who reportedly feel unsafe walking 
- to their vehicles late at night due to inadequate lighting in the parking
-  lot. She stated that residents have reque…\n\n• …by the City Counc
- il on Monday. She also reported that staff are finalizing a contract with
-  the vendor for speed cameras\, with the contract expected to go to the C
- ity Council in March. Emergency Services Coordinator Flores reported that
-  in January\, Public Safety conducted Emergency Operations Center (EOC) t
- raining for C…\n\n• …any years. She adds that she has advocated for
-  the installation of guardrails\, K-rails\, and other roadway safety impr
- ovements where feasible\, and urged continued coordination among the mult
- iple jurisdictions that are responsible for the canyon passages. She also
-  encouraged the City and partner agencies to pursue safety…\n\n• …p
- orted that the traffic signal synchronization project is complete\, with 
- related adaptive signal work and speed camera installation underway. She 
- also discussed upcoming construction for Latigo Canyon Road retaining wal
- l repairs and Westward Beach Road shoulder repairs\; ongoing and planned 
- Pacific Coast Highway safety…\n\n• …n with the Fire Safety Liaisons
-  on Home Wildfire Assessments. Commissioner Aria asked whether an overhea
- d pedestrian crossing had been considered as an alternative to an undergr
- ound facility. Commissioner Aria also cited reports concerning potential 
- safety hazards associated with underground crossings\, including one fr
- …\n\nAgenda: https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042
- 026-2814\nMore: https://peoplesvisionzero.org/urbanist-watch
+DESCRIPTION:Topics: Street safety & redesign\n\n• …up tabletop exercis
+ e with school officials. He reported that the Pacific Coast Highway (PCH)
+  quick-build roundabout project\, led by the Public Works Department\, ha
+ s been appealed and is expected to be considered by the\n\n• …n eithe
+ r January 26 or February 9. He expressed concern regarding the potential 
+ impacts of the project on traffic safety and emergency evacuation operati
+ ons along PCH. He stated that emergency response agencies were not repres
+ ented during the Planning Commission's meeting to discuss the project in 
+ December and emphasiz…\n\n• …___ Public Safety Director Dueñas upd
+ ates regarding the General Plan Safety Element Update and the City's Spee
+ d Safety Camera Program. She reported that staff are currently conducting
+  interviews to select a vendor for the speed camera system and anticipate
+ s executing a contract within the coming month. She explained th…\n\n
+ • …enforcement presence and traffic controls in the area are intended
+  to enhance the safety of children and pedestrians. She also relayed conc
+ erns from female employees of who reportedly feel unsafe walking to their
+  vehicles late at night due to inadequate lighting in the parking lot. Sh
+ e stated that residents have reque…\n\n• …by the City Council on Mo
+ nday. She also reported that staff are finalizing a contract with the ven
+ dor for speed cameras\, with the contract expected to go to the City Coun
+ cil in March. Emergency Services Coordinator Flores reported that in Janu
+ ary\, Public Safety conducted Emergency Operations Center (EOC) training 
+ for C…\n\n• …any years. She adds that she has advocated for the ins
+ tallation of guardrails\, K-rails\, and other roadway safety improvements
+  where feasible\, and urged continued coordination among the multiple jur
+ isdictions that are responsible for the canyon passages. She also encoura
+ ged the City and partner agencies to pursue safety…\n\n• …ported th
+ at the traffic signal synchronization project is complete\, with related 
+ adaptive signal work and speed camera installation underway. She also dis
+ cussed upcoming construction for Latigo Canyon Road retaining wall repair
+ s and Westward Beach Road shoulder repairs\; ongoing and planned Pacific 
+ Coast Highway safety…\n\n• …n with the Fire Safety Liaisons on Home
+  Wildfire Assessments. Commissioner Aria asked whether an overhead pedest
+ rian crossing had been considered as an alternative to an underground fac
+ ility. Commissioner Aria also cited reports concerning potential safety h
+ azards associated with underground crossings\, including one fr…\n\nAge
+ nda: https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814\n
+ More: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:
 URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814
 END:VEVENT
 BEGIN:VEVENT
 UID:hiddenhills-clip_id429@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261109T173000
 DTEND;TZID=America/Los_Angeles:20261109T193000
 SUMMARY:Hidden Hills: City Council Regular Meeting - November 9\, 2026
 DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/89573754274 · Meeting
   ID 895 7375 4274 · Call in (669) 900-6833\n\nTopics: Housing & transit-
- oriented development\n\n• …DEN HILLS AMENDING TITLE 5\, CHAPTER 2\, A
- RTICLE P OF THE HIDDEN HILLS MUNICIPAL CODE RELATING TO ACCESSORY DWELLIN
- G UNITS AND JUNIOR ACCESSORY DWELLING UNITS TO COMPLY WITH RECENT CHANGES
-  IN STATE LAW\; AND FINDING THE ACTION TO BE STATUTORILY EXEMPT FROM CEQA
-  UNDER PUBLIC RESOURCES CODE § 21080.17 INTRODUCTION AND FIRST…\n\n•
-  …cle P of the Hidden Hills Municipal Code\, by title only and waive fu
- ll reading. Item 5.A - Staff Report - ADU Ordinance (new version).pdf Ite
- m 5.A - Attachment 1 - Urgency Ord 413.pdf Item 5.A - Attachment 2 - Ord 
- 414.pdf Item 5.A - Exhibit B - ADU Code Redline.pdf\n\nAgenda: https://hi
- ddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429\nMore: 
- https://peoplesvisionzero.org/urbanist-watch
+ oriented development\n\n• …cle P of the Hidden Hills Municipal Code\,
+  by title only and waive full reading. Item 5.A - Staff Report - ADU Ordi
+ nance (new version).pdf Item 5.A - Attachment 1 - Urgency Ord 413.pdf Ite
+ m 5.A - Attachment 2 - Ord 414.pdf Item 5.A - Exhibit B - ADU Code Redlin
+ e.pdf\n\nAgenda: https://hiddenhillscity.granicus.com/AgendaViewer.php?vi
+ ew_id=1&clip_id=429\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:6165 Spring Valley Road\, Hidden Hills\, CA 91302 / https://us06w
  eb.zoom.us/j/89573754274
 URL:https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_i
@@ -127,7 +108,7 @@ URL:https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_i
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-360@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -146,7 +127,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2822@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261116T143000
 DTEND;TZID=America/Los_Angeles:20261116T163000
 SUMMARY:Malibu: November 16\, 2026 Special Meeting
@@ -157,35 +138,19 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Malibu C
   Uhring Councilmember Marianne Riggins Call to Order Roll Call Report on 
  Posting of the Agenda –…\n\n• Zoning Ordinance Revisions and Code E
  nforcement Subcommittee November 16\, 2026 Special Meeting Page 2 of 2 3.
-  New Business\n\n• …ior Colors\, Materials\, and Non-Glare Glass) Rec
- ommended Action: Review the proposed interpretation to the Zoning Code (M
- alibu Municipal Code [MMC] Title 17) to ensure that scenic resource prote
- ctions in the General Plan and MMC are implemented for types of developme
- nt exempt from a Coastal Development Permit (CDP) and…\n\n• Zoning Or
- dinance Revisions & Code Enforcement Subcommittee Meeting 11-16-26 Item 3
- .A. Zoning Ordinance Revisions and Code Enforcement Subcommittee Agenda R
- eport To: Councilmember Riggins and Mayor Pro Tem Uhring Prepared by: Tyl
- er Eaton\, AICP\, Assistant Community Development Director and Joseph Smi
- th\, AICP\, Contract Pr…\n\n• …ccupancy inspection (MMC Section 17.
- 04.040). Later changes to colors or materials would be reviewed under Zon
- ing Code Policy 2 (Substantial Conformance). General Plan and MMC Referen
- ces Authority for implementing the City’s scenic resource protection re
- quirements is provided in the General Plan and MMC\, as summarized b…\n
- \n• …terpretation to be presented to the Planning Commission (or City
-  Council) for adoption. Attachment: Draft Zoning Code Interpretation 16 P
- age 5 of 5 Item No. 3.A.\n\n• DRAFT Zoning Code Interpretation (Interpr
- etation of the provisions of the Malibu Municipal Code as approved by the
-  Planning Commission of the City of Malibu) Number: _ 16__ Dated: _XXXXXX
- X XX\, 2026____ Amended: _______________ Community Development Director: 
- Yolanda Bundy Planning Manager: Tyler Eaton\, Assistant Commun…\n\nAgen
- da: https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822\nM
- ore: https://peoplesvisionzero.org/urbanist-watch
+  New Business\n\n• Zoning Ordinance Revisions & Code Enforcement Subcom
+ mittee Meeting 11-16-26 Item 3.A. Zoning Ordinance Revisions and Code Enf
+ orcement Subcommittee Agenda Report To: Councilmember Riggins and Mayor P
+ ro Tem Uhring Prepared by: Tyler Eaton\, AICP\, Assistant Community Devel
+ opment Director and Joseph Smith\, AICP\, Contract Pr…\n\nAgenda: https
+ ://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822\nMore: http
+ s://peoplesvisionzero.org/urbanist-watch
 LOCATION:23825 Stuart Ranch Road
 URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-495@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Westlake Village: City Council
@@ -203,7 +168,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-497@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T153000
 DTEND;TZID=America/Los_Angeles:20261119T173000
 SUMMARY:Westlake Village: Public Safety Committee
@@ -216,7 +181,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Malibu: PDF
@@ -230,7 +195,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -249,7 +214,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
@@ -273,31 +238,30 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Westlake Village: City Council (Special Meeting)
 DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
   ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Parking\, Street s
- afety & redesign\n\n• …RVEMENTS SUCH AS INTERIOR REMODELING\, NEW EXT
- ERIOR OPENINGS AND BUILDING FACADES\, NEW FENCE/GATE\, REVISED PARKING LO
- T STRIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKI
- NG GARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MON
- THLY IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department…\n\n• 2
- . LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IMPROVEMENTS PROJECT - AMENDMENT
-  NO. 1 TO THE PROFESSIONAL SERVICES AGREEMENT WITH STANTEC CONSULTING SER
- VICES - Approve Amendment No. 1 to the Professional Services Agreement wi
- th Stantec Consulting Services for professional engineering services for 
- the Lakeview Canyon Road Pe…\n\nAgenda: https://wlv.org/AgendaCenter/Vi
- ewFile/Agenda/_12022026-501\nMore: https://peoplesvisionzero.org/urbanist
- -watch
+ afety & redesign\n\n• …ADES\, NEW FENCE/GATE\, REVISED PARKING LOT ST
+ RIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKING G
+ ARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MONTHLY
+  IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department Report 2. Plann
+ ing Department Report\n\n• 2. LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IM
+ PROVEMENTS PROJECT - AMENDMENT NO. 1 TO THE PROFESSIONAL SERVICES AGREEME
+ NT WITH STANTEC CONSULTING SERVICES - Approve Amendment No. 1 to the Prof
+ essional Services Agreement with Stantec Consulting Services for professi
+ onal engineering services for the Lakeview Canyon Road Pe…\n\nAgenda: h
+ ttps://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501\nMore: https://
+ peoplesvisionzero.org/urbanist-watch
 LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
  eb.zoom.us/j/82426409976
 URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Malibu: PDF

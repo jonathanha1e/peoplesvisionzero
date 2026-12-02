@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:hermosabeach-fb6dfa09-9d3@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Hermosa Beach: City Council
@@ -55,24 +55,5 @@ LOCATION:Council Chambers\, 1315 Valley Drive\, Hermosa Beach\, CA 90254 /
   https://us02web.zoom.us/j/89968207828
 URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
  /Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a
-END:VEVENT
-BEGIN:VEVENT
-UID:hermosabeach-ea2a02b8-5c5@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261117T170000
-DTEND;TZID=America/Los_Angeles:20261117T190000
-SUMMARY:Hermosa Beach: Planning Commission
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82539742028?pwd=OUNTRD
- Nvd2I6TzBpTDIjc2x6bGFwdz09 · Meeting ID 825 3974 2028 · Passcode 207860
-  · Call in (253) 974-2028\n\nTopics: Housing & transit-oriented developm
- ent\n\n• Receive and file a presentation on the Comprehensive Zoning Co
- de Update\; and\n\nAgenda: https://pub-hermosabeach.escribemeetings.com/M
- eetingsCalendarView.aspx/Meeting?Id=ea2a02b8-5c57-4b04-99c0-cd4d18f35467\
- nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chambers\, 1315 Valley Drive\, Hermosa Beach\, CA 90254 /
-  https://us02web.zoom.us/j/82539742028?pwd=OUNTRDNvd2I6TzBpTDIjc2x6bGFwdz
- 09
-URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
- /Meeting?Id=ea2a02b8-5c57-4b04-99c0-cd4d18f35467
 END:VEVENT
 END:VCALENDAR

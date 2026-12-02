@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:rollinghillsestates-2093@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261102T190000
 DTEND;TZID=America/Los_Angeles:20261102T210000
 SUMMARY:Rolling Hills Estates: Planning Commission
@@ -43,7 +43,7 @@ URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2813@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261103T100000
 DTEND;TZID=America/Los_Angeles:20261103T120000
 SUMMARY:Malibu: November 3\, 2026 Special Meeting
@@ -60,7 +60,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11032026-2813
 END:VEVENT
 BEGIN:VEVENT
 UID:vernon-535@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261103T160000
 DTEND;TZID=America/Los_Angeles:20261103T180000
 SUMMARY:Vernon: Special City Council Meeting
@@ -76,7 +76,7 @@ URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=293
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-549@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261103T170000
 DTEND;TZID=America/Los_Angeles:20261103T190000
 SUMMARY:Torrance: City Council Meeting
@@ -90,7 +90,7 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2749
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-425@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261103T170000
 DTEND;TZID=America/Los_Angeles:20261103T190000
 SUMMARY:Lynwood: City Council Special Meeting (PDF)
@@ -125,7 +125,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11032026-425
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2156@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261103T180000
 DTEND;TZID=America/Los_Angeles:20261103T200000
 SUMMARY:Redondo Beach: City Council
@@ -145,7 +145,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2156&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:commerce-4714@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261103T180000
 DTEND;TZID=America/Los_Angeles:20261103T200000
 SUMMARY:Commerce: Planning Commission
@@ -165,141 +165,84 @@ URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4714&GID=213&G=
  0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
 END:VEVENT
 BEGIN:VEVENT
-UID:diamondbar-1354@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261103T183000
-DTEND;TZID=America/Los_Angeles:20261103T203000
-SUMMARY:Diamond Bar: City Council Meeting
-DESCRIPTION:Topics: Parking\n\n• …ica Recycles Day - November 14\, 202
- 6\, 9:00 a.m. - 12:00 p.m.\, South Coast Air Quality Management District 
- Parking Lot\, 21865 Copley Dr. 5.9 Windmill Lighting Ceremony - November 
- 14\, 2026\, 5:00 - 6:00 p.m.\, Intersection of Diamond Bar Blvd. and Gran
- d Ave. _________________________________________________________________
- …\n\nAgenda: https://diamondbarca.portal.civicclerk.com/event/1354/file
- s\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\, 
- Diamond Bar
-URL:https://diamondbarca.portal.civicclerk.com/event/1354/files
-END:VEVENT
-BEGIN:VEVENT
-UID:westlakevillage-491@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261104T153000
-DTEND;TZID=America/Los_Angeles:20261104T173000
-SUMMARY:Westlake Village: Land Use Committee
-DESCRIPTION:Topics: Parking\n\n• …ovements include interior remodeling
- \, new exterior openings and building façades\, new fence/gate\, revised
-  parking lot striping\, new concrete curbs\, and landscaping.\n\nAgenda: 
- https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491\nMore: https:/
- /peoplesvisionzero.org/urbanist-watch
-LOCATION:31293\, 31283 Via Colinas
-URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11042026-491
-END:VEVENT
-BEGIN:VEVENT
 UID:norwalk-1313@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Norwalk: City Council Regular Meeting
 DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/84988537476\n\nTopics:
-  Housing & transit-oriented development\n\n• ORDINANCE NO. 26-1770 - ZO
- NING TEXT AMENDMENT NO. 2026-04 AMENDING TITLE 17 (ZONING) OF THE NORWALK
-  MUNICIPAL CODE AMENDING TITLE 17 OF THE NORWALK MUNICIPAL CODE AS IT PER
- TAINS TO ACCESSORY DWELLING UNITS\, LOW BARRIER NAVIGATION CENTERS\, AND 
- SPECIAL NEEDS HOUSING Staff recommend City Council:\n\n• …MENDMENT NO
- . 2026-04 AMENDING TITLE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE AS IT 
- PERTAINS TO ACCESSORY DWELLING UNITS\, LOW BARRIER NAVIGATION CENTERS\, A
- ND SPECIAL NEEDS HOUSING\, and schedule for adoption. ZTA No. 2026-04 (AD
- U\, LNBC\, SNH) - Staff Report Ordinance No. 26-1770 View Item Details 10
- .\n\n• …ARTICLE V - OBJECTIVE DESIGN STANDARDS TO TITLE 17 (“ZONING
- ”) OF THE NORWALK MUNICIPAL CODE TO IMPLEMENT HOUSING ELEMENT PROGRAM 3
- .3 BY ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR ATTACHED MULTI-FAMILY A
- ND TOWNHOME RESIDENTIAL DEVELOPMENTS Staff recommend City Council:\n\n•
-  …17.03.400 THROUGH 17.03.470 TO TITLE 17 (“ZONING”) OF THE NORWALK
-  MUNICIPAL CODE RELATED TO IMPLEMENTING HOUSING ELEMENT PROGRAM 3.3 AND E
- STABLISHING OBJECTIVE DESIGN STANDARDS FOR QUALIFYING ATTACHED MULTI-FAMI
- LY AND TOWNHOME RESIDENTIAL DEVELOPMENT.\, and schedule for adoption. ZTA
-  No. 2026-03 (Objective Design Stand…\n\n• RESOLUTION NO. 26-66 - GEN
- ERAL PLAN AMENDMENT NO. 2026-01 - AMENDING THE 2021-2029 HOUSING ELEMENT 
- IN ACCORDANCE WITH THE OBLIGATIONS SET FORTH IN SECTION 22.A.IV OF THE ST
- IPULATED FINAL JUDGMENT AND ORDER (CASE NO. 24STCP03551)\n\n• …City C
- ouncil adopt Resolution No. 26-66\, A RESOLUTION OF THE CITY COUNCIL OF T
- HE CITY OF NORWALK ADOPTING GENERAL PLAN AMENDMENT NO. 2026-01 - AN AMEND
- MENT TO THE 2021-2029 HOUSING ELEMENT IN ACCORDANCE WITH THE OBLIGATIONS 
+  Housing & transit-oriented development\n\n• …ARTICLE V - OBJECTIVE D
+ ESIGN STANDARDS TO TITLE 17 (“ZONING”) OF THE NORWALK MUNICIPAL CODE 
+ TO IMPLEMENT HOUSING ELEMENT PROGRAM 3.3 BY ESTABLISHING OBJECTIVE DESIGN
+  STANDARDS FOR ATTACHED MULTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENT
+ S Staff recommend City Council:\n\n• …17.03.400 THROUGH 17.03.470 TO 
+ TITLE 17 (“ZONING”) OF THE NORWALK MUNICIPAL CODE RELATED TO IMPLEMEN
+ TING HOUSING ELEMENT PROGRAM 3.3 AND ESTABLISHING OBJECTIVE DESIGN STANDA
+ RDS FOR QUALIFYING ATTACHED MULTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOP
+ MENT.\, and schedule for adoption. ZTA No. 2026-03 (Objective Design Stan
+ d…\n\n• RESOLUTION NO. 26-66 - GENERAL PLAN AMENDMENT NO. 2026-01 - A
+ MENDING THE 2021-2029 HOUSING ELEMENT IN ACCORDANCE WITH THE OBLIGATIONS 
  SET FORTH IN SECTION 22.A.IV OF THE STIPULATED FINAL JUDGMENT AND ORDER (
- CASE NO. 24STCP03551).…\n\nAgenda: https://norwalk.primegov.com/Portal/
- Meeting?meetingTemplateId=7781\nMore: https://peoplesvisionzero.org/urban
- ist-watch
+ CASE NO. 24STCP03551)\n\n• …OUNCIL OF THE CITY OF NORWALK ADOPTING GE
+ NERAL PLAN AMENDMENT NO. 2026-01 - AN AMENDMENT TO THE 2021-2029 HOUSING 
+ ELEMENT IN ACCORDANCE WITH THE OBLIGATIONS SET FORTH IN SECTION 22.A.IV O
+ F THE STIPULATED FINAL JUDGMENT AND ORDER (CASE NO. 24STCP03551). GPA 202
+ 6-01 - Staff Report Resolution No. 26-66 View Item Details O…\n\nAgenda
+ : https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781\nMor
+ e: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:https://us06web.zoom.us/j/84988537476
 URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781
 END:VEVENT
 BEGIN:VEVENT
-UID:glendale-10864@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261104T170000
-DTEND;TZID=America/Los_Angeles:20261104T190000
-SUMMARY:Glendale: Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …squar
- e-foot (SF) interior\, vacant lot into two parcels to allow the developme
- nt of two new single-family dwelling units in the "R1-I" - Low Density Re
- sidential) Zone\, Floor Area Ratio District I. Both Parcel A and Parcel B
-  will be a 7\,500 square feet\, regularly shaped\, rectangular lot\, fron
- ting Valley View Road. The p…\n\nAgenda: https://glendaleca.primegov.co
- m/Portal/Meeting?meetingTemplateId=41135\nMore: https://peoplesvisionzero
- .org/urbanist-watch
-LOCATION:613 E. Broadway\, 2nd Floor
-URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41135
-END:VEVENT
-BEGIN:VEVENT
 UID:malibu-2814@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Malibu: November 4\, 2026 Regular Meeting
-DESCRIPTION:Topics: Parking\, Street safety & redesign\n\n• …up tablet
- op exercise with school officials. He reported that the Pacific Coast Hig
- hway (PCH) quick-build roundabout project\, led by the Public Works Depar
- tment\, has been appealed and is expected to be considered by the\n\n• 
- …n either January 26 or February 9. He expressed concern regarding the 
- potential impacts of the project on traffic safety and emergency evacuati
- on operations along PCH. He stated that emergency response agencies were 
- not represented during the Planning Commission's meeting to discuss the p
- roject in December and emphasiz…\n\n• …___ Public Safety Director D
- ueñas updates regarding the General Plan Safety Element Update and the C
- ity's Speed Safety Camera Program. She reported that staff are currently 
- conducting interviews to select a vendor for the speed camera system and 
- anticipates executing a contract within the coming month. She explained t
- h…\n\n• …enforcement presence and traffic controls in the area are 
- intended to enhance the safety of children and pedestrians. She also rela
- yed concerns from female employees of who reportedly feel unsafe walking 
- to their vehicles late at night due to inadequate lighting in the parking
-  lot. She stated that residents have reque…\n\n• …by the City Counc
- il on Monday. She also reported that staff are finalizing a contract with
-  the vendor for speed cameras\, with the contract expected to go to the C
- ity Council in March. Emergency Services Coordinator Flores reported that
-  in January\, Public Safety conducted Emergency Operations Center (EOC) t
- raining for C…\n\n• …any years. She adds that she has advocated for
-  the installation of guardrails\, K-rails\, and other roadway safety impr
- ovements where feasible\, and urged continued coordination among the mult
- iple jurisdictions that are responsible for the canyon passages. She also
-  encouraged the City and partner agencies to pursue safety…\n\n• …p
- orted that the traffic signal synchronization project is complete\, with 
- related adaptive signal work and speed camera installation underway. She 
- also discussed upcoming construction for Latigo Canyon Road retaining wal
- l repairs and Westward Beach Road shoulder repairs\; ongoing and planned 
- Pacific Coast Highway safety…\n\n• …n with the Fire Safety Liaisons
-  on Home Wildfire Assessments. Commissioner Aria asked whether an overhea
- d pedestrian crossing had been considered as an alternative to an undergr
- ound facility. Commissioner Aria also cited reports concerning potential 
- safety hazards associated with underground crossings\, including one fr
- …\n\nAgenda: https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042
- 026-2814\nMore: https://peoplesvisionzero.org/urbanist-watch
+DESCRIPTION:Topics: Street safety & redesign\n\n• …up tabletop exercis
+ e with school officials. He reported that the Pacific Coast Highway (PCH)
+  quick-build roundabout project\, led by the Public Works Department\, ha
+ s been appealed and is expected to be considered by the\n\n• …n eithe
+ r January 26 or February 9. He expressed concern regarding the potential 
+ impacts of the project on traffic safety and emergency evacuation operati
+ ons along PCH. He stated that emergency response agencies were not repres
+ ented during the Planning Commission's meeting to discuss the project in 
+ December and emphasiz…\n\n• …___ Public Safety Director Dueñas upd
+ ates regarding the General Plan Safety Element Update and the City's Spee
+ d Safety Camera Program. She reported that staff are currently conducting
+  interviews to select a vendor for the speed camera system and anticipate
+ s executing a contract within the coming month. She explained th…\n\n
+ • …enforcement presence and traffic controls in the area are intended
+  to enhance the safety of children and pedestrians. She also relayed conc
+ erns from female employees of who reportedly feel unsafe walking to their
+  vehicles late at night due to inadequate lighting in the parking lot. Sh
+ e stated that residents have reque…\n\n• …by the City Council on Mo
+ nday. She also reported that staff are finalizing a contract with the ven
+ dor for speed cameras\, with the contract expected to go to the City Coun
+ cil in March. Emergency Services Coordinator Flores reported that in Janu
+ ary\, Public Safety conducted Emergency Operations Center (EOC) training 
+ for C…\n\n• …any years. She adds that she has advocated for the ins
+ tallation of guardrails\, K-rails\, and other roadway safety improvements
+  where feasible\, and urged continued coordination among the multiple jur
+ isdictions that are responsible for the canyon passages. She also encoura
+ ged the City and partner agencies to pursue safety…\n\n• …ported th
+ at the traffic signal synchronization project is complete\, with related 
+ adaptive signal work and speed camera installation underway. She also dis
+ cussed upcoming construction for Latigo Canyon Road retaining wall repair
+ s and Westward Beach Road shoulder repairs\; ongoing and planned Pacific 
+ Coast Highway safety…\n\n• …n with the Fire Safety Liaisons on Home
+  Wildfire Assessments. Commissioner Aria asked whether an overhead pedest
+ rian crossing had been considered as an alternative to an underground fac
+ ility. Commissioner Aria also cited reports concerning potential safety h
+ azards associated with underground crossings\, including one fr…\n\nAge
+ nda: https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814\n
+ More: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:
 URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814
 END:VEVENT
 BEGIN:VEVENT
 UID:manhattanbeach-2307@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -309,18 +252,9 @@ DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1601321409 · Meeting
  ty-Owned or Controlled On- and Off-Street Parking Facilities in the City
  ’s Coastal Zone\; and b) A Resolution Establishing Paid Parking Zones a
  nd Setting the Days\, Hours\, and Time Limits of Paid Parking Enforcement
-  for Paid Parking Zones on City-…\n\n• Consideration of a Resolution 
- Approving an Amended and Restated Ground Lease and Parking Lot Lease Betw
- een the City and Bay Club for the Manhattan Country Club Properties Locat
- ed at 1330-1332-1334 Parkview Avenue (Partially Budgeted) (Finance Direct
- or Bretthauer). ADOPT RESOLUTION NO. 26-0109\n\n• Consideration of a Re
- solution Approving an Amended and Restated Ground Lease and Parking Lot L
- ease Between the City and Bay Club for the Manhattan Country Club Propert
- ies Located at 1330-1332-1334 Parkview Avenue (Partially Budgeted) (Finan
- ce Director Bretthauer). ADOPT RESOLUTION NO. 26-0109\n\nAgenda: https://
- manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=220&G=4737B
- 63A-EDCA-43AB-9027-7F6B835262A1\nMore: https://peoplesvisionzero.org/urba
- nist-watch
+  for Paid Parking Zones on City-…\n\nAgenda: https://manhattanbeach.leg
+ istar.com/MeetingDetail.aspx?LEGID=2307&GID=220&G=4737B63A-EDCA-43AB-9027
+ -7F6B835262A1\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:City Council Chambers and Zoom / https://www.zoomgov.com/j/160132
  1409
 URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=
@@ -328,24 +262,21 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=
 END:VEVENT
 BEGIN:VEVENT
 UID:hawaiiangardens-1007@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Hawaiian Gardens: Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ropos
- ed ordinance amending Section 18.90.080 of the Hawaiian Gardens Municipal
-  Code relating to Accessory Dwelling Units and Junior Accessory Dwelling 
- Units. SUGGESTED ACTION : Approve Recommendation. Staff Report Attachment
-  1 - Resolution 2026-002 Exhibit A to Resolution 2026-002 (ADU Ordinance)
-  Exhibit A to ADU Ordin…\n\nAgenda: https://hgcity.primegov.com/Portal/
- Meeting?meetingTemplateId=4746\nMore: https://peoplesvisionzero.org/urban
- ist-watch
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …Appro
+ ve Recommendation. Staff Report Attachment 1 - Resolution 2026-002 Exhibi
+ t A to Resolution 2026-002 (ADU Ordinance) Exhibit A to ADU Ordinance\n\n
+ Agenda: https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4746
+ \nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:21815 Pioneer Boulevard
 URL:https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4746
 END:VEVENT
 BEGIN:VEVENT
 UID:irwindale-1271@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Irwindale: Parks & Recreation Commission Meeting
@@ -363,34 +294,25 @@ URL:https://irwindaleca.portal.civicclerk.com/event/1271/files
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4639@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Inglewood: 2026 11 04 November PC
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 7. PUBLI
- C HEARINGS: a. A public hearing to consider Zoning Code Amendment No. 26-
- 00002 (ZCA26-00002) to modify the regulations in Chapter 12 of the Inglew
- ood Municipal Code (IMC) related to Accessory Dwelling Units (ADUs)\, Cit
- ywide. A Notice of Exemption (EA-CE-2026-016) has been prepared finding t
- hat the proposed proj…\n\n• …a. Take the appropriate actions and ma
- ke the findings. Item 7a Documents b. A Public Hearing to consider Zoning
-  Code Amendment No. 26-00003 (ZCA26-00003) to establish Inclusionary Zoni
- ng Regulations to Chapter 12 of the Inglewood Municipal Code. A Notice of
-  Exemption (EA-CE-2026-080) has been prepared stating that the…\n\n• 
- …ory commercial building that is part of an existing shopping center on
-  a C-2 (General Commercial)/ MU-1A (Mixed-Use 1A Overlay) zoned property 
- at 2876 West Imperial Highway. A Notice of Exemption (EA-CE-2026-118) has
-  been prepared finding that the proposed project is categorically exempt 
- from the California Environment…\n\nAgenda: https://www.cityofinglewood
- .org/AgendaCenter/ViewFile/Agenda/_11042026-4639\nMore: https://peoplesvi
- sionzero.org/urbanist-watch
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ory c
+ ommercial building that is part of an existing shopping center on a C-2 (
+ General Commercial)/ MU-1A (Mixed-Use 1A Overlay) zoned property at 2876 
+ West Imperial Highway. A Notice of Exemption (EA-CE-2026-118) has been pr
+ epared finding that the proposed project is categorically exempt from the
+  California Environment…\n\nAgenda: https://www.cityofinglewood.org/Age
+ ndaCenter/ViewFile/Agenda/_11042026-4639\nMore: https://peoplesvisionzero
+ .org/urbanist-watch
 LOCATION:739 East Hyde Park Boulevard.
 URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11042026
  -4639
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-544@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Baldwin Park: City Council Regular Meeting
@@ -400,28 +322,28 @@ DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
  erty for a multi-family residential project comprised of 20 two-story bui
  ldings and totaling 104 townhome apartment units. The project\, if approv
  ed\, would require a General Plan Amendment\, Zone Change\, Design Review
- \, and Administr…\n\n• …Adopt Resolution No. 2026-030 APPROVING THE
-  PROJECT FOR THE CONSTRUCTION OF 104 TOWNHOME APARTMENT UNITS\, GENERAL P
- LAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SPACE TO RESID
- ENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FROM OPEN SPACE (OS) TO HIGH-
- DENSITY RESIDENTIAL (R-3)\, AN ADMINISTRATIVE ADJUSTMENT TO A…\n\n• C
- . Adopt Resolution No. 2026-031 AMENDING THE LAND USE DESIGNATION IN THE 
- GENERAL PLAN FROM OPEN SPACE TO MULTI-FAMILY RESIDENTIAL FOR THE PROPERTY
-  LOCATED AT 1314 LEBORGNE AVENUE\, ASSESSOR PARCEL NOS. 8558- 023-905\, 8
- 558-023-910\, AND 8558-015-900.\n\n• …adopt Resolution No. 2026-032 D
- ENYING THE PROJECT FOR THE CONSTRUCTION OF 104 TOWNHOME APARTMENT UNITS\,
-  A GENERAL PLAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SP
- ACE TO MULTI-FAMILY RESIDENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FROM
-  OPEN SPACE (OS) TO HIGH-DENSITY RESIDENTIAL (R-3)\, AN ADMINISTRATIVE AD
- …\n\nAgenda: https://baldwinparkca.portal.civicclerk.com/event/544/file
- s\nMore: https://peoplesvisionzero.org/urbanist-watch
+ \, and Administr…\n\n• …RTMENT UNITS\, GENERAL PLAN AMENDMENT TO CH
+ ANGE THE LAND USE DESIGNATION FROM OPEN SPACE TO RESIDENTIAL\, A ZONE CHA
+ NGE TO CHANGE THE ZONING FROM OPEN SPACE (OS) TO HIGH-DENSITY RESIDENTIAL
+  (R-3)\, AN ADMINISTRATIVE ADJUSTMENT TO ALLOW FOR A MINOR DEVIATION FROM
+  THE BUILDING LENGTH STANDARDS\, AND A DESIGN REVIEW APPLICATI…\n\n• 
+ C. Adopt Resolution No. 2026-031 AMENDING THE LAND USE DESIGNATION IN THE
+  GENERAL PLAN FROM OPEN SPACE TO MULTI-FAMILY RESIDENTIAL FOR THE PROPERT
+ Y LOCATED AT 1314 LEBORGNE AVENUE\, ASSESSOR PARCEL NOS. 8558- 023-905\, 
+ 8558-023-910\, AND 8558-015-900.\n\n• …TOWNHOME APARTMENT UNITS\, A G
+ ENERAL PLAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SPACE 
+ TO MULTI-FAMILY RESIDENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FROM OPE
+ N SPACE (OS) TO HIGH-DENSITY RESIDENTIAL (R-3)\, AN ADMINISTRATIVE ADJUST
+ MENT TO ALLOW FOR A MINOR DEVIATION FROM THE BUILDING LENGTH STANDARDS\, 
+ A…\n\nAgenda: https://baldwinparkca.portal.civicclerk.com/event/544/fil
+ es\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:4640 Maine Ave.\, Baldwin Park Performing Art Center\, Baldwin Pa
  rk / https://baldwinparkca.zoomgov.com/j/1654054143
 URL:https://baldwinparkca.portal.civicclerk.com/event/544/files
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2260@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Claremont: Community and Human Services Commission
@@ -436,7 +358,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2260&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-172@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Temple City: Regular Meeting Agenda (PDF)
@@ -457,7 +379,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11042026-172
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7009@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261105T170000
 DTEND;TZID=America/Los_Angeles:20261105T190000
 SUMMARY:City of Long Beach: Planning Commission
@@ -476,7 +398,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528
 END:VEVENT
 BEGIN:VEVENT
 UID:lakewood-3917a43d-e5c@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261105T173044
 DTEND;TZID=America/Los_Angeles:20261105T193044
 SUMMARY:Lakewood: Committee Meeting
@@ -503,7 +425,7 @@ URL:https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5091@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261105T180000
 DTEND;TZID=America/Los_Angeles:20261105T200000
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -519,7 +441,7 @@ URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091
 END:VEVENT
 BEGIN:VEVENT
 UID:rosemead-clip_id3696@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261105T190000
 DTEND;TZID=America/Los_Angeles:20261105T210000
 SUMMARY:Rosemead: Traffic Commission Meeting
@@ -538,7 +460,7 @@ URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-481@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Beverly Hills: LA28 Standing Committee Special Meeting
@@ -553,7 +475,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11062026-481
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1657@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Alhambra: City Council
@@ -578,23 +500,18 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11092026-1657
 END:VEVENT
 BEGIN:VEVENT
 UID:hiddenhills-clip_id429@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261109T173000
 DTEND;TZID=America/Los_Angeles:20261109T193000
 SUMMARY:Hidden Hills: City Council Regular Meeting - November 9\, 2026
 DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/89573754274 · Meeting
   ID 895 7375 4274 · Call in (669) 900-6833\n\nTopics: Housing & transit-
- oriented development\n\n• …DEN HILLS AMENDING TITLE 5\, CHAPTER 2\, A
- RTICLE P OF THE HIDDEN HILLS MUNICIPAL CODE RELATING TO ACCESSORY DWELLIN
- G UNITS AND JUNIOR ACCESSORY DWELLING UNITS TO COMPLY WITH RECENT CHANGES
-  IN STATE LAW\; AND FINDING THE ACTION TO BE STATUTORILY EXEMPT FROM CEQA
-  UNDER PUBLIC RESOURCES CODE § 21080.17 INTRODUCTION AND FIRST…\n\n•
-  …cle P of the Hidden Hills Municipal Code\, by title only and waive fu
- ll reading. Item 5.A - Staff Report - ADU Ordinance (new version).pdf Ite
- m 5.A - Attachment 1 - Urgency Ord 413.pdf Item 5.A - Attachment 2 - Ord 
- 414.pdf Item 5.A - Exhibit B - ADU Code Redline.pdf\n\nAgenda: https://hi
- ddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429\nMore: 
- https://peoplesvisionzero.org/urbanist-watch
+ oriented development\n\n• …cle P of the Hidden Hills Municipal Code\,
+  by title only and waive full reading. Item 5.A - Staff Report - ADU Ordi
+ nance (new version).pdf Item 5.A - Attachment 1 - Urgency Ord 413.pdf Ite
+ m 5.A - Attachment 2 - Ord 414.pdf Item 5.A - Exhibit B - ADU Code Redlin
+ e.pdf\n\nAgenda: https://hiddenhillscity.granicus.com/AgendaViewer.php?vi
+ ew_id=1&clip_id=429\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:6165 Spring Valley Road\, Hidden Hills\, CA 91302 / https://us06w
  eb.zoom.us/j/89573754274
 URL:https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_i
@@ -602,7 +519,7 @@ URL:https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_i
 END:VEVENT
 BEGIN:VEVENT
 UID:lomita-1659@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261109T180000
 DTEND;TZID=America/Los_Angeles:20261109T200000
 SUMMARY:Lomita: Lomita Planning Commission Meeting
@@ -617,62 +534,28 @@ LOCATION:24300 Narbonne Avenue
 URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4347
 END:VEVENT
 BEGIN:VEVENT
-UID:sangabriel-1592@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261109T183000
-DTEND;TZID=America/Los_Angeles:20261109T203000
-SUMMARY:San Gabriel: 11/9/2026 Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …CANT:
-  CITY OF SAN GABRIEL The proposed project is a Zone Text Amendment (ZTA26
- -002) to amend Chapter 153 (Zoning Code) of the San Gabriel Municipal Cod
- e relating to the Historic Preservation and Cultural Resource Ordinance. 
- This project is exempt from the requirements of California Environmental 
- Quality Act (CEQA)\, pur…\n\nAgenda: https://sangabrielcity.com/AgendaC
- enter/ViewFile/Agenda/_11092026-1592\nMore: https://peoplesvisionzero.org
- /urbanist-watch
-LOCATION:425 South Mission Drive San Gabriel\, California 91776
-URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11092026-1592
-END:VEVENT
-BEGIN:VEVENT
-UID:lahabraheights-clip_id1185@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261109T184500
-DTEND;TZID=America/Los_Angeles:20261109T204500
-SUMMARY:La Habra Heights: Regular City Council Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• PROPOSED
-  ORDINANCE REGULATING LOT SPLITS AND NEW ADU’S IN VERY HIGH FIRE HAZARD
-  SEVERITY ZONES\n\nAgenda: https://la-habra-heights.granicus.com/AgendaVi
- ewer.php?view_id=2&clip_id=1185\nMore: https://peoplesvisionzero.org/urba
- nist-watch
-LOCATION:1225 North Hacienda Road La Habra Heights\, California 90631
-URL:https://la-habra-heights.granicus.com/AgendaViewer.php?view_id=2&clip_
- id=1185
-END:VEVENT
-BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\n\n• …ed Budget Amendment to Allocate and Appropria
- te the Grant Funds to CIP Projects PS029 (Overland-Playa Ped-Bicycle Imp)
-  and PZ923 (Fox Hills Parking Supply Augment). Accept CPF Grant for Overl
- and/Fox Hills\n\n• CC - PUBLIC HEARING: Introduction of an Ordinance Ap
- proving City-Initiated Zoning Code Amendment (P2026-0196-ZCA) to Adopt an
-  Exemption Pursuant to CEQA Section 15183\; and Amend the Culver City Mun
- icipal Code (CCMC) Chapter 17.320\, Off-Street Parking and Loading\, to I
- mplement Citywide Maximum Parking Ratios for New Dev…\n\nAgenda: https:
- //culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535&G=3B694A
- EB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisionzero.org/urban
- ist-watch
+DESCRIPTION:Topics: Bike lanes & cycling\, Parking\n\n• …ed Budget Ame
+ ndment to Allocate and Appropriate the Grant Funds to CIP Projects PS029 
+ (Overland-Playa Ped-Bicycle Imp) and PZ923 (Fox Hills Parking Supply Augm
+ ent). Accept CPF Grant for Overland/Fox Hills\n\n• …Exemption Pursuan
+ t to CEQA Section 15183\; and Amend the Culver City Municipal Code (CCMC)
+  Chapter 17.320\, Off-Street Parking and Loading\, to Implement Citywide 
+ Maximum Parking Ratios for New Development and Redevelopment Projects.\n\
+ nAgenda: https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&G
+ ID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
 LOCATION:
 URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
 END:VEVENT
 BEGIN:VEVENT
 UID:cerritos-clip_id6010@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261109T191500
 DTEND;TZID=America/Los_Angeles:20261109T211500
 SUMMARY:Cerritos: City Council Meeting
@@ -689,52 +572,42 @@ URL:https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6010
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-299@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T113000
 DTEND;TZID=America/Los_Angeles:20261110T133000
 SUMMARY:Industry: Planning Commission
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\, Street safety & redesign\n\n• …to the existing wa
- ter tank\, the Project Site contains a well known as “Well 2A”\, and 
- is improved with two parking spaces\, and landscaping around the perimete
- r. The El Monte portion of the Bassett Reservoir has additional water tre
- atment infrastructure that supports the overall operations as a water tre
- atment facility.…\n\n• …in supporting the economic viability of the
-  San Gabriel Valley through the management of water resources. Zoning Cod
- e Consistency: The Project Site has an Industrial (M) zoning designation\
- , and pursuant to Section 17.16.025.11 of the City’s Code\, the operati
- ons base of a utility is permitted in the Industrial Zone with…\n\n• 
- …cape Coverage 12% 12.2% Yes Required 21\,850 sf 22\,214 sf Minimum Dri
- ve Aisle Width 26’ 26-30’ Yes Minimum Parking Spaces 1 2 Yes Building
-  Coverage: Per Section 17.36.060.W of the City’s Code\, the maximum lot
-  coverage permitted on any lot or parcel of land for industrial zoned sit
- es consisting of sixty thousand square f…\n\n• parking space. There a
- re two existing parking spaces at the Project Site\, therefore parking re
- quirements are met. Access to the Project site will continue from Gilman 
- Road to the west\, through an existing chain link gate and via the access
-  drive aisles that currently connect the existing wells and tanks. It is 
- anticipa…\n\n• …h a program\, plan\, or ordinance\, or policy addre
- ssing the circulation system\, including transit\, roadway\, bicycle\, an
- d pedestrian facilities. As set forth below\, conditions of approval are 
- incorporated to prevent the Project from having any adverse effects on th
- e public health\, safety\, and general welfare of neighborin…\n\n• 
- …other than during installation and for periodic maintenance. Per Secti
- on 17.36.060.K of the City’s Code\, parking spaces must be provided for
-  every building. As set forth above\, the Property is developed with a 38
- 8 square foot building\, which requires one parking space. There are two 
- existing parking spaces at the Proj…\n\n• …ts of the Industry Munic
- ipal Code and Industry General Plan. The proposed water tank conforms wit
- h City’s Zoning Code because the Project complies with all development 
- standards regarding building setbacks\, building height\, parking\, acces
- s\, and landscaping. The setbacks will remain within zoning limitations. 
- Further\, a…\n\nAgenda: https://industryca.portal.civicclerk.com/event/
- 299/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+DESCRIPTION:Topics: Bike lanes & cycling\, Parking\, Street safety & redes
+ ign\n\n• …to the existing water tank\, the Project Site contains a we
+ ll known as “Well 2A”\, and is improved with two parking spaces\, and
+  landscaping around the perimeter. The El Monte portion of the Bassett Re
+ servoir has additional water treatment infrastructure that supports the o
+ verall operations as a water treatment facility.…\n\n• …cape Covera
+ ge 12% 12.2% Yes Required 21\,850 sf 22\,214 sf Minimum Drive Aisle Width
+  26’ 26-30’ Yes Minimum Parking Spaces 1 2 Yes Building Coverage: Per
+  Section 17.36.060.W of the City’s Code\, the maximum lot coverage perm
+ itted on any lot or parcel of land for industrial zoned sites consisting 
+ of sixty thousand square f…\n\n• parking space. There are two existin
+ g parking spaces at the Project Site\, therefore parking requirements are
+  met. Access to the Project site will continue from Gilman Road to the we
+ st\, through an existing chain link gate and via the access drive aisles 
+ that currently connect the existing wells and tanks. It is anticipa…\n\
+ n• …h a program\, plan\, or ordinance\, or policy addressing the circ
+ ulation system\, including transit\, roadway\, bicycle\, and pedestrian f
+ acilities. As set forth below\, conditions of approval are incorporated t
+ o prevent the Project from having any adverse effects on the public healt
+ h\, safety\, and general welfare of neighborin…\n\n• …other than du
+ ring installation and for periodic maintenance. Per Section 17.36.060.K o
+ f the City’s Code\, parking spaces must be provided for every building.
+  As set forth above\, the Property is developed with a 388 square foot bu
+ ilding\, which requires one parking space. There are two existing parking
+  spaces at the Proj…\n\nAgenda: https://industryca.portal.civicclerk.co
+ m/event/299/files\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:15651 Mayor Dave Way
 URL:https://industryca.portal.civicclerk.com/event/299/files
 END:VEVENT
 BEGIN:VEVENT
 UID:lancaster-1680@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T133000
 DTEND;TZID=America/Los_Angeles:20261110T153000
 SUMMARY:Lancaster: City Council Regular Meeting
@@ -755,7 +628,7 @@ URL:https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateI
 END:VEVENT
 BEGIN:VEVENT
 UID:hermosabeach-fb6dfa09-9d3@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Hermosa Beach: City Council
@@ -788,7 +661,7 @@ URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:rollinghillsestates-2095@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Rolling Hills Estates: City Council
@@ -807,7 +680,7 @@ URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -833,19 +706,15 @@ DESCRIPTION:Join on Zoom: https://longbeach-gov.zoom.us/j/92878731826 · M
  nue Corridor Improvements Project\, in a total amount of $17\,117\,131\, 
  authorize a 15 percent contingency in the amount of $2\,567\,570\, for a 
  total contract amount not to exceed $19\,684\,701\; authorize City Manage
- r\, or des…\n\n• …at 4:00 P.M.\, Civic Chambers. HEARING REMINDER T
- uesday\, December 1\, 2026 – Hearing for Consideration of a Zoning Code
-  Amendment and Local Coastal Program Amendment for changes to the Zoning 
- Regulations for the Omnibus Housing Ordinance. (Citywide) Page 17 of 20\n
- \nAgenda: https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId
- =37487\nMore: https://peoplesvisionzero.org/urbanist-watch
+ r\, or des…\n\nAgenda: https://longbeach.primegov.com/Portal/Meeting?me
+ etingTemplateId=37487\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/92878731
  826
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2166@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Redondo Beach: City Council
@@ -862,30 +731,8 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0
  FF8EA0E-184A-4E37-8673-86207AD4398E
 END:VEVENT
 BEGIN:VEVENT
-UID:hawaiiangardens-1008@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261110T180000
-DTEND;TZID=America/Los_Angeles:20261110T200000
-SUMMARY:Hawaiian Gardens: City Council Special Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84396805805?pwd=b3dOSG
- JmdTdiVjZGQWR4VkxxalBidz09 · Meeting ID 843 9680 5805 · Passcode 146899
-  · Call in (669) 444-9171\n\nTopics: Housing & transit-oriented developm
- ent\n\n• …ce No. 2026-627U\, amending Section 18.90.080 of the Hawaii
- an Gardens Municipal Code relating to Accessory Dwelling Units and Junior
-  Accessory Dwelling Units to comply with recent changes in State law\, an
- d finding the action to be statutorily exempt from CEQA under Public Reso
- urces Code § 21080.17. SUGGESTED ACTION : Ap…\n\nAgenda: https://hgcit
- y.primegov.com/Portal/Meeting?meetingTemplateId=4751\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:[email protected] \, or by e-comment on the City’s website\, by
-  no later than Tuesday\, November 10\, 2026 at 4:00pm. Note: Written corr
- esponden / https://us02web.zoom.us/j/84396805805?pwd=b3dOSGJmdTdiVjZGQWR4
- VkxxalBidz09
-URL:https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4751
-END:VEVENT
-BEGIN:VEVENT
 UID:paramount-198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Paramount: City Council Meeting
@@ -930,24 +777,8 @@ URL:https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=95
  3
 END:VEVENT
 BEGIN:VEVENT
-UID:glendale-11067@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261110T180000
-DTEND;TZID=America/Los_Angeles:20261110T200000
-SUMMARY:Glendale: City Council
-DESCRIPTION:Join on Zoom: https://glendaleca.zoomgov.com/j/1659278910 · M
- eeting ID 165 927 8910\n\nTopics: Housing & transit-oriented development\
- n\n• Councilmember Brotman’s Request for a Report on an Ordinance Imp
- lementing Earthquake Retrofit Standards and Related Policies for Multifam
- ily Soft Story Buildings and Other Pre-1976 Structures b.\n\nAgenda: http
- s://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247\nMore:
-  https://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://glendaleca.zoomgov.com/j/1659278910
-URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247
-END:VEVENT
-BEGIN:VEVENT
 UID:claremont-2254@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T183000
 DTEND;TZID=America/Los_Angeles:20261110T203000
 SUMMARY:Claremont: City Council
@@ -966,26 +797,8 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2254&GID=453
  &G=FC08F05C-69D9-462D-A515-E7142BC634E7
 END:VEVENT
 BEGIN:VEVENT
-UID:montereypark-3321@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261110T183000
-DTEND;TZID=America/Los_Angeles:20261110T203000
-SUMMARY:Monterey Park: Planning Commission Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …anges
-  occur which are not otherwise exempt. The project proposes the conversio
- n of an existing four-unit\, multi-family dwelling structure into four co
- ndominiums. The Project also includes interior remodeling\, exterior fini
- sh updates\, and like-for-like window replacements\, which qualify as min
- or alterations to an existi…\n\nAgenda: https://montereyparkca.portal.c
- ivicclerk.com/event/3321/files\nMore: https://peoplesvisionzero.org/urban
- ist-watch
-LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
- ark
-URL:https://montereyparkca.portal.civicclerk.com/event/3321/files
-END:VEVENT
-BEGIN:VEVENT
 UID:lamirada-clip_id786@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T184500
 DTEND;TZID=America/Los_Angeles:20261110T204500
 SUMMARY:La Mirada: CITY COUNCIL MEETING
@@ -1004,7 +817,7 @@ URL:https://cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id
 END:VEVENT
 BEGIN:VEVENT
 UID:rollinghillsestates-2094@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Rolling Hills Estates: City Council
@@ -1023,29 +836,29 @@ URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1655@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Alhambra: Design Review Board
-DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\, Par
- klets\, outdoor dining & public space\n\n• …nt: Seongjun Park • Req
- uest: This is an application for the construction of a new 325 SF detache
- d covered outdoor dining patio in the rear parking lot of an existing res
- taurant known as “Kopan Sushi & Ramen.” • Recommended Action: APPRO
- VE. The proposed project is approved without conditions. MOTION: • Move
- d to approve…\n\n• …P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT 
- Drawing Scale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUI
- LDING "A" - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY
- / PATIOS F.H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING "B" - CSC PACE
-  ADULT DAYCARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…\n\nAgenda: https:
- //cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655\nMore: h
- ttps://peoplesvisionzero.org/urbanist-watch
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parklets\, ou
+ tdoor dining & public space\n\n• …nt: Seongjun Park • Request: This
+  is an application for the construction of a new 325 SF detached covered 
+ outdoor dining patio in the rear parking lot of an existing restaurant kn
+ own as “Kopan Sushi & Ramen.” • Recommended Action: APPROVE. The pr
+ oposed project is approved without conditions. MOTION: • Moved to appro
+ ve…\n\n• …P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT Drawing Sc
+ ale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUILDING "A" 
+ - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY/ PATIOS F
+ .H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING "B" - CSC PACE ADULT DAY
+ CARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…\n\nAgenda: https://cityofal
+ hambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655\nMore: https://peo
+ plesvisionzero.org/urbanist-watch
 LOCATION:111 South First Street
 URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655
 END:VEVENT
 BEGIN:VEVENT
 UID:covina-a0ea7e0d-2e0@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Covina: Planning Commission Regular Meeting
@@ -1064,81 +877,72 @@ URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:duarte-664@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Duarte: Joint City Council/Financing/Housing Authorities Regular M
  eeting | 6:00 PM Closed Session
 DESCRIPTION:Join on Zoom: https://zoom.us/j/82437395412 · Meeting ID 824 
- 3739 5412 · Call in (646) 558-8656\n\nTopics: Housing & transit-oriented
-  development\, Street safety & redesign\, Transit & bus lanes\n\n• A. G
- eneral Plan Amendment (GPA) 26-01\; A City-initiated request to amend the
-  Safety Element of the General Plan updating phrasing related to Duarte
- ’s 2020 Hazard Mitigation Plan (HMP) to reflect the recent adoption of 
- the newest HMP (adopted in 2026) Recommended Action: Approve Resolution N
- o. 26-30 approving General Pl…\n\n• …ion of Discontinuation of the 
- Duarte EBus and Award of Contract to Via Transportation\, Inc. for On-Dem
- and Microtransit Service Recommended Action: 1) Request that Foothill Tra
- nsit initiate the process to discontinue Line 861 (Duarte EBus) and autho
- rize the City Manager to terminate the City’s Memorandum of Understandi
- n…\n\n• …enance Services Agreement with Precision Concrete Cutting 
- in the amount of $34\,728 to expand the scope of sidewalk repairs to incl
- ude City Parks & Facilities.\n\nAgenda: https://duarteca.portal.civiccler
- k.com/event/664/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+ 3739 5412 · Call in (646) 558-8656\n\nTopics: Street safety & redesign\,
+  Transit & bus lanes\n\n• …ion of Discontinuation of the Duarte EBus 
+ and Award of Contract to Via Transportation\, Inc. for On-Demand Microtra
+ nsit Service Recommended Action: 1) Request that Foothill Transit initiat
+ e the process to discontinue Line 861 (Duarte EBus) and authorize the Cit
+ y Manager to terminate the City’s Memorandum of Understandin…\n\n• 
+ …enance Services Agreement with Precision Concrete Cutting in the amoun
+ t of $34\,728 to expand the scope of sidewalk repairs to include City Par
+ ks & Facilities.\n\nAgenda: https://duarteca.portal.civicclerk.com/event/
+ 664/files\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:City Council Chambers\, 1600 Huntington Drive\, Duarte / https://
  zoom.us/j/82437395412
 URL:https://duarteca.portal.civicclerk.com/event/664/files
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1434@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:El Monte: Planning Commission
 DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
- • …ne ending in September of 2026. The project consists of a 5-story 
- building\, 212 units\, and a subterranean parking lot. There’s 3200 sq 
- ft of open space in the center courtyard. This area features a podium dec
- k with sunshades\, BBQ facilities\, fireplace with seating\, and a swimmi
- ng pool. The project is currently finalizi…\n\n• 9. Code Amendment (A
- MEND) No. 4-2026: Title 17 (Zoning Code) of the El Monte Municipal Code A
- ddress/Location: Citywide Request: Code Amendment (AMEND) No. 4-2026 prop
- oses to modify existing language to demonstrate compliance with the imple
- mentation of Program No. 1 of the 2021-2029 General Plan Housing Element 
- Update.…\n\n• …background on this amendment. On February 1st 2022\,
-  the city council approved the 2021-2029 general plan housing element upd
- ate. In May of 2023\, city council adopted ordinance no. 3023 to implemen
- t program no. 5 of the housing element. In May 2025\, city council adopte
- d ordinance no. 3053 to implement Program no. 1. Pr…\n\n• …right wi
- thout a conditional use permit\; it also creates a planned residential de
- velopment chapter in the zoning code\, and it allows for projects with 20
- % or more of the units reserved for low income to not require a discretio
- nary permit. In 2026\, the Planning Division received a letter of technic
- al assistance for the…\n\n• …ses have at least 1 sign to facilitate
-  the location of the business. The slide for Division 10 highlights affor
- dable housing. Wording was added that established owner-occupied and rent
- al multi-family uses are allowed by right. Division 11 addresses the adde
- d standards consistent with the tobacco ordinance. Subsection 1…\n\n•
-  …El Monte City School District Commercial) warehouse South: R-3 (Mediu
- m-Density Medium-Density Residential parking lot Multiple-Family Resident
- ial associated with apartment Dwelling) building West: R-3 (Medium-Densit
- y Medium-Density Apartment building Multiple-Family Residential Dwelling)
-  ZONING & AERIAL PHOTO: DR NO. 1…\n\n• …structures occupied by the 
- West San Gabriel Valley Special Education Local Plan Area (SELPA) and a l
- arge parking lot. DR NO. 19-2025 & DA NO. 4-2025 | 11204 Asher Street | 4
- \n\n• …e west and approximately 46 feet from residential zoning to th
- e south. The existing use to the south is a parking lot. The closest parc
- el to the south within a residential zoning district that includes a resi
- dential use is approximately 146 feet from the closest edge of the propos
- ed billboard location. A Photometric An…\n\nAgenda: https://elmonteca.g
- ov/AgendaCenter/ViewFile/Agenda/_11102026-1434\nMore: https://peoplesvisi
- onzero.org/urbanist-watch
+ • …language to demonstrate compliance with the implementation of Prog
+ ram No. 1 of the 2021-2029 General Plan Housing Element Update. Additiona
+ lly\, AMEND No. 4-2026 includes language to simplify and clarify informat
+ ion to improve readability. CEQA Recommendation: Categorical Exemption 
+ – The Amendment is exempt from the Cal…\n\n• …background on this 
+ amendment. On February 1st 2022\, the city council approved the 2021-2029
+  general plan housing element update. In May of 2023\, city council adopt
+ ed ordinance no. 3023 to implement program no. 5 of the housing element. 
+ In May 2025\, city council adopted ordinance no. 3053 to implement Progra
+ m no. 1. Pr…\n\n• …uage that was previously adopted in the ordinanc
+ e be further refined\; the language used must specify that mixed use site
+ s must permit 100% residential development and must require that a minimu
+ m of 50% of the total square footage be dedicated to residential uses. Re
+ fined language must also include that the site must pe…\n\n• …ses h
+ ave at least 1 sign to facilitate the location of the business. The slide
+  for Division 10 highlights affordable housing. Wording was added that es
+ tablished owner-occupied and rental multi-family uses are allowed by righ
+ t. Division 11 addresses the added standards consistent with the tobacco 
+ ordinance. Subsection 1…\n\n• …-Family Residential associated with 
+ apartment Dwelling) building West: R-3 (Medium-Density Medium-Density Apa
+ rtment building Multiple-Family Residential Dwelling) ZONING & AERIAL PHO
+ TO: DR NO. 19-2025 & DA NO. 4-2025 | 11204 Asher Street | 2\n\n• …gh 
+ revitalization efforts\, increasing business value\, improving sales and 
+ generating new revenues\; • Goal ED-1: Policy ED-1.5 – Funding. Explo
+ re\, develop and use alternative funding sources to pay for and provide i
+ ncentives for economic development activities for which the City lacks su
+ fficient resources\; and • Goal ED…\n\n• …caping required by the 
+ Zoning Code\; Finding of Fact: The base of the billboard will impact two 
+ (2) onsite parking spaces\, which are considered surplus parking spaces. 
+ No landscape areas will be impacted on the Subject Property. SECTION 4 
+ – CONDITIONS OF APPROVAL. The Planning Commission does hereby recommend
+  that the C…\n\nAgenda: https://elmonteca.gov/AgendaCenter/ViewFile/Age
+ nda/_11102026-1434\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:
 URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434
 END:VEVENT
 BEGIN:VEVENT
 UID:rosemead-clip_id3701@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Rosemead: City Council Regular Meeting
@@ -1154,7 +958,7 @@ URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-175@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Temple City: Regular Meeting Agenda
@@ -1171,7 +975,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11102026-175
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-360@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -1190,7 +994,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261111T100000
 DTEND;TZID=America/Los_Angeles:20261111T120000
 SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
@@ -1206,7 +1010,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -1221,7 +1025,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-484@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Beverly Hills: Small Business Assistance Task Force Committee
@@ -1236,26 +1040,8 @@ LOCATION:455 N. Rexford Drive / https://zoom.us/j/5161912424
 URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484
 END:VEVENT
 BEGIN:VEVENT
-UID:industry-285@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261112T090000
-DTEND;TZID=America/Los_Angeles:20261112T110000
-SUMMARY:Industry: City Council Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 8. PUBLI
- C HEARINGS 8.1. Consideration of Resolutions Adopting a Mitigated Negativ
- e Declaration\, General Plan Amendment No. 24-03\, Zoning Code Amendment 
- No. 24-09\, and Development Plan No. 24-01\, for the CRP IV Valley Center
- \, LLC Project\, Located at 184 S. 6th Avenue and 14436 Valley Boulevard\
- , City of Industry\, Califor…\n\n• 2. Adopt Resolution No. CC 2026-34
-  approving General Plan Amendment No. 24-03\;\n\nAgenda: https://industry
- ca.portal.civicclerk.com/event/285/files\nMore: https://peoplesvisionzero
- .org/urbanist-watch
-LOCATION:City Hall\, 15651 Mayor Dave Way\, City of Industry
-URL:https://industryca.portal.civicclerk.com/event/285/files
-END:VEVENT
-BEGIN:VEVENT
 UID:industry-369@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
@@ -1282,7 +1068,7 @@ URL:https://industryca.portal.civicclerk.com/event/369/files
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3215@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261112T180000
 DTEND;TZID=America/Los_Angeles:20261112T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
@@ -1305,7 +1091,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:palosverdesestates-clip_id2352@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261112T184500
 DTEND;TZID=America/Los_Angeles:20261112T204500
 SUMMARY:Palos Verdes Estates: Parklands Committee Meeting
@@ -1318,7 +1104,7 @@ URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2352
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2822@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261116T143000
 DTEND;TZID=America/Los_Angeles:20261116T163000
 SUMMARY:Malibu: November 16\, 2026 Special Meeting
@@ -1329,35 +1115,19 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Malibu C
   Uhring Councilmember Marianne Riggins Call to Order Roll Call Report on 
  Posting of the Agenda –…\n\n• Zoning Ordinance Revisions and Code E
  nforcement Subcommittee November 16\, 2026 Special Meeting Page 2 of 2 3.
-  New Business\n\n• …ior Colors\, Materials\, and Non-Glare Glass) Rec
- ommended Action: Review the proposed interpretation to the Zoning Code (M
- alibu Municipal Code [MMC] Title 17) to ensure that scenic resource prote
- ctions in the General Plan and MMC are implemented for types of developme
- nt exempt from a Coastal Development Permit (CDP) and…\n\n• Zoning Or
- dinance Revisions & Code Enforcement Subcommittee Meeting 11-16-26 Item 3
- .A. Zoning Ordinance Revisions and Code Enforcement Subcommittee Agenda R
- eport To: Councilmember Riggins and Mayor Pro Tem Uhring Prepared by: Tyl
- er Eaton\, AICP\, Assistant Community Development Director and Joseph Smi
- th\, AICP\, Contract Pr…\n\n• …ccupancy inspection (MMC Section 17.
- 04.040). Later changes to colors or materials would be reviewed under Zon
- ing Code Policy 2 (Substantial Conformance). General Plan and MMC Referen
- ces Authority for implementing the City’s scenic resource protection re
- quirements is provided in the General Plan and MMC\, as summarized b…\n
- \n• …terpretation to be presented to the Planning Commission (or City
-  Council) for adoption. Attachment: Draft Zoning Code Interpretation 16 P
- age 5 of 5 Item No. 3.A.\n\n• DRAFT Zoning Code Interpretation (Interpr
- etation of the provisions of the Malibu Municipal Code as approved by the
-  Planning Commission of the City of Malibu) Number: _ 16__ Dated: _XXXXXX
- X XX\, 2026____ Amended: _______________ Community Development Director: 
- Yolanda Bundy Planning Manager: Tyler Eaton\, Assistant Commun…\n\nAgen
- da: https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822\nM
- ore: https://peoplesvisionzero.org/urbanist-watch
+  New Business\n\n• Zoning Ordinance Revisions & Code Enforcement Subcom
+ mittee Meeting 11-16-26 Item 3.A. Zoning Ordinance Revisions and Code Enf
+ orcement Subcommittee Agenda Report To: Councilmember Riggins and Mayor P
+ ro Tem Uhring Prepared by: Tyler Eaton\, AICP\, Assistant Community Devel
+ opment Director and Joseph Smith\, AICP\, Contract Pr…\n\nAgenda: https
+ ://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822\nMore: http
+ s://peoplesvisionzero.org/urbanist-watch
 LOCATION:23825 Stuart Ranch Road
 URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -1406,24 +1176,8 @@ LOCATION:104 150 N. Third St.\, Burbank\, California 91502
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
-UID:culvercity-6186@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261116T180000
-DTEND;TZID=America/Los_Angeles:20261116T200000
-SUMMARY:Culver City: City Council Meeting Agenda
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• CC - ACT
- ION ITEM: Adoption of an Ordinance Approving City-Initiated Zoning Code A
- mendment (P2026-0196-ZCA) to Implement Citywide Maximum Parking Ratios fo
- r New Development and Redevelopment Projects.\n\nAgenda: https://culver-c
- ity.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535&G=3B694AEB-5377-43
- 5E-A801-C8AA214B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:
-URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6186&GID=535
- &G=3B694AEB-5377-435E-A801-C8AA214B3575
-END:VEVENT
-BEGIN:VEVENT
 UID:commerce-4660@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261116T180000
 DTEND;TZID=America/Los_Angeles:20261116T200000
 SUMMARY:Commerce: City Council
@@ -1451,7 +1205,7 @@ URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4660&GID=213&G=
 END:VEVENT
 BEGIN:VEVENT
 UID:azusa-clip_id1658@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261116T183000
 DTEND;TZID=America/Los_Angeles:20261116T203000
 SUMMARY:Azusa: City Council Meeting
@@ -1462,22 +1216,18 @@ DESCRIPTION:Join on Teams: https://teams.microsoft.com/meet/26234401256153
  W\, AND VARIANCES FOR THE REDEVELOPMENT OF THE 9.77-ACRE FORMER POWELL EL
  EMENTARY SCHOOL SITE INTO A RESIDENTIAL COMMUNITY WITH 128 UNITS\, INTERN
  AL STREETS\, PARKING\, OPEN SPACE\, AND OTHER ASSOCIATED IMPROVEMENTS…\
- n\n• 2) Adopt Resolution No. C70 to approve General Plan Amendment No. 
- GPA-2025-01 to redesignate the Delaney Square property from Institutional
- /School to Medium Density Residential (RM)\, consistent with the proposed
-  development plan and Final EIR\;\n\n• 3) Introduce an Ordinance to ado
- pt Zone Change No. Z-2025-01 to rezone the property from Institutional/Sc
- hool (INS) to Neighborhood General 3 - Medium (NG3-MED)\, consistent with
-  the proposed development plan and Final EIR\; and\n\nAgenda: https://azu
- sa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658\nMore: https://pe
- oplesvisionzero.org/urbanist-watch
+ n\n• 3) Introduce an Ordinance to adopt Zone Change No. Z-2025-01 to re
+ zone the property from Institutional/School (INS) to Neighborhood General
+  3 - Medium (NG3-MED)\, consistent with the proposed development plan and
+  Final EIR\; and\n\nAgenda: https://azusa.granicus.com/AgendaViewer.php?v
+ iew_id=2&clip_id=1658\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:https://teams.microsoft.com/meet/2623440125615345?p=BfcBPMZ4P1DJE
  4VpAb
 URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3132@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261116T190000
 DTEND;TZID=America/Los_Angeles:20261116T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -1509,24 +1259,8 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 BEGIN:VEVENT
-UID:vernon-519@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261117T090000
-DTEND;TZID=America/Los_Angeles:20261117T110000
-SUMMARY:Vernon: Regular City Council Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …3 4. 
- Notice of Public Hearing - Proof of Publication Combine item's attachment
- s into one PDF and view 13. Zoning Code Amendments – Data Center Uses R
- ecommendation:\n\nAgenda: https://cityofvernon.primegov.com/Portal/Meetin
- g?meetingTemplateId=2840\nMore: https://peoplesvisionzero.org/urbanist-wa
- tch
-LOCATION:4305 S. Santa Fe Avenue\, Vernon\, California
-URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=284
- 0
-END:VEVENT
-BEGIN:VEVENT
 UID:inglewood-4671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T130000
 DTEND;TZID=America/Los_Angeles:20261117T150000
 SUMMARY:Inglewood: 11-17-2026 CITY COUNCIL
@@ -1546,7 +1280,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Burbank: City Council Meeting
@@ -1564,100 +1298,50 @@ LOCATION:275 East Olive Avenue / https://burbankca.zoom.us/j/82441256228?p
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
 END:VEVENT
 BEGIN:VEVENT
-UID:longbeach-7017@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261117T163000
-DTEND;TZID=America/Los_Angeles:20261117T183000
-SUMMARY:City of Long Beach: City Council Special Meeting - Revised
-DESCRIPTION:Join on Zoom: https://longbeach-gov.zoom.us/j/92878731826 · M
- eeting ID 928 7873 1826 · Call in (213) 338-8477\n\nTopics: Housing & tr
- ansit-oriented development\n\n• …orting documentation into the record
- \, conclude the public hearing\, review and determine that the proposed Z
- oning Code Amendment and Local Coastal Program Amendment are exempt from 
- the California Environmental Quality Act (CEQA) pursuant to Section 15061
- (b)(3) (Common Sense Exemption) of the State CEQA Guidelines\, as it…\n
- \n• …EVARD CIVIC CHAMBERS\, 4:30 PM HEARING REMINDER Tuesday\, Decemb
- er 1\, 2026 – Hearing for Consideration of a Zoning Code Amendment and 
- Local Coastal Program Amendment for changes to the Zoning Regulations for
-  the Omnibus Housing Ordinance. (Citywide) ANNOUNCEMENTS ADJOURNMENT Page
-  14 of 17\n\nAgenda: https://longbeach.primegov.com/Portal/Meeting?meetin
- gTemplateId=37576\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/92878731
- 826
-URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37576
-END:VEVENT
-BEGIN:VEVENT
-UID:hermosabeach-ea2a02b8-5c5@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261117T170000
-DTEND;TZID=America/Los_Angeles:20261117T190000
-SUMMARY:Hermosa Beach: Planning Commission
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82539742028?pwd=OUNTRD
- Nvd2I6TzBpTDIjc2x6bGFwdz09 · Meeting ID 825 3974 2028 · Passcode 207860
-  · Call in (253) 974-2028\n\nTopics: Housing & transit-oriented developm
- ent\n\n• Receive and file a presentation on the Comprehensive Zoning Co
- de Update\; and\n\nAgenda: https://pub-hermosabeach.escribemeetings.com/M
- eetingsCalendarView.aspx/Meeting?Id=ea2a02b8-5c57-4b04-99c0-cd4d18f35467\
- nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chambers\, 1315 Valley Drive\, Hermosa Beach\, CA 90254 /
-  https://us02web.zoom.us/j/82539742028?pwd=OUNTRDNvd2I6TzBpTDIjc2x6bGFwdz
- 09
-URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
- /Meeting?Id=ea2a02b8-5c57-4b04-99c0-cd4d18f35467
-END:VEVENT
-BEGIN:VEVENT
 UID:torrance-550@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Torrance: City Council Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Planning
-  Commission and Community Development - Conduct Public Hearing to Conside
- r Proposed Focused General Plan Amendment for Land Use Element\, Safety E
- lement and Community Resources Element to Address Consistency with the 20
- 22 Housing Element and Compliance with Recent State Legislation\, Adopt a
-  Negative Declaration…\n\n• …lan Land Use Element\, Safety Element 
- and Community Resources Element to address consistency with the 2022 Hous
- ing Element and compliance with recent State legislation. Agenda Item 9A 
- (Limited Distribution) Agenda Item 9A - Supplemental Material Presentatio
- n - Torrance GPA City Council Hearing Agenda Item 9A - Public Co…\n\nAg
- enda: https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=27
- 54\nMore: https://peoplesvisionzero.org/urbanist-watch
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …for L
+ and Use Element\, Safety Element and Community Resources Element to Addre
+ ss Consistency with the 2022 Housing Element and Compliance with Recent S
+ tate Legislation\, Adopt a Negative Declaration Pursuant to CEQA\, and Ad
+ opt RESOLUTION Amending General Plan. Expenditure: None.\n\n• …lan La
+ nd Use Element\, Safety Element and Community Resources Element to addres
+ s consistency with the 2022 Housing Element and compliance with recent St
+ ate legislation. Agenda Item 9A (Limited Distribution) Agenda Item 9A - S
+ upplemental Material Presentation - Torrance GPA City Council Hearing Age
+ nda Item 9A - Public Co…\n\nAgenda: https://torranceca.primegov.com/Por
+ tal/Meeting?meetingTemplateId=2754\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
 LOCATION:LeRoy J. Jackson Council Chamber
 URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2754
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1327@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Norwalk: City Council Regular Meeting
 DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/84988537476\n\nTopics:
-  Housing & transit-oriented development\n\n• ORDINANCE NO. 26-1770 – 
- ZONING TEXT AMENDMENT NO. 2026-04 AMENDING TITLE 17 (ZONING) OF THE NORWA
- LK MUNICIPAL CODE AMENDING TITLE 17 OF THE NORWALK MUNICIPAL CODE (NMC) A
- S IT PERTAINS TO ACCESSORY DWELLING UNITS\, LOW BARRIER NAVIGATION CENTER
- S\, AND SPECIAL NEEDS HOUSING\n\n• …MENDMENT NO. 2026-04 AMENDING TIT
- LE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE AS IT PERTAINS TO ACCESSORY 
- DWELLING UNITS\, LOW BARRIER NAVIGATION CENTERS\, AND SPECIAL NEEDS HOUSI
- NG. Staff Report Background Doc 26-1770 - Zoning Text Amendment 2026-04 T
- itle 17 View Item Details 6.\n\n• …ARTICLE V - OBJECTIVE DESIGN STAND
- ARDS TO TITLE 17 (“ZONING”) OF THE NORWALK MUNICIPAL CODE TO IMPLEMEN
- T HOUSING ELEMENT PROGRAM 3.3 BY ESTABLISHING OBJECTIVE DESIGN STANDARDS 
- FOR ATTACHED MULTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENTS\n\n• 
- …17.03.400 THROUGH 17.03.470 TO TITLE 17 (“ZONING”) OF THE NORWALK 
- MUNICIPAL CODE RELATED TO IMPLEMENTING HOUSING ELEMENT PROGRAM 3.3 AND ES
- TABLISHING OBJECTIVE DESIGN STANDARDS FOR QUALIFYING ATTACHED MULTI-FAMIL
- Y AND TOWNHOME RESIDENTIAL DEVELOPMENT. Staff Report Background Doc Ordin
- ance No. 26-1771 View Item Details…\n\nAgenda: https://norwalk.primegov
- .com/Portal/Meeting?meetingTemplateId=7885\nMore: https://peoplesvisionze
- ro.org/urbanist-watch
+  Housing & transit-oriented development\n\n• …ARTICLE V - OBJECTIVE D
+ ESIGN STANDARDS TO TITLE 17 (“ZONING”) OF THE NORWALK MUNICIPAL CODE 
+ TO IMPLEMENT HOUSING ELEMENT PROGRAM 3.3 BY ESTABLISHING OBJECTIVE DESIGN
+  STANDARDS FOR ATTACHED MULTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENT
+ S\n\n• …17.03.400 THROUGH 17.03.470 TO TITLE 17 (“ZONING”) OF THE
+  NORWALK MUNICIPAL CODE RELATED TO IMPLEMENTING HOUSING ELEMENT PROGRAM 3
+ .3 AND ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR QUALIFYING ATTACHED MU
+ LTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENT. Staff Report Background 
+ Doc Ordinance No. 26-1771 View Item Details…\n\nAgenda: https://norwalk
+ .primegov.com/Portal/Meeting?meetingTemplateId=7885\nMore: https://people
+ svisionzero.org/urbanist-watch
 LOCATION:https://us06web.zoom.us/j/84988537476
 URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1496@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T173000
 DTEND;TZID=America/Los_Angeles:20261117T193000
 SUMMARY:Santa Monica: City Council
@@ -1665,42 +1349,30 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/97882903006 · Meeting ID 978
  8290 3006 · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented
   development\, Parking\, Street safety & redesign\n\n• 2. Award RFP #47
  5 to Arcadis\, Inc. for technology solutions for Smart Curb Management fo
- r the Public Works Department\;\n\n• …and Negotiate the Potential Dis
- position and Development of the City-Owned Properties at 1636 5th Street 
- (Parking Lot 29)\; 1636 5th Street (Apple Building)\; and the Kiss And Ri
- de/Expo Terminus Lot Recommended Action Staff recommends that the City Co
- uncil:\n\n• …aring a Local Emergency on Homelessness. 4.O. Authorizat
- ion to Accept Grant from the California Office of Traffic Safety for the 
- Selective Traffic Enforcement Program for the Police Department - New Ite
- m Received. 11/12/2026 Recommended Action Staff recommends that the City 
- Council:\n\n• 2. Authorize the City Manager to accept a Selective Traff
- ic Enforcement Program (“STEP”) grant awarded in the amount of $257\,
- 500 from the California Office of Traffic Safety for the Police Departmen
- t and to accept all grant renewals\;\n\n• …to License Agreements for 
- Upcoming Major Events\, including MERMATES USA LLC (Brazil House) for the
-  use of Parking Lot 4 South Overflow Lot and CESKÁ OLYMPIJSKÁ A.S. (Cze
- ch Republic House) for use of the Miles Playhouse\, Reed Park and Joslyn 
- Hall during the LA28 Summer Olympic Games - New Item Received. 11/12/2026
-  City…\n\n• 2. Authorize the City Manager to negotiate and execute a 
- license agreement with MERMATES USA LLC in connection with the use of Par
- king Lot 4 South Overflow Lot during the 2028 Summer Olympic Games from J
- une 13 through August 21\, 2028\, and\n\n• …ations and Refinements to
-  the Santa Monica Municipal Code Concerning the Procedures for Amendments
-  to the Zoning Ordinance and Map and Other Procedural Clarifications Purs
- uant to City Council Direction on September 22\, 2026 Recommended Action 
- Staff recommends that the City Council:\n\n• …EXPO Line serve City Ha
- ll. Parking is available on Main Street\, on Olympic Drive\, and in the C
- ivic Center Parking Structure (validation free). City of Santa Monica Gen
- erated: 11/18/2026 3:07 PM Page 15\n\nAgenda: https://santamonicacityca.i
- qm2.com/Citizens/Detail_Meeting.aspx?ID=1496\nMore: https://peoplesvision
- zero.org/urbanist-watch
+ r the Public Works Department\;\n\n• …aring a Local Emergency on Home
+ lessness. 4.O. Authorization to Accept Grant from the California Office o
+ f Traffic Safety for the Selective Traffic Enforcement Program for the Po
+ lice Department - New Item Received. 11/12/2026 Recommended Action Staff 
+ recommends that the City Council:\n\n• 2. Authorize the City Manager to
+  accept a Selective Traffic Enforcement Program (“STEP”) grant awarde
+ d in the amount of $257\,500 from the California Office of Traffic Safety
+  for the Police Department and to accept all grant renewals\;\n\n• …a
+ tions and Refinements to the Santa Monica Municipal Code Concerning the P
+ rocedures for Amendments to the Zoning Ordinance and Map and Other Proced
+ ural Clarifications Pursuant to City Council Direction on September 22\, 
+ 2026 Recommended Action Staff recommends that the City Council:\n\n• 
+ …EXPO Line serve City Hall. Parking is available on Main Street\, on Ol
+ ympic Drive\, and in the Civic Center Parking Structure (validation free)
+ . City of Santa Monica Generated: 11/18/2026 3:07 PM Page 15\n\nAgenda: h
+ ttps://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1496\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:https://zoom.us/j/97882903006
 URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=149
  6
 END:VEVENT
 BEGIN:VEVENT
 UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -1717,29 +1389,8 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2211&GID=
  220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1
 END:VEVENT
 BEGIN:VEVENT
-UID:palosverdesestates-clip_id2353@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261117T180000
-DTEND;TZID=America/Los_Angeles:20261117T200000
-SUMMARY:Palos Verdes Estates: Planning Commission Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …e ado
- pting Zoning Text Amendment to amend the Palos Verdes Estates Municipal C
- ode Chapter 18.45 Accessory Dwelling Units regarding Accessory Dwelling U
- nits (ADU) and Junior Accessory Units (JADU) to comply with recent change
- s in states law and finding the action to be statutorily exempt from CEQA
-  under Section 21080.17…\n\n• …adopt the proposed Ordinance No. 774
-  amending Palos Verdes Estates Municipal Code Chapter 18.45 Accessory Dwe
- lling Units regarding accessory dwelling units (ADUs) and junior accessor
- y dwelling units (JADUs) to comply with recent changes in state law and f
- ind that the adoption of the proposed ordinance is statutorily ex…\n\nA
- genda: https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=
- 2353\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:340 Palos Verdes Drive
-URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2353
-END:VEVENT
-BEGIN:VEVENT
 UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Redondo Beach: City Council
@@ -1759,7 +1410,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-427@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Lynwood: City Council Special Meeting Agendas(PDF)
@@ -1780,7 +1431,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11172026-427
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -1805,25 +1456,8 @@ LOCATION:https://glendaleca.zoomgov.com/j/1659278910
 URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
 END:VEVENT
 BEGIN:VEVENT
-UID:rollinghills-811@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261117T183000
-DTEND;TZID=America/Los_Angeles:20261117T203000
-SUMMARY:Rolling Hills: Planning Commission Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …derat
- ion of an Ordinance amending Chapter 17.28 of the Rolling Hills Municipal
-  Code relating to Accessory Dwelling Units and Junior Accessory Dwelling 
- Units\, and finding the action to be statutorily exempt from CEQA under P
- ublic Resources Code § 21080.17. RECOMMENDATION: Staff recommends that t
- he Planning Commission ad…\n\nAgenda: https://rollinghillsca.portal.civ
- icclerk.com/event/811/files\nMore: https://peoplesvisionzero.org/urbanist
- -watch
-LOCATION:2 Portuguese Bend Road\, Rolling Hills
-URL:https://rollinghillsca.portal.civicclerk.com/event/811/files
-END:VEVENT
-BEGIN:VEVENT
 UID:covina-a66e2738-b7a@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:Covina: Regular City Council Joint Meeting
@@ -1856,7 +1490,7 @@ URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:diamondbar-1368@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:Diamond Bar: City Council Meeting
@@ -1865,11 +1499,11 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 7. PUBLI
  rmit\, Tentative Tract Map (TTM) No. 84946\, Development Review and Devel
  opment Agreement for the 1400 Montefino Project\, located at 1400 Montefi
  no Avenue\, Diamond Bar\, California (APN: 8293-044-015 and 8293-044-016)
-  - Planning Case No. PL2025…\n\n• …ding and adoption at the Decembe
- r 1\, 2026 City Council meeting. • Adopt Resolution No. 2026-35: Approv
- ing General Plan Amendment to change the existing land use designation fr
- om General Commercial (C) to Medium High Residential (RMH). • Approve f
- or first reading by title only\, waive full reading of Ordinance No. 07 (
+  - Planning Case No. PL2025…\n\n• …(RMH). • Approve for first rea
+ ding by title only\, waive full reading of Ordinance No. 07 (2026) adopti
+ ng Zone Change to change the existing zoning from Commercial Office (CO) 
+ to Medium High Residential Planned Development Overlay (RMH-PD)\, and sch
+ edule the Second Reading for December 1\, 2026. • Adopt Resolution No. 
  20…\n\nAgenda: https://diamondbarca.portal.civicclerk.com/event/1368/fi
  les\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\, 
@@ -1878,7 +1512,7 @@ URL:https://diamondbarca.portal.civicclerk.com/event/1368/files
 END:VEVENT
 BEGIN:VEVENT
 UID:sangabriel-1593@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:San Gabriel: AGENDA 11/17/2026 - AMENDED 11/13/2026
@@ -1897,7 +1531,7 @@ URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11172026-1593
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-176@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T190000
 DTEND;TZID=America/Los_Angeles:20261117T210000
 SUMMARY:Temple City: City Council
@@ -1918,37 +1552,35 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176
 END:VEVENT
 BEGIN:VEVENT
 UID:sandimas-1058@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T093000
 DTEND;TZID=America/Los_Angeles:20261118T113000
 SUMMARY:San Dimas: Traffic Safety Committee Meeting
-DESCRIPTION:Topics: Parking\, Street safety & redesign\, Transit & bus lan
- es\n\n• …ancel Subscribe Success You will now receive updates related
-  to this item Close Hide Video Show Video --> TRAFFIC SAFETY COMMITTEE ME
- ETING AGENDA WEDNESDAY NOVEMBER 18\, 2026 9:30 AM SAN DIMAS COUNCIL CHAMB
- ER CONFERENCE ROOM 245 EAST BONITA AVENUE\n\n• PLEASE NOTE: Traffic Saf
- ety Committee is an Advisory Committee which is open to the public. In or
- der to conduct the meeting effectively and fairly\, participants will be 
- given an opportunity to discuss their concerns within a 3-minute time all
- otment. This timing has been instituted to ensure everyone wishing to spe
- ak ha…\n\n• 11-26-01 Gladstone and Walnut and review current speed li
- mit and consider red curb installation\n\n• Request from resident\, req
- uest for red curb and to review current speed limit 11-26-02 Calle Alto L
- ine of Sight Concern GOGOV Request\n\n• Request from resident\, to revi
- ew a line of sight concern at 1780 Calle Alto 11-26-03 Line of Sight Conc
- ern at Lodi Creek\n\n• Request from resident\, to review a line of sigh
- t concern at Lodi Creek and Foothill Blvd.\n\n• 11-26-05 Review pedestr
- ian signal timing at San Dimas Canyon Road and Bonita Ave\n\n• Request 
- from resident\, to review pedestrian signal timing at San Dimas Canyon Ro
- ad and Bonita Ave\n\nAgenda: https://sandimasca.primegov.com/Portal/Meeti
- ng?meetingTemplateId=6250\nMore: https://peoplesvisionzero.org/urbanist-w
- atch
+DESCRIPTION:Topics: Parking\, Street safety & redesign\n\n• …ancel Sub
+ scribe Success You will now receive updates related to this item Close Hi
+ de Video Show Video --> TRAFFIC SAFETY COMMITTEE MEETING AGENDA WEDNESDAY
+  NOVEMBER 18\, 2026 9:30 AM SAN DIMAS COUNCIL CHAMBER CONFERENCE ROOM 245
+  EAST BONITA AVENUE\n\n• PLEASE NOTE: Traffic Safety Committee is an Ad
+ visory Committee which is open to the public. In order to conduct the mee
+ ting effectively and fairly\, participants will be given an opportunity t
+ o discuss their concerns within a 3-minute time allotment. This timing ha
+ s been instituted to ensure everyone wishing to speak ha…\n\n• 11-26-
+ 01 Gladstone and Walnut and review current speed limit and consider red c
+ urb installation\n\n• Request from resident\, request for red curb and 
+ to review current speed limit 11-26-02 Calle Alto Line of Sight Concern G
+ OGOV Request\n\n• 11-26-05 Review pedestrian signal timing at San Dimas
+  Canyon Road and Bonita Ave\n\n• Request from resident\, to review pede
+ strian signal timing at San Dimas Canyon Road and Bonita Ave\n\n• 11-26
+ -06 Review and consider a loading zone at Lone Hill Park\n\n• Request f
+ rom resident\, consider adding a loading zone area at Lone Hill Park\n\nA
+ genda: https://sandimasca.primegov.com/Portal/Meeting?meetingTemplateId=6
+ 250\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:10 Valley Center Ave
 URL:https://sandimasca.primegov.com/Portal/Meeting?meetingTemplateId=6250
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3550@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T110000
 DTEND;TZID=America/Los_Angeles:20261118T130000
 SUMMARY:LA Metro: Planning and Programming Committee
@@ -1972,7 +1604,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3550&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T150000
 DTEND;TZID=America/Los_Angeles:20261118T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -1991,7 +1623,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T160000
 DTEND;TZID=America/Los_Angeles:20261118T180000
 SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
@@ -2043,7 +1675,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1438@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:El Monte: City Council Regular Meeting for November 18\, 2026
@@ -2082,49 +1714,8 @@ LOCATION:2026 11333 Valley Boulevard / https://zoom.us/j/89596408208
 URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438
 END:VEVENT
 BEGIN:VEVENT
-UID:irwindale-1288@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261118T180000
-DTEND;TZID=America/Los_Angeles:20261118T200000
-SUMMARY:Irwindale: Planning Commission
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81317638249 · Meeting
-  ID 813 1763 8249 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …
- construction or after? Uh it depends on how much space they PALMER requir
- e. It is currently located in a parking lot for the building\, a warehous
- e\, over at the Park at Live Oak Specific Plan. Plans for construction wi
- ll be reviewed by various city departments\, including how they will posi
- tion equipment and where new m…\n\n• …tober 21\, 2026 REGULAR MEETI
- NG PAGE 26 COMMISSIONER This construction area looks like there's not as 
- much parking lot ACOSTA available to use for the maneuvering of vehicles 
- and storage of materials. I'm just concerned that there may be some obstr
- uctions to that traffic on Live Oak. ASSOCIATE PLANNER In regards to that
- …\n\nAgenda: https://irwindaleca.portal.civicclerk.com/event/1288/files
- \nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
- tps://us02web.zoom.us/j/81317638249
-URL:https://irwindaleca.portal.civicclerk.com/event/1288/files
-END:VEVENT
-BEGIN:VEVENT
-UID:sanmarino-1439@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261118T180000
-DTEND;TZID=America/Los_Angeles:20261118T200000
-SUMMARY:San Marino: Adjourned Regular Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• City Man
- ager’s Report and Operational Dashboard November 18\, 2026 Community De
- velopment ADU Permits Issued 6 4 3 2 4 2 3 0 Jul Aug Sept Oct Nov Dec Jan
-  Feb Mar Apr May Jun FY 25-26 FY 26-27 Fiscal Year 25-26 Total: 34 Curren
- t Year-to-Date Total: 12 ADU Applications Submitted 10 6 5 5 2 8 0 Jul Au
- g Sept Oct Nov Dec Jan…\n\nAgenda: https://cityofsanmarino.primegov.com
- /Portal/Meeting?meetingTemplateId=9251\nMore: https://peoplesvisionzero.o
- rg/urbanist-watch
-LOCATION:2200 Huntington Drive
-URL:https://cityofsanmarino.primegov.com/Portal/Meeting?meetingTemplateId=
- 9251
-END:VEVENT
-BEGIN:VEVENT
 UID:southelmonte-665@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:South El Monte: Special Planning Commission Meeting
@@ -2143,7 +1734,7 @@ URL:https://southelmonteca.portal.civicclerk.com/event/665/files
 END:VEVENT
 BEGIN:VEVENT
 UID:montereypark-3093@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Monterey Park: City Council Regular Meeting
@@ -2170,7 +1761,7 @@ URL:https://montereyparkca.portal.civicclerk.com/event/3093/files
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-495@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Westlake Village: City Council
@@ -2187,57 +1778,39 @@ LOCATION:30 31200 Oak Crest Drive / https://us02web.zoom.us/j/82426409976
 URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495
 END:VEVENT
 BEGIN:VEVENT
-UID:ranchopalosverdes-clip_id5095@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261118T184500
-DTEND;TZID=America/Los_Angeles:20261118T204500
-SUMMARY:Rancho Palos Verdes: City Council Meeting
-DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: P
- arking\n\n• …uthorize waiving the following fees totaling $2\,727: a.
-  Special Event Permit fee of $257\, b. Civic Center parking lot fee of $4
- 23\, c. Point Vicente Interpretive Center (PVIC) parking fee of $423\, d.
-  PVIC lawn fee of $1\,624 at $203 per hour for 8 hours\; and\, 3) Approve
-  a Revenue appropriation of donated proceeds resulti…\n\nAgenda: https:
- //rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095\nMore: https:/
- /peoplesvisionzero.org/urbanist-watch
-LOCATION:https://rpvca.zoom.us/j/81973489719
-URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095
-END:VEVENT
-BEGIN:VEVENT
 UID:baldwinpark-569@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting
 DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
- \nTopics: Housing & transit-oriented development\n\n• …tative Tract M
- ap (TTM 85185) to combine five existing lots and subdivide them for condo
- minium purposes\, a General Plan Amendment (GPA 26-01) to change the land
-  use from Single-Family Residential to Multi-Family Residential\, a Zone 
- Change (Z 26-01) to change the zoning classification for the subject prop
- erty from Single…\n\n• …he criteria defined in Section 15183 of the
-  CEQA Guidelines\, wherein projects which are consistent with a Community
-  Plan\, General Plan\, or Zoning for which an environmental impact report
-  (EIR) has been certified shall not require additional environmental revi
- ew\, except as might be necessary to examine whether there are…\n\n• 
- …. Adopt Resolution No. 2026-033 APPROVING THE PROJECT FOR THE CONSTRUC
- TION OF 13 FOR-SALE TOWNHOME UNITS\, GENERAL PLAN AMENDMENT TO CHANGE THE
-  LAND USE DESIGNATION FROM SINGLE FAMILY RESIDENTIAL TO MULTIPLE FAMILY R
- ESIDENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FROM SINGLE-FAMILY RESIDE
- NTIAL (R-1) TO HIGH-DENSITY RESID…\n\n• 4. Adopt Resolution No. 2026-
- 034 AMENDING THE LAND USE DESIGNATION IN THE GENERAL PLAN FROM SINGLE FAM
- ILY RESIDENTIAL TO MULTI-FAMILY RESIDENTIAL FOR THE PROPERTY LOCATED AT 1
- 2769-12779 TORCH STREET\, ASSESSOR PARCEL NOS. 8550-020-079\, 8550-020-08
- 8\, 8550-020-089\, 8550-020-080\, AND 8550-020-081.\n\nAgenda: https://ba
- ldwinparkca.portal.civicclerk.com/event/569/files\nMore: https://peoplesv
- isionzero.org/urbanist-watch
+ \nTopics: Housing & transit-oriented development\n\n• …m purposes\, a
+  General Plan Amendment (GPA 26-01) to change the land use from Single-Fa
+ mily Residential to Multi-Family Residential\, a Zone Change (Z 26-01) to
+  change the zoning classification for the subject property from Single- F
+ amily Residential (R-1) to High Density Multi-Family Residential (R-3)\, 
+ and architectural…\n\n• …he criteria defined in Section 15183 of th
+ e CEQA Guidelines\, wherein projects which are consistent with a Communit
+ y Plan\, General Plan\, or Zoning for which an environmental impact repor
+ t (EIR) has been certified shall not require additional environmental rev
+ iew\, except as might be necessary to examine whether there are…\n\n•
+  …DMENT TO CHANGE THE LAND USE DESIGNATION FROM SINGLE FAMILY RESIDENTI
+ AL TO MULTIPLE FAMILY RESIDENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FR
+ OM SINGLE-FAMILY RESIDENTIAL (R-1) TO HIGH-DENSITY RESIDENTIAL (R-3)\, A 
+ TENTATIVE TRACT MAP APPLICATION\, AND A DESIGN REVIEW APPLICATION\n\n• 
+ 4. Adopt Resolution No. 2026-034 AMENDING THE LAND USE DESIGNATION IN THE
+  GENERAL PLAN FROM SINGLE FAMILY RESIDENTIAL TO MULTI-FAMILY RESIDENTIAL 
+ FOR THE PROPERTY LOCATED AT 12769-12779 TORCH STREET\, ASSESSOR PARCEL NO
+ S. 8550-020-079\, 8550-020-088\, 8550-020-089\, 8550-020-080\, AND 8550-0
+ 20-081.\n\nAgenda: https://baldwinparkca.portal.civicclerk.com/event/569/
+ files\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:5121 Lante Street\, Valley County Water District\, Baldwin Park /
   https://baldwinparkca.zoomgov.com/j/1654054143
 URL:https://baldwinparkca.portal.civicclerk.com/event/569/files
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Pomona: Planning Commission
@@ -2256,7 +1829,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -2271,7 +1844,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3553@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T110000
 DTEND;TZID=America/Los_Angeles:20261119T130000
 SUMMARY:LA Metro: Executive Management Committee
@@ -2294,7 +1867,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3553&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3554@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T130000
 DTEND;TZID=America/Los_Angeles:20261119T150000
 SUMMARY:LA Metro: Operations\, Safety\, and Customer Experience Committee
@@ -2316,7 +1889,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3554&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-497@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T153000
 DTEND;TZID=America/Los_Angeles:20261119T173000
 SUMMARY:Westlake Village: Public Safety Committee
@@ -2329,7 +1902,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -2344,25 +1917,8 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
 END:VEVENT
 BEGIN:VEVENT
-UID:lomita-1661@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261119T180000
-DTEND;TZID=America/Los_Angeles:20261119T200000
-SUMMARY:Lomita: Lomita Planning Commission Special Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ERATI
- ON OF ZONING TEXT AMENDMENT NO. 2026-07 – AN UPDATE TO THE LOMITA MUNIC
- IPAL CODE REGARDING ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLIN
- G UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW Presented by Adrian Fe
- rnandez\, Community and Economic Development Director RECOMMENDED ACTION:
-  Adopt a resolution recomm…\n\nAgenda: https://lomitacity.primegov.com/
- Portal/Meeting?meetingTemplateId=4357\nMore: https://peoplesvisionzero.or
- g/urbanist-watch
-LOCATION:24300 Narbonne Avenue Steve
-URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4357
-END:VEVENT
-BEGIN:VEVENT
 UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T183000
 DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Redondo Beach: Planning Commission
@@ -2382,7 +1938,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261119T190000
 DTEND;TZID=America/Los_Angeles:20261119T210000
 SUMMARY:Claremont: Traffic and Transportation Commission
@@ -2401,59 +1957,43 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2267&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
 DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
  91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Housing & 
- transit-oriented development\, Parking\n\n• …ate operating reserves. 
- The City currently provides solid waste collection services for single-fa
- mily and multi-family properties using carts\, while Athens Services (Ath
- ens)\, under the City’s franchise agreement\, provides commercial and m
- ulti-family collection using metal bins\, as well as all processing and d
- isposal se…\n\n• …ts for mixed (curbside lots with at waste and org
- anics\; serviced weekly least 40% unusable hillside area) Multi-Family 
- – Curbside Square foot of lot* and Up to six 96-gallon carts for mixed 
- waste building size and organics\; serviced weekly Multi-Family – Alley
-  Per dwelling unit Shared mixed waste and organics container…\n\n• Th
- ese properties include single-family residences\, duplexes\, and applicab
- le multi-family properties. Attachment 1 compares current and proposed ra
- tes\, and Attachment 2 illustrates bimonthly bill impacts across property
-  sizes and service categories. Rates for commercial and multi-family prop
- erties served by Athens refle…\n\n• ….01624 $ 0 .01691 [3\,4] Duple
- x Duplex $ 145.38 $ 155.26 $ 165.82 $ 177.10 $ 189.14 $ 202.00 $ 215.74 [
- 1] Multi-Family Residential with Curbside Container Collection Square foo
- t of lot area and $ 0 .01660 $ 0 .01728 $ 0 .01799 $ 0 .01873 $ 0 .01950 
- $ 0 .02030 $ 0 .02113 [4] Multi-Family Residential with Alley Container
- …\n\n• DRAFT Proposed Monthly Commercial Refuse Collection Rates (Ser
- viced by Franchise Hauler) Commercial & Multi-Family Existing Rate Propos
- ed Rate Proposed Rate Proposed Rate Proposed Rate Proposed Rate Proposed 
- Rate Fee Unit Type Service Effective Effective Effective Effective Effect
- ive Effective Effective (Per) July 1\, 2…\n\n• ….26 $11.21 $422.60 
- $16.60 $845.20 $33.20 Overall Bimonthly Increase $29.45 $61.16 $90.60 $18
- 1.20 Table 2: Multi-Family Residential Customer Bimonthly Rate Impacts Re
- sidential Multi-Family Residential Multi-Family Residential Alley Residen
- tial Multi-Family Residential Multi-Family for Curbside for 12\,500 sq. f
- t. per Dup…\n\n• …review process during the coming year. DISCUSSION
-  Approximately 48% of single family residential\, 10% of multifamily resi
- dential\, and 17% of commercial water use in Beverly Hills occurs outdoor
- s. Collectively\, this outdoor use is consistent with the state-wide aver
- age of 40-50% of all water consumption for outdoor lan…\n\n• …of im
- plementation in January 2028 for commercial\, institutional\, and industr
- ial properties and applicable multifamily residential properties with com
- mon areas managed by homeowner’s associations or similar entities. Outr
- each To support implementation of the Nonfunctional Turf Ordinance\, staf
- f will conduct a coordinated…\n\nAgenda: https://beverlyhills.org/Agend
- aCenter/ViewFile/Agenda/_11202026-488\nMore: https://peoplesvisionzero.or
- g/urbanist-watch
+ transit-oriented development\, Parking\n\n• ….01624 $ 0 .01691 [3\,4]
+  Duplex Duplex $ 145.38 $ 155.26 $ 165.82 $ 177.10 $ 189.14 $ 202.00 $ 21
+ 5.74 [1] Multi-Family Residential with Curbside Container Collection Squa
+ re foot of lot area and $ 0 .01660 $ 0 .01728 $ 0 .01799 $ 0 .01873 $ 0 .
+ 01950 $ 0 .02030 $ 0 .02113 [4] Multi-Family Residential with Alley Conta
+ iner…\n\n• ….26 $11.21 $422.60 $16.60 $845.20 $33.20 Overall Bimont
+ hly Increase $29.45 $61.16 $90.60 $181.20 Table 2: Multi-Family Residenti
+ al Customer Bimonthly Rate Impacts Residential Multi-Family Residential M
+ ulti-Family Residential Alley Residential Multi-Family Residential Multi-
+ Family for Curbside for 12\,500 sq. ft. per Dup…\n\n• …review proce
+ ss during the coming year. DISCUSSION Approximately 48% of single family 
+ residential\, 10% of multifamily residential\, and 17% of commercial wate
+ r use in Beverly Hills occurs outdoors. Collectively\, this outdoor use i
+ s consistent with the state-wide average of 40-50% of all water consumpti
+ on for outdoor lan…\n\n• …of implementation in January 2028 for com
+ mercial\, institutional\, and industrial properties and applicable multif
+ amily residential properties with common areas managed by homeowner’s a
+ ssociations or similar entities. Outreach To support implementation of th
+ e Nonfunctional Turf Ordinance\, staff will conduct a coordinated…\n\n
+ • …urf means any Turf that is not Functional Turf\, and includes Turf
+  located within street rights-of-way and parking lots. Potable Water mean
+ s water that is suitable for human consumption. -2- B0785-0001\\3296885v2
+ .doc\n\nAgenda: https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11
+ 202026-488\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:455 N. Rexford Drive Room 280A Beverly Hills\, CA 90210 / https:/
  /zoom.us/j/5161912424
 URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Malibu: PDF
@@ -2467,7 +2007,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
 END:VEVENT
 BEGIN:VEVENT
 UID:irwindale-1267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261123T170000
 DTEND;TZID=America/Los_Angeles:20261123T190000
 SUMMARY:Irwindale: City Council Meeting
@@ -2486,7 +2026,7 @@ URL:https://irwindaleca.portal.civicclerk.com/event/1267/files
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -2503,7 +2043,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T140000
 DTEND;TZID=America/Los_Angeles:20261124T160000
 SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL
@@ -2534,7 +2074,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026
 END:VEVENT
 BEGIN:VEVENT
 UID:santaclarita-64d6cdbe-537@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T180002
 DTEND;TZID=America/Los_Angeles:20261124T200002
 SUMMARY:Santa Clarita: City Council - Regular Meeting
@@ -2553,23 +2093,23 @@ DESCRIPTION:Join on Zoom: https://santaclarita.zoomgov.com/j/1610783536 ·
   Unit (ADU) Ordinance and Santa Clarita Municipal Code (SCMC) amendments 
  exempt from review under the California Environmental Quality Act (CEQA)\
  , pursuant to CEQA Guidelines Section 15061(b)(3)\, the common sense exem
- ption.\n\n• …ON OF PRIVATE OUTDOOR SPACE\; AS WELL AS ADDING SECTION 
- 17.60 TO IMPLEMENT REGULATIONS GOVERNING ACCESSORY DWELLING UNITS.” 11.
-  NEW BUSINESS 11.1 Fiscal Year 2026-2027 Mid-Year Budget Amendments 1. FI
- SCAL YEAR 2026-2027 MID-YEAR BUDGET AMENDMENTS.pdf\n\n• Amendments to t
- he Santa Clarita Municipal Code Regarding E-Bikes and E-Motorcycles\n\n
- • 1. Santa Clarita Municipal Code Amendments for E-Bike and E-Motorcycl
- e Regulations.pdf 2. 11-24-26 Ordinance - Chapter 12.98.pdf\n\n• City C
- ouncil consider introducing an ordinance adding Chapter 12.98 to the Sant
- a Clarita Municipal Code to establish regulations and administrative fine
- s for unsafe e-bike operation and illegal use of off-highway electric mot
- orcycles. RECOMMENDED ACTION:\n\n• …THE SANTA CLARITA MUNICIPAL CODE 
- TO ESTABLISH ADMINISTRATIVE CITATIONS AND FINES FOR UNSAFE OPERATION OF E
- -BIKES AND FOR ILLEGAL USE OF OFF-HIGHWAY ELECTRIC MOTORCYCLES. ” 12.11
-  Purchase of One Passenger Van for Recreation 1. Purchase of One Passenge
- r Van for Recreation.pdf\n\nAgenda: https://pub-santaclarita.escribemeeti
- ngs.com/MeetingsCalendarView.aspx/Meeting?Id=64d6cdbe-5376-4117-a238-327d
- 7055dcee\nMore: https://peoplesvisionzero.org/urbanist-watch
+ ption.\n\n• Amendments to the Santa Clarita Municipal Code Regarding E-
+ Bikes and E-Motorcycles\n\n• 1. Santa Clarita Municipal Code Amendments
+  for E-Bike and E-Motorcycle Regulations.pdf 2. 11-24-26 Ordinance - Chap
+ ter 12.98.pdf\n\n• City Council consider introducing an ordinance addin
+ g Chapter 12.98 to the Santa Clarita Municipal Code to establish regulati
+ ons and administrative fines for unsafe e-bike operation and illegal use 
+ of off-highway electric motorcycles. RECOMMENDED ACTION:\n\n• …THE SA
+ NTA CLARITA MUNICIPAL CODE TO ESTABLISH ADMINISTRATIVE CITATIONS AND FINE
+ S FOR UNSAFE OPERATION OF E-BIKES AND FOR ILLEGAL USE OF OFF-HIGHWAY ELEC
+ TRIC MOTORCYCLES. ” 12.11 Purchase of One Passenger Van for Recreation 
+ 1. Purchase of One Passenger Van for Recreation.pdf\n\n• …olution No 
+ 91-194.pdf 1. Check Register No. 24-2026.pdf 2. Memo - Check Register No.
+  24.pdf 1. MC26-130 - ADU Ordinance and SCMC Amendments.pdf 2. CC Public 
+ Notice.pdf 3. Ordinance Update.pdf 4. SCMC Amendments- Clean Version.pdf 
+ 5. Notice of Exemption.pdf\n\nAgenda: https://pub-santaclarita.escribemee
+ tings.com/MeetingsCalendarView.aspx/Meeting?Id=64d6cdbe-5376-4117-a238-32
+ 7d7055dcee\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:City Council Chambers\, 23920 Valencia Blvd.\, Santa Clarita\, CA
   91355 / https://santaclarita.zoomgov.com/j/1610783536
 URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
@@ -2577,7 +2117,7 @@ URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:southpasadena-event_id391@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T181000
 DTEND;TZID=America/Los_Angeles:20261124T201000
 SUMMARY:South Pasadena: Regular City Council
@@ -2600,46 +2140,19 @@ URL:https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id
  =391
 END:VEVENT
 BEGIN:VEVENT
-UID:palosverdesestates-clip_id2354@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261124T183000
-DTEND;TZID=America/Los_Angeles:20261124T203000
-SUMMARY:Palos Verdes Estates: Regular City Council Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85399749482 · Meeting
-  ID 853 9974 9482 · Call in (669) 900-9128\n\nTopics: Housing & transit-
- oriented development\n\n• …NG ZONING TEXT AMENDMENT (ZTA-003-26) TO A
- MEND PLOS VERDES ESTATES MUNICIPAL CODE CHAPTER 18.45 ACCESSORY DWELLING 
- UNITS REGARDING ACCESSORY DWELLING UNITS (ADU) AND JUNIOR ACCESSORY DWELL
- ING UNITS (JADU) TO COMPLY WITH RECENT CHANGES IN STATE LAW AND FINDING T
- HE ACTION TO BE SATISFACTORILY EXEMPT FROM CEQA UNDER SECTI…\n\n• …
- OF THE CITY OF PALOS VERDES ESTATES AMENDING PALOS VERDES ESTATES MUNICIP
- AL CODE CHAPTER 18.45 (ACCESSORY DWELLING UNITS) REGARDING ACCESSORY DWEL
- LING UNITS (ADU) AND JUNIOR ACCESSORY DWELLING UNITS (JADU) AND FINDING T
- HE ORDINANCE TO BE EXEMPT FROM CEQA." AND b. Find that the adoption of th
- e proposed ordinances are st…\n\nAgenda: https://pvestates.granicus.com
- /AgendaViewer.php?view_id=1&clip_id=2354\nMore: https://peoplesvisionzero
- .org/urbanist-watch
-LOCATION:340 Palos Verdes Drive / https://us02web.zoom.us/j/85399749482
-URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2354
-END:VEVENT
-BEGIN:VEVENT
 UID:claremont-2255@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T183000
 DTEND;TZID=America/Los_Angeles:20261124T203000
 SUMMARY:Claremont: City Council
 DESCRIPTION:Join on Zoom: https://zoom.us/j/256208090 · Meeting ID 256 20
-  8090 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\, Tra
- nsit & bus lanes\n\n• …2026 General Municipal Election Districts 2\, 
- 3\, and 4 Appointment of a Mayor and Mayor Pro Tem/Vice Mayor A Line Upda
- te by Habib Balian\, CEO\, Metro Gold Lind Foothill Extension Constructio
- n Authority Resolution Approving the City Warrant Register Dated December
-  3\, 2026 Draft Minutes of the November 24\, 2026 Regular Cit…\n\n• A
- WARD OF CONTRACT TO LCR EARTHWORK AND ENGINEERING CORPORATION AND AGREEME
- NT WITH EGIS GROUP FOR THE CLAREMONT BOULEVARD COMPLETE STREETS IMPROVEME
- NT PROJECT (FUNDING SOURCE: STATE GAS TAX)\n\nAgenda: https://claremontca
- .legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453&G=FC08F05C-69D9-462D-
- A515-E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist-watch
+  8090 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\n\n
+ • AWARD OF CONTRACT TO LCR EARTHWORK AND ENGINEERING CORPORATION AND AG
+ REEMENT WITH EGIS GROUP FOR THE CLAREMONT BOULEVARD COMPLETE STREETS IMPR
+ OVEMENT PROJECT (FUNDING SOURCE: STATE GAS TAX)\n\nAgenda: https://clarem
+ ontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453&G=FC08F05C-69D9-
+ 462D-A515-E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist-watc
+ h
 LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
  ps://zoom.us/j/256208090
 URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453
@@ -2647,41 +2160,37 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1664@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261124T190000
 DTEND;TZID=America/Los_Angeles:20261124T210000
 SUMMARY:Alhambra: Design Review Board
 DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\, Street safety & redesign\n\n• …plication for the 
- demolition of an existing 1-story commercial structure and the expansion 
- of an existing parking lot and fuel facility located on the same property
- \, which is occupied by the business known as “Costco Wholesale.” Rec
- ommended Action: APPROVE - The proposed project is approved without condi
- tions.\n\n• …ion for the new construction of a 1\,200 SF\, 2-story se
- cond dwelling unit and new detached 800 SF\, 1-story ADU located in the r
- ear of an existing residential property. Recommended Action: APPROVE WITH
-  CONDITIONS - The proposed project is approved with the following Conditi
- ons of Approval:\n\n• 5. Project Type: Expansion of Existing Parking Lo
- t and Fuel Facility 6. Zoning: CMU - Commercial Mixed Use\n\n• …ROANP
-  GNIKROANP GNIKROANP GNIKROANP NAV PNAORKING GNIKROANP VAN VAN C DAP .F.S
-  124\,5 LOADING DOCK STRIPED CROSSWALK RECEIVING FIRE RISERS STORAGE FOOD
-  SERVICE E C N A R NT E TIRE CENTER EUNEVA SSERPYC EUNEVA MLAP 23 19 16 1
- 0 COMPACTOR STORAGE FREEZER ELECTRICAL ROOM ( ELECTRICAL SERVICE PANEL) M
- ACHINE ROOM 26 5 GAS MET…\n\n• …Y GNIOKNRAP PARNKOING GNIOKNRAP PAR
- NKOING GNIOKNRAP NOITUAC CAUTION C DAP .F.S 124\,5 LOADING DOCK STRIPED C
- ROSSWALK RECEIVING FIRE RISERS STORAGE FOOD SERVICE E C N A R NT E TIRE C
- ENTER EUNEVA SSERPYC EUNEVA MLAP COMPACTOR STORAGE FREEZER ELECTRICAL ROO
- M ( ELECTRICAL SERVICE PANEL) MACHINE ROOM GAS METER PRODUCE COOLER…\n\
- nAgenda: https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_1124202
- 6-1664\nMore: https://peoplesvisionzero.org/urbanist-watch
+ lopment\, Parking\, Street safety & redesign\n\n• 5. Project Type: Expa
+ nsion of Existing Parking Lot and Fuel Facility 6. Zoning: CMU - Commerci
+ al Mixed Use\n\n• …d by the business known as “Costco Wholesale.”
+  The proposed parking lot expansion will provide additional parking stall
+ s within the area formerly occupied by the JoAnn retail building. Associa
+ ted site improvements will include the installation of electric vehicle (
+ EV) charging stations\, parking lot light poles\, landsca…\n\n• …RO
+ ANP GNIKROANP GNIKROANP GNIKROANP NAV PNAORKING GNIKROANP VAN VAN C DAP .
+ F.S 124\,5 LOADING DOCK STRIPED CROSSWALK RECEIVING FIRE RISERS STORAGE F
+ OOD SERVICE E C N A R NT E TIRE CENTER EUNEVA SSERPYC EUNEVA MLAP 23 19 1
+ 6 10 COMPACTOR STORAGE FREEZER ELECTRICAL ROOM ( ELECTRICAL SERVICE PANEL
+ ) MACHINE ROOM 26 5 GAS MET…\n\n• …Y GNIOKNRAP PARNKOING GNIOKNRAP 
+ PARNKOING GNIOKNRAP NOITUAC CAUTION C DAP .F.S 124\,5 LOADING DOCK STRIPE
+ D CROSSWALK RECEIVING FIRE RISERS STORAGE FOOD SERVICE E C N A R NT E TIR
+ E CENTER EUNEVA SSERPYC EUNEVA MLAP COMPACTOR STORAGE FREEZER ELECTRICAL 
+ ROOM ( ELECTRICAL SERVICE PANEL) MACHINE ROOM GAS METER PRODUCE COOLER…
+ \n\nAgenda: https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_1124
+ 2026-1664\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:111 South First Street
 URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-event_id3139@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261130T174000
-DTEND;TZID=America/Los_Angeles:20261130T194000
+DTSTAMP:20261202T003231Z
+DTSTART;TZID=America/Los_Angeles:20261201T162100
+DTEND;TZID=America/Los_Angeles:20261201T182100
 SUMMARY:Rancho Palos Verdes: City Council Meeting
 DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
  ike lanes & cycling\, Street safety & redesign\n\n• …ntribution)\, $9
@@ -2696,27 +2205,8 @@ LOCATION:https://rpvca.zoom.us/j/81973489719
 URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3139
 END:VEVENT
 BEGIN:VEVENT
-UID:burbank-event_id9774@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261201T104100
-DTEND;TZID=America/Los_Angeles:20261201T124100
-SUMMARY:Burbank: Landlord Tenant Commission
-DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/83815336927?pwd=cjdU
- N0tFa1AxcERHL3hQSmU3aEl5QT09 · Meeting ID 838 1533 6927 · Passcode 6457
- 47 · Call in (669) 444-9171\n\nTopics: Housing & transit-oriented develo
- pment\n\n• 3. NEW LANDLORD-TENANT FORMS 2026-14 Tenant Form – Commiss
- ioner Nahabedian and Gill Address: 1451 N Catalina St\, Burbank\, CA 9150
- 5 Issue: Mediation regarding the reimbursement of utility charges for the
-  neighbor’s ADU.\n\nAgenda: https://burbank.granicus.com/AgendaViewer.p
- hp?view_id=2&event_id=9774\nMore: https://peoplesvisionzero.org/urbanist-
- watch
-LOCATION:1451 N Catalina St\, Burbank\, CA 91505 / https://burbankca.zoom.
- us/j/83815336927?pwd=cjdUN0tFa1AxcERHL3hQSmU3aEl5QT09
-URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9774
-END:VEVENT
-BEGIN:VEVENT
 UID:torrance-551@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Torrance: City Council Meeting
@@ -2732,35 +2222,26 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2759
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
 DESCRIPTION:Join on Zoom: https://longbeach-gov.zoom.us/j/92878731826 · M
  eeting ID 928 7873 1826 · Call in (213) 338-8477\n\nTopics: Housing & tr
- ansit-oriented development\n\n• Declare ordinance adopting Zoning Code 
- Amendment (ZCA24-004)\, adopting the proposed findings related thereto\, 
- to amend Title 21 of the Long Beach Municipal Code (Zoning Regulations) t
- o implement the Housing Omnibus update which includes (1) adopting a numb
- er of Housing Element Implementation actions\, (2) implementing p…\n\n
- • Declare ordinance to amend Title 22 of the Long Beach Municipal Code 
- (Transitional Zoning Code: Zone in Specified Areas)\, and adopt the propo
- sed findings related thereto\, to implement the Housing Omnibus Package\,
-  read the first time and laid over to the next regular meeting of the Cit
- y Council for final reading\; Office…\n\n• Recommendation to declare 
- ordinance approving a Zoning Code Amendment (ZCA26-003)\, and adopting th
- e proposed findings related thereto\, to amend Long Beach Municipal Code 
- (LBMC) Chapters 21.25 of Title 21 (Zoning) by adding subsections 21.25.90
- 3(D)\, 21.25.903(E) and 21.25.904(H) to establish a local emergency coast
- al de…\n\nAgenda: https://longbeach.primegov.com/Portal/Meeting?meeting
- TemplateId=37725\nMore: https://peoplesvisionzero.org/urbanist-watch
+ ansit-oriented development\n\n• …Code (Zoning Regulations) to impleme
+ nt the Housing Omnibus update which includes (1) adopting a number of Hou
+ sing Element Implementation actions\, (2) implementing provisions from th
+ e City’s 2023 Emergency Declaration of Housing and Homelessness\, (3) s
+ atisfying new State Housing Law requirements\, and (4) changing techni…
+ \n\nAgenda: https://longbeach.primegov.com/Portal/Meeting?meetingTemplate
+ Id=37725\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/92878731
  826
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -2779,7 +2260,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -2797,28 +2278,8 @@ LOCATION:https://cityofcalabasas.zoom.us/webinar/register/WN_mqKIjErJTOmKd
 URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
 END:VEVENT
 BEGIN:VEVENT
-UID:lomita-1656@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261201T180000
-DTEND;TZID=America/Los_Angeles:20261201T200000
-SUMMARY:Lomita: Lomita City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81565553581?pwd=iLx4Rj
- acZZngBr2yvVIig78eO6ZVPr.1 · Meeting ID 815 6555 3581 · Passcode 192195
-  · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented developm
- ent\n\n• 9. PUBLIC HEARINGS a. CONSIDERATION OF URGENCY AND REGULAR ORD
- INANCES RELATED TO ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING
-  UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW Presented by Adrian Fer
- nandez\, Community and Economic Development Director RECOMMENDED ACTION: 
- Waive full reading and adopt by title an…\n\nAgenda: https://lomitacity
- .primegov.com/Portal/Meeting?meetingTemplateId=4326\nMore: https://people
- svisionzero.org/urbanist-watch
-LOCATION:24300 Narbonne Avenue / https://us02web.zoom.us/j/81565553581?pwd
- =iLx4RjacZZngBr2yvVIig78eO6ZVPr.1
-URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4326
-END:VEVENT
-BEGIN:VEVENT
 UID:lynwood-428@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261201T180000
 DTEND;TZID=America/Los_Angeles:20261201T200000
 SUMMARY:Lynwood: City Council
@@ -2841,27 +2302,8 @@ LOCATION:11330 Bullis Road\, Lynwood\, CA 90262 / https://us06web.zoom.us/
 URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428
 END:VEVENT
 BEGIN:VEVENT
-UID:santaclarita-da5c3d27-431@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261201T180028
-DTEND;TZID=America/Los_Angeles:20261201T200028
-SUMMARY:Santa Clarita: Planning Commission Regular Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …posal
-  and mak e a recommendation to the City Council. If approved\, the projec
- t would allow as many as 300 multifamily dwelling units and up to 1.5 mil
- lion square feet of business park uses\, as well as open space\, roads\, 
- landscaping\, and related infrastructure (Project) . The Draft Environmen
- tal Impact Report (EIR) cont…\n\nAgenda: https://pub-santaclarita.escri
- bemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=da5c3d27-4310-4bb2-ad
- 38-29dfb4fa5ae6\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:City Council Chambers\, 23920 Valencia Blvd.\, Santa Clarita\, CA
-  91355
-URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
- /Meeting?Id=da5c3d27-4310-4bb2-ad38-29dfb4fa5ae6
-END:VEVENT
-BEGIN:VEVENT
 UID:diamondbar-1355@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261201T183000
 DTEND;TZID=America/Los_Angeles:20261201T203000
 SUMMARY:Diamond Bar: City Council Meeting
@@ -2879,7 +2321,7 @@ URL:https://diamondbarca.portal.civicclerk.com/event/1355/files
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-181@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261201T190000
 DTEND;TZID=America/Los_Angeles:20261201T210000
 SUMMARY:Temple City: City Council Regular Meeting
@@ -2895,7 +2337,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
@@ -2918,25 +2360,8 @@ LOCATION:
 URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
 END:VEVENT
 BEGIN:VEVENT
-UID:glendale-10873@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261202T170000
-DTEND;TZID=America/Los_Angeles:20261202T190000
-SUMMARY:Glendale: Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …squar
- e-foot (SF) interior\, vacant lot into two parcels to allow the developme
- nt of two new single-family dwelling units in the "R1- I" - (Low Density 
- Residential) Zone\, Floor Area Ratio District I. Both Parcel A and Parcel
-  B will be a 7\,500 square-foot\, regularly shaped\, rectangular lot\, fr
- onting Valley View Road. The…\n\nAgenda: https://glendaleca.primegov.co
- m/Portal/Meeting?meetingTemplateId=41171\nMore: https://peoplesvisionzero
- .org/urbanist-watch
-LOCATION:613 E. Broadway\, 2nd Floor
-URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41171
-END:VEVENT
-BEGIN:VEVENT
 UID:montebello-2029@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T180000
 DTEND;TZID=America/Los_Angeles:20261202T200000
 SUMMARY:Montebello: City Council - Special
@@ -2954,36 +2379,9 @@ LOCATION:1600 W. Beverly Blvd.\, Montebello
 URL:https://montebelloca.portal.civicclerk.com/event/2029/files
 END:VEVENT
 BEGIN:VEVENT
-UID:irwindale-1272@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261202T180000
-DTEND;TZID=America/Los_Angeles:20261202T200000
-SUMMARY:Irwindale: Parks & Recreation Commission Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83373897360 · Meeting
-  ID 833 7389 7360 · Call in (669) 900-6833\n\nTopics: Parking\, Transit 
- & bus lanes\n\n• …driguez advised that it depends on the trip. Trips 
- that do not have an admission fee normally do not have a line\, but more 
- popular trips\, such as those to sporting events\, do. She stated that pe
- ople sometimes arrive very early\, and some call to ask whether anyone is
-  in line\, which also happens at the Senior Center\, whe…\n\n• …sor
- t after staff make their calls and stated that she agreed with the no-sho
- w consequence and with adding a line to initial so that participants are 
- aware of the change. A motion was made by Chair Fraijo\, seconded by Vice
-  Chair Roman\, to amend Item F of the policy (cancellation after the dead
- line/no-shows) by removing…\n\n• companies to place signage on the Ir
- windale Aquatics Center\, Irwindale Community Center\, and add additional
-  signage entering from the parking lot into the Irwindale Community and S
- enior Center breezeway. Attachments: None Page 26 of 26\n\nAgenda: https:
- //irwindaleca.portal.civicclerk.com/event/1272/files\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
- tps://us02web.zoom.us/j/83373897360
-URL:https://irwindaleca.portal.civicclerk.com/event/1272/files
-END:VEVENT
-BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -3006,7 +2404,7 @@ URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
 END:VEVENT
 BEGIN:VEVENT
 UID:montereypark-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Monterey Park: City Council Regular Meeting - Amended
@@ -3024,24 +2422,23 @@ URL:https://montereyparkca.portal.civicclerk.com/event/3082/files
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Westlake Village: City Council (Special Meeting)
 DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
   ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Parking\, Street s
- afety & redesign\n\n• …RVEMENTS SUCH AS INTERIOR REMODELING\, NEW EXT
- ERIOR OPENINGS AND BUILDING FACADES\, NEW FENCE/GATE\, REVISED PARKING LO
- T STRIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKI
- NG GARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MON
- THLY IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department…\n\n• 2
- . LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IMPROVEMENTS PROJECT - AMENDMENT
-  NO. 1 TO THE PROFESSIONAL SERVICES AGREEMENT WITH STANTEC CONSULTING SER
- VICES - Approve Amendment No. 1 to the Professional Services Agreement wi
- th Stantec Consulting Services for professional engineering services for 
- the Lakeview Canyon Road Pe…\n\nAgenda: https://wlv.org/AgendaCenter/Vi
- ewFile/Agenda/_12022026-501\nMore: https://peoplesvisionzero.org/urbanist
- -watch
+ afety & redesign\n\n• …ADES\, NEW FENCE/GATE\, REVISED PARKING LOT ST
+ RIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKING G
+ ARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MONTHLY
+  IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department Report 2. Plann
+ ing Department Report\n\n• 2. LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IM
+ PROVEMENTS PROJECT - AMENDMENT NO. 1 TO THE PROFESSIONAL SERVICES AGREEME
+ NT WITH STANTEC CONSULTING SERVICES - Approve Amendment No. 1 to the Prof
+ essional Services Agreement with Stantec Consulting Services for professi
+ onal engineering services for the Lakeview Canyon Road Pe…\n\nAgenda: h
+ ttps://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501\nMore: https://
+ peoplesvisionzero.org/urbanist-watch
 LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
  eb.zoom.us/j/82426409976
 URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
@@ -3049,7 +2446,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -3074,7 +2471,7 @@ URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-545@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T190000
 DTEND;TZID=America/Los_Angeles:20261202T210000
 SUMMARY:Baldwin Park: City Council Regular Meeting
@@ -3097,7 +2494,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/545/files
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -3110,7 +2507,7 @@ URL:https://lacity.gov/government/subscribe-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3555@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261203T100000
 DTEND;TZID=America/Los_Angeles:20261203T120000
 SUMMARY:LA Metro: Board of Directors - Regular Board Meeting
@@ -3147,7 +2544,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -3171,7 +2568,7 @@ URL:http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.p
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Malibu: PDF
@@ -3185,29 +2582,25 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3133@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Pomona: City Council and Housing Authority
-DESCRIPTION:Topics: Parking\n\n• …a\, CA\, Assessor Parcel Numbers 832
- 7-022-003 and 8327-022-004\, Related to the Construction of an Accessory 
- Parking Lot\, (Council District 3) It is recommended that the City Counci
- l take the following actions: 1) Adopt the following Resolution: RESOLUTI
- ON NO. 2026-112 - A RESOLUTION OF THE CITY COUNCIL OF THE CITY OF POM…\
- n\n• …proval of Appointment to Fill the District 6 Vacancy on the Boa
- rd of Parking Place Commissioners (Vehicle Parking District) It is recomm
- ended that the City Council review the attached application and approve t
- he appointment of Mr. Joseph Mladinov III to serve as the District 6 repr
- esentative on the Board of Parking Pla…\n\nAgenda: https://pomona.legis
- tar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7C284AA-7536-4467-80FE-E
- 5FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanist-watch
+DESCRIPTION:Topics: Parking\n\n• …proval of Appointment to Fill the Di
+ strict 6 Vacancy on the Board of Parking Place Commissioners (Vehicle Par
+ king District) It is recommended that the City Council review the attache
+ d application and approve the appointment of Mr. Joseph Mladinov III to s
+ erve as the District 6 representative on the Board of Parking Pla…\n\nA
+ genda: https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&
+ G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B\nMore: https://peoplesvisionzero.o
+ rg/urbanist-watch
 LOCATION:Council Chambers and Online
 URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council
@@ -3216,18 +2609,14 @@ DESCRIPTION:Join on Zoom: https://longbeach-gov.zoom.us/j/92878731826 · M
  ansit-oriented development\, Street safety & redesign\n\n• Authorize Ci
  ty Manager\, or designee\, to accept the dedication of two easement deeds
   from Long Beach SS Investors LLC\, owner of the property located at 1700
-  Santa Fe Avenue\, for sidewalk dedication purposes\; and\n\n• Recommen
- dation to declare ordinance adopting Zoning Code Amendment (ZCA24-004)\, 
- adopting the proposed findings related thereto\, to amend Title 21 of the
-  Long Beach Municipal Code (Zoning Regulations) to implement the Housing 
- Omnibus update which includes (1) adopting a number of Housing Element Im
- plementation actions\,…\n\n• Recommendation to declare ordinance to a
- mend Title 22 of the Long Beach Municipal Code (Transitional Zoning Code:
-  Zone in Specified Areas)\, and adopt the proposed findings related there
- to\, to implement the Housing Omnibus Package\, read and adopted as read.
-  (Citywide) Office or Department: Community Development Suggeste…\n\nAg
- enda: https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=377
- 55\nMore: https://peoplesvisionzero.org/urbanist-watch
+  Santa Fe Avenue\, for sidewalk dedication purposes\; and\n\n• …Code 
+ (Zoning Regulations) to implement the Housing Omnibus update which includ
+ es (1) adopting a number of Housing Element Implementation actions\, (2) 
+ implementing provisions from the City’s 2023 Emergency Declaration of H
+ ousing and Homelessness\, (3) satisfying new State Housing Law requiremen
+ ts\, and (4) changing techni…\n\nAgenda: https://longbeach.primegov.com
+ /Portal/Meeting?meetingTemplateId=37755\nMore: https://peoplesvisionzero.
+ org/urbanist-watch
 LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/92878731
  826
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
@@ -3235,7 +2624,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission

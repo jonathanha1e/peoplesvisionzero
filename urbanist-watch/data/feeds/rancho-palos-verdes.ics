@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5091@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261105T180000
 DTEND;TZID=America/Los_Angeles:20261105T200000
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -40,27 +40,10 @@ LOCATION:https://rpvca.zoom.us/j/81973489719
 URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091
 END:VEVENT
 BEGIN:VEVENT
-UID:ranchopalosverdes-clip_id5095@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261118T184500
-DTEND;TZID=America/Los_Angeles:20261118T204500
-SUMMARY:Rancho Palos Verdes: City Council Meeting
-DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: P
- arking\n\n• …uthorize waiving the following fees totaling $2\,727: a.
-  Special Event Permit fee of $257\, b. Civic Center parking lot fee of $4
- 23\, c. Point Vicente Interpretive Center (PVIC) parking fee of $423\, d.
-  PVIC lawn fee of $1\,624 at $203 per hour for 8 hours\; and\, 3) Approve
-  a Revenue appropriation of donated proceeds resulti…\n\nAgenda: https:
- //rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095\nMore: https:/
- /peoplesvisionzero.org/urbanist-watch
-LOCATION:https://rpvca.zoom.us/j/81973489719
-URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5095
-END:VEVENT
-BEGIN:VEVENT
 UID:ranchopalosverdes-event_id3139@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261130T174000
-DTEND;TZID=America/Los_Angeles:20261130T194000
+DTSTAMP:20261202T003231Z
+DTSTART;TZID=America/Los_Angeles:20261201T162100
+DTEND;TZID=America/Los_Angeles:20261201T182100
 SUMMARY:Rancho Palos Verdes: City Council Meeting
 DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
  ike lanes & cycling\, Street safety & redesign\n\n• …ntribution)\, $9

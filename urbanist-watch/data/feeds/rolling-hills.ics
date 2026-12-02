@@ -23,21 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:rollinghills-811@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261117T183000
-DTEND;TZID=America/Los_Angeles:20261117T203000
-SUMMARY:Rolling Hills: Planning Commission Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …derat
- ion of an Ordinance amending Chapter 17.28 of the Rolling Hills Municipal
-  Code relating to Accessory Dwelling Units and Junior Accessory Dwelling 
- Units\, and finding the action to be statutorily exempt from CEQA under P
- ublic Resources Code § 21080.17. RECOMMENDATION: Staff recommends that t
- he Planning Commission ad…\n\nAgenda: https://rollinghillsca.portal.civ
- icclerk.com/event/811/files\nMore: https://peoplesvisionzero.org/urbanist
- -watch
-LOCATION:2 Portuguese Bend Road\, Rolling Hills
-URL:https://rollinghillsca.portal.civicclerk.com/event/811/files
-END:VEVENT
 END:VCALENDAR

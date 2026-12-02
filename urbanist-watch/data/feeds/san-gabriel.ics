@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sangabriel-1592@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
-DTSTART;TZID=America/Los_Angeles:20261109T183000
-DTEND;TZID=America/Los_Angeles:20261109T203000
-SUMMARY:San Gabriel: 11/9/2026 Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …CANT:
-  CITY OF SAN GABRIEL The proposed project is a Zone Text Amendment (ZTA26
- -002) to amend Chapter 153 (Zoning Code) of the San Gabriel Municipal Cod
- e relating to the Historic Preservation and Cultural Resource Ordinance. 
- This project is exempt from the requirements of California Environmental 
- Quality Act (CEQA)\, pur…\n\nAgenda: https://sangabrielcity.com/AgendaC
- enter/ViewFile/Agenda/_11092026-1592\nMore: https://peoplesvisionzero.org
- /urbanist-watch
-LOCATION:425 South Mission Drive San Gabriel\, California 91776
-URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11092026-1592
-END:VEVENT
-BEGIN:VEVENT
 UID:sangabriel-1593@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T000344Z
+DTSTAMP:20261202T003231Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:San Gabriel: AGENDA 11/17/2026 - AMENDED 11/13/2026
