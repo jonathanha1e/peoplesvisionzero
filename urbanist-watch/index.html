@@ -136,7 +136,7 @@
   .card h3 { margin: 2px 0 6px; font-size: 19px; line-height: 1.3; }
   .card h3 small { font-weight: 400; color: var(--muted); }
   .tag { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 3px; padding: 1px 6px; color: #fff; background: var(--c, #777); }
-  .place { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); padding: 0 6px; }
+  .place { background: var(--accent); color: var(--ink); border: 1.5px solid var(--ink); padding: 0 6px; }
   .new { background: var(--accent); color: var(--ink); border: 1.5px solid var(--ink); padding: 0 6px; }
   .items { list-style: none; padding: 0; margin: 10px 0 8px; display: grid; gap: 8px; }
   .items li { padding: 2px 0; font-size: 15px; color: var(--text); }
@@ -631,7 +631,8 @@ function readHash() {
   if (p.get("when")) state.when = p.get("when");
   if (p.get("view")) state.view = p.get("view");
   if (p.get("q")) state.q = p.get("q");
-  if (p.get("topics")) state.topics = new Set(p.get("topics").split(",").filter(Boolean));
+  if (p.get("topics")) state.topics = new Set(p.get("topics").split(",").filter((t) => t && t !== "none"));
+  else state.topics = null; // = every topic (filled in once topics are known)
   if (p.get("places")) state.places = new Set(p.get("places").split("|").filter(Boolean));
 }
 function writeHash() {
@@ -640,11 +641,12 @@ function writeHash() {
   if (state.when !== "all") p.set("when", state.when);
   if (state.view !== "list") p.set("view", state.view);
   if (state.q) p.set("q", state.q);
-  if (state.topics.size) p.set("topics", [...state.topics].join(","));
+  if (!allTopicsOn()) p.set("topics", [...state.topics].join(",") || "none");
   history.replaceState(null, "", p.toString() ? "#" + p : location.pathname + location.search);
 }
 
 function buildControls() {
+  if (!state.topics) state.topics = new Set(Object.keys(DATA.topics));
   $("#topics").innerHTML = Object.entries(DATA.topics).map(([k, label]) =>
     `<button class="chip" data-t="${k}" style="--c:${TOPIC_COLORS[k] || "#555"}" aria-pressed="${state.topics.has(k)}">${esc(label)}</button>`).join("");
   const setTopics = (keys) => { state.topics = new Set(keys); $("#topics").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", state.topics.has(c.dataset.t))); render(); };
@@ -662,10 +664,10 @@ function buildControls() {
     seg.onclick = (e) => { const b = e.target.closest("button"); if (!b) return; state[id] = b.dataset.v; seg.sync(); render(); };
   }
   $("#resetAll").onclick = () => {
-    Object.assign(state, { places: new Set(), topics: new Set(), when: "all", q: "", home: null, selDay: null });
+    Object.assign(state, { places: new Set(), topics: new Set(Object.keys(DATA.topics)), when: "all", q: "", home: null, selDay: null });
     $("#q").value = ""; $("#addr").value = ""; $("#pickerQ").value = ""; $("#reps").hidden = true;
     if (MAP) MAP._homed = null;
-    $("#topics").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
+    $("#topics").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "true"));
     $("#when").sync(); renderTree(); render();
   };
   const q = $("#q"); q.value = state.q;
@@ -678,7 +680,7 @@ function filtered({ ignoreWhen = false, ignorePlace = false } = {}) {
   const q = state.q.toLowerCase();
   return DATA.meetings.filter((m) => {
     if (!ignorePlace && state.places.size && !state.places.has(leafOf(m))) return false;
-    if (state.topics.size && !m.topics.some((t) => state.topics.has(t))) return false;
+    if (!allTopicsOn() && !m.topics.some((t) => state.topics.has(t))) return false;
     if (q) {
       const hay = [m.agency, m.body, m.location, m.subregion, ...m.items.map((i) => i.snippet)].join(" ").toLowerCase();
       if (!hay.includes(q)) return false;
@@ -702,7 +704,8 @@ function highlight(text, terms) {
   }
   return out;
 }
-function itemVisible(it) { return !state.topics.size || it.topics.some((t) => state.topics.has(t)); }
+const allTopicsOn = () => state.topics.size === Object.keys(DATA.topics).length;
+function itemVisible(it) { return allTopicsOn() || it.topics.some((t) => state.topics.has(t)); }
 
 function gcalLink(m) {
   const s = parseStart(m.start);
@@ -775,7 +778,6 @@ function card(m) {
   const d = parseStart(m.start);
   const time = hasTime(m) ? d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : "Time TBA";
   const items = m.items.filter(itemVisible);
-  const isNew = (Date.now() - new Date(m.first_seen)) < 3 * 864e5;
   const shown = 3;
   const li = (it, i) => `<li style="--c:${TOPIC_COLORS[it.topics[0]]}" ${i >= shown ? 'hidden data-extra' : ""}>
       <span class="itags">${it.topics.map((t) => `<span class="tag" style="--c:${TOPIC_COLORS[t]}">${esc(SHORT[t] || t)}</span>`).join("")}</span>${highlight(it.snippet, it.terms)}
@@ -783,7 +785,6 @@ function card(m) {
   return `<article class="card">
     <div class="meta"><span class="time">${esc(time)}</span>
       <span class="tag place">${esc(m.subregion === "by council" ? m.agency : m.subregion)}</span>
-      ${isNew ? '<span class="tag new">NEW</span>' : ""}
       ${whereHtml(m)}</div>
     <h3>${esc(m.body)} <small>· ${esc(m.agency)}</small></h3>
     ${m.pending ? `<p class="pending">🕒 Agenda not posted yet — agencies usually post 3–10 days before. We'll flag it here if it covers street safety, transit, parking or housing.</p>` : `<ul class="items">${items.map(li).join("")}</ul>`}
@@ -804,6 +805,7 @@ function dayLabel(key) {
 }
 
 function renderList(list) {
+  if (!state.topics.size) return `<div class="empty">No topics selected.<br>Pick at least one topic above, or click “Select all”.</div>`;
   if (!list.length) return `<div class="empty">No meetings match these filters.<br>Try a wider time range, more places, or fewer topics.</div>`;
   const groups = {};
   for (const m of list) (groups[m.start.slice(0, 10)] ||= []).push(m);
@@ -865,7 +867,7 @@ function openCalPanel() {
       Subscribed calendars update by themselves as new agendas are posted.</p>
     ${many ? `<p class="tiny warn">That's ${parts.length} separate calendars — try selecting whole areas instead (e.g. “Westside NCs”), which collapse into one.</p>` : ""}
     <div class="feeds">${feeds}</div>
-    ${state.topics.size ? `<p class="tiny">Subscribed calendars include every street-safety, transit, parking and housing meeting for those places; topic filters can't apply to them.</p>` : ""}
+    ${!allTopicsOn() ? `<p class="tiny">Subscribed calendars include every street-safety, transit, parking and housing meeting for those places; topic filters can't apply to them.</p>` : ""}
     <div class="once"><b>Just these ${list.length} meeting${list.length === 1 ? "" : "s"}, exactly as filtered</b>
       <p class="tiny">A one-time download (won't update) that respects your place, topic and date filters.</p>
       <button class="btn btn-small btn-dark" data-ics-all ${list.length ? "" : "disabled"}>Download .ics</button></div>`;
@@ -1039,7 +1041,7 @@ function renderPrefs() {
   if (!EPREFS) { $("#prefs").hidden = true; return; }
   // Pre-tick what the visitor is already looking at.
   const areas = new Set([...state.places].map(emailAreaOfLeaf).filter(Boolean));
-  const topics = state.topics.size ? state.topics : new Set(Object.keys(EPREFS.topics));
+  const topics = state.topics.size && !allTopicsOn() ? state.topics : new Set(Object.keys(EPREFS.topics));
   const all = !areas.size;
   const nc = myNC();
   $("#prefs").innerHTML = `
