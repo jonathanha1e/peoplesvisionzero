@@ -1,0 +1,26 @@
+name: Urbanist Watch test email
+
+# Sends this week's personalised email to ONE subscriber, using their own choices.
+on:
+  workflow_dispatch:
+    inputs:
+      email:
+        description: "Subscriber's email address"
+        required: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install requests
+      - working-directory: urbanist-watch/scraper
+        env:
+          MAILCHIMP_API_KEY: ${{ secrets.MAILCHIMP_API_KEY }}
+          MAILCHIMP_LIST_ID: ${{ vars.MAILCHIMP_LIST_ID }}
+          ONLY: ${{ inputs.email }}
+        run: python digest.py --mailchimp --send --only "$ONLY"

@@ -136,7 +136,30 @@ def interest_id(mc, list_id, category, name):
     return cat["id"], next(i["id"] for i in ints if i["name"] == name)
 
 
-def send_to_mailchimp(html_body, n, send: bool, monthly: bool):
+def describe_member(mc, list_id, email: str) -> dict | None:
+    """Print one subscriber's status and chosen groups (to check the sign-up sync worked)."""
+    import hashlib
+    h = hashlib.md5(email.strip().lower().encode()).hexdigest()
+    try:
+        m = mc("GET", f"/lists/{list_id}/members/{h}", params={"fields": "status,interests,merge_fields,tags"})
+    except RuntimeError as e:
+        print(f"Not found in the audience ({str(e)[:80]})")
+        return None
+    names = {}
+    for c in mc("GET", f"/lists/{list_id}/interest-categories", params={"count": 60})["categories"]:
+        for i in mc("GET", f"/lists/{list_id}/interest-categories/{c['id']}/interests", params={"count": 60})["interests"]:
+            names[i["id"]] = (c["title"], i["name"])
+    print(f"Status: {m['status']}; tags: {[t['name'] for t in m.get('tags', [])]}; MYNC: {m['merge_fields'].get(PREFS['nc_merge_field'])!r}")
+    picked = {}
+    for iid, on in m.get("interests", {}).items():
+        if on and iid in names:
+            picked.setdefault(names[iid][0], []).append(names[iid][1])
+    for cat, opts in picked.items():
+        print(f"  {cat}: {', '.join(opts)}")
+    return {"status": m["status"], "picked": picked}
+
+
+def send_to_mailchimp(html_body, n, send: bool, monthly: bool, only: str | None = None):
     """Recipients: everyone whose 'Urbanist Watch emails' choice is Weekly (or Monthly for the monthly edition)."""
     mc = Mailchimp(os.environ["MAILCHIMP_API_KEY"])
     list_id = os.environ.get("MAILCHIMP_LIST_ID") or mc("GET", "/lists", params={"count": 1})["lists"][0]["id"]
@@ -144,13 +167,15 @@ def send_to_mailchimp(html_body, n, send: bool, monthly: bool):
     cat_id, int_id = interest_id(mc, list_id, PREFS["frequency_category"], freq)
     today = date.today()
     when = f"{today:%B}" if monthly else f"week of {today:%b %-d}"
+    conds = [{"condition_type": "Interests", "field": f"interests-{cat_id}", "op": "interestcontains", "value": [int_id]}]
+    if only:  # a test send to one subscriber, using their real choices
+        conds = [{"condition_type": "EmailAddress", "field": "EMAIL", "op": "is", "value": only.strip().lower()}]
     camp = mc("POST", "/campaigns", json={
         "type": "regular",
-        "recipients": {"list_id": list_id, "segment_opts": {"match": "all", "conditions": [
-            {"condition_type": "Interests", "field": f"interests-{cat_id}", "op": "interestcontains", "value": [int_id]}]}},
+        "recipients": {"list_id": list_id, "segment_opts": {"match": "all", "conditions": conds}},
         "settings": {"subject_line": f"Urbanist Watch: meetings coming up ({when})",
                      "preview_text": "Bike lanes, street safety, transit and housing on upcoming agendas near you.",
-                     "title": f"Urbanist Watch {'monthly' if monthly else 'weekly'} {today.isoformat()}",
+                     "title": f"{'TEST ' if only else ''}Urbanist Watch {'monthly' if monthly else 'weekly'} {today.isoformat()}",
                      "from_name": FROM_NAME, "reply_to": REPLY_TO},
     })
     mc("PUT", f"/campaigns/{camp['id']}/content", json={"html": html_body})
@@ -170,6 +195,7 @@ def main():
     ap.add_argument("--send", action="store_true")
     ap.add_argument("--monthly", action="store_true", help="the monthly edition (30 days, for 'Monthly' subscribers)")
     ap.add_argument("--data", default=os.path.join(DATA, "meetings.json"))
+    ap.add_argument("--only", help="send only to this one subscriber (a test of their personalised email)")
     a = ap.parse_args()
 
     today = date.today()
@@ -188,7 +214,16 @@ def main():
         if not meetings:
             print("No upcoming flagged meetings; not creating an email this week.")
             return
-        send_to_mailchimp(build(meetings, monthly=a.monthly), len(meetings), a.send, a.monthly)
+        if a.only:
+            mc = Mailchimp(os.environ["MAILCHIMP_API_KEY"])
+            list_id = os.environ.get("MAILCHIMP_LIST_ID") or mc("GET", "/lists", params={"count": 1})["lists"][0]["id"]
+            who = describe_member(mc, list_id, a.only)
+            if not who or who["status"] != "subscribed":
+                print("Not sending: that address isn't a confirmed subscriber yet.")
+                sys.exit(1)
+            freq = who["picked"].get(PREFS["frequency_category"], [PREFS["frequency"]["weekly"]])
+            a.monthly = PREFS["frequency"]["monthly"] in freq
+        send_to_mailchimp(build(meetings, monthly=a.monthly), len(meetings), a.send, a.monthly, a.only)
 
 
 if __name__ == "__main__":
