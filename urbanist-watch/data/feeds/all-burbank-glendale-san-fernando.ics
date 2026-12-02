@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:glendale-10864@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Glendale: Planning Commission
@@ -41,25 +41,8 @@ LOCATION:613 E. Broadway\, 2nd Floor
 URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41135
 END:VEVENT
 BEGIN:VEVENT
-UID:burbank-clip_id11461@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
-DTSTART;TZID=America/Los_Angeles:20261105T170000
-DTEND;TZID=America/Los_Angeles:20261105T190000
-SUMMARY:Burbank: BWP Board Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …eptem
- ber 03\, 2026. END OF CONSENT CALENDAR PRESENTATIONS UPDATE ON THE CITY O
- F BURBANK’S DOWNTOWN BURBANK TRANSIT ORIENTED DEVELOPMENT SPECIFIC PLAN
-  Mr. Bechet presented an update on the City of Burbank’s Downtown Burba
- nk Transit Oriented Development Specific Plan. Mr. Bechet\, Mr. Sleiman\,
-  Mr. Clark\, and Mr. Wilson res…\n\nAgenda: https://burbank.granicus.co
- m/AgendaViewer.php?view_id=2&clip_id=11461\nMore: https://peoplesvisionze
- ro.org/urbanist-watch
-LOCATION:164 West Magnolia Boulevard\, Burbank\, California.
-URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11461
-END:VEVENT
-BEGIN:VEVENT
 UID:glendale-11067@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Glendale: City Council
@@ -75,7 +58,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42247
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -124,8 +107,27 @@ LOCATION:104 150 N. Third St.\, Burbank\, California 91502
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
+UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261202T000344Z
+DTSTART;TZID=America/Los_Angeles:20261117T160000
+DTEND;TZID=America/Los_Angeles:20261117T180000
+SUMMARY:Burbank: City Council Meeting
+DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/82441256228?pwd=RejE
+ bgQ60wHTDwFPbPq4UYXaaVPRTI.1 · Meeting ID 824 4125 6228\n\nTopics: Housi
+ ng & transit-oriented development\n\n• …ents : SR - Development Strea
+ mlining and Incentives Program Att1 - General Plan Goals and Policies Att
+ 2 - Housing Element Policies and Programs Att3 - Housing Element Opportun
+ ity Sites Att4 - Downtown TOD Redevelopment Sites Att5 - Tiered Menu of C
+ ommunity Benefits Att6 - Proposed On-Menu Incentives PowerPoint Presenta
+ …\n\nAgenda: https://burbank.granicus.com/AgendaViewer.php?view_id=2&cl
+ ip_id=11469\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:275 East Olive Avenue / https://burbankca.zoom.us/j/82441256228?p
+ wd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1
+URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
+END:VEVENT
+BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -151,7 +153,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -167,58 +169,8 @@ LOCATION:200 North Third Street.
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
 END:VEVENT
 BEGIN:VEVENT
-UID:burbank-event_id5963@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
-DTSTART;TZID=America/Los_Angeles:20261124T144100
-DTEND;TZID=America/Los_Angeles:20261124T164100
-SUMMARY:Burbank: BWP Board Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
-  & redesign\n\n• B. RECOMMEND THE ACCEPTANCE OF GRANT FUNDS IN THE AMOU
- NT OF $105\,838 FROM THE MULTIFAMILY LOW-INCOME WEATHERIZATION PROGRAM IN
-  FURTHERANCE OF THE CITY’S AFFORDABLE HOUSING ELECTRIFICATION PROGRAM R
- odney Hupalo\, Marketing Associate\, will present on the acceptance of gr
- ant funds from the Multifamily Low-Income Weatheriza…\n\n• …nduits 
- (p) — price per linear ft. Includes potholing and restoration of pothol
- e/bore pits Parkway Parkway Sidewalk Sidewalk Street/Alley Street/Alley P
- arkway Parkway Sidewalk Sidewalk Street/Alley Street/Alley Item / Quantit
- y Trench Boring Trench Boring Trench Boring Trench Boring Trench Boring T
- rench Boring 1" PVC Sch…\n\n• …arbelite\, Octaflute 24" x 24" x (De
- pth) with rebar reinforcement per BWP specifications\; includes parkway/s
- idewalk restoration Parkway Parkway Sidewalk Sidewalk Parkway Parkway Sid
- ewalk Sidewalk Item / Quantity 4' deep 5' deep 4' deep 5' deep 4' deep 5'
-  deep 4' deep 5' deep 1-3 units $3\,881.90 $4\,061.91 $4\,810.54 $4\,95
- …\n\n• …100% 0.0% 9.0% 14.0% 77.0% 100.0% Service Cabinets (m) — 
- Contractor to provide per S-0459 Parkway Parkway Sidewalk Sidewalk Parkwa
- y Parkway Sidewalk Sidewalk Item / Quantity 100 AMP 200 AMP 100 AMP 200 A
- MP 100 AMP 200 AMP 100 AMP 200 AMP 1-2 units $4\,307.47 $4\,965.96 $4\,30
- 7.47 $4\,965.96 $10\,886.13 $11\,543.38 $10\,886.13…\n\n• …% 52% 10
- 0% 6.3% 9.4% 7.4% 77.0% 100.1% Pull Boxes — lid marked per BWP specs In
- cludes 2.5' x 2.5' parkway/sidewalk/asphalt replacement Street/Alle Item 
- / Quantity Parkway Sidewalk Street/Alley Parkway Sidewalk y 11"x21"x12" A
- rmorcast AG1121B100\, skid- resistant bolt-down lid (p) — per BSL-403 [
- Lids: AG1121CV0WBM6 / AG1…\n\n• …% 42.0% 58.0% 100.0% Concrete Inst
- allation/Replacement (c) Per BWP Specifications Item / Quantity Parkway S
- idewalk Parkway Sidewalk Concrete Square Foundation 24"x24"x6" — for se
- rvice cabinets 1-2 units $2\,047.48 $2\,047.48 $3\,211.04 $3\,800.82 3-5 
- units $1\,583.87 $1\,583.87 $2\,914.26 $3\,459.52 Above 5 units $1\,398.4
- 4 $1\,…\n\n• …0.0% 0.0% 0.0% 100.0% 100.0% Foundation Core Drilling
-  Includes restoration: parkway with soil and grass\, sidewalk with concre
- te\, alley/street with asphalt Alley/Stree Item / Quantity Parkway Sidewa
- lk Alley/Street Parkway Sidewalk t 1-2 units $763.67 $799.48 $799.48 $955
- .20 $1\,063.65 $1\,014.35 3-10 units $298.31 $334.1…\n\n• …0% 0.5% 
- 0.6% 12.5% 86.4% 100.0% Abandon / Removal / Adjustments Restoration: park
- way with soil and grass\, sidewalk with concrete\, alley/street with asph
- alt Alley/Stree Item / Quantity Parkway Sidewalk Alley/Street Parkway Sid
- ewalk t Remove Pull Box 1-2 units $1\,381.62 $1\,381.62 $1\,442.21 $1\,18
- 8.52 $3\,782.85 $3\,519.95 3…\n\nAgenda: https://burbank.granicus.com/A
- gendaViewer.php?view_id=2&event_id=5963\nMore: https://peoplesvisionzero.
- org/urbanist-watch
-LOCATION:164 West Magnolia Boulevard\, Burbank\, California.
-URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963
-END:VEVENT
-BEGIN:VEVENT
 UID:burbank-event_id9774@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261201T104100
 DTEND;TZID=America/Los_Angeles:20261201T124100
 SUMMARY:Burbank: Landlord Tenant Commission
@@ -237,7 +189,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9774
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-10873@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261202T170000
 DTEND;TZID=America/Los_Angeles:20261202T190000
 SUMMARY:Glendale: Planning Commission

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:irwindale-1271@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Irwindale: Parks & Recreation Commission Meeting
@@ -43,7 +43,7 @@ URL:https://irwindaleca.portal.civicclerk.com/event/1271/files
 END:VEVENT
 BEGIN:VEVENT
 UID:irwindale-1288@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:Irwindale: Planning Commission
@@ -66,7 +66,7 @@ URL:https://irwindaleca.portal.civicclerk.com/event/1288/files
 END:VEVENT
 BEGIN:VEVENT
 UID:irwindale-1267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261123T170000
 DTEND;TZID=America/Los_Angeles:20261123T190000
 SUMMARY:Irwindale: City Council Meeting
@@ -85,7 +85,7 @@ URL:https://irwindaleca.portal.civicclerk.com/event/1267/files
 END:VEVENT
 BEGIN:VEVENT
 UID:irwindale-1272@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261201T235433Z
+DTSTAMP:20261202T000344Z
 DTSTART;TZID=America/Los_Angeles:20261202T180000
 DTEND;TZID=America/Los_Angeles:20261202T200000
 SUMMARY:Irwindale: Parks & Recreation Commission Meeting

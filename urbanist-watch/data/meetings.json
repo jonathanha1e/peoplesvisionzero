@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:47:41+00:00",
+ "generated_at": "2026-12-01T23:57:40+00:00",
  "window": {
   "start": "2026-11-01",
   "end": "2027-03-31"
@@ -606,7 +606,7 @@
    "how": "website",
    "ok": true,
    "checked": 1,
-   "flagged": 0
+   "flagged": 1
   },
   {
    "name": "Temple City",
@@ -623,8 +623,8 @@
    "subregion": "Burbank",
    "how": "website",
    "ok": true,
-   "checked": 11,
-   "flagged": 5
+   "checked": 9,
+   "flagged": 4
   },
   {
    "name": "Glendale",
@@ -678,7 +678,7 @@
    "how": "website",
    "ok": true,
    "checked": 1,
-   "flagged": 0
+   "flagged": 1
   },
   {
    "name": "Malibu",
@@ -1943,37 +1943,6 @@
    "first_seen": "2026-12-01T17:40:00+00:00"
   },
   {
-   "id": "burbank-clip_id11461",
-   "body": "BWP Board Meeting",
-   "start": "2026-11-05T17:00:00",
-   "location": "164 West Magnolia Boulevard, Burbank, California.",
-   "online": null,
-   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11461",
-   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11461",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "transit oriented development"
-     ],
-     "snippet": "…eptember 03, 2026. END OF CONSENT CALENDAR PRESENTATIONS UPDATE ON THE CITY OF BURBANK’S DOWNTOWN BURBANK TRANSIT ORIENTED DEVELOPMENT SPECIFIC PLAN Mr. Bechet presented an update on the City of Burbank’s Downtown Burbank Transit Oriented Development Specific Plan. Mr. Bechet, Mr. Sleiman, Mr. Clark, and Mr. Wilson res…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11461"
-    }
-   ],
-   "pending": false,
-   "agency": "Burbank",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Burbank",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "lakewood-3917a43d-e5c",
    "body": "Committee Meeting",
    "start": "2026-11-05T17:30:44",
@@ -2210,6 +2179,53 @@
     "transit"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "hiddenhills-clip_id429",
+   "body": "City Council Regular Meeting - November 9, 2026",
+   "start": "2026-11-09T17:30:00",
+   "location": "6165 Spring Valley Road, Hidden Hills, CA 91302",
+   "online": {
+    "url": "https://us06web.zoom.us/j/89573754274",
+    "service": "Zoom",
+    "meeting_id": "895 7375 4274",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429",
+   "agenda_url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "dwelling units"
+     ],
+     "snippet": "…DEN HILLS AMENDING TITLE 5, CHAPTER 2, ARTICLE P OF THE HIDDEN HILLS MUNICIPAL CODE RELATING TO ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING UNITS TO COMPLY WITH RECENT CHANGES IN STATE LAW; AND FINDING THE ACTION TO BE STATUTORILY EXEMPT FROM CEQA UNDER PUBLIC RESOURCES CODE § 21080.17 INTRODUCTION AND FIRST…",
+     "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "adu"
+     ],
+     "snippet": "…cle P of the Hidden Hills Municipal Code, by title only and waive full reading. Item 5.A - Staff Report - ADU Ordinance (new version).pdf Item 5.A - Attachment 1 - Urgency Ord 413.pdf Item 5.A - Attachment 2 - Ord 414.pdf Item 5.A - Exhibit B - ADU Code Redline.pdf",
+     "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429"
+    }
+   ],
+   "pending": false,
+   "agency": "Hidden Hills",
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Hidden Hills",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T23:57:40+00:00"
   },
   {
    "id": "lomita-1659",
@@ -4409,6 +4425,41 @@
     "safety"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "burbank-clip_id11469",
+   "body": "City Council Meeting",
+   "start": "2026-11-17T16:00:00",
+   "location": "275 East Olive Avenue",
+   "online": {
+    "url": "https://burbankca.zoom.us/j/82441256228?pwd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1",
+    "service": "Zoom",
+    "meeting_id": "824 4125 6228"
+   },
+   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469",
+   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "housing element"
+     ],
+     "snippet": "…ents : SR - Development Streamlining and Incentives Program Att1 - General Plan Goals and Policies Att2 - Housing Element Policies and Programs Att3 - Housing Element Opportunity Sites Att4 - Downtown TOD Redevelopment Sites Att5 - Tiered Menu of Community Benefits Att6 - Proposed On-Menu Incentives PowerPoint Presenta…",
+     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469"
+    }
+   ],
+   "pending": false,
+   "agency": "Burbank",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Burbank",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T23:57:40+00:00"
   },
   {
    "id": "longbeach-7017",
@@ -6615,226 +6666,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "burbank-event_id5963",
-   "body": "BWP Board Meeting",
-   "start": "2026-11-24T14:41:00",
-   "location": "164 West Magnolia Boulevard, Burbank, California.",
-   "online": null,
-   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963",
-   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "affordable housing",
-      "multifamily"
-     ],
-     "snippet": "B. RECOMMEND THE ACCEPTANCE OF GRANT FUNDS IN THE AMOUNT OF $105,838 FROM THE MULTIFAMILY LOW-INCOME WEATHERIZATION PROGRAM IN FURTHERANCE OF THE CITY’S AFFORDABLE HOUSING ELECTRIFICATION PROGRAM Rodney Hupalo, Marketing Associate, will present on the acceptance of grant funds from the Multifamily Low-Income Weatheriza…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…nduits (p) — price per linear ft. Includes potholing and restoration of pothole/bore pits Parkway Parkway Sidewalk Sidewalk Street/Alley Street/Alley Parkway Parkway Sidewalk Sidewalk Street/Alley Street/Alley Item / Quantity Trench Boring Trench Boring Trench Boring Trench Boring Trench Boring Trench Boring 1\" PVC Sch…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…arbelite, Octaflute 24\" x 24\" x (Depth) with rebar reinforcement per BWP specifications; includes parkway/sidewalk restoration Parkway Parkway Sidewalk Sidewalk Parkway Parkway Sidewalk Sidewalk Item / Quantity 4' deep 5' deep 4' deep 5' deep 4' deep 5' deep 4' deep 5' deep 1-3 units $3,881.90 $4,061.91 $4,810.54 $4,95…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…100% 0.0% 9.0% 14.0% 77.0% 100.0% Service Cabinets (m) — Contractor to provide per S-0459 Parkway Parkway Sidewalk Sidewalk Parkway Parkway Sidewalk Sidewalk Item / Quantity 100 AMP 200 AMP 100 AMP 200 AMP 100 AMP 200 AMP 100 AMP 200 AMP 1-2 units $4,307.47 $4,965.96 $4,307.47 $4,965.96 $10,886.13 $11,543.38 $10,886.13…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…% 52% 100% 6.3% 9.4% 7.4% 77.0% 100.1% Pull Boxes — lid marked per BWP specs Includes 2.5' x 2.5' parkway/sidewalk/asphalt replacement Street/Alle Item / Quantity Parkway Sidewalk Street/Alley Parkway Sidewalk y 11\"x21\"x12\" Armorcast AG1121B100, skid- resistant bolt-down lid (p) — per BSL-403 [Lids: AG1121CV0WBM6 / AG1…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…% 42.0% 58.0% 100.0% Concrete Installation/Replacement (c) Per BWP Specifications Item / Quantity Parkway Sidewalk Parkway Sidewalk Concrete Square Foundation 24\"x24\"x6\" — for service cabinets 1-2 units $2,047.48 $2,047.48 $3,211.04 $3,800.82 3-5 units $1,583.87 $1,583.87 $2,914.26 $3,459.52 Above 5 units $1,398.44 $1,…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…0.0% 0.0% 0.0% 100.0% 100.0% Foundation Core Drilling Includes restoration: parkway with soil and grass, sidewalk with concrete, alley/street with asphalt Alley/Stree Item / Quantity Parkway Sidewalk Alley/Street Parkway Sidewalk t 1-2 units $763.67 $799.48 $799.48 $955.20 $1,063.65 $1,014.35 3-10 units $298.31 $334.1…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…0% 0.5% 0.6% 12.5% 86.4% 100.0% Abandon / Removal / Adjustments Restoration: parkway with soil and grass, sidewalk with concrete, alley/street with asphalt Alley/Stree Item / Quantity Parkway Sidewalk Alley/Street Parkway Sidewalk t Remove Pull Box 1-2 units $1,381.62 $1,381.62 $1,442.21 $1,188.52 $3,782.85 $3,519.95 3…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…$1,560.23 $1,560.23 $1,560.23 $3,390.55 $3,850.62 $3,719.17 Adjust Pull Box to Grade — includes 2.5'x2.5' sidewalk/asphalt replacement 1-2 units $1,217.81 $1,217.81 $1,277.20 $3,625.11 $4,150.91 $3,953.74 3-10 units $834.41 $834.41 $895.00 $3,460.80 $3,986.60 $3,789.42 11-30 units $724.87 $724.87 $785.47 $3,218.75 $3,7…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…50 Bid Opening: October, 22, 2026 PROJECT 1 - HotLine Construction, Inc Conduits (p) Parkway Installation Sidewalk Installation Street Installation COST Trench Boring Trench Boring Trench Boring 1\" PVC Schedule 80 5 5 6350.5 2\" PVC Schedule 80 50 200 32765.5 3\" PVC Schedule 80 200 40496 Pull Boxes (p) Parkway Installat…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…e Metal Concrete 9'-14' Ornamental Standard 15'-30' Streetlight Standard Abandon/Removals Parkway Removal Sidewalk Removal Alley Removal (replace with soil and grass) (replace with concrete) (replace with asphalt) Remove Pullbox Remove Foundation 2 5051.76 cap 6\" below grade Install Pull Box in Existing Conduit Run Use…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…CuHlMe ENNoT .2 1550 Bid Opening: October, 22, 2026 PROJECT 2 - Hotline Conduits (p) Parkway Installation Sidewalk Installation Street Installation COST Trench Boring Trench Boring Trench Boring 1\" PVC Schedule 80 10 5 9504.4 2\" PVC Schedule 80 74 1500 50 103939 3\" PVC Schedule 80 55 16198.6 Pull Boxes (p) Parkway Inst…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…14' Ornamental Standard 8 8062.24 15'-30' Streetlight Standard 4 5657.96 Abandon/Removals Parkway Removal Sidewalk Removal Alley Removal (replace with soil and grass) (replace with concrete) (replace with asphalt) Remove Pullbox 8 8001.52 Remove Foundation 8 11052.96 cap 6\" below grade Install Pull Box in Existing Cond…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…CuHlMe ENNoT .2 1550 Bid Opening: October, 22, 2026 PROJECT 3 - Hotline Conduits (p) Parkway Installation Sidewalk Installation Street Installation COST Trench Boring Trench Boring Trench Boring 1\" PVC Schedule 80 15 15 19051.5 2\" PVC Schedule 80 2000 1500 208015 3\" PVC Schedule 80 500 66880 Pull Boxes (p) Parkway Inst…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…Opening: October, 22, 2026 PROJECT 1 - Lincoln Construction Corporation Conduits (p) Parkway Installation Sidewalk Installation Street Installation COST Trench Boring Trench Boring Trench Boring 1\" PVC Schedule 80 5 5 439.95 2\" PVC Schedule 80 50 200 17783 3\" PVC Schedule 80 200 17118 Pull Boxes (p) Parkway Installatio…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…Opening: October, 22, 2026 PROJECT 2 - Lincoln Construction Corporation Conduits (p) Parkway Installation Sidewalk Installation Street Installation COST Trench Boring Trench Boring Trench Boring 1\" PVC Schedule 80 10 5 597 2\" PVC Schedule 80 74 1500 50 107098.5 3\" PVC Schedule 80 55 4942.85 Pull Boxes (p) Parkway Insta…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…4' Ornamental Standard 8 49860.8 15'-30' Streetlight Standard 4 35440.16 Abandon/Removals Parkway Removal Sidewalk Removal Alley Removal (replace with soil and grass) (replace with concrete) (replace with asphalt) Remove Pullbox 8 27624.72 Remove Foundation 8 28782.96 cap 6\" below grade Install Pull Box in Existing Con…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…Opening: October, 22, 2026 PROJECT 3 - Lincoln Construction Corporation Conduits (p) Parkway Installation Sidewalk Installation Street Installation COST Trench Boring Trench Boring Trench Boring 1\" PVC Schedule 80 15 15 1319.85 2\" PVC Schedule 80 2000 1500 221290 3\" PVC Schedule 80 500 41645 Pull Boxes (p) Parkway Inst…",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=5963"
-    }
-   ],
-   "pending": false,
-   "agency": "Burbank",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Burbank",
-   "topics": [
-    "housing",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "santaclarita-64d6cdbe-537",
    "body": "City Council - Regular Meeting",
    "start": "2026-11-24T18:00:02",
@@ -6963,6 +6794,53 @@
     "housing"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "southpasadena-event_id391",
+   "body": "Regular City Council",
+   "start": "2026-11-24T18:10:00",
+   "location": "1424 Mission Street, South Pasadena, CA 91030",
+   "online": {
+    "url": "https://us06web.zoom.us/j/82599992830",
+    "service": "Zoom",
+    "meeting_id": "825 9999 2830",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=391",
+   "agenda_url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=391",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "housing element"
+     ],
+     "snippet": "…ER APPLICATION OF CALIFORNIA SENATE BILL 79 UNTIL ONE YEAR FOLLOWING ADOPTION OF THE CITY’S SEVENTH CYCLE HOUSING ELEMENT PURSUANT TO STATE LAW AND AMENDING THE CITY'S OFFICIAL ZONING MAP Recommendation It is recommended that the City Council: Conduct the continued Public Hearing; and",
+     "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=391"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "sb 79"
+     ],
+     "snippet": "Introduce and waive full reading of uncodified Ordinance No. 2422 to delay effectuation of SB 79 and exclude newly eligible sites containing a historic resource or contributing sites to a historical district in the State Historical Resources Inventory pursuant to California Assembly Bill 2576 and amend the City's zonin…",
+     "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=391"
+    }
+   ],
+   "pending": false,
+   "agency": "South Pasadena",
+   "region": "San Gabriel Valley",
+   "subregion": "South Pasadena",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-01T23:57:40+00:00"
   },
   {
    "id": "palosverdesestates-clip_id2354",
