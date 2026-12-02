@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5091@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261105T180000
 DTEND;TZID=America/Los_Angeles:20261105T200000
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -40,10 +40,10 @@ LOCATION:https://rpvca.zoom.us/j/81973489719
 URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091
 END:VEVENT
 BEGIN:VEVENT
-UID:ranchopalosverdes-event_id3139@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
-DTSTART;TZID=America/Los_Angeles:20261201T172900
-DTEND;TZID=America/Los_Angeles:20261201T192900
+UID:ranchopalosverdes-clip_id5102@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261202T224659Z
+DTSTART;TZID=America/Los_Angeles:20261202T184500
+DTEND;TZID=America/Los_Angeles:20261202T204500
 SUMMARY:Rancho Palos Verdes: City Council Meeting
 DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
  ike lanes & cycling\, Street safety & redesign\n\n• …ntribution)\, $9
@@ -52,9 +52,9 @@ DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
  re W)\; and b. Increasing FY 2026-27 Revised Budget for the same amounts 
  listed in 2(a). 3) Approve Continuing Appropriations for previously appro
  ved projects (started b…\n\nAgenda: https://rpv.granicus.com/AgendaView
- er.php?view_id=1&event_id=3139\nMore: https://peoplesvisionzero.org/urban
- ist-watch
+ er.php?view_id=1&clip_id=5102\nMore: https://peoplesvisionzero.org/urbani
+ st-watch
 LOCATION:https://rpvca.zoom.us/j/81973489719
-URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3139
+URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102
 END:VEVENT
 END:VCALENDAR

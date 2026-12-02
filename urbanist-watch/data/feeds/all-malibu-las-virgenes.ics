@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:malibu-2813@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261103T100000
 DTEND;TZID=America/Los_Angeles:20261103T120000
 SUMMARY:Malibu: November 3\, 2026 Special Meeting
@@ -42,7 +42,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11032026-2813
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2814@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Malibu: November 4\, 2026 Regular Meeting
@@ -89,7 +89,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814
 END:VEVENT
 BEGIN:VEVENT
 UID:hiddenhills-clip_id429@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261109T173000
 DTEND;TZID=America/Los_Angeles:20261109T193000
 SUMMARY:Hidden Hills: City Council Regular Meeting - November 9\, 2026
@@ -108,7 +108,7 @@ URL:https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_i
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-360@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -127,7 +127,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2822@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261116T143000
 DTEND;TZID=America/Los_Angeles:20261116T163000
 SUMMARY:Malibu: November 16\, 2026 Special Meeting
@@ -150,7 +150,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-495@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Westlake Village: City Council
@@ -168,7 +168,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-497@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261119T153000
 DTEND;TZID=America/Los_Angeles:20261119T173000
 SUMMARY:Westlake Village: Public Safety Committee
@@ -181,7 +181,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Malibu: PDF
@@ -195,7 +195,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -214,7 +214,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
@@ -238,7 +238,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Westlake Village: City Council (Special Meeting)
@@ -261,7 +261,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Malibu: PDF
@@ -272,5 +272,22 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 8. Item
  /peoplesvisionzero.org/urbanist-watch
 LOCATION:3822 Cross Creek Road
 URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831
+END:VEVENT
+BEGIN:VEVENT
+UID:calabasas-390@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261202T224659Z
+DTSTART;TZID=America/Los_Angeles:20261208T140000
+DTEND;TZID=America/Los_Angeles:20261208T160000
+SUMMARY:Calabasas: Development Review Committee Special Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• File No.
+  SPR-2026-013\; Request for a Site Plan Review for construction of a seve
+ n-story mixed-use building inclusive of 110 residential units and 2\,605 
+ square feet of commercial space located at 24100 Park Sorrento\, in the C
+ ommercial Mixed Use (CMU) zoning district and Affordable Housing Overlay 
+ (AHO) zone. Recommendat…\n\nAgenda: https://calabasas.primegov.com/Port
+ al/Meeting?meetingTemplateId=2023\nMore: https://peoplesvisionzero.org/ur
+ banist-watch
+LOCATION:
+URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=2023
 END:VEVENT
 END:VCALENDAR

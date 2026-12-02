@@ -23,4 +23,24 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-sncnorthridgesouth3134201787_12072026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261202T224659Z
+DTSTART;TZID=America/Los_Angeles:20261207T183000
+DTEND;TZID=America/Los_Angeles:20261207T203000
+SUMMARY:Northridge South NC: Board of Directors Agenda Preparation Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82052352366 · Meeting
+  ID 820 5235 2366 · Call in (646) 568-7788\n\nTopics: Transit & bus lane
+ s\n\n• …with other NCs. Re\; Homelessness. Transportation Committee -
+  Letter to John Lee re: taxi company trash at bus stops NPG for Northridg
+ e Middle School Safety Committee - special meeting with LA County Health 
+ about rabies Parks Committee - update Adjourn: 6:47 PM\n\nAgenda: http://
+ ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth3134201787_12072
+ 026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:200 N. Spring Street Los Angeles\, CA 90012 / https://us02web.zoo
+ m.us/j/82052352366
+URL:http://ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth313420
+ 1787_12072026.pdf
+END:VEVENT
 END:VCALENDAR

@@ -145,6 +145,25 @@
   ]
  },
  {
+  "id": "nc-sedancensncresedanc820201792_12032026pdf",
+  "agency": "Reseda NC",
+  "body": "AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-03T18:00:00",
+  "location": "19040 Vanowen St, Reseda, CA 91335",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81693366018",
+   "service": "Zoom",
+   "meeting_id": "816 9336 6018",
+   "phone": "(877) 853-5257"
+  },
+  "url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201792_12032026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201792_12032026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-sedancensncresedanc820201775_12032026pdf",
   "agency": "Reseda NC",
   "body": "AGENDA",
@@ -199,6 +218,110 @@
   },
   "url": "http://ens.lacity.org/ensnc/canndu/ensnccanndu835201781_12032026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/canndu/ensnccanndu835201781_12032026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-cinoccensncencinocc818201791_12032026pdf",
+  "agency": "Encino Neighborhood Council",
+  "body": "NOTICE AND AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-03T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81382079231",
+   "service": "Zoom",
+   "meeting_id": "813 8207 9231",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201791_12032026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201791_12032026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsnccentralhollywoo790201794_12042026pdf",
+  "agency": "Central Hollywood NC",
+  "body": "SPECIAL BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-04T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84893496327",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790201794_12042026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790201794_12042026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsncsouthcentralnc3370201788_12052026pdf",
+  "agency": "South Central NC",
+  "body": "Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-05T10:00:00",
+  "location": "822 E 20th St",
+  "online": {
+   "url": "https://us02web.zoom.us/j/87911700037",
+   "service": "Zoom",
+   "meeting_id": "879 1170 0037",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370201788_12052026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370201788_12052026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-sncnorthridgesouth3134201787_12072026pdf",
+  "agency": "Northridge South NC",
+  "body": "Board of Directors Agenda Preparation Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-07T18:30:00",
+  "location": "200 N. Spring Street Los Angeles, CA 90012",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82052352366",
+   "service": "Zoom",
+   "meeting_id": "820 5235 2366",
+   "phone": "(646) 568-7788"
+  },
+  "url": "http://ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth3134201787_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth3134201787_12072026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "bus stops"
+    ],
+    "snippet": "\u2026with other NCs. Re; Homelessness. Transportation Committee - Letter to John Lee re: taxi company trash at bus stops NPG for Northridge Middle School Safety Committee - special meeting with LA County Health about rabies Parks Committee - update Adjourn: 6:47 PM"
+   }
+  ]
+ },
+ {
+  "id": "nc-sncensncwesthillsnc770201786_12082026pdf",
+  "agency": "West Hills Neighborhood Councils",
+  "body": "COMMITTEE MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-08T18:30:00",
+  "location": "23241 W. Cohasset Street, West Hills, CA 91304",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85777145429",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770201786_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770201786_12082026.pdf",
   "has_agenda": true,
   "items": []
  },

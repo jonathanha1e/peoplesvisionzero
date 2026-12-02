@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:vernon-535@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261103T160000
 DTEND;TZID=America/Los_Angeles:20261103T180000
 SUMMARY:Vernon: Special City Council Meeting
@@ -41,7 +41,7 @@ URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=293
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-425@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261103T170000
 DTEND;TZID=America/Los_Angeles:20261103T190000
 SUMMARY:Lynwood: City Council Special Meeting (PDF)
@@ -76,7 +76,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11032026-425
 END:VEVENT
 BEGIN:VEVENT
 UID:commerce-4714@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261103T180000
 DTEND;TZID=America/Los_Angeles:20261103T200000
 SUMMARY:Commerce: Planning Commission
@@ -97,7 +97,7 @@ URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4714&GID=213&G=
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1313@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -126,7 +126,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781
 END:VEVENT
 BEGIN:VEVENT
 UID:hawaiiangardens-1007@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Hawaiian Gardens: Planning Commission
@@ -140,7 +140,7 @@ URL:https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4746
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7009@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261105T170000
 DTEND;TZID=America/Los_Angeles:20261105T190000
 SUMMARY:City of Long Beach: Planning Commission
@@ -159,7 +159,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528
 END:VEVENT
 BEGIN:VEVENT
 UID:lakewood-3917a43d-e5c@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261105T173044
 DTEND;TZID=America/Los_Angeles:20261105T193044
 SUMMARY:Lakewood: Committee Meeting
@@ -186,7 +186,7 @@ URL:https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:cerritos-clip_id6010@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261109T191500
 DTEND;TZID=America/Los_Angeles:20261109T211500
 SUMMARY:Cerritos: City Council Meeting
@@ -203,7 +203,7 @@ URL:https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6010
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -237,7 +237,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
 END:VEVENT
 BEGIN:VEVENT
 UID:paramount-198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Paramount: City Council Meeting
@@ -283,7 +283,7 @@ URL:https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=95
 END:VEVENT
 BEGIN:VEVENT
 UID:lamirada-clip_id786@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261110T184500
 DTEND;TZID=America/Los_Angeles:20261110T204500
 SUMMARY:La Mirada: CITY COUNCIL MEETING
@@ -302,7 +302,7 @@ URL:https://cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261111T100000
 DTEND;TZID=America/Los_Angeles:20261111T120000
 SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
@@ -318,7 +318,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
 END:VEVENT
 BEGIN:VEVENT
 UID:commerce-4660@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261116T180000
 DTEND;TZID=America/Los_Angeles:20261116T200000
 SUMMARY:Commerce: City Council
@@ -346,7 +346,7 @@ URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4660&GID=213&G=
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1327@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -367,7 +367,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-427@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Lynwood: City Council Special Meeting Agendas(PDF)
@@ -388,7 +388,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11172026-427
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -403,7 +403,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -422,7 +422,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -441,7 +441,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-428@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261201T180000
 DTEND;TZID=America/Los_Angeles:20261201T200000
 SUMMARY:Lynwood: City Council
@@ -465,7 +465,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428
 END:VEVENT
 BEGIN:VEVENT
 UID:montebello-2029@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261202T180000
 DTEND;TZID=America/Los_Angeles:20261202T200000
 SUMMARY:Montebello: City Council - Special
@@ -484,7 +484,7 @@ URL:https://montebelloca.portal.civicclerk.com/event/2029/files
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council

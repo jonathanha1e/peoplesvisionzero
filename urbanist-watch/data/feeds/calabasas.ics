@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:calabasas-360@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -44,7 +44,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -60,5 +60,22 @@ DESCRIPTION:Join on Zoom: https://cityofcalabasas.zoom.us/webinar/register
 LOCATION:https://cityofcalabasas.zoom.us/webinar/register/WN_mqKIjErJTOmKd
  tLWVFM59g
 URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
+END:VEVENT
+BEGIN:VEVENT
+UID:calabasas-390@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261202T224659Z
+DTSTART;TZID=America/Los_Angeles:20261208T140000
+DTEND;TZID=America/Los_Angeles:20261208T160000
+SUMMARY:Calabasas: Development Review Committee Special Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• File No.
+  SPR-2026-013\; Request for a Site Plan Review for construction of a seve
+ n-story mixed-use building inclusive of 110 residential units and 2\,605 
+ square feet of commercial space located at 24100 Park Sorrento\, in the C
+ ommercial Mixed Use (CMU) zoning district and Affordable Housing Overlay 
+ (AHO) zone. Recommendat…\n\nAgenda: https://calabasas.primegov.com/Port
+ al/Meeting?meetingTemplateId=2023\nMore: https://peoplesvisionzero.org/ur
+ banist-watch
+LOCATION:
+URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=2023
 END:VEVENT
 END:VCALENDAR

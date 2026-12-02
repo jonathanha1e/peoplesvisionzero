@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:southpasadena-event_id391@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T020238Z
+DTSTAMP:20261202T224659Z
 DTSTART;TZID=America/Los_Angeles:20261124T181000
 DTEND;TZID=America/Los_Angeles:20261124T201000
 SUMMARY:South Pasadena: Regular City Council
