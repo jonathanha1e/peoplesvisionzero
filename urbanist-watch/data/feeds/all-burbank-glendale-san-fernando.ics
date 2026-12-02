@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -75,7 +75,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Burbank: City Council Meeting
@@ -94,7 +94,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -120,7 +120,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -134,5 +134,67 @@ DESCRIPTION:Topics: Bike lanes & cycling\n\n• …ce Reserve Program. •
  h
 LOCATION:200 North Third Street.
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261202T020238Z
+DTSTART;TZID=America/Los_Angeles:20261202T181500
+DTEND;TZID=America/Los_Angeles:20261202T201500
+SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81081618471 · Call in
+  (669) 444-9171\n\nTopics: Housing & transit-oriented development\, Trans
+ it & bus lanes\n\n• 4. Future Plans. a. Should we ask Council Member Pa
+ dilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD 
+ Captain for January or February. c. Van Nuys Airport is processing lease 
+ agreements even before rezoning issues are heard by City Planning.\n\n•
+  12. PLUM Committee report a. Concerns related to Draft SE Valley Communi
+ ty Plan Update. b. Concerns related to Sepulveda Transit Corridor propose
+ d options for location of Management and Storage Facility (MSF) c. Input 
+ regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 
+ 13. Dalilah report on East Va…\n\nAgenda: http://ens.lacity.org/ensnc/v
+ annuysnc/ensncvannuysnc808201778_12022026.pdf\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/81081618471
+URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
+ .pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261202T020238Z
+DTSTART;TZID=America/Los_Angeles:20261202T210000
+DTEND;TZID=America/Los_Angeles:20261202T230000
+SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
+DESCRIPTION:Topics: Parking\, Transit & bus lanes\n\n• 2. METRO housing 
+ project of 248 units at Balboa/Victory @ G Line parking lot (East of Balb
+ oa)\n\nAgenda: https://lacity.gov/government/subscribe-agendas\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:17000 Gault Street Lake Balboa CA
+URL:https://lacity.gov/government/subscribe-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261202T020238Z
+DTSTART;TZID=America/Los_Angeles:20261203T183000
+DTEND;TZID=America/Los_Angeles:20261203T203000
+SUMMARY:Reseda NC: AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85100868985 · Meeting
+  ID 851 0086 8985 · Call in (877) 853-5257\n\nTopics: Housing & transit-
+ oriented development\n\n• C. Southwest Community Plan Feedback Extensio
+ n Request Discussion and possible action\; review feedback for the Southw
+ est Community Plan and propose an extension for community feedback in lig
+ ht of the transitions of CD3 councilperson. (Jill) Extension Request for 
+ Southwest Community Plan\n\n• C. Southwest Community Plan Feedback Exte
+ nsion Request: • Extension Request for Southwest Community Plan SB 707 
+ UPDATES In the event of a disruption that prevents the eligible legislati
+ ve body from broadcasting the meeting to members of the public using the 
+ call-in option or internet-based service option\, or in the eve…\n\nAge
+ nda: http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026
+ .pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:19040 Vanowen St\, Reseda\, CA 91335 / https://us02web.zoom.us/j/
+ 85100868985
+URL:http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.p
+ df
 END:VEVENT
 END:VCALENDAR

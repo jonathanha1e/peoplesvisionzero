@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5091@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261105T180000
 DTEND;TZID=America/Los_Angeles:20261105T200000
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -41,9 +41,9 @@ URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-event_id3139@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T003231Z
-DTSTART;TZID=America/Los_Angeles:20261201T162100
-DTEND;TZID=America/Los_Angeles:20261201T182100
+DTSTAMP:20261202T020238Z
+DTSTART;TZID=America/Los_Angeles:20261201T172900
+DTEND;TZID=America/Los_Angeles:20261201T192900
 SUMMARY:Rancho Palos Verdes: City Council Meeting
 DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
  ike lanes & cycling\, Street safety & redesign\n\n• …ntribution)\, $9

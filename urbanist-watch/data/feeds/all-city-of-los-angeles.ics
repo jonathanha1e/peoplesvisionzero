@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -50,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -75,7 +75,7 @@ URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -114,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T003231Z
+DTSTAMP:20261202T020238Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -162,5 +162,26 @@ DESCRIPTION:Join on Zoom: https://planning-lacity-org.zoom.us/j/8836951651
 LOCATION:https://planning-lacity-org.zoom.us/j/88369516519
 URL:http://ens.lacity.org/pln/cityplnagenda/plncityplnagenda285201776_1210
  2026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-endaplnsouthvagenda300201785_12102026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261202T020238Z
+DTSTART;TZID=America/Los_Angeles:20261210T163000
+DTEND;TZID=America/Los_Angeles:20261210T183000
+SUMMARY:City of Los Angeles: South Valley Area Planning Commission
+DESCRIPTION:Join on Zoom: https://planning-lacity-org.zoom.us/j/8566778493
+ 6 · Meeting ID 856 6778 4936 · Passcode 617809 · Call in (213) 338-847
+ 7\n\nTopics: Housing & transit-oriented development\n\n• …single- fam
+ ily dwelling with an attached 314 square-foot two-car carport\, and a 489
+  square-foot attached Accessory Dwelling Unit (ADU)\, with decks\, and re
+ taining walls on an undeveloped lot totaling approximately 10\,535 square
+  feet in the Mulholland Scenic Corridor Specific Plan (Outer Corridor). T
+ he total proposed Re…\n\nAgenda: http://ens.lacity.org/pln/southvagenda
+ /plnsouthvagenda300201785_12102026.pdf\nMore: https://peoplesvisionzero.o
+ rg/urbanist-watch
+LOCATION:https://planning-lacity-org.zoom.us/j/85667784936
+URL:http://ens.lacity.org/pln/southvagenda/plnsouthvagenda300201785_121020
+ 26.pdf
 END:VEVENT
 END:VCALENDAR
