@@ -15,6 +15,7 @@ from digest import SITE, Mailchimp, PREFS, pvz
 
 FIELD = "UWPREFS"
 WELCOME_TAG = "Urbanist Watch welcome pending"
+FOOTER_IMAGE = "https://jonathanha1e.github.io/peoplesvisionzero/urbanist-watch/assets/email-footer.jpg"
 
 
 def welcome_html(sample: dict | None = None) -> str:
@@ -31,25 +32,28 @@ def welcome_html(sample: dict | None = None) -> str:
     sp = sample or {}
     nc = (f"<li>{sp['nc']} (your neighborhood council)</li>" if sp.get("nc") else "") if sample is not None else \
         f"*|IF:{PREFS['nc_merge_field']}|*<li>*|{PREFS['nc_merge_field']}|* (your neighborhood council)</li>*|END:IF|*"
+    def section(title, items):
+        return f'<div {h3}>{title}</div><ul {ul}>{items}</ul>'
+
     body = (
-        pvz.title_box("You're in!") +
-        f'<p style="{pvz.P}">Thanks for joining <b style="color:{pvz.INK}">Urbanist Watch</b> from People\'s Vision Zero. '
-        f'We\'ll email you when public meetings about street safety, bike lanes, transit, parking and housing are coming up '
-        f'— so you can show up and speak up. Here\'s what you signed up for:</p>' +
-        pvz.callout(f"How often: {pick(PREFS['frequency_category'], list(PREFS['frequency'].values()), {sp.get('freq')})}"
-                    .replace("<li>", "").replace("</li>", "")) +
-        f'<div {h3}>Places</div><ul {ul}>{pick(PREFS["areas_category"], list(PREFS["areas"]), set(sp.get("areas", [])))}{nc}</ul>' +
-        f'<div {h3}>Topics</div><ul {ul}>{pick(PREFS["topics_category"], list(PREFS["topics"].values()), set(sp.get("topics", [])))}</ul>' +
-        f'<div {h3}>Looking ahead</div><ul {ul}>{pick(PREFS["lookahead_category"], list(PREFS["lookahead"].values()), {sp.get("look")})}</ul>' +
-        f'<div {h3}>People\'s Vision Zero newsletter</div><ul {ul}>'
-        + (("<li>Yes — about once a month</li>" if sp.get("news") == "Yes" else "<li>No thanks</li>") if sample is not None else
-           f"*|INTERESTED:{PREFS['newsletter_category']}:Yes|*<li>Yes — about once a month</li>*|END:INTERESTED|*"
-           f"*|INTERESTED:{PREFS['newsletter_category']}:No|*<li>No thanks</li>*|END:INTERESTED|*") + "</ul>" +
-        pvz.button("Change my preferences", "*|UPDATE_PROFILE|*") +
-        f'<p style="{pvz.P}">Want meetings in your calendar too? On the <a href="{SITE}" style="{pvz.A}">Urbanist Watch page</a>, '
-        f'pick your places and tap <b style="color:{pvz.INK}">Add to my calendar</b> — it updates by itself.</p>'
+        pvz.title_box("Thanks for signing up!") +
+        f'<p style="{pvz.P}">You\'re on the list for <b style="color:{pvz.INK}">Urbanist Watch</b> from People\'s Vision Zero. '
+        f'We\'ll email you when local meetings about street safety and mobility are coming up near you. '
+        f'Here\'s what you picked:</p>' +
+        section("How often", pick(PREFS["frequency_category"], list(PREFS["frequency"].values()), {sp.get("freq")})) +
+        section("Places", pick(PREFS["areas_category"], list(PREFS["areas"]), set(sp.get("areas", []))) + nc) +
+        section("Topics", pick(PREFS["topics_category"], list(PREFS["topics"].values()), set(sp.get("topics", [])))) +
+        section("Looking ahead", pick(PREFS["lookahead_category"], list(PREFS["lookahead"].values()), {sp.get("look")})) +
+        section("People\'s Vision Zero newsletter",
+                (("<li>Yes</li>" if sp.get("news") == "Yes" else "<li>No thanks</li>") if sample is not None else
+                 f"*|INTERESTED:{PREFS['newsletter_category']}:Yes|*<li>Yes</li>*|END:INTERESTED|*"
+                 f"*|INTERESTED:{PREFS['newsletter_category']}:No|*<li>No thanks</li>*|END:INTERESTED|*")) +
+        pvz.button("Change my choices", "*|UPDATE_PROFILE|*") +
+        pvz.divider() +
+        pvz.support_buttons()
     )
-    return pvz.page(body, preheader="Here's what you signed up for — and how to change it anytime.",
+    return pvz.page(body, preheader="Thanks for signing up for Urbanist Watch. Here's what you picked.",
+                    footer_image=FOOTER_IMAGE,
                     footer_note="You signed up for Urbanist Watch on peoplesvisionzero.org.<br>")
 
 
@@ -64,8 +68,8 @@ def send_welcome(mc, list_id, member_ids):
     camp = mc("POST", "/campaigns", json={
         "type": "regular",
         "recipients": {"list_id": list_id, "segment_opts": {"saved_segment_id": seg["id"]}},
-        "settings": {"subject_line": "Welcome to Urbanist Watch — here's what you signed up for",
-                     "preview_text": "Your places, topics and how often — change them anytime.",
+        "settings": {"subject_line": "Thanks for signing up for Urbanist Watch",
+                     "preview_text": "Here's what you picked. Change it anytime.",
                      "title": f"Urbanist Watch welcome {date.today().isoformat()}",
                      "from_name": "Peoples Vision Zero", "reply_to": "contact@peoplesvisionzero.org"},
     })
@@ -141,7 +145,7 @@ if __name__ == "__main__":
         open(out, "w", encoding="utf-8").write(welcome_html({
             "areas": ["Westside NCs", "Countywide (Metro & LA County)"], "nc": "Palms NC",
             "topics": ["Bike lanes and cycling", "Street safety and redesign"], "freq": "Weekly",
-            "look": "Next 7 days", "news": "Yes"}))
+            "look": "Next 7 days", "news": "Yes"}).replace(FOOTER_IMAGE, "../assets/email-footer.jpg"))  # local copy until pushed
         print("Wrote data/welcome-preview.html")
     else:
         main()

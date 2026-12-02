@@ -47,6 +47,10 @@ LINE = "#e8e8e8"
 FONT = "'Comic Neue','Comic Sans MS','Comic Sans',cursive"
 LOGO = "https://peoplesvisionzero.org/wp-content/uploads/cropped-pvz-logo-1-scaled-1-192x192.png"
 SITE = "https://peoplesvisionzero.org"
+DONATE = "https://ko-fi.com/peoplesvisionzero"
+INSTAGRAM = "https://instagram.com/peoplesvisionzero"
+VOLUNTEER = "https://peoplesvisionzero.org/volunteer/"
+CROSSWALK = "https://peoplesvisionzero.org/request-a-crosswalk"
 
 # Reusable inline styles (email clients ignore most <style> rules, so everything is inline).
 P = f"margin:0 0 16px;font-family:{FONT};font-size:17px;line-height:1.6;color:{TEXT}"
@@ -68,6 +72,23 @@ def button(text: str, url: str) -> str:
             f'font-weight:700;color:{INK};text-decoration:none">{text}</a></td></tr></table>')
 
 
+def button_row(buttons: list[tuple[str, str]], primary: int = 0) -> str:
+    """Several buttons side by side (they wrap on phones). buttons[primary] is yellow, the rest white."""
+    cells = "".join(
+        f'<a href="{html.escape(url)}" style="display:inline-block;margin:0 8px 10px 0;padding:10px 16px;'
+        f'background:{YELLOW if i == primary else "#ffffff"};border:2px solid {INK};font-family:{FONT};font-size:15px;'
+        f'font-weight:700;color:{INK};text-decoration:none">{text}</a>'
+        for i, (text, url) in enumerate(buttons))
+    return f'<div style="margin:4px 0 18px">{cells}</div>'
+
+
+def support_buttons() -> str:
+    """The standard 'get involved' block for PVZ emails."""
+    return (f'<h2 style="{H2}">Get involved</h2>'
+            f'<p style="{P}">People\'s Vision Zero is all volunteers. Here\'s how to help make LA\'s streets safer:</p>'
+            + button_row([("Donate", DONATE), ("Volunteer", VOLUNTEER), ("Follow on Instagram", INSTAGRAM)]))
+
+
 def callout(inner: str) -> str:
     return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:4px 0 20px">'
             f'<tr><td style="border-left:5px solid {YELLOW};padding:4px 0 4px 18px;font-family:{FONT};font-size:19px;'
@@ -78,9 +99,12 @@ def divider() -> str:
     return f'<hr style="border:0;border-top:2px solid {LINE};margin:26px 0">'
 
 
-def page(body_html: str, *, preheader: str = "", hero: str | None = None, footer_note: str = "",
+def page(body_html: str, *, preheader: str = "", hero: str | None = None, footer_image: str | None = None,
+         footer_note: str = "",
          update_link: str = "*|UPDATE_PROFILE|*", unsub_link: str = "*|UNSUB|*") -> str:
     """Wrap body HTML in the full PVZ email: header, optional hero photo, footer."""
+    foot_img = (f'<tr><td style="padding:0"><img src="{html.escape(footer_image)}" width="640" alt="" '
+                f'style="display:block;width:100%;max-width:640px;height:auto;border:0"></td></tr>') if footer_image else ""
     hero_html = (f'<tr><td style="padding:0"><img src="{html.escape(hero)}" width="640" alt="" '
                  f'style="display:block;width:100%;max-width:640px;height:auto;border:0"></td></tr>') if hero else ""
     return f"""<!doctype html>
@@ -104,6 +128,7 @@ def page(body_html: str, *, preheader: str = "", hero: str | None = None, footer
     <tr><td class="px" style="padding:30px 32px 14px;font-family:{FONT};font-size:17px;line-height:1.6;color:{TEXT}">
       {body_html}
     </td></tr>
+    {foot_img}
     <tr><td class="px" style="background:{INK};padding:22px 32px;font-family:{FONT};font-size:13.5px;line-height:1.6;color:#cccccc">
       <div style="font-size:16px;font-weight:700;color:#ffffff;margin-bottom:4px">People's Vision Zero</div>
       {footer_note}
