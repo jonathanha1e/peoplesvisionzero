@@ -220,6 +220,8 @@
   footer .tiny { font-size: 12px; }
   .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; vertical-align: 1px; }
 
+  .embedded header .logo { display: none; }
+  .embedded header { padding-top: 10px; }
   @media (max-width: 640px) {
     header h1 { font-size: 24px; }
     header .logo img { width: 48px; height: 48px; }
@@ -346,6 +348,9 @@ const SHORT = { bike: "Bike", safety: "Street safety", transit: "Transit", parki
 const LA_CITY = "City of Los Angeles";
 const LA_CITY_LEAF = "LA City Council & commissions";
 const DEMO = new URLSearchParams(location.search).has("demo");
+/* Inside the peoplesvisionzero.org page (an iframe), the site already shows the PVZ logo. */
+const EMBEDDED = window.self !== window.top || new URLSearchParams(location.search).has("embed");
+if (EMBEDDED) document.documentElement.classList.add("embedded");
 
 const state = { places: new Set(), when: "all", q: "", view: "list", topics: new Set(), month: null, selDay: null, home: null };
 let DATA = null, GEO = null, NC_BY_SUB = {}, NC_NAMES = new Set(), TREE = [];

@@ -13,6 +13,7 @@ concurrency:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   scan:
@@ -43,6 +44,20 @@ jobs:
           MAILCHIMP_API_KEY: ${{ secrets.MAILCHIMP_API_KEY }}
           MAILCHIMP_LIST_ID: ${{ vars.MAILCHIMP_LIST_ID }}
         run: python mailchimp_sync.py || echo "Mailchimp sync failed (will retry next run)"
+
+      - name: Open (or close) an issue when agencies fail
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python urbanist-watch/scraper/health.py > health.md
+          TITLE="Urbanist Watch: some agenda sites are failing"
+          OPEN=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number -q '.[0].number')
+          if [ -s health.md ]; then
+            if [ -n "$OPEN" ]; then gh issue edit "$OPEN" --body-file health.md; else gh issue create --title "$TITLE" --body-file health.md; fi
+          elif [ -n "$OPEN" ]; then
+            gh issue close "$OPEN" --comment "All agenda sources worked in the latest scan."
+          fi
+          rm -f health.md
 
       - name: Publish results
         run: |

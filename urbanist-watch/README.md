@@ -44,8 +44,10 @@ read the agenda.
    ```html
    <iframe src="https://jonathanha1e.github.io/peoplesvisionzero/urbanist-watch/"
            title="Urbanist Watch: upcoming LA County street safety meetings"
-           style="width:100%;height:1600px;border:0" loading="lazy"></iframe>
+           style="width:100%;height:100vh;min-height:720px;border:0"></iframe>
    ```
+   The page scrolls inside the frame, so the filter bar stays pinned at the top. Inside the
+   frame it hides its own PVZ logo, since your site's header already shows it.
 3. Add it to the menu next to **Corners**.
 
 ## Email subscriptions (Mailchimp, from contact@peoplesvisionzero.org)

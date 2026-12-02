@@ -122,7 +122,11 @@
     ],
     "exclude": [
       "sidewalk vending",
-      "sidewalk repair rebate"
+      "sidewalk repair rebate",
+      "personal injury",
+      "trip and fall",
+      "claim for damages",
+      "alleged injury"
     ]
   },
   "transit": {
@@ -177,11 +181,13 @@
       "c line",
       "k line",
       "e line",
-      "a line",
       "b line",
       "d line",
       "g line",
-      "j line"
+      "j line",
+      "metro a line",
+      "a line extension",
+      "foothill gold line"
     ],
     "exclude": []
   },
@@ -201,7 +207,6 @@
       "loss of parking",
       "parking spaces",
       "parking space",
-      "parking lot",
       "parking lots",
       "parking structure",
       "parking garage",
@@ -252,13 +257,9 @@
       "housing element",
       "missing middle",
       "affordable housing",
-      "multifamily",
-      "multi-family",
       "mixed-use",
       "mixed use",
       "accessory dwelling unit",
-      "adu",
-      "adus",
       "sb 9",
       "sb 79",
       "sb 35",
@@ -275,19 +276,29 @@
       "infill housing",
       "housing development",
       "residential units",
-      "dwelling units",
       "builder's remedy",
-      "general plan amendment",
       "community plan",
-      "zoning code",
       "zoning ordinance",
       "by-right",
       "ministerial approval",
       "transit oriented communities incentive",
       "toc incentive",
-      "toc guidelines"
+      "toc guidelines",
+      "multifamily housing",
+      "multi-family housing",
+      "multi-family residential",
+      "multifamily residential",
+      "adu ordinance",
+      "adus ordinance",
+      "apartment building",
+      "new housing units",
+      "residential dwelling units"
     ],
-    "exclude": []
+    "exclude": [
+      "refuse",
+      "solid waste",
+      "single-family dwelling"
+    ]
   },
   "publicspace": {
     "label": "Parklets, outdoor dining & public space",
