@@ -45,7 +45,7 @@ TIME_RE = re.compile(r"\b(\d{1,2}):(\d{2})\s*([AP])\.?M\.?", re.I)
 # and "confirm_hosts": the only hosts whose subscription-confirm links we will follow.
 with open(os.path.join(HERE, "sources.json"), encoding="utf-8") as f:
     INBOX_SOURCES = [s for s in json.load(f)["sources"] if s["platform"] == "inbox" and s.get("inbox_match")]
-CONFIRM_HOSTS = {"ens2.lacity.org"} | {h.lower() for s in INBOX_SOURCES for h in s.get("confirm_hosts", [])}
+CONFIRM_HOSTS = {"ens2.lacity.org", "lms.lacity.gov"} | {h.lower() for s in INBOX_SOURCES for h in s.get("confirm_hosts", [])}
 
 
 def _inbox_source(sender: str, subject: str) -> dict | None:
@@ -97,6 +97,18 @@ def _meeting_start(text: str, fallback: str | None) -> str | None:
 # ENS subjects start with the exact meeting time: "12/02/2026 06:30 PM - Greater Wilshire NC ..."
 _SUBJECT_WHEN = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\s+(\d{1,2}):(\d{2})\s*([AP])M\b", re.I)
 _CANCELLED = re.compile(r"\bcancel+ed\b|\bcancellation\b", re.I)
+
+
+# City Clerk (lms.lacity.gov) emails for the City Council and its committees.
+_LA_COUNCIL = re.compile(r"\b(City Council|(?:Ad Hoc )?[A-Z][\w,&'-]*\s+(?:(?:[A-Z][\w,&'-]*|and|of|the|for)\s+){0,9}Committee(?: on [\w ,&'-]+)?)\b")
+
+
+def _la_council_body(subject: str, text: str) -> dict | None:
+    m = _LA_COUNCIL.search(subject) or _LA_COUNCIL.search(text[:600])
+    if not m:
+        return None
+    name = " ".join(m[1].split()).removeprefix("Agenda ").removeprefix("Revised ").strip()
+    return {"name": name, "subregion": "Citywide", "board": True}
 
 
 def _subject_start(subject: str) -> str | None:
@@ -226,6 +238,8 @@ def collect(data_dir: str) -> list[dict]:
                 print(f"   ! NC PDF failed ({link}): {e}")
                 continue
             # Email didn't say who it's from? Look in the agenda's header; else label it a generic NC.
+            if not council and "lms.lacity.gov" in (msg.get("From") or "") + body_text:
+                council = _la_council_body(subject, text)
             council = council or _council(text[:2500]) or {
                 "name": re.sub(r"(?i)^(ens|fw|fwd)\s*:\s*", "", subject).strip()[:80] or "Neighborhood Council",
                 "subregion": "Citywide"}

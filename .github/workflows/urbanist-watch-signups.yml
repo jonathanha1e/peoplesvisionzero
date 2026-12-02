@@ -1,0 +1,28 @@
+name: Urbanist Watch sign-ups
+
+# Every 15 minutes: apply new sign-ups' choices in Mailchimp and send their welcome email,
+# so people hear back shortly after confirming instead of waiting for the twice-daily scan.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: urbanist-watch-signups
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install requests
+      - working-directory: urbanist-watch/scraper
+        env:
+          MAILCHIMP_API_KEY: ${{ secrets.MAILCHIMP_API_KEY }}
+          MAILCHIMP_LIST_ID: ${{ vars.MAILCHIMP_LIST_ID }}
+        run: python mailchimp_sync.py
