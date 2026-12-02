@@ -1,5 +1,5 @@
 {
- "_help": "Each entry is one government agency whose meeting agendas get checked. 'platform' is the agenda software the agency uses (legistar, primegov, civicclerk, civicplus, granicus, escribe, iqm2; 'inbox' = read from email); 'client' is that agency's name inside it. 'region' and 'subregion' control the geography filter on the page. 'skip_bodies' hides committees whose names contain any of these words.",
+ "_help": "Each entry is one government agency whose meeting agendas get checked. 'platform' is the agenda software the agency uses (legistar, primegov, civicclerk, civicplus, granicus, escribe, iqm2; 'inbox' = read from email); 'client' is that agency's name inside it. 'region' and 'subregion' control the geography filter on the page. 'skip_bodies' hides committees whose names contain any of these words. 'region_ncs' also lists a City of LA neighborhood-council area inside a geographic region (picker + 'All <region>' calendar feed).",
  "regions": {
   "Countywide": [
    "LA Metro",
@@ -118,6 +118,11 @@
   "Unincorporated LA County": [
    "Unincorporated LA County"
   ]
+ },
+ "region_ncs": {
+  "Westside": "Westside (City of LA)",
+  "South Bay": "Harbor",
+  "Burbank, Glendale & San Fernando": "San Fernando Valley"
  },
  "sources": [
   {

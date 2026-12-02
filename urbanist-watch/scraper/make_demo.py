@@ -91,7 +91,7 @@ meetings.sort(key=lambda m: m["start"])
 out = {
     "demo": True,
     "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-    "regions": cfg["regions"], "topics": topics,
+    "regions": cfg["regions"], "region_ncs": cfg.get("region_ncs", {}), "topics": topics,
     "sources": [{"name": s["name"], "region": s["region"], "subregion": s["subregion"],
                  "ok": None if s.get("enabled") is False else True, "note": s.get("_note", "")} for s in cfg["sources"]],
     "meetings": meetings,

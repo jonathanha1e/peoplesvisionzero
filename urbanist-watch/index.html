@@ -64,6 +64,7 @@
     padding: 3px 12px; font-size: 14px; font-weight: 700; cursor: pointer; }
   .chip[aria-pressed=true] { background: var(--c); color: #fff; }
   .quick { display: inline-flex; gap: 12px; align-items: center; }
+  .reset { margin-left: auto; }
   .linkbtn { background: none; border: 0; padding: 0; cursor: pointer; font-size: 14px; font-weight: 700; color: var(--ink);
     text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
 
@@ -299,6 +300,7 @@
       <span class="lbl">Topics</span>
       <div class="chips" id="topics"></div>
       <span class="quick"><button type="button" class="linkbtn" id="topicsAll">Select all</button><button type="button" class="linkbtn" id="topicsNone">Select none</button></span>
+      <button type="button" class="btn btn-small reset" id="resetAll" title="Clear your address, places, dates, search and topics">↺ Reset selections</button>
     </div>
   </div>
 </div>
@@ -381,6 +383,12 @@ function buildTree() {
     if (region === LA_CITY) return { name: region, groups: [
       { name: "Citywide", leaves: [LA_CITY_LEAF] },
       ...subs.filter((s) => s !== "Citywide").map((s) => ({ name: s.replace(" (City of LA)", "") + " NCs", leaves: NC_BY_SUB[s] || [] }))] };
+    // Regions that overlap the City of LA also list its neighborhood councils there,
+    // e.g. Westside = Santa Monica, WeHo, … + Palms NC, Venice NC, …
+    const ncSub = (DATA.region_ncs || {})[region];
+    if (ncSub && (NC_BY_SUB[ncSub] || []).length) return { name: region, groups: [
+      { name: "Cities", leaves: subs, nofeed: true },
+      { name: ncSub.replace(" (City of LA)", "") + " NCs", leaves: NC_BY_SUB[ncSub] }] };
     return { name: region, leaves: subs };
   });
 }
@@ -435,7 +443,7 @@ function selectionParts() {
   const full = (leaves) => leaves.length > 1 && leaves.every((l) => left.has(l));
   for (const r of TREE) {
     if (full(allLeaves(r))) { parts.push("All " + r.name); allLeaves(r).forEach((l) => left.delete(l)); continue; }
-    for (const g of r.groups || []) if (full(g.leaves)) { parts.push(g.name); g.leaves.forEach((l) => left.delete(l)); }
+    for (const g of r.groups || []) if (!g.nofeed && full(g.leaves)) { parts.push(g.name); g.leaves.forEach((l) => left.delete(l)); }
   }
   return [...parts, ...left];
 }
@@ -653,6 +661,13 @@ function buildControls() {
     seg.sync();
     seg.onclick = (e) => { const b = e.target.closest("button"); if (!b) return; state[id] = b.dataset.v; seg.sync(); render(); };
   }
+  $("#resetAll").onclick = () => {
+    Object.assign(state, { places: new Set(), topics: new Set(), when: "all", q: "", home: null, selDay: null });
+    $("#q").value = ""; $("#addr").value = ""; $("#pickerQ").value = ""; $("#reps").hidden = true;
+    if (MAP) MAP._homed = null;
+    $("#topics").querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
+    $("#when").sync(); renderTree(); render();
+  };
   const q = $("#q"); q.value = state.q;
   let t; q.oninput = () => { clearTimeout(t); t = setTimeout(() => { state.q = q.value.trim(); render(); }, 150); };
 }

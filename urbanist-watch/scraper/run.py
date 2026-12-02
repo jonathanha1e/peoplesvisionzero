@@ -165,6 +165,9 @@ def write_place_feeds(meetings, cfg):
                     groups[sub.replace(" (City of LA)", "") + " NCs"] = {c["name"] for c in ncs if c["subregion"] == sub}
         else:
             leaves = set(subs)
+            nc_sub = cfg.get("region_ncs", {}).get(region)
+            if nc_sub:  # e.g. Westside cities + the City of LA's Westside NCs
+                leaves = leaves | {c["name"] for c in ncs if c["subregion"] == nc_sub}
         groups["All " + region] = leaves
         for l in leaves:
             groups[l] = {l}
@@ -274,6 +277,7 @@ def main():
         "generated_at": now_iso,
         "window": {"start": start.isoformat(), "end": end.isoformat()},
         "regions": cfg["regions"],
+        "region_ncs": cfg.get("region_ncs", {}),
         "topics": TOPIC_LABELS,
         "sources": status,
         "meetings": meetings,
