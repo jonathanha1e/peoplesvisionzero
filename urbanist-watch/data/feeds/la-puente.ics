@@ -23,4 +23,22 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:lapuente-2252@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T180000
+DTEND;TZID=America/Los_Angeles:20261208T200000
+SUMMARY:La Puente: City Council Meeting
+DESCRIPTION:Join on Zoom: https://zoom.us/j/99755308889 · Meeting ID 997 
+ 5530 8889 · Call in (669) 900-6833\n\nTopics: Parklets\, outdoor dining 
+ & public space\, Street safety & redesign\n\n• 1. Adopt Resolution No. 
+ 26-6030\, authorizing the closure of a portion of Central Avenue between 
+ Main Street and Stimson Avenue to vehicular traffic for the purpose of de
+ veloping a pedestrian- oriented public plaza\; and\n\nAgenda: https://lap
+ uenteca.portal.civicclerk.com/event/2252/files\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:Council Chambers\, 15900 E. Main St.\, La Puente / https://zoom.u
+ s/j/99755308889
+URL:https://lapuenteca.portal.civicclerk.com/event/2252/files
+END:VEVENT
 END:VCALENDAR

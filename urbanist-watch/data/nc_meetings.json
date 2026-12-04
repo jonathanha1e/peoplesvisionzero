@@ -241,15 +241,33 @@
   "items": []
  },
  {
+  "id": "nc-bpwagendasbpwagendas86201806_12042026pdf",
+  "agency": "12/04/2026 10:15 AM - Board of Public Works Special Agenda",
+  "body": "SPECIAL MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-04T10:15:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": {
+   "url": "https://www.zoomgov.com/j/1616371032",
+   "service": "Zoom",
+   "phone": "(669) 254-5252"
+  },
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201806_12042026.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201806_12042026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-nsnccentralhollywoo790201794_12042026pdf",
   "agency": "Central Hollywood NC",
-  "body": "SPECIAL BOARD MEETING AGENDA",
+  "body": "Randy Fletcher To join meeting online:",
   "region": "City of Los Angeles",
   "subregion": "Central LA & Hollywood",
   "start": "2026-12-04T19:00:00",
-  "location": "",
+  "location": "6501 Fountain Ave Los Angeles, CA 90028",
   "online": {
-   "url": "https://us02web.zoom.us/j/84893496327",
+   "url": "https://us02web.zoom.us/j/81301075493",
    "service": "Zoom",
    "phone": "(669) 900-6833"
   },
@@ -274,6 +292,94 @@
   },
   "url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370201788_12052026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370201788_12052026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-sncnorthridgeastnc2413201817_12062026pdf",
+  "agency": "Northridge East NC",
+  "body": "JOINT BOARD SPECIAL MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-06T15:30:00",
+  "location": "9250 Reseda Blvd. #285, Northridge, CA 91324",
+  "online": {
+   "url": "https://zoom.us/j/95547788844",
+   "service": "Zoom",
+   "meeting_id": "955 4778 8844",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413201817_12062026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413201817_12062026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "bus shelters"
+    ],
+    "snippet": "\u2026ions as of 7/15/2025; one remains as of 11/30/2026 (Etiwanda/Devonshire) - update iii. Advertising on new bus shelters (no digital locations within NENC per DONE) - referred to Election and Outreach committees iv. Making the NENC website and calendar more user friendly and accurate, including adding additional contact\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-bpwagendasbpwagendas86201800_12072026pdf",
+  "agency": "12/07/2026 10:00 AM - Board of Public Works Agenda",
+  "body": "AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-07T10:00:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": {
+   "url": "https://www.zoomgov.com/j/1616371032",
+   "service": "Zoom",
+   "phone": "(669) 254-5252"
+  },
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201800_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201800_12072026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "measure hla",
+     "sidewalks"
+    ],
+    "snippet": "\u2026m Nuisance Abatement City of Murals Tech & Innovation Commercial Sewer Connection Above Ground Facilities Sidewalks Charter Reform Measure HLA Appeals Los Angeles Convention Center Expansion Update Sidewalks Executive Steering Committee Palisades Recovery ORAL REPORT Bureau Directors report on general budgetary, progra\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-nncensncpicounionnc842201815_12072026pdf",
+  "agency": "Pico Union NC",
+  "body": "General Board Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-07T17:30:00",
+  "location": "1130 South Vermont Avenue Los Angeles, CA 90006",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/picounionnc/ensncpicounionnc842201815_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/picounionnc/ensncpicounionnc842201815_12072026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-cveniceensncvenice3141201803_12072026pdf",
+  "agency": "Venice NC",
+  "body": "AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-07T18:00:00",
+  "location": "",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201803_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201803_12072026.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -308,6 +414,140 @@
   ]
  },
  {
+  "id": "nc-tensnccongressswest784201804_12072026pdf",
+  "agency": "Emp. Congress Southwest Area NDC",
+  "body": "Tunisia Johnson Special Executive Committee Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-07T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us05web.zoom.us/j/82252713782?pwd=at4SZg8F5Egm59cPMtWvAS6YrKb7aa.1",
+   "service": "Zoom",
+   "meeting_id": "822 5271 3782",
+   "passcode": "at4S",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784201804_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784201804_12072026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-pico_ncensncpico_nc781201810_12072026pdf",
+  "agency": "P.I.C.O. NC",
+  "body": "Special Election & Bylaws Committees Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-07T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83953591311&sa=D&source=calendar&usd=2&usg=AOvVaw3JQ0JDuWMhwoZGqwxZs8Ec",
+   "service": "Zoom",
+   "meeting_id": "839 5359 1311",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/pico_nc/ensncpico_nc781201810_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/pico_nc/ensncpico_nc781201810_12072026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-censncshermanoaksnc825201821_12072026pdf",
+  "agency": "Sherman Oaks NC",
+  "body": "Regular Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-07T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/814%201778%203865",
+   "service": "Zoom",
+   "meeting_id": "814 1778 3865",
+   "phone": "(213) 978-1551"
+  },
+  "url": "http://ens.lacity.org/ensnc/shermanoaksnc/ensncshermanoaksnc825201821_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/shermanoaksnc/ensncshermanoaksnc825201821_12072026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-rkensncolympicpark1023201798_12072026pdf",
+  "agency": "Olympic Park NC",
+  "body": "REGULAR BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-07T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/8386991801",
+   "service": "Zoom",
+   "meeting_id": "838 699 1801",
+   "phone": "(646) 931-3860"
+  },
+  "url": "http://ens.lacity.org/ensnc/olympicpark/ensncolympicpark1023201798_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/olympicpark/ensncolympicpark1023201798_12072026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-295618",
+  "agency": "City of Los Angeles",
+  "body": "United to House LA Citizen Oversight Committee",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-08T15:00:00",
+  "location": "6262 Van Nuys Blvd. Van Nuys, CA 91401",
+  "online": {
+   "url": "https://us02web.zoom.us/j/88087550327",
+   "service": "Zoom",
+   "meeting_id": "880 8755 0327",
+   "phone": "(213) 808-8808"
+  },
+  "url": "https://lacity.gov/government/subscribe-agendas",
+  "agenda_url": null,
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsncatwatervillage1021201813_12082026pdf",
+  "agency": "Atwater Village NC",
+  "body": "AVNC EVENTS COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-08T17:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82762952611",
+   "service": "Zoom",
+   "meeting_id": "827 6295 2611",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201813_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201813_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ensncfoothilltrails836201811_12082026pdf",
+  "agency": "Foothill Trails District NC",
+  "body": "PUBLIC SAFETY Committee Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-08T18:00:00",
+  "location": "1000 Foothill Blvd.",
+  "online": {
+   "url": "https://zoom.us/j/4582562383",
+   "service": "Zoom",
+   "meeting_id": "836 2979 3262",
+   "phone": "(669) 900-9128"
+  },
+  "url": "http://ens.lacity.org/ensnc/foothilltrails/ensncfoothilltrails836201811_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/foothilltrails/ensncfoothilltrails836201811_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-sncensncwesthillsnc770201786_12082026pdf",
   "agency": "West Hills Neighborhood Councils",
   "body": "COMMITTEE MEETING AGENDA",
@@ -324,6 +564,147 @@
   "agenda_url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770201786_12082026.pdf",
   "has_agenda": true,
   "items": []
+ },
+ {
+  "id": "nc-arkensnccypresspark827201805_12082026pdf",
+  "agency": "Greater Cypress Park NC",
+  "body": "GOVERNING BOARD CALIFORNIA GREATER CYPRESS PARK",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-08T19:00:00",
+  "location": "2630 Pepper Avenue",
+  "online": {
+   "url": "https://us02web.zoom.us/j/89212222462",
+   "service": "Zoom",
+   "meeting_id": "892 1222 2462"
+  },
+  "url": "http://ens.lacity.org/ensnc/cypresspark/ensnccypresspark827201805_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/cypresspark/ensnccypresspark827201805_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-endaplneastlaagenda288201822_12092026pdf",
+  "agency": "City of Los Angeles",
+  "body": "East Los Angeles Area Planning Commission",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-09T16:30:00",
+  "location": "",
+  "online": {
+   "url": "https://planning-lacity-org.zoom.us/j/88504285707",
+   "service": "Zoom",
+   "meeting_id": "885 0428 5707",
+   "passcode": "932086",
+   "phone": "(213) 978-1454"
+  },
+  "url": "http://ens.lacity.org/pln/eastlaagenda/plneastlaagenda288201822_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/pln/eastlaagenda/plneastlaagenda288201822_12092026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "street trees"
+    ],
+    "snippet": "\u2026three, and four, and four new Accessory Dwelling Units. The Project will also remove one of two existing street trees and seven of eight existing on-site, non-protected trees. APPEAL: An appeal of the October 23, 2026 Deputy Advisory Agency\u2019s determination, which:"
+   }
+  ]
+ },
+ {
+  "id": "nc-ncensncnwsanpedronc773201820_12092026pdf",
+  "agency": "Northwest San Pedro Neighborhood Councils",
+  "body": "VIRTUAL MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2026-12-09T18:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82606153901",
+   "service": "Zoom",
+   "meeting_id": "826 0615 3901",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201820_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201820_12092026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "community plan"
+    ],
+    "snippet": "\u2026tober 14) d. Planning for Upcoming Meetings \u2014 January 13, 2027 Committee meeting, including the San Pedro Community Plan and Zoning Code Update (CF 26-1355); 2027 Joint PLU schedule and chair rotation; Regional Water Board and DTSC presentation options"
+   }
+  ]
+ },
+ {
+  "id": "nc-kncensnceaglerocknc789201799_12092026pdf",
+  "agency": "Eagle Rock NC",
+  "body": "REGULAR MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-09T18:30:00",
+  "location": "2035 Colorado Blvd",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/eaglerocknc/ensnceaglerocknc789201799_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/eaglerocknc/ensnceaglerocknc789201799_12092026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-estncensncnhwestnc3192201818_12092026pdf",
+  "agency": "North Hollywood West Neighborhood Council",
+  "body": "General Board Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-09T18:30:00",
+  "location": "200 N. Spring Street",
+  "online": {
+   "url": "https://us02web.zoom.us/j/88393644237",
+   "service": "Zoom",
+   "meeting_id": "883 9364 4237",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/nhwestnc/ensncnhwestnc3192201818_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/nhwestnc/ensncnhwestnc3192201818_12092026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-lmarncensncsylmarnc839201824_12092026pdf",
+  "agency": "Sylmar NC",
+  "body": "PLANNING AND LAND USE COMMITTEE AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-09T18:30:00",
+  "location": "13521 Hubbard Street",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84419966911",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/sylmarnc/ensncsylmarnc839201824_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/sylmarnc/ensncsylmarnc839201824_12092026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "sb 684"
+    ],
+    "snippet": "8. Follow Up Discussion and Possible Action: 13750 Fenton \u2013 SHRA/SB 684/1123 to divide lot into 10 parcels with 1-SFD and 1-JADU per lot with a remainder parcel. Kambiz Eghball, CSE Management Group cameron@usgamesdist.com 310-709-4513 info@121designbuild.com 424-600-2100 http://planning.lacity.org/pdiscaseinfo/numeric\u2026"
+   }
+  ]
  },
  {
   "id": "nc-ndaplncityplnagenda285201776_12102026pdf",

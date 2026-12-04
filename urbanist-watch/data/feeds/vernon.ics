@@ -23,20 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:vernon-535@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T160000
-DTEND;TZID=America/Los_Angeles:20261103T180000
-SUMMARY:Vernon: Special City Council Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …utine
-  repair and maintenance work orders\, with an estimated cost under $5\,00
- 0 each\, for the 26 City-owned residential units. Agenda Report Combine i
- tem's attachments into one PDF and view 8.\n\nAgenda: https://cityofverno
- n.primegov.com/Portal/Meeting?meetingTemplateId=2932\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:4305 S. Santa Fe Avenue\, Vernon\, California
-URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=293
- 2
-END:VEVENT
 END:VCALENDAR

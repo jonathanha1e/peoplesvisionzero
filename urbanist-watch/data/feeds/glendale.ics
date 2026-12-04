@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -48,5 +48,26 @@ DESCRIPTION:Join on Zoom: https://glendaleca.zoomgov.com/j/1659278910 · M
  ch
 LOCATION:https://glendaleca.zoomgov.com/j/1659278910
 URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
+END:VEVENT
+BEGIN:VEVENT
+UID:glendale-10874@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T093000
+DTEND;TZID=America/Los_Angeles:20261209T113000
+SUMMARY:Glendale: Planning Hearing Officer
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
+ • …sting approval of Standards Variances (PVAR-006929-2026)\, Adminis
+ trative Exceptions (PAE-007272-2026) & a Parking Reduction Permit (PPRP-0
+ 06927-2026)\, associated with the proposed project to demolish two existi
+ ng single-family residences & accessory buildings (built 1931-1933) & to 
+ construct a new three-story\, six-unit…\n\n• …uctures” per Sectio
+ n 15303(b) of the State CEQA Guidelines because the project involves cons
+ truction of a multifamily residential structure with six units in an urba
+ nized area. Staff Report PHO_12092026_Exhibit 1_DraftConditionsAndFinding
+ s PHO_12092026_Exhibit 2 - Location Map PHO_12092026_Exhibit 3 - Reduced 
+ Plans PHO…\n\nAgenda: https://glendaleca.primegov.com/Portal/Meeting?me
+ etingTemplateId=41175\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:613 E. Broadway\, 2nd Floor
+URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41175
 END:VEVENT
 END:VCALENDAR

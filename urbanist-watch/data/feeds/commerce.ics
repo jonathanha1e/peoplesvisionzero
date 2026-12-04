@@ -24,29 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:commerce-4714@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T180000
-DTEND;TZID=America/Los_Angeles:20261103T200000
-SUMMARY:Commerce: Planning Commission
-DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_NSOFht
- i2QVC_mM_Zme83Mg\n\nTopics: Housing & transit-oriented development\n\n•
-  Legislative Rezone\n\n• ORD 2811: AN ORDINANCE REPEALING AND REENACTIN
- G THE CITY OF COMMERCE CITY OFFICIAL ZONING MAP AND REZONING PROPERTIES T
- HEREBY.\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?LEGID
- =4714&GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:Council Chambers\, 7887 E. 60th Ave Commerce City\, CO 80022. Thi
- s hybrid meeting can be viewed on the cities YouTube Channel and the publ
- ic can participate by registering at: https://c3gov.zoom.us/webinar/regis
- ter/WN_NSOFhti2QVC_mM_Zme83Mg / https://c3gov.zoom.us/webinar/register/WN
- _NSOFhti2QVC_mM_Zme83Mg
-URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4714&GID=213&G=
- 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
-END:VEVENT
-BEGIN:VEVENT
 UID:commerce-4660@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261116T180000
 DTEND;TZID=America/Los_Angeles:20261116T200000
 SUMMARY:Commerce: City Council
@@ -70,6 +49,33 @@ LOCATION:Council Chambers\, 7887 E 60th Ave\, Commerce City\, CO 80022. Th
  n link: https://c3gov.zoom.us/webinar/register/WN_jqdmfLq9SyKZVYKAxcKWaw 
  / https://c3gov.zoom.us/webinar/register/WN_jqdmfLq9SyKZVYKAxcKWaw
 URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4660&GID=213&G=
+ 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
+END:VEVENT
+BEGIN:VEVENT
+UID:commerce-4663@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261207T180000
+DTEND;TZID=America/Los_Angeles:20261207T200000
+SUMMARY:Commerce: City Council
+DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_WG_bC4
+ BQSNeaba2XN-14Ng\n\nTopics: Housing & transit-oriented development\n\n•
+  AN ORDINANCE REPEALING AND REENACTING THE CITY OF COMMERCE CITY OFFICIAL
+  ZONING MAP AND REZONING PROPERTIES THEREBY\n\n• AN ORDINANCE AMENDING 
+ THE ZONING ORDINANCE AND ZONING MAP OF THE CITY OF COMMERCE CITY\, COLORA
+ DO BY ZONING THE PROPERTY LOCATED AT 7110 COLORADO BLVD ANNEXATION FROM A
+ DAMS COUNTY LOW DENSITY RESIDENTIAL (R-1-C) TO MEDIUM DENSITY RESIDENTIAL
+  (R-3)\n\n• AN ORDINANCE AMENDING THE 2026 BUDGET OF THE CITY OF COMMER
+ CE CITY\, COLORADO BY THE RECOGNITION OF GRANT FUNDING IN THE AMOUNT OF $
+ 45\,000 FROM THE DEPARTMENT OF LOCAL AFFAIRS TO DEVELOP PRE-APPROVED ACCE
+ SSORY DWELLING UNIT PLANS AND THE AUTHORIZATION OF THE EXPENDITURE THEREO
+ F\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4663&
+ GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:Council Chambers\, 7887 E 60th Ave\, Commerce City\, CO 80022. Th
+ e meeting will also be conducted in a hybrid format via Zoom. Registratio
+ n link: https://c3gov.zoom.us/webinar/register/WN_WG_bC4BQSNeaba2XN-14Ng 
+ / https://c3gov.zoom.us/webinar/register/WN_WG_bC4BQSNeaba2XN-14Ng
+URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4663&GID=213&G=
  0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
 END:VEVENT
 END:VCALENDAR

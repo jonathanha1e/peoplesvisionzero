@@ -24,149 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:rollinghillsestates-2093@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261102T190000
-DTEND;TZID=America/Los_Angeles:20261102T210000
-SUMMARY:Rolling Hills Estates: Planning Commission
-DESCRIPTION:Topics: Street safety & redesign\n\n• …enclosing an existi
- ng niche on the south façade to match the surrounding wall\, and repairi
- ng the existing sidewalk. The Project was reviewed in accordance with the
-  California Environmental Quality Act (Public Resources Code § 21000 and
-  following: “CEQA”) and the State CEQA Guidelines (14 CCR § 15000 an
- d following) and…\n\nAgenda: https://rollinghillsestatesca.legistar.com
- /MeetingDetail.aspx?LEGID=2093&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61
- A6B8\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chamber
-URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
- 93&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8
-END:VEVENT
-BEGIN:VEVENT
-UID:malibu-2813@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T100000
-DTEND;TZID=America/Los_Angeles:20261103T120000
-SUMMARY:Malibu: November 3\, 2026 Special Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …or Ve
- ry Limited Growth in Housing Stock – While many communities following a
-  disaster may see significant upzoning because of state housing laws\, th
- at does not apply in Malibu. Malibu has strictly incentivized a like-for-
- like rebuild of destroyed properties. There may be some modest additional
-  housing stock from an inc…\n\nAgenda: https://malibucity.org/AgendaCen
- ter/ViewFile/Agenda/_11032026-2813\nMore: https://peoplesvisionzero.org/u
- rbanist-watch
-LOCATION:23825 Stuart Ranch Road
-URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11032026-2813
-END:VEVENT
-BEGIN:VEVENT
-UID:vernon-535@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T160000
-DTEND;TZID=America/Los_Angeles:20261103T180000
-SUMMARY:Vernon: Special City Council Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …utine
-  repair and maintenance work orders\, with an estimated cost under $5\,00
- 0 each\, for the 26 City-owned residential units. Agenda Report Combine i
- tem's attachments into one PDF and view 8.\n\nAgenda: https://cityofverno
- n.primegov.com/Portal/Meeting?meetingTemplateId=2932\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:4305 S. Santa Fe Avenue\, Vernon\, California
-URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=293
- 2
-END:VEVENT
-BEGIN:VEVENT
-UID:torrance-549@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T170000
-DTEND;TZID=America/Los_Angeles:20261103T190000
-SUMMARY:Torrance: City Council Meeting
-DESCRIPTION:Topics: Parking\, Transit & bus lanes\n\n• General Services 
- – Approve Change Order No. 1 to Design-Build Contract for Parking Struc
- ture at Torrance Regional Transit Center. Expenditure: None.\n\nAgenda: h
- ttps://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2749\nMor
- e: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:LeRoy J. Jackson Council Chamber
-URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2749
-END:VEVENT
-BEGIN:VEVENT
-UID:lynwood-425@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T170000
-DTEND;TZID=America/Los_Angeles:20261103T190000
-SUMMARY:Lynwood: City Council Special Meeting (PDF)
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/86454725492 · Meeting
-  ID 864 5472 5492 · Call in (669) 444-9171\n\nTopics: Street safety & re
- design\n\n• …Under the proposed Letter of Agreement\, the City would 
- remove the existing sign and restore the affected sidewalk before Metro b
- egins the widening work at Atlantic Avenue. Metro has requested that the 
- sign be removed by the end of February 2027. City Council Special Meeting
-  5\n\n• …staff solicits proposals for towing services through a Reque
- st for Proposals (RFP). 9.6 ACCEPT THE ANNUAL SIDEWALK IMPROVEMENT PROJEC
- T FY 2025–2026 (CIP NO. 2121|9056.68.171) AS COMPLETE\, AUTHORIZE RECOR
- DING THE NOTICE OF COMPLETION\, AND AUTHORIZE RELEASE OF RETENTION Execut
- ive Summary: Onyx Paving Company\, Inc. comple…\n\n• 1. Adopt a resol
- ution (Attachment 1) accepting the Annual Sidewalk Improvement Project FY
-  2025–2026 (CIP No. 2121|9056.68.171)\, constructed by Onyx Paving Comp
- any\, Inc.\, as complete\;\n\n• …H 125.53 Total : 125.53 304999 10/15
- /2026 000475 NATIONWIDE ENVIRONMENTAL SVCS. 40075 06-010712 GRAFFITI\, SI
- DEWALK& STREET 55\,567.35 40075-1 11-002628 GRAFFITI\, SIDEWALK& STREET 5
- \,495.67 40075-2 06-010644 GRAFFITI\, SIDEWALK& STREET 2\,038.26 40075-3 
- 11-002628 GRAFFITI\, SIDEWALK& STREET 1\,303.15 40077 06-010713 GRAFFITI\
- ,…\n\n• …nt Amount 304999 10/15/2026 000475 NATIONWIDE ENVIRONMENTA
- L SVCS. (Continued) 40214-1 11-002628 GRAFFITI\, SIDEWALK& STREET 5\,715.
- 50 40214-2 06-010644 GRAFFITI\, SIDEW ALK& STREET 2\,119.79 40214-3 11-00
- 2628 GRAFFITI\, SI DEWALK& STREET 1\,355.28 40215 06-010713 GRAFFITI\, SI
- DEW ALK& STREET 56\,502.52 40215-1 11-002628 GRAFFI…\n\nAgenda: https:/
- /lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11032026-425\nMore: https://
- peoplesvisionzero.org/urbanist-watch
-LOCATION:11330 Bullis Road\, Lynwood\, CA 90262 / https://us06web.zoom.us/
- j/86454725492
-URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11032026-425
-END:VEVENT
-BEGIN:VEVENT
-UID:redondo-2156@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T180000
-DTEND;TZID=America/Los_Angeles:20261103T200000
-SUMMARY:Redondo Beach: City Council
-DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
- oEejVUXuS062EornZjMlsA\n\nTopics: Parklets\, outdoor dining & public spac
- e\n\n• APPROVE THE TEMPORARY STREET CLOSURE OF AVENUE H AT DORIS WAY FR
- OM NOVEMBER 27\, 2026 THROUGH JANUARY 2\, 2027 AND THE ASSOCIATED TRAFFIC
-  CONTROL AND TRASH COLLECTION MEASURES TO HELP MITIGATE THE EFFECTS OF TH
- E ANNUAL TORRANCE NEIGHBORHOOD HOLIDAY LIGHT DISPLAY\n\nAgenda: https://r
- edondo.legistar.com/MeetingDetail.aspx?LEGID=2156&GID=739&G=0FF8EA0E-184A
- -4E37-8673-86207AD4398E\nMore: https://peoplesvisionzero.org/urbanist-wat
- ch
-LOCATION:https://redondo.zoomgov.com/webinar/register/WN_oEejVUXuS062EornZ
- jMlsA
-URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2156&GID=739&G=0
- FF8EA0E-184A-4E37-8673-86207AD4398E
-END:VEVENT
-BEGIN:VEVENT
-UID:commerce-4714@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T180000
-DTEND;TZID=America/Los_Angeles:20261103T200000
-SUMMARY:Commerce: Planning Commission
-DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_NSOFht
- i2QVC_mM_Zme83Mg\n\nTopics: Housing & transit-oriented development\n\n•
-  Legislative Rezone\n\n• ORD 2811: AN ORDINANCE REPEALING AND REENACTIN
- G THE CITY OF COMMERCE CITY OFFICIAL ZONING MAP AND REZONING PROPERTIES T
- HEREBY.\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?LEGID
- =4714&GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:Council Chambers\, 7887 E. 60th Ave Commerce City\, CO 80022. Thi
- s hybrid meeting can be viewed on the cities YouTube Channel and the publ
- ic can participate by registering at: https://c3gov.zoom.us/webinar/regis
- ter/WN_NSOFhti2QVC_mM_Zme83Mg / https://c3gov.zoom.us/webinar/register/WN
- _NSOFhti2QVC_mM_Zme83Mg
-URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4714&GID=213&G=
- 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
-END:VEVENT
-BEGIN:VEVENT
 UID:norwalk-1313@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -195,7 +54,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2814@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Malibu: November 4\, 2026 Regular Meeting
@@ -242,7 +101,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814
 END:VEVENT
 BEGIN:VEVENT
 UID:manhattanbeach-2307@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -262,7 +121,7 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=
 END:VEVENT
 BEGIN:VEVENT
 UID:hawaiiangardens-1007@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Hawaiian Gardens: Planning Commission
@@ -276,7 +135,7 @@ URL:https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4746
 END:VEVENT
 BEGIN:VEVENT
 UID:irwindale-1271@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Irwindale: Parks & Recreation Commission Meeting
@@ -294,7 +153,7 @@ URL:https://irwindaleca.portal.civicclerk.com/event/1271/files
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4639@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Inglewood: 2026 11 04 November PC
@@ -312,7 +171,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11042026
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-544@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Baldwin Park: City Council Regular Meeting
@@ -343,7 +202,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/544/files
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2260@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Claremont: Community and Human Services Commission
@@ -358,7 +217,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2260&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-172@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Temple City: Regular Meeting Agenda (PDF)
@@ -379,7 +238,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11042026-172
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7009@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261105T170000
 DTEND;TZID=America/Los_Angeles:20261105T190000
 SUMMARY:City of Long Beach: Planning Commission
@@ -398,7 +257,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528
 END:VEVENT
 BEGIN:VEVENT
 UID:lakewood-3917a43d-e5c@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261105T173044
 DTEND;TZID=America/Los_Angeles:20261105T193044
 SUMMARY:Lakewood: Committee Meeting
@@ -425,7 +284,7 @@ URL:https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5091@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261105T180000
 DTEND;TZID=America/Los_Angeles:20261105T200000
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -441,7 +300,7 @@ URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091
 END:VEVENT
 BEGIN:VEVENT
 UID:rosemead-clip_id3696@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261105T190000
 DTEND;TZID=America/Los_Angeles:20261105T210000
 SUMMARY:Rosemead: Traffic Commission Meeting
@@ -460,7 +319,7 @@ URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-481@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Beverly Hills: LA28 Standing Committee Special Meeting
@@ -475,7 +334,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11062026-481
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1657@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Alhambra: City Council
@@ -500,7 +359,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11092026-1657
 END:VEVENT
 BEGIN:VEVENT
 UID:hiddenhills-clip_id429@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261109T173000
 DTEND;TZID=America/Los_Angeles:20261109T193000
 SUMMARY:Hidden Hills: City Council Regular Meeting - November 9\, 2026
@@ -519,7 +378,7 @@ URL:https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_i
 END:VEVENT
 BEGIN:VEVENT
 UID:lomita-1659@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261109T180000
 DTEND;TZID=America/Los_Angeles:20261109T200000
 SUMMARY:Lomita: Lomita Planning Commission Meeting
@@ -535,7 +394,7 @@ URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4347
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
@@ -555,7 +414,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:cerritos-clip_id6010@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261109T191500
 DTEND;TZID=America/Los_Angeles:20261109T211500
 SUMMARY:Cerritos: City Council Meeting
@@ -572,7 +431,7 @@ URL:https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6010
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-299@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T113000
 DTEND;TZID=America/Los_Angeles:20261110T133000
 SUMMARY:Industry: Planning Commission
@@ -607,7 +466,7 @@ URL:https://industryca.portal.civicclerk.com/event/299/files
 END:VEVENT
 BEGIN:VEVENT
 UID:lancaster-1680@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T133000
 DTEND;TZID=America/Los_Angeles:20261110T153000
 SUMMARY:Lancaster: City Council Regular Meeting
@@ -628,7 +487,7 @@ URL:https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateI
 END:VEVENT
 BEGIN:VEVENT
 UID:hermosabeach-fb6dfa09-9d3@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Hermosa Beach: City Council
@@ -661,7 +520,7 @@ URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:rollinghillsestates-2095@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Rolling Hills Estates: City Council
@@ -680,7 +539,7 @@ URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -714,7 +573,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2166@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Redondo Beach: City Council
@@ -732,7 +591,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:paramount-198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Paramount: City Council Meeting
@@ -778,7 +637,7 @@ URL:https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=95
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2254@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T183000
 DTEND;TZID=America/Los_Angeles:20261110T203000
 SUMMARY:Claremont: City Council
@@ -798,7 +657,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2254&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:lamirada-clip_id786@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T184500
 DTEND;TZID=America/Los_Angeles:20261110T204500
 SUMMARY:La Mirada: CITY COUNCIL MEETING
@@ -817,7 +676,7 @@ URL:https://cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id
 END:VEVENT
 BEGIN:VEVENT
 UID:rollinghillsestates-2094@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Rolling Hills Estates: City Council
@@ -836,7 +695,7 @@ URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1655@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Alhambra: Design Review Board
@@ -858,7 +717,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655
 END:VEVENT
 BEGIN:VEVENT
 UID:covina-a0ea7e0d-2e0@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Covina: Planning Commission Regular Meeting
@@ -877,7 +736,7 @@ URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:duarte-664@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Duarte: Joint City Council/Financing/Housing Authorities Regular M
@@ -899,7 +758,7 @@ URL:https://duarteca.portal.civicclerk.com/event/664/files
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1434@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:El Monte: Planning Commission
@@ -942,7 +801,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434
 END:VEVENT
 BEGIN:VEVENT
 UID:rosemead-clip_id3701@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Rosemead: City Council Regular Meeting
@@ -958,7 +817,7 @@ URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-175@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Temple City: Regular Meeting Agenda
@@ -975,7 +834,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11102026-175
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-360@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -994,7 +853,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261111T100000
 DTEND;TZID=America/Los_Angeles:20261111T120000
 SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
@@ -1010,7 +869,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -1025,7 +884,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-484@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Beverly Hills: Small Business Assistance Task Force Committee
@@ -1041,7 +900,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-369@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
@@ -1068,7 +927,7 @@ URL:https://industryca.portal.civicclerk.com/event/369/files
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3215@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261112T180000
 DTEND;TZID=America/Los_Angeles:20261112T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
@@ -1091,7 +950,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:palosverdesestates-clip_id2352@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261112T184500
 DTEND;TZID=America/Los_Angeles:20261112T204500
 SUMMARY:Palos Verdes Estates: Parklands Committee Meeting
@@ -1104,7 +963,7 @@ URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2352
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2822@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261116T143000
 DTEND;TZID=America/Los_Angeles:20261116T163000
 SUMMARY:Malibu: November 16\, 2026 Special Meeting
@@ -1127,7 +986,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -1177,7 +1036,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
 UID:commerce-4660@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261116T180000
 DTEND;TZID=America/Los_Angeles:20261116T200000
 SUMMARY:Commerce: City Council
@@ -1205,7 +1064,7 @@ URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4660&GID=213&G=
 END:VEVENT
 BEGIN:VEVENT
 UID:azusa-clip_id1658@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261116T183000
 DTEND;TZID=America/Los_Angeles:20261116T203000
 SUMMARY:Azusa: City Council Meeting
@@ -1227,7 +1086,7 @@ URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3132@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261116T190000
 DTEND;TZID=America/Los_Angeles:20261116T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -1260,7 +1119,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T130000
 DTEND;TZID=America/Los_Angeles:20261117T150000
 SUMMARY:Inglewood: 11-17-2026 CITY COUNCIL
@@ -1280,7 +1139,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Burbank: City Council Meeting
@@ -1299,7 +1158,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-550@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Torrance: City Council Meeting
@@ -1320,7 +1179,7 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2754
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1327@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -1341,7 +1200,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1496@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T173000
 DTEND;TZID=America/Los_Angeles:20261117T193000
 SUMMARY:Santa Monica: City Council
@@ -1372,7 +1231,7 @@ URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=149
 END:VEVENT
 BEGIN:VEVENT
 UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -1390,7 +1249,7 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2211&GID=
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Redondo Beach: City Council
@@ -1410,7 +1269,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-427@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Lynwood: City Council Special Meeting Agendas(PDF)
@@ -1431,7 +1290,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11172026-427
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -1457,7 +1316,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
 END:VEVENT
 BEGIN:VEVENT
 UID:covina-a66e2738-b7a@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:Covina: Regular City Council Joint Meeting
@@ -1490,7 +1349,7 @@ URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:diamondbar-1368@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:Diamond Bar: City Council Meeting
@@ -1512,7 +1371,7 @@ URL:https://diamondbarca.portal.civicclerk.com/event/1368/files
 END:VEVENT
 BEGIN:VEVENT
 UID:sangabriel-1593@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:San Gabriel: AGENDA 11/17/2026 - AMENDED 11/13/2026
@@ -1531,7 +1390,7 @@ URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11172026-1593
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-176@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T190000
 DTEND;TZID=America/Los_Angeles:20261117T210000
 SUMMARY:Temple City: City Council
@@ -1552,7 +1411,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176
 END:VEVENT
 BEGIN:VEVENT
 UID:sandimas-1058@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T093000
 DTEND;TZID=America/Los_Angeles:20261118T113000
 SUMMARY:San Dimas: Traffic Safety Committee Meeting
@@ -1580,7 +1439,7 @@ URL:https://sandimasca.primegov.com/Portal/Meeting?meetingTemplateId=6250
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3550@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T110000
 DTEND;TZID=America/Los_Angeles:20261118T130000
 SUMMARY:LA Metro: Planning and Programming Committee
@@ -1604,7 +1463,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3550&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T150000
 DTEND;TZID=America/Los_Angeles:20261118T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -1623,7 +1482,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T160000
 DTEND;TZID=America/Los_Angeles:20261118T180000
 SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
@@ -1675,7 +1534,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1438@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:El Monte: City Council Regular Meeting for November 18\, 2026
@@ -1715,7 +1574,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438
 END:VEVENT
 BEGIN:VEVENT
 UID:southelmonte-665@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:South El Monte: Special Planning Commission Meeting
@@ -1734,7 +1593,7 @@ URL:https://southelmonteca.portal.civicclerk.com/event/665/files
 END:VEVENT
 BEGIN:VEVENT
 UID:montereypark-3093@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Monterey Park: City Council Regular Meeting
@@ -1761,7 +1620,7 @@ URL:https://montereyparkca.portal.civicclerk.com/event/3093/files
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-495@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Westlake Village: City Council
@@ -1779,7 +1638,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-569@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting
@@ -1810,7 +1669,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/569/files
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Pomona: Planning Commission
@@ -1829,7 +1688,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -1844,7 +1703,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3553@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T110000
 DTEND;TZID=America/Los_Angeles:20261119T130000
 SUMMARY:LA Metro: Executive Management Committee
@@ -1867,7 +1726,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3553&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3554@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T130000
 DTEND;TZID=America/Los_Angeles:20261119T150000
 SUMMARY:LA Metro: Operations\, Safety\, and Customer Experience Committee
@@ -1889,7 +1748,7 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3554&GID=557&G=A5F
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-497@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T153000
 DTEND;TZID=America/Los_Angeles:20261119T173000
 SUMMARY:Westlake Village: Public Safety Committee
@@ -1902,7 +1761,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -1918,7 +1777,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T183000
 DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Redondo Beach: Planning Commission
@@ -1938,7 +1797,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T190000
 DTEND;TZID=America/Los_Angeles:20261119T210000
 SUMMARY:Claremont: Traffic and Transportation Commission
@@ -1957,7 +1816,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2267&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
@@ -1993,7 +1852,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Malibu: PDF
@@ -2007,7 +1866,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
 END:VEVENT
 BEGIN:VEVENT
 UID:irwindale-1267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261123T170000
 DTEND;TZID=America/Los_Angeles:20261123T190000
 SUMMARY:Irwindale: City Council Meeting
@@ -2026,7 +1885,7 @@ URL:https://irwindaleca.portal.civicclerk.com/event/1267/files
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -2043,7 +1902,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261124T140000
 DTEND;TZID=America/Los_Angeles:20261124T160000
 SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL
@@ -2074,7 +1933,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026
 END:VEVENT
 BEGIN:VEVENT
 UID:santaclarita-64d6cdbe-537@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261124T180002
 DTEND;TZID=America/Los_Angeles:20261124T200002
 SUMMARY:Santa Clarita: City Council - Regular Meeting
@@ -2116,32 +1975,8 @@ URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
  /Meeting?Id=64d6cdbe-5376-4117-a238-327d7055dcee
 END:VEVENT
 BEGIN:VEVENT
-UID:southpasadena-event_id391@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261124T181000
-DTEND;TZID=America/Los_Angeles:20261124T201000
-SUMMARY:South Pasadena: Regular City Council
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/82599992830 · Meeting
-  ID 825 9999 2830 · Call in (669) 900-6833\n\nTopics: Housing & transit-
- oriented development\n\n• …ER APPLICATION OF CALIFORNIA SENATE BILL 7
- 9 UNTIL ONE YEAR FOLLOWING ADOPTION OF THE CITY’S SEVENTH CYCLE HOUSING
-  ELEMENT PURSUANT TO STATE LAW AND AMENDING THE CITY'S OFFICIAL ZONING MA
- P Recommendation It is recommended that the City Council: Conduct the con
- tinued Public Hearing\; and\n\n• Introduce and waive full reading of un
- codified Ordinance No. 2422 to delay effectuation of SB 79 and exclude ne
- wly eligible sites containing a historic resource or contributing sites t
- o a historical district in the State Historical Resources Inventory pursu
- ant to California Assembly Bill 2576 and amend the City's zonin…\n\nAge
- nda: https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_
- id=391\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:1424 Mission Street\, South Pasadena\, CA 91030 / https://us06web
- .zoom.us/j/82599992830
-URL:https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id
- =391
-END:VEVENT
-BEGIN:VEVENT
 UID:claremont-2255@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261124T183000
 DTEND;TZID=America/Los_Angeles:20261124T203000
 SUMMARY:Claremont: City Council
@@ -2160,7 +1995,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1664@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261124T190000
 DTEND;TZID=America/Los_Angeles:20261124T210000
 SUMMARY:Alhambra: Design Review Board
@@ -2188,7 +2023,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-551@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Torrance: City Council Meeting
@@ -2204,7 +2039,7 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2759
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -2223,7 +2058,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -2242,7 +2077,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -2261,7 +2096,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-428@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T180000
 DTEND;TZID=America/Los_Angeles:20261201T200000
 SUMMARY:Lynwood: City Council
@@ -2285,7 +2120,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428
 END:VEVENT
 BEGIN:VEVENT
 UID:diamondbar-1355@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T183000
 DTEND;TZID=America/Los_Angeles:20261201T203000
 SUMMARY:Diamond Bar: City Council Meeting
@@ -2303,7 +2138,7 @@ URL:https://diamondbarca.portal.civicclerk.com/event/1355/files
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-181@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T190000
 DTEND;TZID=America/Los_Angeles:20261201T210000
 SUMMARY:Temple City: City Council Regular Meeting
@@ -2319,7 +2154,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
@@ -2343,7 +2178,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
 END:VEVENT
 BEGIN:VEVENT
 UID:montebello-2029@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T180000
 DTEND;TZID=America/Los_Angeles:20261202T200000
 SUMMARY:Montebello: City Council - Special
@@ -2363,7 +2198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -2386,7 +2221,7 @@ URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
 END:VEVENT
 BEGIN:VEVENT
 UID:montereypark-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Monterey Park: City Council Regular Meeting - Amended
@@ -2404,7 +2239,7 @@ URL:https://montereyparkca.portal.civicclerk.com/event/3082/files
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Westlake Village: City Council (Special Meeting)
@@ -2428,7 +2263,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -2453,7 +2288,7 @@ URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5102@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T184500
 DTEND;TZID=America/Los_Angeles:20261202T204500
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -2471,7 +2306,7 @@ URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-545@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T190000
 DTEND;TZID=America/Los_Angeles:20261202T210000
 SUMMARY:Baldwin Park: City Council Regular Meeting
@@ -2494,7 +2329,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/545/files
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -2507,7 +2342,7 @@ URL:https://lacity.gov/government/subscribe-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:metro-3555@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261203T100000
 DTEND;TZID=America/Los_Angeles:20261203T120000
 SUMMARY:LA Metro: Board of Directors - Regular Board Meeting
@@ -2542,9 +2377,60 @@ URL:https://metro.legistar.com/MeetingDetail.aspx?LEGID=3555&GID=557&G=A5F
  AA737-A54D-4A6C-B1E8-FF70F765FA94
 END:VEVENT
 BEGIN:VEVENT
+UID:burbank-event_id9575@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261203T163700
+DTEND;TZID=America/Los_Angeles:20261203T183700
+SUMMARY:Burbank: City Council Meeting - Joint with the Housing Authority
+DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/82441256228?pwd=RejE
+ bgQ60wHTDwFPbPq4UYXaaVPRTI.1 · Meeting ID 824 4125 6228\n\nTopics: Housi
+ ng & transit-oriented development\n\n• 9. Acceptance of Grant Funds in 
+ the Amount of $105\,838 from the Multifamily Low-Income Weatherization Pr
+ ogram in Furtherance of the City’s Affordable Housing Electrification P
+ rogram – Burbank Water and Power Department Recommendation :\n\n• Acc
+ ept grant funds in the amount of $105\,838 from the Multifamily Low-Incom
+ e Weatherization Program (LIWP) for energy efficiency improvements to the
+  Burbank Housing Corporation Multifamily Residential Property Located at 
+ 199 W. Elmwood\, in furtherance of the City’s Affordable Housing Electr
+ ification Program\; and\n\nAgenda: https://burbank.granicus.com/AgendaVie
+ wer.php?view_id=2&event_id=9575\nMore: https://peoplesvisionzero.org/urba
+ nist-watch
+LOCATION:275 East Olive Avenue / https://burbankca.zoom.us/j/82441256228?p
+ wd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1
+URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575
+END:VEVENT
+BEGIN:VEVENT
+UID:azusa-event_id1343@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261203T172900
+DTEND;TZID=America/Los_Angeles:20261203T192900
+SUMMARY:Azusa: City Council Meeting
+DESCRIPTION:Join on Teams: https://teams.microsoft.com/meet/23633648518457
+ 7?p=HfDIQGfOJ8K7WqrNcB · Meeting ID 254 51 2646\n\nTopics: Housing & tra
+ nsit-oriented development\, Parklets\, outdoor dining & public space\n\n
+ • 5. CONSIDERATION OF SECOND READING AND ADOPTION OF AN ORDINANCE ADOPT
+ ING ZONE CHANGE NO. Z-2025-01 TO REZONE THE PROPERTY AT 1035 EAST MAUNA L
+ OA AVENUE (APN 8628-004-900) FROM INSTITUTIONAL/SCHOOL TO NEIGHBORHOOD GE
+ NERAL 3 – MEDIUM DENSITY (NG3-MED)\n\n• RECOMMENDED ACTION: Conduct t
+ he second reading by title only and adopt Ordinance No. 2026 –08 a Zone
+  Change No. Z-2025-01 to rezone the respective area from Institutional/Sc
+ hool (INS) to Neighborhood General 3-Medium Density (NG3-Med) Total Cost:
+  N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A\n\n• R
+ ECOMMENDED ACTION: Authorize and adopt Resolution No. 2026 – C78 to all
+ ow for the temporary street closure and use of the public right-of way on
+  Azusa Avenue between 5th Street and Foothill Boulevard for the Azusa Nig
+ ht Market series. Total Cost: N/A Is the cost of this item budgeted? N/A 
+ Fund/Account No: N/A E.6 - St…\n\nAgenda: https://azusa.granicus.com/Ag
+ endaViewer.php?view_id=2&event_id=1343\nMore: https://peoplesvisionzero.o
+ rg/urbanist-watch
+LOCATION:213 E. Foothill Blvd. / https://teams.microsoft.com/meet/23633648
+ 5184577?p=HfDIQGfOJ8K7WqrNcB
+URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -2567,8 +2453,29 @@ URL:http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.p
  df
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261206T153000
+DTEND;TZID=America/Los_Angeles:20261206T173000
+SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://zoom.us/j/95547788844 · Meeting ID 955 
+ 4778 8844 · Call in (888) 475-4499\n\nTopics: Transit & bus lanes\n\n•
+  …ions as of 7/15/2025\; one remains as of 11/30/2026 (Etiwanda/Devonsh
+ ire) - update iii. Advertising on new bus shelters (no digital locations 
+ within NENC per DONE) - referred to Election and Outreach committees iv. 
+ Making the NENC website and calendar more user friendly and accurate\, in
+ cluding adding additional contact…\n\nAgenda: http://ens.lacity.org/ens
+ nc/northridgeastnc/ensncnorthridgeastnc2413201817_12062026.pdf\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:9250 Reseda Blvd. #285\, Northridge\, CA 91324 / https://zoom.us/
+ j/95547788844
+URL:http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc241320
+ 1817_12062026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Malibu: PDF
@@ -2581,9 +2488,89 @@ LOCATION:3822 Cross Creek Road
 URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831
 END:VEVENT
 BEGIN:VEVENT
+UID:rollinghills-847@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261207T080000
+DTEND;TZID=America/Los_Angeles:20261207T100000
+SUMMARY:Rolling Hills: Traffic Commission
+DESCRIPTION:Topics: Street safety & redesign\n\n• …ION: Receive and fi
+ le. Provide direction to staff. 10.B. Consideration and discussion regard
+ ing potential speed limit pavement markings along Crest Road and other ar
+ terial roadways RECOMMENDATION: Receive and file. Provide direction to st
+ aff. 10.C. Discussion of potential updates to Municipal Ordinances for Ov
+ ernight P…\n\nAgenda: https://rollinghillsca.portal.civicclerk.com/even
+ t/847/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:2 Portuguese Bend Road\, Rolling Hills
+URL:https://rollinghillsca.portal.civicclerk.com/event/847/files
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-bpwagendasbpwagendas86201800_12072026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261207T100000
+DTEND;TZID=America/Los_Angeles:20261207T120000
+SUMMARY:12/07/2026 10:00 AM - Board of Public Works Agenda: AGENDA
+DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1616371032 · Call in 
+ (669) 254-5252\n\nTopics: Street safety & redesign\n\n• …m Nuisance A
+ batement City of Murals Tech & Innovation Commercial Sewer Connection Abo
+ ve Ground Facilities Sidewalks Charter Reform Measure HLA Appeals Los Ang
+ eles Convention Center Expansion Update Sidewalks Executive Steering Comm
+ ittee Palisades Recovery ORAL REPORT Bureau Directors report on general b
+ udgetary\, progra…\n\nAgenda: http://ens.lacity.org/bpw/agendas/bpwagen
+ das86201800_12072026.pdf\nMore: https://peoplesvisionzero.org/urbanist-wa
+ tch
+LOCATION:200 North Spring Street Los Angeles\, California 90012 / https://
+ www.zoomgov.com/j/1616371032
+URL:http://ens.lacity.org/bpw/agendas/bpwagendas86201800_12072026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:commerce-4663@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261207T180000
+DTEND;TZID=America/Los_Angeles:20261207T200000
+SUMMARY:Commerce: City Council
+DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_WG_bC4
+ BQSNeaba2XN-14Ng\n\nTopics: Housing & transit-oriented development\n\n•
+  AN ORDINANCE REPEALING AND REENACTING THE CITY OF COMMERCE CITY OFFICIAL
+  ZONING MAP AND REZONING PROPERTIES THEREBY\n\n• AN ORDINANCE AMENDING 
+ THE ZONING ORDINANCE AND ZONING MAP OF THE CITY OF COMMERCE CITY\, COLORA
+ DO BY ZONING THE PROPERTY LOCATED AT 7110 COLORADO BLVD ANNEXATION FROM A
+ DAMS COUNTY LOW DENSITY RESIDENTIAL (R-1-C) TO MEDIUM DENSITY RESIDENTIAL
+  (R-3)\n\n• AN ORDINANCE AMENDING THE 2026 BUDGET OF THE CITY OF COMMER
+ CE CITY\, COLORADO BY THE RECOGNITION OF GRANT FUNDING IN THE AMOUNT OF $
+ 45\,000 FROM THE DEPARTMENT OF LOCAL AFFAIRS TO DEVELOP PRE-APPROVED ACCE
+ SSORY DWELLING UNIT PLANS AND THE AUTHORIZATION OF THE EXPENDITURE THEREO
+ F\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4663&
+ GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:Council Chambers\, 7887 E 60th Ave\, Commerce City\, CO 80022. Th
+ e meeting will also be conducted in a hybrid format via Zoom. Registratio
+ n link: https://c3gov.zoom.us/webinar/register/WN_WG_bC4BQSNeaba2XN-14Ng 
+ / https://c3gov.zoom.us/webinar/register/WN_WG_bC4BQSNeaba2XN-14Ng
+URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4663&GID=213&G=
+ 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
+END:VEVENT
+BEGIN:VEVENT
+UID:sangabriel-1601@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261207T183000
+DTEND;TZID=America/Los_Angeles:20261207T203000
+SUMMARY:San Gabriel: 12/7/26 Community Services Commission
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• …jor
+  events are included as either a half page or full-page ad in the Discove
+ r San Gabriel Magazine • If a street closure is occurring notices along
+  with the event information is hand delivered by staff to residents and b
+ usinesses within the impacted area • Event information is included on t
+ he City website under the Dep…\n\nAgenda: https://sangabrielcity.com/Ag
+ endaCenter/ViewFile/Agenda/_12072026-1601\nMore: https://peoplesvisionzer
+ o.org/urbanist-watch
+LOCATION:425 South Mission Drive San Gabriel\, California 91776
+URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12072026-1601
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-sncnorthridgesouth3134201787_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Northridge South NC: Board of Directors Agenda Preparation Meeting
@@ -2602,7 +2589,7 @@ URL:http://ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth313420
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3133@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -2621,8 +2608,26 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 BEGIN:VEVENT
+UID:inglewood-4686@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T140000
+DTEND;TZID=America/Los_Angeles:20261208T160000
+SUMMARY:Inglewood: 12-8-2026 CITY COUNCIL
+DESCRIPTION:Join on Zoom: https://zoom.us/j/84834759584 · Meeting ID 848 
+ 3475 9584 · Passcode 90301 · Call in (669) 444-9171\n\nTopics: Street s
+ afety & redesign\n\n• 5. POLICE DEPARTMENT Staff report recommending th
+ e Mayor and Council Members authorize acceptance of the Fiscal Year (FY) 
+ 2026-2027 Office of Traffic Safety Grant in the total amount of $150\,000
+ . Recommendation: 1. Authorize acceptance\; and\n\nAgenda: https://www.ci
+ tyofinglewood.org/AgendaCenter/ViewFile/Agenda/_12082026-4686\nMore: http
+ s://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://zoom.us/j/84834759584
+URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12082026
+ -4686
+END:VEVENT
+BEGIN:VEVENT
 UID:calabasas-390@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Calabasas: Development Review Committee Special Meeting
@@ -2639,7 +2644,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=2023
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council
@@ -2661,9 +2666,264 @@ LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/92878731
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
 END:VEVENT
 BEGIN:VEVENT
+UID:santamonica-1507@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T173000
+DTEND;TZID=America/Los_Angeles:20261208T193000
+SUMMARY:Santa Monica: City Council
+DESCRIPTION:Join on Zoom: https://zoom.us/j/97882903006 · Meeting ID 978 
+ 8290 3006 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …EXPO Lin
+ e serve City Hall. Parking is available on Main Street\, on Olympic Drive
+ \, and in the Civic Center Parking Structure (validation free). City of S
+ anta Monica Generated: 12/2/2026 4:50 PM Page 5\n\nAgenda: https://santam
+ onicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1507\nMore: https://
+ peoplesvisionzero.org/urbanist-watch
+LOCATION:https://zoom.us/j/97882903006
+URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=150
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:lapuente-2252@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T180000
+DTEND;TZID=America/Los_Angeles:20261208T200000
+SUMMARY:La Puente: City Council Meeting
+DESCRIPTION:Join on Zoom: https://zoom.us/j/99755308889 · Meeting ID 997 
+ 5530 8889 · Call in (669) 900-6833\n\nTopics: Parklets\, outdoor dining 
+ & public space\, Street safety & redesign\n\n• 1. Adopt Resolution No. 
+ 26-6030\, authorizing the closure of a portion of Central Avenue between 
+ Main Street and Stimson Avenue to vehicular traffic for the purpose of de
+ veloping a pedestrian- oriented public plaza\; and\n\nAgenda: https://lap
+ uenteca.portal.civicclerk.com/event/2252/files\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:Council Chambers\, 15900 E. Main St.\, La Puente / https://zoom.u
+ s/j/99755308889
+URL:https://lapuenteca.portal.civicclerk.com/event/2252/files
+END:VEVENT
+BEGIN:VEVENT
+UID:claremont-2273@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T203000
+SUMMARY:Claremont: City Council\, Financing Authority\, and Successor Agen
+ cy to the Claremont Redevelopment Agency
+DESCRIPTION:Join on Zoom: https://zoom.us/j/256208090 · Meeting ID 256 20
+  8090 · Call in (213) 338-8477\n\nTopics: Transit & bus lanes\n\n• Pre
+ sentation: A Line Update from Lisa Levy Buch\, Chief Communications Offic
+ er for the Foothill Gold Line Construction Authority\n\nAgenda: https://c
+ laremontca.legistar.com/MeetingDetail.aspx?LEGID=2273&GID=453&G=FC08F05C-
+ 69D9-462D-A515-E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist
+ -watch
+LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
+ ps://zoom.us/j/256208090
+URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2273&GID=453
+ &G=FC08F05C-69D9-462D-A515-E7142BC634E7
+END:VEVENT
+BEGIN:VEVENT
+UID:alhambra-1667@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Alhambra: Design Review Board
+DESCRIPTION:Topics: Bike lanes & cycling\, Parking\, Street safety & redes
+ ign\n\n• …en space\, a shared driveway court providing vehicular acce
+ ss to the residential buildings\, and a separate pedestrian walkway consi
+ sting of concrete pavers. The architectural design of both residential bu
+ ildings reflects a Modern architectural style incorporating design elemen
+ ts inspired by traditional Japanese architec…\n\n• …ITE 682 88 DIAM
+ OND BAR\, CA 91765 034 20' - 0" 8 NAME: STANLEY CHAN TITLE:CEO PROJECT: 8
+  005 7 8 Permanent Bicycle 1704 S 4th St 006 Storage 7 030 7 035 7 21 SF 
+ 1704 S. 4th St ALHAMBRA CA\, 91803 7 7 PROJECT NO.: 25-009CA 008 DRAWING 
+ RELEASE PURPOSE: DESIGN REVIEW BOARD SUBMITTAL 4 DATE: 11/12/2026 REVIEW 
+ NO.: REV. NUMBE…\n\n• …n Foyer 75 SF Closet 18 SF Closet 26 SF 26 S
+ F D01 Utility Laundry 27 SF 27 SF Coat Closet 18 SF Permanent Bicycle Sto
+ rage 21 SF UP 80D 80D 40D 50D 31D W06 W06 W18 51W 51W W10 51W 51W 008 002
+  002 W19 2 A111 2 A112 002 002 4 A113 Trash Receptacles 2X 01W 2X 2X 2X 0
+ 1W X2 X2 2X X2 X2 X2 X2 X1 X2 X3 2X 2X 2X 2X P1 X2 1P P1…\n\n• …2 L
+ 02 L02 L02 75 SF 002 002 L02 L02 L02 L02 Utility Laundry L06 Coat Closet 
+ 27 SF 27 SF 18 SF 4 Permanent Bicycle A113 Storage 21 SF "8 - '1 "7 - '2 
+ "3 - '5 QE 1' - 6" EQ EQ "7 - '1 "3 - '3 "7 - '1 1' - 8" 1' - 7" 1' - 8" 
+ 2' - 6" 2' - 6" 2' - 6" 2' - 6" 1' - 11" "5 - '3 "9 - '3 "9 - '3 EQ EQ 1'
+  - 6" EQ EQ EQ "7 - '1 "7…\n\nAgenda: https://cityofalhambra.org/Agenda
+ Center/ViewFile/Agenda/_12082026-1667\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:111 South First Street
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12082026-1667
+END:VEVENT
+BEGIN:VEVENT
+UID:elmonte-1442@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:El Monte: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
+ • …s 46 ft. However\, the closest parcel located to the south of the 
+ site is a parking lot associated with an apartment building to the west o
+ f the site. Two (2) other billboards that are closest to the proposed bil
+ lboard are respectively 1100 ft and 2000 ft away. The former is located a
+ t 11605 Valley Blvd and the latter i…\n\n• …nstruction of a 9\,842
+ ± square foot industrial warehouse\, including 1\,000± square feet of o
+ ffice space\, 16 off-street parking spaces\, one (1) loading/unloading sp
+ ace\, and approximately 1\,162 square feet of landscaping (Attachment B)\
+ , located at 10038 & 10044 Giovane Street within the Light Manufacturing 
+ (M-1) Zoning Dis…\n\nAgenda: https://elmonteca.gov/AgendaCenter/ViewFil
+ e/Agenda/_12082026-1442\nMore: https://peoplesvisionzero.org/urbanist-wat
+ ch
+LOCATION:
+URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1442
+END:VEVENT
+BEGIN:VEVENT
+UID:glendale-10874@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T093000
+DTEND;TZID=America/Los_Angeles:20261209T113000
+SUMMARY:Glendale: Planning Hearing Officer
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
+ • …sting approval of Standards Variances (PVAR-006929-2026)\, Adminis
+ trative Exceptions (PAE-007272-2026) & a Parking Reduction Permit (PPRP-0
+ 06927-2026)\, associated with the proposed project to demolish two existi
+ ng single-family residences & accessory buildings (built 1931-1933) & to 
+ construct a new three-story\, six-unit…\n\n• …uctures” per Sectio
+ n 15303(b) of the State CEQA Guidelines because the project involves cons
+ truction of a multifamily residential structure with six units in an urba
+ nized area. Staff Report PHO_12092026_Exhibit 1_DraftConditionsAndFinding
+ s PHO_12092026_Exhibit 2 - Location Map PHO_12092026_Exhibit 3 - Reduced 
+ Plans PHO…\n\nAgenda: https://glendaleca.primegov.com/Portal/Meeting?me
+ etingTemplateId=41175\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:613 E. Broadway\, 2nd Floor
+URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41175
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-endaplneastlaagenda288201822_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T163000
+DTEND;TZID=America/Los_Angeles:20261209T183000
+SUMMARY:City of Los Angeles: East Los Angeles Area Planning Commission
+DESCRIPTION:Join on Zoom: https://planning-lacity-org.zoom.us/j/8850428570
+ 7 · Meeting ID 885 0428 5707 · Passcode 932086 · Call in (213) 978-145
+ 4\n\nTopics: Parklets\, outdoor dining & public space\n\n• …three\, a
+ nd four\, and four new Accessory Dwelling Units. The Project will also re
+ move one of two existing street trees and seven of eight existing on-site
+ \, non-protected trees. APPEAL: An appeal of the October 23\, 2026 Deputy
+  Advisory Agency’s determination\, which:\n\nAgenda: http://ens.lacity.
+ org/pln/eastlaagenda/plneastlaagenda288201822_12092026.pdf\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:https://planning-lacity-org.zoom.us/j/88504285707
+URL:http://ens.lacity.org/pln/eastlaagenda/plneastlaagenda288201822_120920
+ 26.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:norwalk-1329@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Norwalk: Special Planning Commission Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …opted
+  by the City of Norwalk City Council on March 7\, 2023\, for the previous
+ ly approved Alondra Maidstone Mixed Use project and related improvements 
+ pursuant to City Council Resolution No. 23-14. Pursuant to CEQA Guideline
+ s Section 15162\, no further environmental documentation is necessary sin
+ ce the Proposed Project wi…\n\n• …for the Proposed Residential Proj
+ ect is adequately addressed in the previously adopted Alondra Maidstone M
+ ixed Use Project Initial Study/Mitigated Negative Declaration (IS/MND) [S
+ tate Clearinghouse (SCH) No. 2022110182]\, pursuant to CEQA Guidelines Se
+ ctions 15162 and 15164. Based on this determination\, the Proposed Re…\
+ n\n• Zone Change No. 2026-01 – A City-initiated request to amend the 
+ zoning map for the re-zoning for Assessor Parcel Numbers: 8070-019-036\, 
+ 8070-020-031\, and 8070-020-032 from C-1 to R-1\n\n• 1. Recommended Cit
+ y Council adopt a “Common Sense” Exemption for the zone change pursua
+ nt to the California Environmental Quality Act (CEQA) Guidelines Section 
+ 15061 (b)(3)\, in that it can be seen with certainty there is no possibil
+ ity that that activity in question may have a significant effect on the e
+ nvironment\; and\n\n• 2. Recommend approval to the City Council for Zon
+ e Change No. 2026-01. Planning Commission\n\nAgenda: https://norwalk.prim
+ egov.com/Portal/Meeting?meetingTemplateId=7901\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:11600 Alondra Boulevard
+URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7901
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ncensncnwsanpedronc773201820_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Northwest San Pedro Neighborhood Councils: VIRTUAL MEETING
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82606153901 · Meeting
+  ID 826 0615 3901 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\n\n• …tober 14) d. Planning for Upcoming Meeting
+ s — January 13\, 2027 Committee meeting\, including the San Pedro Commu
+ nity Plan and Zoning Code Update (CF 26-1355)\; 2027 Joint PLU schedule a
+ nd chair rotation\; Regional Water Board and DTSC presentation options\n\
+ nAgenda: http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201
+ 820_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82606153901
+URL:http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201820_12
+ 092026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-503@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+DTEND;TZID=America/Los_Angeles:20261209T203000
+SUMMARY:Westlake Village: City Council Annual Reorganization
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
+  ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Housing & transit-
+ oriented development\n\n• …E VILLAGE AMENDING SECTION 9.14.070 AND SE
+ CTION 9.14.080 OF THE WESTLAKE VILLAGE MUNICIPAL CODE TO REVISE ACCESSORY
+  DWELLING UNIT AND JUNIOR ACCESSORY DWELLING UNIT REGULATIONS AND APPROVI
+ NG A CEQA EXEMPTION DETERMINATION – Waive the second reading and adopt 
+ Ordinance No. 318-26. ORDINANCE NO. 318-26: AN ORDINANCE OF T…\n\nAgend
+ a: https://wlv.org/AgendaCenter/ViewFile/Agenda/_12092026-503\nMore: http
+ s://peoplesvisionzero.org/urbanist-watch
+LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
+ eb.zoom.us/j/82426409976
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12092026-503
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-lmarncensncsylmarnc839201824_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+DTEND;TZID=America/Los_Angeles:20261209T203000
+SUMMARY:Sylmar NC: PLANNING AND LAND USE COMMITTEE AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84419966911 · Call in
+  (669) 900-6833\n\nTopics: Housing & transit-oriented development\n\n• 
+ 8. Follow Up Discussion and Possible Action: 13750 Fenton – SHRA/SB 684
+ /1123 to divide lot into 10 parcels with 1-SFD and 1-JADU per lot with a 
+ remainder parcel. Kambiz Eghball\, CSE Management Group cameron@usgamesdi
+ st.com 310-709-4513 info@121designbuild.com 424-600-2100 http://planning.
+ lacity.org/pdiscaseinfo/numeric…\n\nAgenda: http://ens.lacity.org/ensnc
+ /sylmarnc/ensncsylmarnc839201824_12092026.pdf\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
+LOCATION:13521 Hubbard Street / https://us02web.zoom.us/j/84419966911
+URL:http://ens.lacity.org/ensnc/sylmarnc/ensncsylmarnc839201824_12092026.p
+ df
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3082@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T190000
+DTEND;TZID=America/Los_Angeles:20261209T210000
+SUMMARY:Pomona: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …Inc. 
+ Project Planner: Karina Diaz\, Associate Planner Council District: CC Dis
+ trict No. 6 A request for a Housing Development Project to demolish the e
+ xisting single-family dwellings and accessory structures on the propertie
+ s\, the removal of existing Oak Trees\, the subdivision of the 2.03-acre 
+ site\, and the constructio…\n\nAgenda: https://pomona.legistar.com/Meet
+ ingDetail.aspx?LEGID=3082&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B\
+ nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Commissioner Rodriguez will be teleconferencing from 400 New Jers
+ ey Avenue NW\, Washington\, DC\, 20001
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3082&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -2713,9 +2973,26 @@ URL:http://ens.lacity.org/pln/cityplnagenda/plncityplnagenda285201776_1210
  2026.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:industry-286@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261210T090000
+DTEND;TZID=America/Los_Angeles:20261210T110000
+SUMMARY:Industry: City Council Meeting
+DESCRIPTION:Topics: Bike lanes & cycling\, Street safety & redesign\n\n•
+  …o. 2 to the Professional Services Agreement with NCM Engineering Corp
+ \, for the design of the widening and safety improvements on Temple Avenu
+ e from Valley Boulevard to Perez Place\, extending the term through Decem
+ ber 31\, 2029\, revising the scope of services\, revising the Rate Schedu
+ le\, and increasing compensation by $6…\n\nAgenda: https://industryca.p
+ ortal.civicclerk.com/event/286/files\nMore: https://peoplesvisionzero.org
+ /urbanist-watch
+LOCATION:City Hall\, 15651 Mayor Dave Way\, City of Industry
+URL:https://industryca.portal.civicclerk.com/event/286/files
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-endaplnsouthvagenda300201785_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261210T163000
 DTEND;TZID=America/Los_Angeles:20261210T183000
 SUMMARY:City of Los Angeles: South Valley Area Planning Commission

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:elmonte-1434@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:El Monte: Planning Commission
@@ -68,7 +68,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1438@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:El Monte: City Council Regular Meeting for November 18\, 2026
@@ -105,5 +105,27 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/89596408208 · Meeting ID 895
  ore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:2026 11333 Valley Boulevard / https://zoom.us/j/89596408208
 URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438
+END:VEVENT
+BEGIN:VEVENT
+UID:elmonte-1442@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:El Monte: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
+ • …s 46 ft. However\, the closest parcel located to the south of the 
+ site is a parking lot associated with an apartment building to the west o
+ f the site. Two (2) other billboards that are closest to the proposed bil
+ lboard are respectively 1100 ft and 2000 ft away. The former is located a
+ t 11605 Valley Blvd and the latter i…\n\n• …nstruction of a 9\,842
+ ± square foot industrial warehouse\, including 1\,000± square feet of o
+ ffice space\, 16 off-street parking spaces\, one (1) loading/unloading sp
+ ace\, and approximately 1\,162 square feet of landscaping (Attachment B)\
+ , located at 10038 & 10044 Giovane Street within the Light Manufacturing 
+ (M-1) Zoning Dis…\n\nAgenda: https://elmonteca.gov/AgendaCenter/ViewFil
+ e/Agenda/_12082026-1442\nMore: https://peoplesvisionzero.org/urbanist-wat
+ ch
+LOCATION:
+URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1442
 END:VEVENT
 END:VCALENDAR

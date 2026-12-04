@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:lancaster-1680@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T133000
 DTEND;TZID=America/Los_Angeles:20261110T153000
 SUMMARY:Lancaster: City Council Regular Meeting
@@ -46,7 +46,7 @@ URL:https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateI
 END:VEVENT
 BEGIN:VEVENT
 UID:santaclarita-64d6cdbe-537@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261124T180002
 DTEND;TZID=America/Los_Angeles:20261124T200002
 SUMMARY:Santa Clarita: City Council - Regular Meeting

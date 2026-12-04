@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:beverlyhills-481@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Beverly Hills: LA28 Standing Committee Special Meeting
@@ -40,7 +40,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11062026-481
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
@@ -60,7 +60,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -75,7 +75,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-484@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Beverly Hills: Small Business Assistance Task Force Committee
@@ -91,7 +91,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1496@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T173000
 DTEND;TZID=America/Los_Angeles:20261117T193000
 SUMMARY:Santa Monica: City Council
@@ -122,7 +122,7 @@ URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=149
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T160000
 DTEND;TZID=America/Los_Angeles:20261118T180000
 SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
@@ -174,7 +174,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -190,7 +190,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
@@ -223,5 +223,22 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
 LOCATION:455 N. Rexford Drive Room 280A Beverly Hills\, CA 90210 / https:/
  /zoom.us/j/5161912424
 URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
+END:VEVENT
+BEGIN:VEVENT
+UID:santamonica-1507@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T173000
+DTEND;TZID=America/Los_Angeles:20261208T193000
+SUMMARY:Santa Monica: City Council
+DESCRIPTION:Join on Zoom: https://zoom.us/j/97882903006 · Meeting ID 978 
+ 8290 3006 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …EXPO Lin
+ e serve City Hall. Parking is available on Main Street\, on Olympic Drive
+ \, and in the Civic Center Parking Structure (validation free). City of S
+ anta Monica Generated: 12/2/2026 4:50 PM Page 5\n\nAgenda: https://santam
+ onicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1507\nMore: https://
+ peoplesvisionzero.org/urbanist-watch
+LOCATION:https://zoom.us/j/97882903006
+URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=150
+ 7
 END:VEVENT
 END:VCALENDAR

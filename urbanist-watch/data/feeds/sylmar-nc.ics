@@ -23,4 +23,24 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-lmarncensncsylmarnc839201824_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+DTEND;TZID=America/Los_Angeles:20261209T203000
+SUMMARY:Sylmar NC: PLANNING AND LAND USE COMMITTEE AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84419966911 · Call in
+  (669) 900-6833\n\nTopics: Housing & transit-oriented development\n\n• 
+ 8. Follow Up Discussion and Possible Action: 13750 Fenton – SHRA/SB 684
+ /1123 to divide lot into 10 parcels with 1-SFD and 1-JADU per lot with a 
+ remainder parcel. Kambiz Eghball\, CSE Management Group cameron@usgamesdi
+ st.com 310-709-4513 info@121designbuild.com 424-600-2100 http://planning.
+ lacity.org/pdiscaseinfo/numeric…\n\nAgenda: http://ens.lacity.org/ensnc
+ /sylmarnc/ensncsylmarnc839201824_12092026.pdf\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
+LOCATION:13521 Hubbard Street / https://us02web.zoom.us/j/84419966911
+URL:http://ens.lacity.org/ensnc/sylmarnc/ensncsylmarnc839201824_12092026.p
+ df
+END:VEVENT
 END:VCALENDAR

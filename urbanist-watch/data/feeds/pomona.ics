@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pomona-3215@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261112T180000
 DTEND;TZID=America/Los_Angeles:20261112T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
@@ -48,7 +48,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3132@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261116T190000
 DTEND;TZID=America/Los_Angeles:20261116T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -81,7 +81,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3132&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T150000
 DTEND;TZID=America/Los_Angeles:20261118T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -100,7 +100,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Pomona: Planning Commission
@@ -119,7 +119,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3133@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -135,6 +135,25 @@ DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1652050327?pwd=7d0H2gU
 LOCATION:Council Chambers and Online / https://www.zoomgov.com/j/165205032
  7?pwd=7d0H2gUbJjFkeuAuPKLaVWmO6tuGTU.1
 URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3082@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T190000
+DTEND;TZID=America/Los_Angeles:20261209T210000
+SUMMARY:Pomona: Planning Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …Inc. 
+ Project Planner: Karina Diaz\, Associate Planner Council District: CC Dis
+ trict No. 6 A request for a Housing Development Project to demolish the e
+ xisting single-family dwellings and accessory structures on the propertie
+ s\, the removal of existing Oak Trees\, the subdivision of the 2.03-acre 
+ site\, and the constructio…\n\nAgenda: https://pomona.legistar.com/Meet
+ ingDetail.aspx?LEGID=3082&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B\
+ nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Commissioner Rodriguez will be teleconferencing from 400 New Jers
+ ey Avenue NW\, Washington\, DC\, 20001
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3082&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 END:VCALENDAR

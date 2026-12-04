@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -49,7 +49,7 @@ URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -86,9 +86,30 @@ URL:http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.p
  df
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261206T153000
+DTEND;TZID=America/Los_Angeles:20261206T173000
+SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://zoom.us/j/95547788844 · Meeting ID 955 
+ 4778 8844 · Call in (888) 475-4499\n\nTopics: Transit & bus lanes\n\n•
+  …ions as of 7/15/2025\; one remains as of 11/30/2026 (Etiwanda/Devonsh
+ ire) - update iii. Advertising on new bus shelters (no digital locations 
+ within NENC per DONE) - referred to Election and Outreach committees iv. 
+ Making the NENC website and calendar more user friendly and accurate\, in
+ cluding adding additional contact…\n\nAgenda: http://ens.lacity.org/ens
+ nc/northridgeastnc/ensncnorthridgeastnc2413201817_12062026.pdf\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:9250 Reseda Blvd. #285\, Northridge\, CA 91324 / https://zoom.us/
+ j/95547788844
+URL:http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc241320
+ 1817_12062026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-sncnorthridgesouth3134201787_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Northridge South NC: Board of Directors Agenda Preparation Meeting
@@ -104,5 +125,25 @@ LOCATION:200 N. Spring Street Los Angeles\, CA 90012 / https://us02web.zoo
  m.us/j/82052352366
 URL:http://ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth313420
  1787_12072026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-lmarncensncsylmarnc839201824_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+DTEND;TZID=America/Los_Angeles:20261209T203000
+SUMMARY:Sylmar NC: PLANNING AND LAND USE COMMITTEE AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84419966911 · Call in
+  (669) 900-6833\n\nTopics: Housing & transit-oriented development\n\n• 
+ 8. Follow Up Discussion and Possible Action: 13750 Fenton – SHRA/SB 684
+ /1123 to divide lot into 10 parcels with 1-SFD and 1-JADU per lot with a 
+ remainder parcel. Kambiz Eghball\, CSE Management Group cameron@usgamesdi
+ st.com 310-709-4513 info@121designbuild.com 424-600-2100 http://planning.
+ lacity.org/pdiscaseinfo/numeric…\n\nAgenda: http://ens.lacity.org/ensnc
+ /sylmarnc/ensncsylmarnc839201824_12092026.pdf\nMore: https://peoplesvisio
+ nzero.org/urbanist-watch
+LOCATION:13521 Hubbard Street / https://us02web.zoom.us/j/84419966911
+URL:http://ens.lacity.org/ensnc/sylmarnc/ensncsylmarnc839201824_12092026.p
+ df
 END:VEVENT
 END:VCALENDAR

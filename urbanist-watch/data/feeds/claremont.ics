@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:claremont-2260@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Claremont: Community and Human Services Commission
@@ -40,7 +40,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2260&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2254@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T183000
 DTEND;TZID=America/Los_Angeles:20261110T203000
 SUMMARY:Claremont: City Council
@@ -60,7 +60,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2254&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T190000
 DTEND;TZID=America/Los_Angeles:20261119T210000
 SUMMARY:Claremont: Traffic and Transportation Commission
@@ -79,7 +79,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2267&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2255@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261124T183000
 DTEND;TZID=America/Los_Angeles:20261124T203000
 SUMMARY:Claremont: City Council
@@ -94,6 +94,25 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/256208090 · Meeting ID 256 20
 LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
  ps://zoom.us/j/256208090
 URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453
+ &G=FC08F05C-69D9-462D-A515-E7142BC634E7
+END:VEVENT
+BEGIN:VEVENT
+UID:claremont-2273@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T203000
+SUMMARY:Claremont: City Council\, Financing Authority\, and Successor Agen
+ cy to the Claremont Redevelopment Agency
+DESCRIPTION:Join on Zoom: https://zoom.us/j/256208090 · Meeting ID 256 20
+  8090 · Call in (213) 338-8477\n\nTopics: Transit & bus lanes\n\n• Pre
+ sentation: A Line Update from Lisa Levy Buch\, Chief Communications Offic
+ er for the Foothill Gold Line Construction Authority\n\nAgenda: https://c
+ laremontca.legistar.com/MeetingDetail.aspx?LEGID=2273&GID=453&G=FC08F05C-
+ 69D9-462D-A515-E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist
+ -watch
+LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
+ ps://zoom.us/j/256208090
+URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2273&GID=453
  &G=FC08F05C-69D9-462D-A515-E7142BC634E7
 END:VEVENT
 END:VCALENDAR

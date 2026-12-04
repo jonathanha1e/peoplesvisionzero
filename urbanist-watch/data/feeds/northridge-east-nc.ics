@@ -23,4 +23,25 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261206T153000
+DTEND;TZID=America/Los_Angeles:20261206T173000
+SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://zoom.us/j/95547788844 · Meeting ID 955 
+ 4778 8844 · Call in (888) 475-4499\n\nTopics: Transit & bus lanes\n\n•
+  …ions as of 7/15/2025\; one remains as of 11/30/2026 (Etiwanda/Devonsh
+ ire) - update iii. Advertising on new bus shelters (no digital locations 
+ within NENC per DONE) - referred to Election and Outreach committees iv. 
+ Making the NENC website and calendar more user friendly and accurate\, in
+ cluding adding additional contact…\n\nAgenda: http://ens.lacity.org/ens
+ nc/northridgeastnc/ensncnorthridgeastnc2413201817_12062026.pdf\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:9250 Reseda Blvd. #285\, Northridge\, CA 91324 / https://zoom.us/
+ j/95547788844
+URL:http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc241320
+ 1817_12062026.pdf
+END:VEVENT
 END:VCALENDAR

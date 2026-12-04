@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:torrance-549@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T170000
-DTEND;TZID=America/Los_Angeles:20261103T190000
-SUMMARY:Torrance: City Council Meeting
-DESCRIPTION:Topics: Parking\, Transit & bus lanes\n\n• General Services 
- – Approve Change Order No. 1 to Design-Build Contract for Parking Struc
- ture at Torrance Regional Transit Center. Expenditure: None.\n\nAgenda: h
- ttps://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2749\nMor
- e: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:LeRoy J. Jackson Council Chamber
-URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2749
-END:VEVENT
-BEGIN:VEVENT
 UID:torrance-550@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Torrance: City Council Meeting
@@ -60,7 +46,7 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2754
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-551@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Torrance: City Council Meeting

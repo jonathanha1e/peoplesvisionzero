@@ -24,80 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:vernon-535@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T160000
-DTEND;TZID=America/Los_Angeles:20261103T180000
-SUMMARY:Vernon: Special City Council Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …utine
-  repair and maintenance work orders\, with an estimated cost under $5\,00
- 0 each\, for the 26 City-owned residential units. Agenda Report Combine i
- tem's attachments into one PDF and view 8.\n\nAgenda: https://cityofverno
- n.primegov.com/Portal/Meeting?meetingTemplateId=2932\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:4305 S. Santa Fe Avenue\, Vernon\, California
-URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=293
- 2
-END:VEVENT
-BEGIN:VEVENT
-UID:lynwood-425@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T170000
-DTEND;TZID=America/Los_Angeles:20261103T190000
-SUMMARY:Lynwood: City Council Special Meeting (PDF)
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/86454725492 · Meeting
-  ID 864 5472 5492 · Call in (669) 444-9171\n\nTopics: Street safety & re
- design\n\n• …Under the proposed Letter of Agreement\, the City would 
- remove the existing sign and restore the affected sidewalk before Metro b
- egins the widening work at Atlantic Avenue. Metro has requested that the 
- sign be removed by the end of February 2027. City Council Special Meeting
-  5\n\n• …staff solicits proposals for towing services through a Reque
- st for Proposals (RFP). 9.6 ACCEPT THE ANNUAL SIDEWALK IMPROVEMENT PROJEC
- T FY 2025–2026 (CIP NO. 2121|9056.68.171) AS COMPLETE\, AUTHORIZE RECOR
- DING THE NOTICE OF COMPLETION\, AND AUTHORIZE RELEASE OF RETENTION Execut
- ive Summary: Onyx Paving Company\, Inc. comple…\n\n• 1. Adopt a resol
- ution (Attachment 1) accepting the Annual Sidewalk Improvement Project FY
-  2025–2026 (CIP No. 2121|9056.68.171)\, constructed by Onyx Paving Comp
- any\, Inc.\, as complete\;\n\n• …H 125.53 Total : 125.53 304999 10/15
- /2026 000475 NATIONWIDE ENVIRONMENTAL SVCS. 40075 06-010712 GRAFFITI\, SI
- DEWALK& STREET 55\,567.35 40075-1 11-002628 GRAFFITI\, SIDEWALK& STREET 5
- \,495.67 40075-2 06-010644 GRAFFITI\, SIDEWALK& STREET 2\,038.26 40075-3 
- 11-002628 GRAFFITI\, SIDEWALK& STREET 1\,303.15 40077 06-010713 GRAFFITI\
- ,…\n\n• …nt Amount 304999 10/15/2026 000475 NATIONWIDE ENVIRONMENTA
- L SVCS. (Continued) 40214-1 11-002628 GRAFFITI\, SIDEWALK& STREET 5\,715.
- 50 40214-2 06-010644 GRAFFITI\, SIDEW ALK& STREET 2\,119.79 40214-3 11-00
- 2628 GRAFFITI\, SI DEWALK& STREET 1\,355.28 40215 06-010713 GRAFFITI\, SI
- DEW ALK& STREET 56\,502.52 40215-1 11-002628 GRAFFI…\n\nAgenda: https:/
- /lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11032026-425\nMore: https://
- peoplesvisionzero.org/urbanist-watch
-LOCATION:11330 Bullis Road\, Lynwood\, CA 90262 / https://us06web.zoom.us/
- j/86454725492
-URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11032026-425
-END:VEVENT
-BEGIN:VEVENT
-UID:commerce-4714@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T180000
-DTEND;TZID=America/Los_Angeles:20261103T200000
-SUMMARY:Commerce: Planning Commission
-DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_NSOFht
- i2QVC_mM_Zme83Mg\n\nTopics: Housing & transit-oriented development\n\n•
-  Legislative Rezone\n\n• ORD 2811: AN ORDINANCE REPEALING AND REENACTIN
- G THE CITY OF COMMERCE CITY OFFICIAL ZONING MAP AND REZONING PROPERTIES T
- HEREBY.\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?LEGID
- =4714&GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:Council Chambers\, 7887 E. 60th Ave Commerce City\, CO 80022. Thi
- s hybrid meeting can be viewed on the cities YouTube Channel and the publ
- ic can participate by registering at: https://c3gov.zoom.us/webinar/regis
- ter/WN_NSOFhti2QVC_mM_Zme83Mg / https://c3gov.zoom.us/webinar/register/WN
- _NSOFhti2QVC_mM_Zme83Mg
-URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4714&GID=213&G=
- 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
-END:VEVENT
-BEGIN:VEVENT
 UID:norwalk-1313@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -126,7 +54,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781
 END:VEVENT
 BEGIN:VEVENT
 UID:hawaiiangardens-1007@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Hawaiian Gardens: Planning Commission
@@ -140,7 +68,7 @@ URL:https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4746
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7009@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261105T170000
 DTEND;TZID=America/Los_Angeles:20261105T190000
 SUMMARY:City of Long Beach: Planning Commission
@@ -159,7 +87,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528
 END:VEVENT
 BEGIN:VEVENT
 UID:lakewood-3917a43d-e5c@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261105T173044
 DTEND;TZID=America/Los_Angeles:20261105T193044
 SUMMARY:Lakewood: Committee Meeting
@@ -186,7 +114,7 @@ URL:https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:cerritos-clip_id6010@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261109T191500
 DTEND;TZID=America/Los_Angeles:20261109T211500
 SUMMARY:Cerritos: City Council Meeting
@@ -203,7 +131,7 @@ URL:https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6010
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -237,7 +165,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
 END:VEVENT
 BEGIN:VEVENT
 UID:paramount-198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Paramount: City Council Meeting
@@ -283,7 +211,7 @@ URL:https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=95
 END:VEVENT
 BEGIN:VEVENT
 UID:lamirada-clip_id786@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T184500
 DTEND;TZID=America/Los_Angeles:20261110T204500
 SUMMARY:La Mirada: CITY COUNCIL MEETING
@@ -302,7 +230,7 @@ URL:https://cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261111T100000
 DTEND;TZID=America/Los_Angeles:20261111T120000
 SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
@@ -318,7 +246,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
 END:VEVENT
 BEGIN:VEVENT
 UID:commerce-4660@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261116T180000
 DTEND;TZID=America/Los_Angeles:20261116T200000
 SUMMARY:Commerce: City Council
@@ -346,7 +274,7 @@ URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4660&GID=213&G=
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1327@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -367,7 +295,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-427@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Lynwood: City Council Special Meeting Agendas(PDF)
@@ -388,7 +316,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11172026-427
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -403,7 +331,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -422,7 +350,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -441,7 +369,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-428@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T180000
 DTEND;TZID=America/Los_Angeles:20261201T200000
 SUMMARY:Lynwood: City Council
@@ -465,7 +393,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428
 END:VEVENT
 BEGIN:VEVENT
 UID:montebello-2029@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T180000
 DTEND;TZID=America/Los_Angeles:20261202T200000
 SUMMARY:Montebello: City Council - Special
@@ -483,8 +411,35 @@ LOCATION:1600 W. Beverly Blvd.\, Montebello
 URL:https://montebelloca.portal.civicclerk.com/event/2029/files
 END:VEVENT
 BEGIN:VEVENT
+UID:commerce-4663@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261207T180000
+DTEND;TZID=America/Los_Angeles:20261207T200000
+SUMMARY:Commerce: City Council
+DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_WG_bC4
+ BQSNeaba2XN-14Ng\n\nTopics: Housing & transit-oriented development\n\n•
+  AN ORDINANCE REPEALING AND REENACTING THE CITY OF COMMERCE CITY OFFICIAL
+  ZONING MAP AND REZONING PROPERTIES THEREBY\n\n• AN ORDINANCE AMENDING 
+ THE ZONING ORDINANCE AND ZONING MAP OF THE CITY OF COMMERCE CITY\, COLORA
+ DO BY ZONING THE PROPERTY LOCATED AT 7110 COLORADO BLVD ANNEXATION FROM A
+ DAMS COUNTY LOW DENSITY RESIDENTIAL (R-1-C) TO MEDIUM DENSITY RESIDENTIAL
+  (R-3)\n\n• AN ORDINANCE AMENDING THE 2026 BUDGET OF THE CITY OF COMMER
+ CE CITY\, COLORADO BY THE RECOGNITION OF GRANT FUNDING IN THE AMOUNT OF $
+ 45\,000 FROM THE DEPARTMENT OF LOCAL AFFAIRS TO DEVELOP PRE-APPROVED ACCE
+ SSORY DWELLING UNIT PLANS AND THE AUTHORIZATION OF THE EXPENDITURE THEREO
+ F\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4663&
+ GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:Council Chambers\, 7887 E 60th Ave\, Commerce City\, CO 80022. Th
+ e meeting will also be conducted in a hybrid format via Zoom. Registratio
+ n link: https://c3gov.zoom.us/webinar/register/WN_WG_bC4BQSNeaba2XN-14Ng 
+ / https://c3gov.zoom.us/webinar/register/WN_WG_bC4BQSNeaba2XN-14Ng
+URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4663&GID=213&G=
+ 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
+END:VEVENT
+BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council
@@ -504,5 +459,35 @@ DESCRIPTION:Join on Zoom: https://longbeach-gov.zoom.us/j/92878731826 · M
 LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/92878731
  826
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
+END:VEVENT
+BEGIN:VEVENT
+UID:norwalk-1329@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Norwalk: Special Planning Commission Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …opted
+  by the City of Norwalk City Council on March 7\, 2023\, for the previous
+ ly approved Alondra Maidstone Mixed Use project and related improvements 
+ pursuant to City Council Resolution No. 23-14. Pursuant to CEQA Guideline
+ s Section 15162\, no further environmental documentation is necessary sin
+ ce the Proposed Project wi…\n\n• …for the Proposed Residential Proj
+ ect is adequately addressed in the previously adopted Alondra Maidstone M
+ ixed Use Project Initial Study/Mitigated Negative Declaration (IS/MND) [S
+ tate Clearinghouse (SCH) No. 2022110182]\, pursuant to CEQA Guidelines Se
+ ctions 15162 and 15164. Based on this determination\, the Proposed Re…\
+ n\n• Zone Change No. 2026-01 – A City-initiated request to amend the 
+ zoning map for the re-zoning for Assessor Parcel Numbers: 8070-019-036\, 
+ 8070-020-031\, and 8070-020-032 from C-1 to R-1\n\n• 1. Recommended Cit
+ y Council adopt a “Common Sense” Exemption for the zone change pursua
+ nt to the California Environmental Quality Act (CEQA) Guidelines Section 
+ 15061 (b)(3)\, in that it can be seen with certainty there is no possibil
+ ity that that activity in question may have a significant effect on the e
+ nvironment\; and\n\n• 2. Recommend approval to the City Council for Zon
+ e Change No. 2026-01. Planning Commission\n\nAgenda: https://norwalk.prim
+ egov.com/Portal/Meeting?meetingTemplateId=7901\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:11600 Alondra Boulevard
+URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7901
 END:VEVENT
 END:VCALENDAR

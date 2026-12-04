@@ -23,28 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:southpasadena-event_id391@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261124T181000
-DTEND;TZID=America/Los_Angeles:20261124T201000
-SUMMARY:South Pasadena: Regular City Council
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/82599992830 · Meeting
-  ID 825 9999 2830 · Call in (669) 900-6833\n\nTopics: Housing & transit-
- oriented development\n\n• …ER APPLICATION OF CALIFORNIA SENATE BILL 7
- 9 UNTIL ONE YEAR FOLLOWING ADOPTION OF THE CITY’S SEVENTH CYCLE HOUSING
-  ELEMENT PURSUANT TO STATE LAW AND AMENDING THE CITY'S OFFICIAL ZONING MA
- P Recommendation It is recommended that the City Council: Conduct the con
- tinued Public Hearing\; and\n\n• Introduce and waive full reading of un
- codified Ordinance No. 2422 to delay effectuation of SB 79 and exclude ne
- wly eligible sites containing a historic resource or contributing sites t
- o a historical district in the State Historical Resources Inventory pursu
- ant to California Assembly Bill 2576 and amend the City's zonin…\n\nAge
- nda: https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_
- id=391\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:1424 Mission Street\, South Pasadena\, CA 91030 / https://us06web
- .zoom.us/j/82599992830
-URL:https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id
- =391
-END:VEVENT
 END:VCALENDAR

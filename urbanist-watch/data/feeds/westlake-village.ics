@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:westlakevillage-495@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Westlake Village: City Council
@@ -43,7 +43,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-497@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T153000
 DTEND;TZID=America/Los_Angeles:20261119T173000
 SUMMARY:Westlake Village: Public Safety Committee
@@ -56,7 +56,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
@@ -80,7 +80,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Westlake Village: City Council (Special Meeting)
@@ -100,5 +100,24 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
 LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
  eb.zoom.us/j/82426409976
 URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
+END:VEVENT
+BEGIN:VEVENT
+UID:westlakevillage-503@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+DTEND;TZID=America/Los_Angeles:20261209T203000
+SUMMARY:Westlake Village: City Council Annual Reorganization
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
+  ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Housing & transit-
+ oriented development\n\n• …E VILLAGE AMENDING SECTION 9.14.070 AND SE
+ CTION 9.14.080 OF THE WESTLAKE VILLAGE MUNICIPAL CODE TO REVISE ACCESSORY
+  DWELLING UNIT AND JUNIOR ACCESSORY DWELLING UNIT REGULATIONS AND APPROVI
+ NG A CEQA EXEMPTION DETERMINATION – Waive the second reading and adopt 
+ Ordinance No. 318-26. ORDINANCE NO. 318-26: AN ORDINANCE OF T…\n\nAgend
+ a: https://wlv.org/AgendaCenter/ViewFile/Agenda/_12092026-503\nMore: http
+ s://peoplesvisionzero.org/urbanist-watch
+LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
+ eb.zoom.us/j/82426409976
+URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12092026-503
 END:VEVENT
 END:VCALENDAR

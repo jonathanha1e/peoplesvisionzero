@@ -24,26 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:rollinghillsestates-2093@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261102T190000
-DTEND;TZID=America/Los_Angeles:20261102T210000
-SUMMARY:Rolling Hills Estates: Planning Commission
-DESCRIPTION:Topics: Street safety & redesign\n\n• …enclosing an existi
- ng niche on the south façade to match the surrounding wall\, and repairi
- ng the existing sidewalk. The Project was reviewed in accordance with the
-  California Environmental Quality Act (Public Resources Code § 21000 and
-  following: “CEQA”) and the State CEQA Guidelines (14 CCR § 15000 an
- d following) and…\n\nAgenda: https://rollinghillsestatesca.legistar.com
- /MeetingDetail.aspx?LEGID=2093&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61
- A6B8\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chamber
-URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
- 93&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8
-END:VEVENT
-BEGIN:VEVENT
 UID:rollinghillsestates-2095@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Rolling Hills Estates: City Council
@@ -62,7 +44,7 @@ URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
 END:VEVENT
 BEGIN:VEVENT
 UID:rollinghillsestates-2094@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Rolling Hills Estates: City Council

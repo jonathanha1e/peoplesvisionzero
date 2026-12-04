@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:norwalk-1313@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -54,7 +54,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7781
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1327@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -75,7 +75,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -91,5 +91,35 @@ DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/84988537476\n\nTopics:
  tps://peoplesvisionzero.org/urbanist-watch
 LOCATION:https://us06web.zoom.us/j/84988537476
 URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
+END:VEVENT
+BEGIN:VEVENT
+UID:norwalk-1329@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Norwalk: Special Planning Commission Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …opted
+  by the City of Norwalk City Council on March 7\, 2023\, for the previous
+ ly approved Alondra Maidstone Mixed Use project and related improvements 
+ pursuant to City Council Resolution No. 23-14. Pursuant to CEQA Guideline
+ s Section 15162\, no further environmental documentation is necessary sin
+ ce the Proposed Project wi…\n\n• …for the Proposed Residential Proj
+ ect is adequately addressed in the previously adopted Alondra Maidstone M
+ ixed Use Project Initial Study/Mitigated Negative Declaration (IS/MND) [S
+ tate Clearinghouse (SCH) No. 2022110182]\, pursuant to CEQA Guidelines Se
+ ctions 15162 and 15164. Based on this determination\, the Proposed Re…\
+ n\n• Zone Change No. 2026-01 – A City-initiated request to amend the 
+ zoning map for the re-zoning for Assessor Parcel Numbers: 8070-019-036\, 
+ 8070-020-031\, and 8070-020-032 from C-1 to R-1\n\n• 1. Recommended Cit
+ y Council adopt a “Common Sense” Exemption for the zone change pursua
+ nt to the California Environmental Quality Act (CEQA) Guidelines Section 
+ 15061 (b)(3)\, in that it can be seen with certainty there is no possibil
+ ity that that activity in question may have a significant effect on the e
+ nvironment\; and\n\n• 2. Recommend approval to the City Council for Zon
+ e Change No. 2026-01. Planning Commission\n\nAgenda: https://norwalk.prim
+ egov.com/Portal/Meeting?meetingTemplateId=7901\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:11600 Alondra Boulevard
+URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7901
 END:VEVENT
 END:VCALENDAR

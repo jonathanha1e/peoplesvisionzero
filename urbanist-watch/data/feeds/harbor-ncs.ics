@@ -23,4 +23,23 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ncensncnwsanpedronc773201820_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Northwest San Pedro Neighborhood Councils: VIRTUAL MEETING
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82606153901 · Meeting
+  ID 826 0615 3901 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\n\n• …tober 14) d. Planning for Upcoming Meeting
+ s — January 13\, 2027 Committee meeting\, including the San Pedro Commu
+ nity Plan and Zoning Code Update (CF 26-1355)\; 2027 Joint PLU schedule a
+ nd chair rotation\; Regional Water Board and DTSC presentation options\n\
+ nAgenda: http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201
+ 820_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82606153901
+URL:http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201820_12
+ 092026.pdf
+END:VEVENT
 END:VCALENDAR

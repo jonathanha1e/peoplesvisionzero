@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:industry-299@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T113000
 DTEND;TZID=America/Los_Angeles:20261110T133000
 SUMMARY:Industry: Planning Commission
@@ -60,7 +60,7 @@ URL:https://industryca.portal.civicclerk.com/event/299/files
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-369@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
@@ -84,5 +84,22 @@ DESCRIPTION:Topics: Street safety & redesign\, Transit & bus lanes\n\n•
  https://peoplesvisionzero.org/urbanist-watch
 LOCATION:Council Chambers\, City Hall\, 15651 Mayor Dave Way\, Industry
 URL:https://industryca.portal.civicclerk.com/event/369/files
+END:VEVENT
+BEGIN:VEVENT
+UID:industry-286@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261210T090000
+DTEND;TZID=America/Los_Angeles:20261210T110000
+SUMMARY:Industry: City Council Meeting
+DESCRIPTION:Topics: Bike lanes & cycling\, Street safety & redesign\n\n•
+  …o. 2 to the Professional Services Agreement with NCM Engineering Corp
+ \, for the design of the widening and safety improvements on Temple Avenu
+ e from Valley Boulevard to Perez Place\, extending the term through Decem
+ ber 31\, 2029\, revising the scope of services\, revising the Rate Schedu
+ le\, and increasing compensation by $6…\n\nAgenda: https://industryca.p
+ ortal.civicclerk.com/event/286/files\nMore: https://peoplesvisionzero.org
+ /urbanist-watch
+LOCATION:City Hall\, 15651 Mayor Dave Way\, City of Industry
+URL:https://industryca.portal.civicclerk.com/event/286/files
 END:VEVENT
 END:VCALENDAR

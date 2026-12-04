@@ -24,43 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:lynwood-425@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T170000
-DTEND;TZID=America/Los_Angeles:20261103T190000
-SUMMARY:Lynwood: City Council Special Meeting (PDF)
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/86454725492 · Meeting
-  ID 864 5472 5492 · Call in (669) 444-9171\n\nTopics: Street safety & re
- design\n\n• …Under the proposed Letter of Agreement\, the City would 
- remove the existing sign and restore the affected sidewalk before Metro b
- egins the widening work at Atlantic Avenue. Metro has requested that the 
- sign be removed by the end of February 2027. City Council Special Meeting
-  5\n\n• …staff solicits proposals for towing services through a Reque
- st for Proposals (RFP). 9.6 ACCEPT THE ANNUAL SIDEWALK IMPROVEMENT PROJEC
- T FY 2025–2026 (CIP NO. 2121|9056.68.171) AS COMPLETE\, AUTHORIZE RECOR
- DING THE NOTICE OF COMPLETION\, AND AUTHORIZE RELEASE OF RETENTION Execut
- ive Summary: Onyx Paving Company\, Inc. comple…\n\n• 1. Adopt a resol
- ution (Attachment 1) accepting the Annual Sidewalk Improvement Project FY
-  2025–2026 (CIP No. 2121|9056.68.171)\, constructed by Onyx Paving Comp
- any\, Inc.\, as complete\;\n\n• …H 125.53 Total : 125.53 304999 10/15
- /2026 000475 NATIONWIDE ENVIRONMENTAL SVCS. 40075 06-010712 GRAFFITI\, SI
- DEWALK& STREET 55\,567.35 40075-1 11-002628 GRAFFITI\, SIDEWALK& STREET 5
- \,495.67 40075-2 06-010644 GRAFFITI\, SIDEWALK& STREET 2\,038.26 40075-3 
- 11-002628 GRAFFITI\, SIDEWALK& STREET 1\,303.15 40077 06-010713 GRAFFITI\
- ,…\n\n• …nt Amount 304999 10/15/2026 000475 NATIONWIDE ENVIRONMENTA
- L SVCS. (Continued) 40214-1 11-002628 GRAFFITI\, SIDEWALK& STREET 5\,715.
- 50 40214-2 06-010644 GRAFFITI\, SIDEW ALK& STREET 2\,119.79 40214-3 11-00
- 2628 GRAFFITI\, SI DEWALK& STREET 1\,355.28 40215 06-010713 GRAFFITI\, SI
- DEW ALK& STREET 56\,502.52 40215-1 11-002628 GRAFFI…\n\nAgenda: https:/
- /lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11032026-425\nMore: https://
- peoplesvisionzero.org/urbanist-watch
-LOCATION:11330 Bullis Road\, Lynwood\, CA 90262 / https://us06web.zoom.us/
- j/86454725492
-URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11032026-425
-END:VEVENT
-BEGIN:VEVENT
 UID:lynwood-427@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Lynwood: City Council Special Meeting Agendas(PDF)
@@ -81,7 +46,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11172026-427
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-428@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261201T180000
 DTEND;TZID=America/Los_Angeles:20261201T200000
 SUMMARY:Lynwood: City Council

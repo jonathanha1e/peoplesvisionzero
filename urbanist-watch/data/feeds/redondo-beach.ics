@@ -24,28 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:redondo-2156@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T180000
-DTEND;TZID=America/Los_Angeles:20261103T200000
-SUMMARY:Redondo Beach: City Council
-DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
- oEejVUXuS062EornZjMlsA\n\nTopics: Parklets\, outdoor dining & public spac
- e\n\n• APPROVE THE TEMPORARY STREET CLOSURE OF AVENUE H AT DORIS WAY FR
- OM NOVEMBER 27\, 2026 THROUGH JANUARY 2\, 2027 AND THE ASSOCIATED TRAFFIC
-  CONTROL AND TRASH COLLECTION MEASURES TO HELP MITIGATE THE EFFECTS OF TH
- E ANNUAL TORRANCE NEIGHBORHOOD HOLIDAY LIGHT DISPLAY\n\nAgenda: https://r
- edondo.legistar.com/MeetingDetail.aspx?LEGID=2156&GID=739&G=0FF8EA0E-184A
- -4E37-8673-86207AD4398E\nMore: https://peoplesvisionzero.org/urbanist-wat
- ch
-LOCATION:https://redondo.zoomgov.com/webinar/register/WN_oEejVUXuS062EornZ
- jMlsA
-URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2156&GID=739&G=0
- FF8EA0E-184A-4E37-8673-86207AD4398E
-END:VEVENT
-BEGIN:VEVENT
 UID:redondo-2166@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Redondo Beach: City Council
@@ -63,7 +43,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Redondo Beach: City Council
@@ -83,7 +63,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261119T183000
 DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Redondo Beach: Planning Commission

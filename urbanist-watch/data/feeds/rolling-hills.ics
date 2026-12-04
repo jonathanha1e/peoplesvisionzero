@@ -23,4 +23,20 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:rollinghills-847@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261207T080000
+DTEND;TZID=America/Los_Angeles:20261207T100000
+SUMMARY:Rolling Hills: Traffic Commission
+DESCRIPTION:Topics: Street safety & redesign\n\n• …ION: Receive and fi
+ le. Provide direction to staff. 10.B. Consideration and discussion regard
+ ing potential speed limit pavement markings along Crest Road and other ar
+ terial roadways RECOMMENDATION: Receive and file. Provide direction to st
+ aff. 10.C. Discussion of potential updates to Municipal Ordinances for Ov
+ ernight P…\n\nAgenda: https://rollinghillsca.portal.civicclerk.com/even
+ t/847/files\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:2 Portuguese Bend Road\, Rolling Hills
+URL:https://rollinghillsca.portal.civicclerk.com/event/847/files
+END:VEVENT
 END:VCALENDAR

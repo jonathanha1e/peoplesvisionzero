@@ -24,9 +24,49 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:nc-bpwagendasbpwagendas86201800_12072026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261207T100000
+DTEND;TZID=America/Los_Angeles:20261207T120000
+SUMMARY:12/07/2026 10:00 AM - Board of Public Works Agenda: AGENDA
+DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1616371032 · Call in 
+ (669) 254-5252\n\nTopics: Street safety & redesign\n\n• …m Nuisance A
+ batement City of Murals Tech & Innovation Commercial Sewer Connection Abo
+ ve Ground Facilities Sidewalks Charter Reform Measure HLA Appeals Los Ang
+ eles Convention Center Expansion Update Sidewalks Executive Steering Comm
+ ittee Palisades Recovery ORAL REPORT Bureau Directors report on general b
+ udgetary\, progra…\n\nAgenda: http://ens.lacity.org/bpw/agendas/bpwagen
+ das86201800_12072026.pdf\nMore: https://peoplesvisionzero.org/urbanist-wa
+ tch
+LOCATION:200 North Spring Street Los Angeles\, California 90012 / https://
+ www.zoomgov.com/j/1616371032
+URL:http://ens.lacity.org/bpw/agendas/bpwagendas86201800_12072026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-endaplneastlaagenda288201822_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261209T163000
+DTEND;TZID=America/Los_Angeles:20261209T183000
+SUMMARY:City of Los Angeles: East Los Angeles Area Planning Commission
+DESCRIPTION:Join on Zoom: https://planning-lacity-org.zoom.us/j/8850428570
+ 7 · Meeting ID 885 0428 5707 · Passcode 932086 · Call in (213) 978-145
+ 4\n\nTopics: Parklets\, outdoor dining & public space\n\n• …three\, a
+ nd four\, and four new Accessory Dwelling Units. The Project will also re
+ move one of two existing street trees and seven of eight existing on-site
+ \, non-protected trees. APPEAL: An appeal of the October 23\, 2026 Deputy
+  Advisory Agency’s determination\, which:\n\nAgenda: http://ens.lacity.
+ org/pln/eastlaagenda/plneastlaagenda288201822_12092026.pdf\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:https://planning-lacity-org.zoom.us/j/88504285707
+URL:http://ens.lacity.org/pln/eastlaagenda/plneastlaagenda288201822_120920
+ 26.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -78,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplnsouthvagenda300201785_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261210T163000
 DTEND;TZID=America/Los_Angeles:20261210T183000
 SUMMARY:City of Los Angeles: South Valley Area Planning Commission

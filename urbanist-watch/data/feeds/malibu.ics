@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:malibu-2813@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
-DTSTART;TZID=America/Los_Angeles:20261103T100000
-DTEND;TZID=America/Los_Angeles:20261103T120000
-SUMMARY:Malibu: November 3\, 2026 Special Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …or Ve
- ry Limited Growth in Housing Stock – While many communities following a
-  disaster may see significant upzoning because of state housing laws\, th
- at does not apply in Malibu. Malibu has strictly incentivized a like-for-
- like rebuild of destroyed properties. There may be some modest additional
-  housing stock from an inc…\n\nAgenda: https://malibucity.org/AgendaCen
- ter/ViewFile/Agenda/_11032026-2813\nMore: https://peoplesvisionzero.org/u
- rbanist-watch
-LOCATION:23825 Stuart Ranch Road
-URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11032026-2813
-END:VEVENT
-BEGIN:VEVENT
 UID:malibu-2814@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T170000
 DTEND;TZID=America/Los_Angeles:20261104T190000
 SUMMARY:Malibu: November 4\, 2026 Regular Meeting
@@ -89,7 +72,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2822@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261116T143000
 DTEND;TZID=America/Los_Angeles:20261116T163000
 SUMMARY:Malibu: November 16\, 2026 Special Meeting
@@ -112,7 +95,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Malibu: PDF
@@ -126,7 +109,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Malibu: PDF

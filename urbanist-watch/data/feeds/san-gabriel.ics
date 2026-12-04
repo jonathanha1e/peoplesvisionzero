@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sangabriel-1593@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:San Gabriel: AGENDA 11/17/2026 - AMENDED 11/13/2026
@@ -41,5 +41,22 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/98165191661 · Meeting ID 981
 LOCATION:425 South Mission Drive\, San Gabriel\, California 91776 / https:
  //zoom.us/j/98165191661
 URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11172026-1593
+END:VEVENT
+BEGIN:VEVENT
+UID:sangabriel-1601@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261207T183000
+DTEND;TZID=America/Los_Angeles:20261207T203000
+SUMMARY:San Gabriel: 12/7/26 Community Services Commission
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• …jor
+  events are included as either a half page or full-page ad in the Discove
+ r San Gabriel Magazine • If a street closure is occurring notices along
+  with the event information is hand delivered by staff to residents and b
+ usinesses within the impacted area • Event information is included on t
+ he City website under the Dep…\n\nAgenda: https://sangabrielcity.com/Ag
+ endaCenter/ViewFile/Agenda/_12072026-1601\nMore: https://peoplesvisionzer
+ o.org/urbanist-watch
+LOCATION:425 South Mission Drive San Gabriel\, California 91776
+URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12072026-1601
 END:VEVENT
 END:VCALENDAR

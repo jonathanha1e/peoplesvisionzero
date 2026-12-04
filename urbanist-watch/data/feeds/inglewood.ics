@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:inglewood-4639@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Inglewood: 2026 11 04 November PC
@@ -43,7 +43,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11042026
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261117T130000
 DTEND;TZID=America/Los_Angeles:20261117T150000
 SUMMARY:Inglewood: 11-17-2026 CITY COUNCIL
@@ -63,7 +63,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261202T224659Z
+DTSTAMP:20261204T020358Z
 DTSTART;TZID=America/Los_Angeles:20261124T140000
 DTEND;TZID=America/Los_Angeles:20261124T160000
 SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL
@@ -91,5 +91,23 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/84834759584 · Meeting ID 848
 LOCATION:https://zoom.us/j/84834759584
 URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026
  -4678
+END:VEVENT
+BEGIN:VEVENT
+UID:inglewood-4686@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T020358Z
+DTSTART;TZID=America/Los_Angeles:20261208T140000
+DTEND;TZID=America/Los_Angeles:20261208T160000
+SUMMARY:Inglewood: 12-8-2026 CITY COUNCIL
+DESCRIPTION:Join on Zoom: https://zoom.us/j/84834759584 · Meeting ID 848 
+ 3475 9584 · Passcode 90301 · Call in (669) 444-9171\n\nTopics: Street s
+ afety & redesign\n\n• 5. POLICE DEPARTMENT Staff report recommending th
+ e Mayor and Council Members authorize acceptance of the Fiscal Year (FY) 
+ 2026-2027 Office of Traffic Safety Grant in the total amount of $150\,000
+ . Recommendation: 1. Authorize acceptance\; and\n\nAgenda: https://www.ci
+ tyofinglewood.org/AgendaCenter/ViewFile/Agenda/_12082026-4686\nMore: http
+ s://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://zoom.us/j/84834759584
+URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12082026
+ -4686
 END:VEVENT
 END:VCALENDAR
