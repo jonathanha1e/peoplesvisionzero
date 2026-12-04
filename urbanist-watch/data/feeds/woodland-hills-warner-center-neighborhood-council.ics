@@ -24,4 +24,27 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-nsncwoodlandhillsnc776201832_12072026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T213612Z
+DTSTART;TZID=America/Los_Angeles:20261207T183000
+DTEND;TZID=America/Los_Angeles:20261207T203000
+SUMMARY:Woodland Hills-Warner Center Neighborhood Council: Meeting Agenda
+DESCRIPTION:Topics: Street safety & redesign\n\n• 2. Request for a cross
+ walk at Ventura Blvd at Paralta Street due to a large amount of pedestria
+ n traffic between restaurants and office buildings at that location. This
+  area is also long block with regular car accidents. This request was dis
+ cussed with Councilmember Blumenfield at the October 14\, 2026 WHWCNC Boa
+ rd Meet…\n\n• 3. Council File 26-1557 - Community led painting of cro
+ sswalks. Pedestrian Safety per visible crosswalk markings. See attached m
+ otion. Ethan Glucroft – combined with Item 2 4.. Council File 26-1553 
+ – How does the City Council transfer of City funds to a Neighborhood Co
+ uncil. See attached motion and example of a transfe…\n\nAgenda: http://
+ ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776201832_120720
+ 26.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:6600 Topanga Canyon Blvd.
+URL:http://ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776201
+ 832_12072026.pdf
+END:VEVENT
 END:VCALENDAR

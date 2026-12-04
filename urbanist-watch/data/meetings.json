@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:58:23+00:00",
+ "generated_at": "2026-12-04T21:28:08+00:00",
  "window": {
   "start": "2026-11-04",
   "end": "2027-04-03"
@@ -241,8 +241,8 @@
    "subregion": "Palos Verdes Estates",
    "how": "website",
    "ok": true,
-   "checked": 5,
-   "flagged": 1
+   "checked": 6,
+   "flagged": 2
   },
   {
    "name": "Rancho Palos Verdes",
@@ -250,7 +250,7 @@
    "subregion": "Rancho Palos Verdes",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 9,
    "flagged": 2
   },
   {
@@ -259,8 +259,8 @@
    "subregion": "Redondo Beach",
    "how": "website",
    "ok": true,
-   "checked": 12,
-   "flagged": 3
+   "checked": 13,
+   "flagged": 4
   },
   {
    "name": "Rolling Hills",
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 34,
+   "checked": 35,
    "flagged": 2
   },
   {
@@ -313,7 +313,7 @@
    "subregion": "Hawaiian Gardens",
    "how": "website",
    "ok": true,
-   "checked": 4,
+   "checked": 5,
    "flagged": 1
   },
   {
@@ -358,7 +358,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 36,
+   "checked": 38,
    "flagged": 6
   },
   {
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 26,
+   "checked": 25,
    "flagged": 4
   },
   {
@@ -412,7 +412,7 @@
    "subregion": "Signal Hill",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 8,
    "flagged": 0
   },
   {
@@ -466,7 +466,7 @@
    "subregion": "Claremont",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 10,
    "flagged": 5
   },
   {
@@ -502,8 +502,8 @@
    "subregion": "El Monte",
    "how": "website",
    "ok": true,
-   "checked": 7,
-   "flagged": 3
+   "checked": 8,
+   "flagged": 4
   },
   {
    "name": "Industry",
@@ -565,7 +565,7 @@
    "subregion": "Rosemead",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 6,
    "flagged": 2
   },
   {
@@ -592,7 +592,7 @@
    "subregion": "San Marino",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 8,
    "flagged": 0
   },
   {
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 29,
+   "checked": 31,
    "flagged": 2
   },
   {
@@ -664,8 +664,8 @@
    "subregion": "Santa Clarita",
    "how": "website",
    "ok": true,
-   "checked": 6,
-   "flagged": 1
+   "checked": 7,
+   "flagged": 2
   },
   {
    "name": "Calabasas",
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 12,
-   "flagged": 12
+   "checked": 16,
+   "flagged": 16
   },
   {
    "name": "West Hollywood",
@@ -790,7 +790,7 @@
    "subregion": "Cerritos",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 8,
    "flagged": 1
   },
   {
@@ -6263,17 +6263,60 @@
    "first_seen": "2026-12-01T17:40:00+00:00"
   },
   {
-   "id": "burbank-event_id9575",
-   "body": "City Council Meeting - Joint with the Housing Authority",
-   "start": "2026-12-03T16:37:00",
-   "location": "275 East Olive Avenue",
+   "id": "palosverdesestates-event_id1464",
+   "body": "Regular City Council Meeting",
+   "start": "2026-12-03T18:21:00",
+   "location": "340 Palos Verdes Drive",
    "online": {
-    "url": "https://burbankca.zoom.us/j/82441256228?pwd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1",
+    "url": "https://us02web.zoom.us/j/85242394151",
     "service": "Zoom",
-    "meeting_id": "824 4125 6228"
+    "meeting_id": "852 4239 4151",
+    "phone": "(669) 900-9128"
    },
-   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
-   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
+   "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&event_id=1464",
+   "agenda_url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&event_id=1464",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace",
+      "safety"
+     ],
+     "terms": [
+      "sidewalks",
+      "street trees"
+     ],
+     "snippet": "…CITY OF PALOS VERDES ESTATES, CALIFORNIA, AMENDING SECTION 12.16.030 (PERMIT ISSUANCE) OF CHAPTER 12.16 (STREET TREES) OF TITLE 12 (STREETS, SIDEWALKS, AND PUBLIC PLACES) OF THE PALOS VERDES MUNICIPAL CODE AND FINDING THE SAME EXEMPT FROM THE CALIFORNIA ENVIRONMENTAL QUALITY ACT (CEQA)",
+     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&event_id=1464"
+    }
+   ],
+   "pending": false,
+   "agency": "Palos Verdes Estates",
+   "region": "South Bay",
+   "subregion": "Palos Verdes Estates",
+   "topics": [
+    "publicspace",
+    "safety"
+   ],
+   "first_seen": "2026-12-04T21:28:08+00:00"
+  },
+  {
+   "id": "nc-sedancensncresedanc820201775_12032026pdf",
+   "agency": "Reseda NC",
+   "body": "AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-03T18:30:00",
+   "location": "19040 Vanowen St, Reseda, CA 91335",
+   "online": {
+    "url": "https://us02web.zoom.us/j/85100868985",
+    "service": "Zoom",
+    "meeting_id": "851 0086 8985",
+    "phone": "(877) 853-5257"
+   },
+   "url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.pdf",
    "has_agenda": true,
    "items": [
     {
@@ -6282,10 +6325,9 @@
       "housing"
      ],
      "terms": [
-      "affordable housing"
+      "community plan"
      ],
-     "snippet": "9. Acceptance of Grant Funds in the Amount of $105,838 from the Multifamily Low-Income Weatherization Program in Furtherance of the City’s Affordable Housing Electrification Program – Burbank Water and Power Department Recommendation :",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
+     "snippet": "C. Southwest Community Plan Feedback Extension Request Discussion and possible action; review feedback for the Southwest Community Plan and propose an extension for community feedback in light of the transitions of CD3 councilperson. (Jill) Extension Request for Southwest Community Plan"
     },
     {
      "title": null,
@@ -6293,26 +6335,20 @@
       "housing"
      ],
      "terms": [
-      "affordable housing",
-      "multifamily residential"
+      "community plan"
      ],
-     "snippet": "Accept grant funds in the amount of $105,838 from the Multifamily Low-Income Weatherization Program (LIWP) for energy efficiency improvements to the Burbank Housing Corporation Multifamily Residential Property Located at 199 W. Elmwood, in furtherance of the City’s Affordable Housing Electrification Program; and",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
+     "snippet": "C. Southwest Community Plan Feedback Extension Request: • Extension Request for Southwest Community Plan SB 707 UPDATES In the event of a disruption that prevents the eligible legislative body from broadcasting the meeting to members of the public using the call-in option or internet-based service option, or in the eve…"
     }
    ],
-   "pending": false,
-   "agency": "Burbank",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Burbank",
    "topics": [
     "housing"
    ],
-   "first_seen": "2026-12-04T01:58:23+00:00"
+   "first_seen": "2026-12-01T19:49:25+00:00"
   },
   {
    "id": "azusa-event_id1343",
    "body": "City Council Meeting",
-   "start": "2026-12-03T17:29:00",
+   "start": "2026-12-04T09:29:00",
    "location": "213 E. Foothill Blvd.",
    "online": {
     "url": "https://teams.microsoft.com/meet/236336485184577?p=HfDIQGfOJ8K7WqrNcB",
@@ -6370,21 +6406,17 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
-   "id": "nc-sedancensncresedanc820201775_12032026pdf",
-   "agency": "Reseda NC",
-   "body": "AGENDA",
-   "region": "City of Los Angeles",
-   "subregion": "San Fernando Valley",
-   "start": "2026-12-03T18:30:00",
-   "location": "19040 Vanowen St, Reseda, CA 91335",
+   "id": "burbank-event_id9575",
+   "body": "City Council Meeting - Joint with the Housing Authority",
+   "start": "2026-12-04T13:25:00",
+   "location": "275 East Olive Avenue",
    "online": {
-    "url": "https://us02web.zoom.us/j/85100868985",
+    "url": "https://burbankca.zoom.us/j/82441256228?pwd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1",
     "service": "Zoom",
-    "meeting_id": "851 0086 8985",
-    "phone": "(877) 853-5257"
+    "meeting_id": "824 4125 6228"
    },
-   "url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.pdf",
-   "agenda_url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.pdf",
+   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
+   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
    "has_agenda": true,
    "items": [
     {
@@ -6393,9 +6425,10 @@
       "housing"
      ],
      "terms": [
-      "community plan"
+      "affordable housing"
      ],
-     "snippet": "C. Southwest Community Plan Feedback Extension Request Discussion and possible action; review feedback for the Southwest Community Plan and propose an extension for community feedback in light of the transitions of CD3 councilperson. (Jill) Extension Request for Southwest Community Plan"
+     "snippet": "9. Acceptance of Grant Funds in the Amount of $105,838 from the Multifamily Low-Income Weatherization Program in Furtherance of the City’s Affordable Housing Electrification Program – Burbank Water and Power Department Recommendation :",
+     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
     },
     {
      "title": null,
@@ -6403,15 +6436,21 @@
       "housing"
      ],
      "terms": [
-      "community plan"
+      "affordable housing",
+      "multifamily residential"
      ],
-     "snippet": "C. Southwest Community Plan Feedback Extension Request: • Extension Request for Southwest Community Plan SB 707 UPDATES In the event of a disruption that prevents the eligible legislative body from broadcasting the meeting to members of the public using the call-in option or internet-based service option, or in the eve…"
+     "snippet": "Accept grant funds in the amount of $105,838 from the Multifamily Low-Income Weatherization Program (LIWP) for energy efficiency improvements to the Burbank Housing Corporation Multifamily Residential Property Located at 199 W. Elmwood, in furtherance of the City’s Affordable Housing Electrification Program; and",
+     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
     }
    ],
+   "pending": false,
+   "agency": "Burbank",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Burbank",
    "topics": [
     "housing"
    ],
-   "first_seen": "2026-12-01T19:49:25+00:00"
+   "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
    "id": "nc-sncnorthridgeastnc2413201817_12062026pdf",
@@ -6634,6 +6673,51 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
+   "id": "nc-nsncrampartvillage3140201830_12072026pdf",
+   "agency": "Rampart Village NC",
+   "body": "Executive Committee Meeting",
+   "region": "City of Los Angeles",
+   "subregion": "East & Northeast LA",
+   "start": "2026-12-07T18:00:00",
+   "location": "155 N. Occidental Blvd. Suite 236 Los Angeles, CA 90026",
+   "online": {
+    "url": "https://us02web.zoom.us/j/83160725843",
+    "service": "Zoom",
+    "meeting_id": "831 6072 5843",
+    "passcode": "Requited",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/rampartvillage/ensncrampartvillage3140201830_12072026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/rampartvillage/ensncrampartvillage3140201830_12072026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "safe routes to school"
+     ],
+     "snippet": "1. The Rampart Village Neighborhood Council is a Partner Organization of the Safe Routes To School Center City Schools Neighborhood Safety & Climate Resilience Project: Please find the project webpage and fact sheet linked here. Mark Fuentes told us CD 13 will be here advocating for the community, and that it is very p…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "active transportation"
+     ],
+     "snippet": "26-1376 concerning the City's active transportation projects, including walking and biking safety, and the staffing and funding resources necessary for project implementation."
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-04T21:28:08+00:00"
+  },
+  {
    "id": "sangabriel-1601",
    "body": "12/7/26 Community Services Commission",
    "start": "2026-12-07T18:30:00",
@@ -6699,6 +6783,93 @@
    "first_seen": "2026-12-02T22:41:52+00:00"
   },
   {
+   "id": "nc-nsncwoodlandhillsnc776201832_12072026pdf",
+   "agency": "Woodland Hills-Warner Center Neighborhood Council",
+   "body": "Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-07T18:30:00",
+   "location": "6600 Topanga Canyon Blvd.",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776201832_12072026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776201832_12072026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "crosswalk",
+      "pedestrian"
+     ],
+     "snippet": "2. Request for a crosswalk at Ventura Blvd at Paralta Street due to a large amount of pedestrian traffic between restaurants and office buildings at that location. This area is also long block with regular car accidents. This request was discussed with Councilmember Blumenfield at the October 14, 2026 WHWCNC Board Meet…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "crosswalk",
+      "crosswalks",
+      "pedestrian safety"
+     ],
+     "snippet": "3. Council File 26-1557 - Community led painting of crosswalks. Pedestrian Safety per visible crosswalk markings. See attached motion. Ethan Glucroft – combined with Item 2 4.. Council File 26-1553 – How does the City Council transfer of City funds to a Neighborhood Council. See attached motion and example of a transfe…"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-04T21:28:08+00:00"
+  },
+  {
+   "id": "redondo-2168",
+   "body": "Public Works, Safety and Sustainability Commission",
+   "start": "2026-12-07T19:00:00",
+   "location": "",
+   "online": {
+    "url": "https://redondo.zoomgov.com/webinar/register/WN_K9JFlSeqTIOurairwrOMPA",
+    "service": "Zoom"
+   },
+   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
+   "agenda_url": "https://redondo.legistar1.com/redondo/meetings/2026/12/2168_A_Public_Works%2C_Safety_and_Sustainability_Commission_26-12-07_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item J.3.",
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "DISCUSSION AND POSSIBLE ACTION REGARDING THE INTRODUCTION AND OVERVIEW OF THE RIVIERA VILLAGE PEDESTRIAN AND MULTIMODAL ENHANCEMENTS PROJECT",
+     "url": "https://redondo.legistar.com/LegislationDetail.aspx?ID=14150&GUID=88C61EAF-6C84-4FF3-BA50-796EBEA799B7"
+    },
+    {
+     "title": "Item J.1.",
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "curb extension"
+     ],
+     "snippet": "DISCUSSION AND POSSIBLE ACTION REGARDING A PROJECT UPDATE TO TRAFFIC SIGNAL COMMUNICATION AND CURB EXTENSION IMPROVEMENTS ALONG INGLEWOOD AVENUE",
+     "url": "https://redondo.legistar.com/LegislationDetail.aspx?ID=14151&GUID=0D771F21-E58C-4CCE-B167-D39F6E47B4E6"
+    }
+   ],
+   "pending": false,
+   "agency": "Redondo Beach",
+   "region": "South Bay",
+   "subregion": "Redondo Beach",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-04T21:28:08+00:00"
+  },
+  {
    "id": "pomona-3133",
    "body": "City Council and Housing Authority",
    "start": "2026-12-07T19:00:00",
@@ -6731,6 +6902,41 @@
     "parking"
    ],
    "first_seen": "2026-12-01T23:47:41+00:00"
+  },
+  {
+   "id": "nc-cinoccensncencinocc818201842_12072026pdf",
+   "agency": "Encino Neighborhood Council",
+   "body": "NOTICE AND AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-07T19:00:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/87050942391",
+    "service": "Zoom",
+    "meeting_id": "870 5094 2391",
+    "phone": "(888) 475-4499"
+   },
+   "url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201842_12072026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201842_12072026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed bumps",
+      "speed cameras"
+     ],
+     "snippet": "…C Election – Upcoming Neighborhood Council election and the December 17 training session held by DONE ii. Speed Cameras – White Oak Avenue and Victory Boulevard iii. LA28 – Information and Olympic news iv. Tiny Home Success Story v. Encino Hills Traffic Mitigation Plan a. Valley Meadow area – Speed bumps on Hayvenhurst…"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-04T21:28:08+00:00"
   },
   {
    "id": "inglewood-4686",
@@ -6804,23 +7010,6 @@
    "first_seen": "2026-12-02T22:41:52+00:00"
   },
   {
-   "id": "hermosabeach-5a06c19d-15b",
-   "body": "City Council",
-   "start": "2026-12-08T17:00:00",
-   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
-   "online": null,
-   "url": "",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Hermosa Beach",
-   "region": "South Bay",
-   "subregion": "Hermosa Beach",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "longbeach-7044",
    "body": "City Council",
    "start": "2026-12-08T17:00:00",
@@ -6869,23 +7058,6 @@
    "first_seen": "2026-12-01T17:40:00+00:00"
   },
   {
-   "id": "norwalk-1331",
-   "body": "City Council Special Meeting / Election Certification & Re-Organization",
-   "start": "2026-12-08T17:00:00",
-   "location": "Norwalk Arts & Sports Complex / 13000 Clarkdale Avenue",
-   "online": null,
-   "url": "https://norwalk.primegov.com/public/portal",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Norwalk",
-   "region": "Gateway Cities",
-   "subregion": "Norwalk",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "santamonica-1507",
    "body": "City Council",
    "start": "2026-12-08T17:30:00",
@@ -6920,6 +7092,118 @@
     "parking"
    ],
    "first_seen": "2026-12-04T01:58:23+00:00"
+  },
+  {
+   "id": "elmonte-1443",
+   "body": "Zoning Review Committee",
+   "start": "2026-12-08T18:00:00",
+   "location": "12051 Killian Street",
+   "online": null,
+   "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443",
+   "agenda_url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking spaces"
+     ],
+     "snippet": "…One-Family Dwelling) Zone (EMMC Division 2, Chapter 17.20). Parking The project site has six (6) existing parking spaces. Per EMMC Section 17.16.040.D, additional parking is not required for home additions unless a variance is requested to exceed the maximum floor area permitted. The proposed project will continue to m…",
+     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking spaces"
+     ],
+     "snippet": "(6) parking spaces proposed for this project meet all applicable EMMC standards. Floor Plan/Use The proposed project will add a dining room, full bathroom, bedroom, three closets, and a patio; enclose 47.5 square feet of the existing porch; and remodel a portion of the existing interior layout. The addition will increa…",
+     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking spaces"
+     ],
+     "snippet": "…g staff finds that maintaining the existing 10-foot-wide driveway would not affect access to the existing parking spaces, given the ability for a 10-foot-wide driveway to fit the width of a standard automobile in addition to the structures long-standing footprint. Further, the 50-foot-wide lot width is legal non-confor…",
+     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking spaces"
+     ],
+     "snippet": "…ons are proposed for the front yard fencing. The proposed addition does not create a need for new on-site parking spaces per EMMC Table 17.16-3. FINDING:",
+     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "on-street parking"
+     ],
+     "snippet": "…s to individual parcels, and are almost exclusively used by local traffic, with relatively low speeds and on-street parking. The project’s residential use can be adequately served by Conference Street and the connecting roadways. FINDING:",
+     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking",
+      "safety"
+     ],
+     "terms": [
+      "parking stalls",
+      "sidewalk"
+     ],
+     "snippet": "…ING CONCRETE DRIVEWAY AREA: 461.0 Sq Ft EXISTING GRASS AREA TO REMAIN (NO LANDSCAPING) AREA: 766.38 Sq Ft SIDEWALK CURB EPOLS %2 EPOLS %2 N EPOLS %2 EPOLS %2 EXISTING GRASS AREA TO REMAIN (NO LANDSCAPING) AREA: 4687.5 Sq Ft ecneF '6 UMC )E( ecneF '6 UMC )E( ecneF '6 UMC )E( EXISTING ONE STORY TYPE V-B DUPLEX NON-SPRINK…",
+     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "…TAL (E) BUILDING AREA: 904 sq ft. ENIL TOL LOT LINE ENIL TOL EXISTING CONCRETE DRIVEWAY AREA: 468.0 Sq Ft SIDEWALK CURB EPOLS %2 EPOLS %2 EPOLS %2 ecneF '6 UMC )E( EXISTING ONE STORY TYPE V-B SINGLE FAMILY DWELLING NON-SPRINKLERED 14'-6\" Heigh AREA: 624 Sq Ft #12051 EPOLS %2 (P) One Story Type V-B Addition 232 sq (P) O…",
+     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "multi-family residential"
+     ],
+     "snippet": "…MAIN DWELLING 1094.0 PROPOSED-OPEN-PATIO 200.0 GENERAL CONTRACTORS / OWNER SHALL VERIFY SITE, DIMENSIONS, Multi-Family Residential (3 or more units) ELEVATIONS, GRADE, SOIL RESTRICTIONS AND ALL FIELD CONDITIONS RELATED TO DESIGN / DRAWINGS OR LOCAL CODES AND REGULATIONS, IF ANY DISCREPANCIES ARE FOUND CONTRACTOR / DUPL…",
+     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443"
+    }
+   ],
+   "pending": false,
+   "agency": "El Monte",
+   "region": "San Gabriel Valley",
+   "subregion": "El Monte",
+   "topics": [
+    "housing",
+    "parking",
+    "safety"
+   ],
+   "first_seen": "2026-12-04T21:28:08+00:00"
   },
   {
    "id": "lapuente-2252",
@@ -6965,16 +7249,103 @@
    "body": "City Council - Regular Meeting",
    "start": "2026-12-08T18:00:50",
    "location": "City Council Chambers, 23920 Valencia Blvd., Santa Clarita, CA 91355",
-   "online": null,
-   "url": "",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
+   "online": {
+    "url": "https://santaclarita.zoomgov.com/j/1610783536",
+    "service": "Zoom",
+    "meeting_id": "161 078 3536",
+    "passcode": "526177",
+    "phone": "(669) 254-5252"
+   },
+   "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6",
+   "agenda_url": "https://pub-santaclarita.escribemeetings.com/Meeting.aspx?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6&Agenda=Agenda&lang=English",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "e-bikes"
+     ],
+     "snippet": "Amendments to the Santa Clarita Municipal Code Regarding E-Bikes and E-Motorcycles Second Reading",
+     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "e-bike"
+     ],
+     "snippet": "1. Santa Clarita Municipal Code Amendments for E-Bike and E-Motorcycle Regulations Second Reading.pdf 2. Ordinance - Chapter 12.98.pdf",
+     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "e-bike"
+     ],
+     "snippet": "City Council consider adopting an ordinance adding Chapter 12.98 to the Santa Clarita Municipal Code to establish regulations and administrative fines for unsafe e-bike operation and illegal use of off-highway electric motorcycles. RECOMMENDED ACTION:",
+     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "e-bikes"
+     ],
+     "snippet": "…THE SANTA CLARITA MUNICIPAL CODE TO ESTABLISH ADMINISTRATIVE CITATIONS AND FINES FOR UNSAFE OPERATION OF E-BIKES AND SIMILAR DEVICES AND FOR ILLEGAL USE OF OFF-HIGHWAY ELECTRIC MOTORCYCLES. ” 9.7",
+     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "accessory dwelling unit"
+     ],
+     "snippet": "Master Case 26-130: Accessory Dwelling Unit Ordinance and Santa Clarita Municipal Code Amendments – Second Reading",
+     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "adu ordinance"
+     ],
+     "snippet": "1. MC26-130 - ADU Ordinance and SCMC Amendments - Second Reading.pdf 2. Ordinance Update.pdf 3. SCMC Amendments- Clean Version.pdf 4. Notice of Exemption.pdf",
+     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "accessory dwelling unit"
+     ],
+     "snippet": "City Council second reading of amendments to the City’s Accessory Dwelling Unit (ADU) Ordinance to allow Class 2 ADUs, as required by state law, and amendments to the Santa Clarita Municipal Code (SCMC) Title 17 for accurate review of land use projects, related to residential accessory structure height, gating of resid…",
+     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6"
+    }
+   ],
+   "pending": false,
    "agency": "Santa Clarita",
    "region": "North County",
    "subregion": "Santa Clarita",
-   "topics": [],
+   "topics": [
+    "bike",
+    "housing"
+   ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
@@ -7012,23 +7383,6 @@
     "transit"
    ],
    "first_seen": "2026-12-04T01:58:23+00:00"
-  },
-  {
-   "id": "diamondbar-330",
-   "body": "Planning Commission Meeting",
-   "start": "2026-12-08T18:30:00",
-   "location": "Diamond Bar City Hall - Windmill Community Room, 21810 Copley Drive , Diamond Bar ",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/330/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
    "id": "alhambra-1667",
@@ -7188,6 +7542,64 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
+   "id": "nc-bpwagendasbpwagendas86201839_12092026pdf",
+   "agency": "12/09/2026 10:00 AM - Board of Public Works Agenda",
+   "body": "AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "Citywide",
+   "start": "2026-12-09T10:00:00",
+   "location": "200 North Spring Street Los Angeles, California 90012",
+   "online": {
+    "url": "https://www.zoomgov.com/j/1616371032",
+    "service": "Zoom",
+    "phone": "(669) 254-5252"
+   },
+   "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201839_12092026.pdf",
+   "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201839_12092026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian",
+      "streetscape"
+     ],
+     "snippet": "(2) BPW­2026­0647 Bids – 10:00 a.m. Bids will be received at 10:00 a.m. for the following Public Works project: Central Avenue Pedestrian Improvements – Federal No. CML­5006(896) / Central Avenue Streetscape Improvements – Federal No. HPLUL­5006(797) W.O.: E1908676 / E1908663 Estimate: $5,451,780 CD 9"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "(3) BPW­2026­0648 Bids – 10:00 a.m. Bids will be received at 10:00 a.m. for the following Public Works project: Sidewalk Repair Program ­ Package No. 88 (LA 28) W.O.: E1909523 Estimate: $3,156,769 CD 1, 5, 8, 11, 12, 13, 14 BUREAU OF ENGINEERING"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace",
+      "transit"
+     ],
+     "terms": [
+      "bus rapid transit",
+      "street trees"
+     ],
+     "snippet": "3. REVIEW and APPROVE this tree removal permit request for the removal of thirty­four street trees for the construction of the North Hollywood to Pasadena Bus Rapid Transit Project. Tree replacements are required. (CONTINUED FROM WEDNESDAY, DECEMBER 2, 2026) JOINT REPORT(S)"
+    }
+   ],
+   "topics": [
+    "publicspace",
+    "safety",
+    "transit"
+   ],
+   "first_seen": "2026-12-04T21:28:08+00:00"
+  },
+  {
    "id": "nc-endaplneastlaagenda288201822_12092026pdf",
    "agency": "City of Los Angeles",
    "body": "East Los Angeles Area Planning Commission",
@@ -7295,23 +7707,6 @@
    "topics": [
     "housing"
    ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "irwindale-1217",
-   "body": "City Council Meeting",
-   "start": "2026-12-09T18:00:00",
-   "location": "City Council Chambers, 5050 N. Irwindale Avenue, Irwindale",
-   "online": null,
-   "url": "https://irwindaleca.portal.civicclerk.com/event/1217/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Irwindale",
-   "region": "San Gabriel Valley",
-   "subregion": "Irwindale",
-   "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {

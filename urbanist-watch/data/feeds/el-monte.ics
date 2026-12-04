@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:elmonte-1434@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:El Monte: Planning Commission
@@ -68,7 +68,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1438@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:El Monte: City Council Regular Meeting for November 18\, 2026
@@ -107,8 +107,54 @@ LOCATION:2026 11333 Valley Boulevard / https://zoom.us/j/89596408208
 URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438
 END:VEVENT
 BEGIN:VEVENT
+UID:elmonte-1443@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T213612Z
+DTSTART;TZID=America/Los_Angeles:20261208T180000
+DTEND;TZID=America/Los_Angeles:20261208T200000
+SUMMARY:El Monte: Zoning Review Committee
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\, Str
+ eet safety & redesign\n\n• …One-Family Dwelling) Zone (EMMC Division 
+ 2\, Chapter 17.20). Parking The project site has six (6) existing parking
+  spaces. Per EMMC Section 17.16.040.D\, additional parking is not require
+ d for home additions unless a variance is requested to exceed the maximum
+  floor area permitted. The proposed project will continue to m…\n\n• 
+ (6) parking spaces proposed for this project meet all applicable EMMC sta
+ ndards. Floor Plan/Use The proposed project will add a dining room\, full
+  bathroom\, bedroom\, three closets\, and a patio\; enclose 47.5 square f
+ eet of the existing porch\; and remodel a portion of the existing interio
+ r layout. The addition will increa…\n\n• …g staff finds that mainta
+ ining the existing 10-foot-wide driveway would not affect access to the e
+ xisting parking spaces\, given the ability for a 10-foot-wide driveway to
+  fit the width of a standard automobile in addition to the structures lon
+ g-standing footprint. Further\, the 50-foot-wide lot width is legal non-c
+ onfor…\n\n• …ons are proposed for the front yard fencing. The propo
+ sed addition does not create a need for new on-site parking spaces per EM
+ MC Table 17.16-3. FINDING:\n\n• …s to individual parcels\, and are al
+ most exclusively used by local traffic\, with relatively low speeds and o
+ n-street parking. The project’s residential use can be adequately serve
+ d by Conference Street and the connecting roadways. FINDING:\n\n• …IN
+ G CONCRETE DRIVEWAY AREA: 461.0 Sq Ft EXISTING GRASS AREA TO REMAIN (NO L
+ ANDSCAPING) AREA: 766.38 Sq Ft SIDEWALK CURB EPOLS %2 EPOLS %2 N EPOLS %2
+  EPOLS %2 EXISTING GRASS AREA TO REMAIN (NO LANDSCAPING) AREA: 4687.5 Sq 
+ Ft ecneF '6 UMC )E( ecneF '6 UMC )E( ecneF '6 UMC )E( EXISTING ONE STORY 
+ TYPE V-B DUPLEX NON-SPRINK…\n\n• …TAL (E) BUILDING AREA: 904 sq ft.
+  ENIL TOL LOT LINE ENIL TOL EXISTING CONCRETE DRIVEWAY AREA: 468.0 Sq Ft 
+ SIDEWALK CURB EPOLS %2 EPOLS %2 EPOLS %2 ecneF '6 UMC )E( EXISTING ONE ST
+ ORY TYPE V-B SINGLE FAMILY DWELLING NON-SPRINKLERED 14'-6" Heigh AREA: 62
+ 4 Sq Ft #12051 EPOLS %2 (P) One Story Type V-B Addition 232 sq (P) O…\n
+ \n• …MAIN DWELLING 1094.0 PROPOSED-OPEN-PATIO 200.0 GENERAL CONTRACTO
+ RS / OWNER SHALL VERIFY SITE\, DIMENSIONS\, Multi-Family Residential (3 o
+ r more units) ELEVATIONS\, GRADE\, SOIL RESTRICTIONS AND ALL FIELD CONDIT
+ IONS RELATED TO DESIGN / DRAWINGS OR LOCAL CODES AND REGULATIONS\, IF ANY
+  DISCREPANCIES ARE FOUND CONTRACTOR / DUPL…\n\nAgenda: https://elmontec
+ a.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443\nMore: https://peoplesv
+ isionzero.org/urbanist-watch
+LOCATION:12051 Killian Street
+URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443
+END:VEVENT
+BEGIN:VEVENT
 UID:elmonte-1442@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:El Monte: Planning Commission

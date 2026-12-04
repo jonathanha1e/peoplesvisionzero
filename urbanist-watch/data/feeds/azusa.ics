@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:azusa-clip_id1658@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261116T183000
 DTEND;TZID=America/Los_Angeles:20261116T203000
 SUMMARY:Azusa: City Council Meeting
@@ -47,9 +47,9 @@ URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658
 END:VEVENT
 BEGIN:VEVENT
 UID:azusa-event_id1343@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
-DTSTART;TZID=America/Los_Angeles:20261203T172900
-DTEND;TZID=America/Los_Angeles:20261203T192900
+DTSTAMP:20261204T213612Z
+DTSTART;TZID=America/Los_Angeles:20261204T092900
+DTEND;TZID=America/Los_Angeles:20261204T112900
 SUMMARY:Azusa: City Council Meeting
 DESCRIPTION:Join on Teams: https://teams.microsoft.com/meet/23633648518457
  7?p=HfDIQGfOJ8K7WqrNcB · Meeting ID 254 51 2646\n\nTopics: Housing & tra

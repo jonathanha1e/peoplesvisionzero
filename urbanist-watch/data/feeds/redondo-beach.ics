@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:redondo-2166@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Redondo Beach: City Council
@@ -43,7 +43,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Redondo Beach: City Council
@@ -63,7 +63,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261119T183000
 DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Redondo Beach: Planning Commission
@@ -79,6 +79,26 @@ DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
 LOCATION:https://redondo.zoomgov.com/webinar/register/WN_GikHDB7kQBKhf_sQY
  4PWag
 URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
+ FF8EA0E-184A-4E37-8673-86207AD4398E
+END:VEVENT
+BEGIN:VEVENT
+UID:redondo-2168@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T213612Z
+DTSTART;TZID=America/Los_Angeles:20261207T190000
+DTEND;TZID=America/Los_Angeles:20261207T210000
+SUMMARY:Redondo Beach: Public Works\, Safety and Sustainability Commission
+DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
+ K9JFlSeqTIOurairwrOMPA\n\nTopics: Street safety & redesign\n\n• DISCUSS
+ ION AND POSSIBLE ACTION REGARDING THE INTRODUCTION AND OVERVIEW OF THE RI
+ VIERA VILLAGE PEDESTRIAN AND MULTIMODAL ENHANCEMENTS PROJECT\n\n• DISCU
+ SSION AND POSSIBLE ACTION REGARDING A PROJECT UPDATE TO TRAFFIC SIGNAL CO
+ MMUNICATION AND CURB EXTENSION IMPROVEMENTS ALONG INGLEWOOD AVENUE\n\nAge
+ nda: https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G
+ =0FF8EA0E-184A-4E37-8673-86207AD4398E\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:https://redondo.zoomgov.com/webinar/register/WN_K9JFlSeqTIOurairw
+ rOMPA
+URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G=0
  FF8EA0E-184A-4E37-8673-86207AD4398E
 END:VEVENT
 END:VCALENDAR

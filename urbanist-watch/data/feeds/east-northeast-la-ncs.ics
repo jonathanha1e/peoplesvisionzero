@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-nsncrampartvillage3140201830_12072026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T213612Z
+DTSTART;TZID=America/Los_Angeles:20261207T180000
+DTEND;TZID=America/Los_Angeles:20261207T200000
+SUMMARY:Rampart Village NC: Executive Committee Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83160725843 · Meeting
+  ID 831 6072 5843 · Passcode Requited · Call in (669) 900-6833\n\nTopic
+ s: Street safety & redesign\n\n• 1. The Rampart Village Neighborhood Co
+ uncil is a Partner Organization of the Safe Routes To School Center City 
+ Schools Neighborhood Safety & Climate Resilience Project: Please find the
+  project webpage and fact sheet linked here. Mark Fuentes told us CD 13 w
+ ill be here advocating for the community\, and that it is very p…\n\n
+ • 26-1376 concerning the City's active transportation projects\, includ
+ ing walking and biking safety\, and the staffing and funding resources ne
+ cessary for project implementation.\n\nAgenda: http://ens.lacity.org/ensn
+ c/rampartvillage/ensncrampartvillage3140201830_12072026.pdf\nMore: https:
+ //peoplesvisionzero.org/urbanist-watch
+LOCATION:155 N. Occidental Blvd. Suite 236 Los Angeles\, CA 90026 / https:
+ //us02web.zoom.us/j/83160725843
+URL:http://ens.lacity.org/ensnc/rampartvillage/ensncrampartvillage31402018
+ 30_12072026.pdf
+END:VEVENT
 END:VCALENDAR

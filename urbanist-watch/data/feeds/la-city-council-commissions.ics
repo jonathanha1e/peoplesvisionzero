@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201800_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261207T100000
 DTEND;TZID=America/Los_Angeles:20261207T120000
 SUMMARY:12/07/2026 10:00 AM - Board of Public Works Agenda: AGENDA
@@ -44,9 +44,37 @@ LOCATION:200 North Spring Street Los Angeles\, California 90012 / https://
 URL:http://ens.lacity.org/bpw/agendas/bpwagendas86201800_12072026.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-bpwagendasbpwagendas86201839_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261204T213612Z
+DTSTART;TZID=America/Los_Angeles:20261209T100000
+DTEND;TZID=America/Los_Angeles:20261209T120000
+SUMMARY:12/09/2026 10:00 AM - Board of Public Works Agenda: AGENDA
+DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1616371032 · Call in 
+ (669) 254-5252\n\nTopics: Parklets\, outdoor dining & public space\, Stre
+ et safety & redesign\, Transit & bus lanes\n\n• (2) BPW­2026­0647 Bid
+ s – 10:00 a.m. Bids will be received at 10:00 a.m. for the following Pu
+ blic Works project: Central Avenue Pedestrian Improvements – Federal No
+ . CML­5006(896) / Central Avenue Streetscape Improvements – Federal No
+ . HPLUL­5006(797) W.O.: E1908676 / E1908663 Estimate: $5\,451\,780 CD 9\
+ n\n• (3) BPW­2026­0648 Bids – 10:00 a.m. Bids will be received at 1
+ 0:00 a.m. for the following Public Works project: Sidewalk Repair Program
+  ­ Package No. 88 (LA 28) W.O.: E1909523 Estimate: $3\,156\,769 CD 1\, 5
+ \, 8\, 11\, 12\, 13\, 14 BUREAU OF ENGINEERING\n\n• 3. REVIEW and APPRO
+ VE this tree removal permit request for the removal of thirty­four stree
+ t trees for the construction of the North Hollywood to Pasadena Bus Rapid
+  Transit Project. Tree replacements are required. (CONTINUED FROM WEDNESD
+ AY\, DECEMBER 2\, 2026) JOINT REPORT(S)\n\nAgenda: http://ens.lacity.org/
+ bpw/agendas/bpwagendas86201839_12092026.pdf\nMore: https://peoplesvisionz
+ ero.org/urbanist-watch
+LOCATION:200 North Spring Street Los Angeles\, California 90012 / https://
+ www.zoomgov.com/j/1616371032
+URL:http://ens.lacity.org/bpw/agendas/bpwagendas86201839_12092026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-endaplneastlaagenda288201822_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261209T163000
 DTEND;TZID=America/Los_Angeles:20261209T183000
 SUMMARY:City of Los Angeles: East Los Angeles Area Planning Commission
@@ -66,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -118,7 +146,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplnsouthvagenda300201785_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261210T163000
 DTEND;TZID=America/Los_Angeles:20261210T183000
 SUMMARY:City of Los Angeles: South Valley Area Planning Commission

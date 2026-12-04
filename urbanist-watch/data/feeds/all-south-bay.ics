@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:manhattanbeach-2307@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261104T180000
 DTEND;TZID=America/Los_Angeles:20261104T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -45,7 +45,7 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4639@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261104T190000
 DTEND;TZID=America/Los_Angeles:20261104T210000
 SUMMARY:Inglewood: 2026 11 04 November PC
@@ -63,7 +63,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11042026
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5091@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261105T180000
 DTEND;TZID=America/Los_Angeles:20261105T200000
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -79,7 +79,7 @@ URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091
 END:VEVENT
 BEGIN:VEVENT
 UID:lomita-1659@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261109T180000
 DTEND;TZID=America/Los_Angeles:20261109T200000
 SUMMARY:Lomita: Lomita Planning Commission Meeting
@@ -95,7 +95,7 @@ URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4347
 END:VEVENT
 BEGIN:VEVENT
 UID:hermosabeach-fb6dfa09-9d3@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Hermosa Beach: City Council
@@ -128,7 +128,7 @@ URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:rollinghillsestates-2095@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Rolling Hills Estates: City Council
@@ -147,7 +147,7 @@ URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2166@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Redondo Beach: City Council
@@ -165,7 +165,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:rollinghillsestates-2094@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Rolling Hills Estates: City Council
@@ -184,7 +184,7 @@ URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
 END:VEVENT
 BEGIN:VEVENT
 UID:palosverdesestates-clip_id2352@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261112T184500
 DTEND;TZID=America/Los_Angeles:20261112T204500
 SUMMARY:Palos Verdes Estates: Parklands Committee Meeting
@@ -197,7 +197,7 @@ URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2352
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261117T130000
 DTEND;TZID=America/Los_Angeles:20261117T150000
 SUMMARY:Inglewood: 11-17-2026 CITY COUNCIL
@@ -217,7 +217,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-550@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Torrance: City Council Meeting
@@ -238,7 +238,7 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2754
 END:VEVENT
 BEGIN:VEVENT
 UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -256,7 +256,7 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2211&GID=
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Redondo Beach: City Council
@@ -276,7 +276,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261119T183000
 DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Redondo Beach: Planning Commission
@@ -296,7 +296,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261124T140000
 DTEND;TZID=America/Los_Angeles:20261124T160000
 SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL
@@ -327,7 +327,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-551@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Torrance: City Council Meeting
@@ -343,7 +343,7 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2759
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5102@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261202T184500
 DTEND;TZID=America/Los_Angeles:20261202T204500
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -360,8 +360,27 @@ LOCATION:https://rpvca.zoom.us/j/81973489719
 URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102
 END:VEVENT
 BEGIN:VEVENT
+UID:palosverdesestates-event_id1464@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T213612Z
+DTSTART;TZID=America/Los_Angeles:20261203T182100
+DTEND;TZID=America/Los_Angeles:20261203T202100
+SUMMARY:Palos Verdes Estates: Regular City Council Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85242394151 · Meeting
+  ID 852 4239 4151 · Call in (669) 900-9128\n\nTopics: Parklets\, outdoor
+  dining & public space\, Street safety & redesign\n\n• …CITY OF PALOS
+  VERDES ESTATES\, CALIFORNIA\, AMENDING SECTION 12.16.030 (PERMIT ISSUANC
+ E) OF CHAPTER 12.16 (STREET TREES) OF TITLE 12 (STREETS\, SIDEWALKS\, AND
+  PUBLIC PLACES) OF THE PALOS VERDES MUNICIPAL CODE AND FINDING THE SAME E
+ XEMPT FROM THE CALIFORNIA ENVIRONMENTAL QUALITY ACT (CEQA)\n\nAgenda: htt
+ ps://pvestates.granicus.com/AgendaViewer.php?view_id=1&event_id=1464\nMor
+ e: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:340 Palos Verdes Drive / https://us02web.zoom.us/j/85242394151
+URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&event_id=146
+ 4
+END:VEVENT
+BEGIN:VEVENT
 UID:rollinghills-847@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261207T080000
 DTEND;TZID=America/Los_Angeles:20261207T100000
 SUMMARY:Rolling Hills: Traffic Commission
@@ -376,8 +395,28 @@ LOCATION:2 Portuguese Bend Road\, Rolling Hills
 URL:https://rollinghillsca.portal.civicclerk.com/event/847/files
 END:VEVENT
 BEGIN:VEVENT
+UID:redondo-2168@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T213612Z
+DTSTART;TZID=America/Los_Angeles:20261207T190000
+DTEND;TZID=America/Los_Angeles:20261207T210000
+SUMMARY:Redondo Beach: Public Works\, Safety and Sustainability Commission
+DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
+ K9JFlSeqTIOurairwrOMPA\n\nTopics: Street safety & redesign\n\n• DISCUSS
+ ION AND POSSIBLE ACTION REGARDING THE INTRODUCTION AND OVERVIEW OF THE RI
+ VIERA VILLAGE PEDESTRIAN AND MULTIMODAL ENHANCEMENTS PROJECT\n\n• DISCU
+ SSION AND POSSIBLE ACTION REGARDING A PROJECT UPDATE TO TRAFFIC SIGNAL CO
+ MMUNICATION AND CURB EXTENSION IMPROVEMENTS ALONG INGLEWOOD AVENUE\n\nAge
+ nda: https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G
+ =0FF8EA0E-184A-4E37-8673-86207AD4398E\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:https://redondo.zoomgov.com/webinar/register/WN_K9JFlSeqTIOurairw
+ rOMPA
+URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G=0
+ FF8EA0E-184A-4E37-8673-86207AD4398E
+END:VEVENT
+BEGIN:VEVENT
 UID:inglewood-4686@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Inglewood: 12-8-2026 CITY COUNCIL
@@ -396,7 +435,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncnwsanpedronc773201820_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Northwest San Pedro Neighborhood Councils: VIRTUAL MEETING

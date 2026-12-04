@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:lancaster-1680@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261110T133000
 DTEND;TZID=America/Los_Angeles:20261110T153000
 SUMMARY:Lancaster: City Council Regular Meeting
@@ -46,7 +46,7 @@ URL:https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateI
 END:VEVENT
 BEGIN:VEVENT
 UID:santaclarita-64d6cdbe-537@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T020358Z
+DTSTAMP:20261204T213612Z
 DTSTART;TZID=America/Los_Angeles:20261124T180002
 DTEND;TZID=America/Los_Angeles:20261124T200002
 SUMMARY:Santa Clarita: City Council - Regular Meeting
@@ -86,5 +86,40 @@ LOCATION:City Council Chambers\, 23920 Valencia Blvd.\, Santa Clarita\, CA
   91355 / https://santaclarita.zoomgov.com/j/1610783536
 URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
  /Meeting?Id=64d6cdbe-5376-4117-a238-327d7055dcee
+END:VEVENT
+BEGIN:VEVENT
+UID:santaclarita-1b1355a7-213@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261204T213612Z
+DTSTART;TZID=America/Los_Angeles:20261208T180050
+DTEND;TZID=America/Los_Angeles:20261208T200050
+SUMMARY:Santa Clarita: City Council - Regular Meeting
+DESCRIPTION:Join on Zoom: https://santaclarita.zoomgov.com/j/1610783536 ·
+  Meeting ID 161 078 3536 · Passcode 526177 · Call in (669) 254-5252\n\n
+ Topics: Bike lanes & cycling\, Housing & transit-oriented development\n\n
+ • Amendments to the Santa Clarita Municipal Code Regarding E-Bikes and 
+ E-Motorcycles Second Reading\n\n• 1. Santa Clarita Municipal Code Amend
+ ments for E-Bike and E-Motorcycle Regulations Second Reading.pdf 2. Ordin
+ ance - Chapter 12.98.pdf\n\n• City Council consider adopting an ordinan
+ ce adding Chapter 12.98 to the Santa Clarita Municipal Code to establish 
+ regulations and administrative fines for unsafe e-bike operation and ille
+ gal use of off-highway electric motorcycles. RECOMMENDED ACTION:\n\n• 
+ …THE SANTA CLARITA MUNICIPAL CODE TO ESTABLISH ADMINISTRATIVE CITATIONS
+  AND FINES FOR UNSAFE OPERATION OF E-BIKES AND SIMILAR DEVICES AND FOR IL
+ LEGAL USE OF OFF-HIGHWAY ELECTRIC MOTORCYCLES. ” 9.7\n\n• Master Case
+  26-130: Accessory Dwelling Unit Ordinance and Santa Clarita Municipal Co
+ de Amendments – Second Reading\n\n• 1. MC26-130 - ADU Ordinance and S
+ CMC Amendments - Second Reading.pdf 2. Ordinance Update.pdf 3. SCMC Amend
+ ments- Clean Version.pdf 4. Notice of Exemption.pdf\n\n• City Council s
+ econd reading of amendments to the City’s Accessory Dwelling Unit (ADU)
+  Ordinance to allow Class 2 ADUs\, as required by state law\, and amendme
+ nts to the Santa Clarita Municipal Code (SCMC) Title 17 for accurate revi
+ ew of land use projects\, related to residential accessory structure heig
+ ht\, gating of resid…\n\nAgenda: https://pub-santaclarita.escribemeetin
+ gs.com/MeetingsCalendarView.aspx/Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c
+ 9773da6\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chambers\, 23920 Valencia Blvd.\, Santa Clarita\, CA
+  91355 / https://santaclarita.zoomgov.com/j/1610783536
+URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
+ /Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6
 END:VEVENT
 END:VCALENDAR
