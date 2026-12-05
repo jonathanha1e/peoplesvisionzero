@@ -24,26 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:irwindale-1271@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
-DTSTART;TZID=America/Los_Angeles:20261104T180000
-DTEND;TZID=America/Los_Angeles:20261104T200000
-SUMMARY:Irwindale: Parks & Recreation Commission Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83373897360 · Meeting
-  ID 833 7389 7360 · Call in (669) 900-6833\n\nTopics: Street safety & re
- design\n\n• …or residents in need. Special thanks to Sandro Olivares 
- and Jose Marin for taking the lead on pouring the sidewalk at the new lib
- rary to prevent foot traffic through the planters—your work is greatly 
- appreciated! Attachments: None Page 17 of 47\n\nAgenda: https://irwindale
- ca.portal.civicclerk.com/event/1271/files\nMore: https://peoplesvisionzer
- o.org/urbanist-watch
-LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
- tps://us02web.zoom.us/j/83373897360
-URL:https://irwindaleca.portal.civicclerk.com/event/1271/files
-END:VEVENT
-BEGIN:VEVENT
 UID:irwindale-1267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261123T170000
 DTEND;TZID=America/Los_Angeles:20261123T190000
 SUMMARY:Irwindale: City Council Meeting

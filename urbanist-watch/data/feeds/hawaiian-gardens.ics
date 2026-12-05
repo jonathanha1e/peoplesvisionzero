@@ -24,17 +24,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hawaiiangardens-1007@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
-DTSTART;TZID=America/Los_Angeles:20261104T180000
-DTEND;TZID=America/Los_Angeles:20261104T200000
-SUMMARY:Hawaiian Gardens: Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …Appro
- ve Recommendation. Staff Report Attachment 1 - Resolution 2026-002 Exhibi
- t A to Resolution 2026-002 (ADU Ordinance) Exhibit A to ADU Ordinance\n\n
- Agenda: https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4746
- \nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:21815 Pioneer Boulevard
-URL:https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4746
+UID:hawaiiangardens-1013@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261205T090453Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Hawaiian Gardens: City Council Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84396805805?pwd=b3dOSG
+ JmdTdiVjZGQWR4VkxxalBidz09 · Meeting ID 843 9680 5805 · Passcode 146899
+  · Call in (669) 444-9171\n\nTopics: Street safety & redesign\n\n• 1. 
+ Recommendation to approve plans and specifications and authorize the Publ
+ ic Works Director to advertise and seek public bids for the FY 2025-26 Re
+ sidential Street Improvements\, Project 122 (CDBG Project No. 602815-25).
+  SUGGESTED ACTION : Approve Recommendation. Staff Report\n\nAgenda: https
+ ://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4776\nMore: https
+ ://peoplesvisionzero.org/urbanist-watch
+LOCATION:[email protected] \, or by e-comment on the City’s website\, by
+  no later than Wednesday\, December 9\, 2026 at 4:00pm. Note: Written cor
+ responde / https://us02web.zoom.us/j/84396805805?pwd=b3dOSGJmdTdiVjZGQWR4
+ VkxxalBidz09
+URL:https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4776
 END:VEVENT
 END:VCALENDAR

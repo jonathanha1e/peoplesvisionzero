@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
@@ -45,7 +45,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -60,7 +60,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -72,6 +72,67 @@ DESCRIPTION:Topics: Bike lanes & cycling\, Street safety & redesign\n\n•
  14B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:Dan Patacchia Meeting Room\, City Hall\, 1st Floor
 URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
+ &G=3B694AEB-5377-435E-A801-C8AA214B3575
+END:VEVENT
+BEGIN:VEVENT
+UID:culvercity-6198@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261205T090453Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Culver City: Standing Mobility Subcommittee
+DESCRIPTION:Topics: Bike lanes & cycling\, Parking\, Transit & bus lanes\n
+ \n• MOBILITY - ACTION ITEM - (1) Receive an Update and Discuss the City
+ ’s Bus Stop Improvement Program\; and (2) Direct Staff. Receive an Upda
+ te and Discuss the City’s Bus Stop Improvement Program\;\n\n• MOBILIT
+ Y - ACTION ITEM - Receive a Presentation and Discuss the Automated Bus La
+ ne/Stop Enforcement (ABLE) Program Six Month Update Receive a Presentatio
+ n and Discuss the Automated Bus Lane/Stop Enforcement (ABLE) Program Six 
+ Month Update\n\n• MOBILITY - ACTION ITEM - (1) Receive a Presentation a
+ nd Discuss Proposed Bike Lane Upgrades on Sawtelle Blvd between Sepulveda
+  Blvd and the City Limit at the Ballona Creek and (2) Provide Direction t
+ o Staff. Mobility - Upgrades to Sawtelle Bike Lanes\n\n• MOBILITY - ACT
+ ION ITEM - (1) Receive a Report on Proposed Changes to the Preferential P
+ arking Permit Program\; and (2) Discuss and Provide Direction to Staff. M
+ obility - Preferential Parking Program Streamlining\n\nAgenda: https://cu
+ lver-city.legistar.com/MeetingDetail.aspx?LEGID=6198&GID=535&G=3B694AEB-5
+ 377-435E-A801-C8AA214B3575\nMore: https://peoplesvisionzero.org/urbanist-
+ watch
+LOCATION:Dan Patacchia Meeting Room\, City Hall\, 1st Floor
+URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6198&GID=535
+ &G=3B694AEB-5377-435E-A801-C8AA214B3575
+END:VEVENT
+BEGIN:VEVENT
+UID:culvercity-5981@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261205T090453Z
+DTSTART;TZID=America/Los_Angeles:20261209T190000
+DTEND;TZID=America/Los_Angeles:20261209T210000
+SUMMARY:Culver City: PLANNING COMMISSION
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …Appro
+ ve Density and Other Bonus Incentives Request for Project P2026-0156-DOBI
+ \, a housing project with 40 residential units on a site located at 4076-
+ 4080 Lafayette Place\; and (2) Consideration of a Statutory Exemption fro
+ m CEQA pursuant to Public Resources Code Section 21080.66\, and Site Plan
+  Review\, for Project P2026…\n\nAgenda: https://culver-city.legistar.co
+ m/MeetingDetail.aspx?LEGID=5981&GID=535&G=3B694AEB-5377-435E-A801-C8AA214
+ B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Mike Balkman Council Chambers – 9770 Culver Blvd
+URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=5981&GID=535
+ &G=3B694AEB-5377-435E-A801-C8AA214B3575
+END:VEVENT
+BEGIN:VEVENT
+UID:culvercity-6047@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261205T090453Z
+DTSTART;TZID=America/Los_Angeles:20261209T190000
+DTEND;TZID=America/Los_Angeles:20261209T210000
+SUMMARY:Culver City: FINANCE ADVISORY COMMITTEE
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• (1) Rece
+ ive Final Report from the Affordable Housing Ad Hoc Subcommittee\, AND (2
+ ) Dissolve the Affordable Housing Ad Hoc Subcommittee\, If Desired Ad Hoc
+  Subcommittee Dissolution\n\nAgenda: https://culver-city.legistar.com/Mee
+ tingDetail.aspx?LEGID=6047&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575
+ \nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Dan Patacchia Meeting Room\, 1st Floor
+URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6047&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
 END:VEVENT
 END:VCALENDAR

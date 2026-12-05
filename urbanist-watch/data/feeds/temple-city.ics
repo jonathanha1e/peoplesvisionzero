@@ -24,29 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:templecity-172@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
-DTSTART;TZID=America/Los_Angeles:20261104T190000
-DTEND;TZID=America/Los_Angeles:20261104T210000
-SUMMARY:Temple City: Regular Meeting Agenda (PDF)
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
-  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Parking\, Street s
- afety & redesign\n\n• …OVERNIGHT PARKING ENFORCEMENT DURING THE HOLID
- AY SEASON The City Council is requested to relax overnight permit parking
-  enforcement during the Thanksgiving and Christmas holiday season. Recomm
- endation: Relax overnight permit parking enforcement from 12:00 a.m. on S
- unday\, November 22\, 2026\, to 11:59 p.m. on Sunday\, Nov…\n\n• F. L
- AS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro Tem Chen and Counc
- ilmember Yu) – Formed 5/16/23\n\nAgenda: https://templecity.us/AgendaCe
- nter/ViewFile/Agenda/_11042026-172\nMore: https://peoplesvisionzero.org/u
- rbanist-watch
-LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
- b.zoom.us/j/82314933364
-URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11042026-172
-END:VEVENT
-BEGIN:VEVENT
 UID:templecity-175@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Temple City: Regular Meeting Agenda
@@ -63,7 +42,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11102026-175
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-176@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261117T190000
 DTEND;TZID=America/Los_Angeles:20261117T210000
 SUMMARY:Temple City: City Council
@@ -84,7 +63,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-181@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261201T190000
 DTEND;TZID=America/Los_Angeles:20261201T210000
 SUMMARY:Temple City: City Council Regular Meeting

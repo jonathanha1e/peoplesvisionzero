@@ -407,6 +407,20 @@
   "items": []
  },
  {
+  "id": "nc-ensncwilshirecenter846201846_12072026pdf",
+  "agency": "Wilshire Center-Koreatown NC",
+  "body": "EXECUTIVE COMMITTEE BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-07T17:30:00",
+  "location": "694 S Oxford Ave, Los Angeles, CA 90005",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/wilshirecenter/ensncwilshirecenter846201846_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/wilshirecenter/ensncwilshirecenter846201846_12072026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-cveniceensncvenice3141201803_12072026pdf",
   "agency": "Venice NC",
   "body": "AGENDA",
@@ -588,6 +602,86 @@
   ]
  },
  {
+  "id": "nc-hireensncgwilshire1024201847_12072026pdf",
+  "agency": "Greater Wilshire NC",
+  "body": "Committee Regular Meeting - Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-07T18:30:00",
+  "location": "Julie Dalton NEIGHBORHOOD COUNCIL (323) 539-GWNC (4962)",
+  "online": {
+   "url": "https://us02web.zoom.us/j/88960982957",
+   "service": "Zoom",
+   "meeting_id": "993 0795 5868",
+   "passcode": "258034",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201847_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201847_12072026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-sedancensncresedanc820201850_12072026pdf",
+  "agency": "Reseda NC",
+  "body": "AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-07T18:30:00",
+  "location": "19040 Vanowen St, Reseda, CA 91335",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85794343370",
+   "service": "Zoom",
+   "meeting_id": "857 9434 3370",
+   "phone": "(877) 853-5257"
+  },
+  "url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201850_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201850_12072026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "community plan"
+    ],
+    "snippet": "2. Extension Request for Southwest Community Plan Discussion and Possible Action; review Extension Request for Southwest Community Plan From PLUM Committee Motion Vote on 12/3/26 : 3 Yes (Duarte, Haber, Marvel), 2 Absent (Frank, Perkins) Extension Request for Southwest Community Plan 2026.12.07"
+   },
+   {
+    "title": null,
+    "topics": [
+     "bike"
+    ],
+    "terms": [
+     "bike lane"
+    ],
+    "snippet": "\u2026(SAFE) NPG Discussion and possible action; approve an NPG of up to $5000 for Streets Are For Everyone for Bike lane cleaning and maintenance equipment with a Finance Committee recommendation of $3000 Approved by Finance Committee on December 1, 2026 AYE: Grossman, Escobar, Marvel, York 3. (financial item) November 2026\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "community plan"
+    ],
+    "snippet": "D. Southwest Community Plan Feedback Extension Request Discussion and possible action; send feedback on the Southwest Community Plan and propose an extension for community feedback in light of the transitions of CD3 councilperson. Planning and Land Use Management (PLUM) Motion Thursday, December 3, 2026 at 6:30 PM PST"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "community plan"
+    ],
+    "snippet": "2. Extension Request for Southwest Community Plan: \u2022 Extension Request for Southwest Community Plan 2026.12.07 SB 707 UPDATES In the event of a disruption that prevents the eligible legislative body from broadcasting the meeting to members of the public using the call-in option or internet-based service option, or in t\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-rkensncolympicpark1023201798_12072026pdf",
   "agency": "Olympic Park NC",
   "body": "REGULAR BOARD MEETING AGENDA",
@@ -638,6 +732,20 @@
   ]
  },
  {
+  "id": "nc-ensncgriffithparknc803201845_12072026pdf",
+  "agency": "Los Feliz NC",
+  "body": "COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-07T19:30:00",
+  "location": "1700 Hillhurst Ave. SECRETARY Los Angeles, CA 90027",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803201845_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803201845_12072026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-295618",
   "agency": "City of Los Angeles",
   "body": "United to House LA Citizen Oversight Committee",
@@ -672,6 +780,25 @@
   },
   "url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201813_12082026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201813_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-tensnccongressswest784201851_12082026pdf",
+  "agency": "Emp. Congress Southwest Area NDC",
+  "body": "Special Board Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-08T17:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us05web.zoom.us/j/81477414421?pwd=",
+   "service": "Zoom",
+   "meeting_id": "814 7741 4421",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784201851_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784201851_12082026.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -746,6 +873,25 @@
   "items": []
  },
  {
+  "id": "nc-censncshermanoaksnc825201852_12082026pdf",
+  "agency": "Sherman Oaks NC",
+  "body": "Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-08T18:30:00",
+  "location": "200 N. Spring Street",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85302495289",
+   "service": "Zoom",
+   "meeting_id": "853 0249 5289",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/shermanoaksnc/ensncshermanoaksnc825201852_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/shermanoaksnc/ensncshermanoaksnc825201852_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-arkensnccypresspark827201805_12082026pdf",
   "agency": "Greater Cypress Park NC",
   "body": "GOVERNING BOARD CALIFORNIA GREATER CYPRESS PARK",
@@ -779,6 +925,20 @@
   },
   "url": "http://ens.lacity.org/ensnc/harborgatewayn/ensncharborgatewayn826201835_12082026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/harborgatewayn/ensncharborgatewayn826201835_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-anancensnctarzananc830201854_12082026pdf",
+  "agency": "Tarzana NC",
+  "body": "Duncan MacIntosh BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-08T19:00:00",
+  "location": "5700 Beckford Ave. Tarzana, CA 91356",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/tarzananc/ensnctarzananc830201854_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/tarzananc/ensnctarzananc830201854_12082026.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -1126,6 +1286,20 @@
     "snippet": "\u2026ved with Conditions, pursuant to Chapter 1 Section 12.22 A.31 of the Los Angeles Municipal Code (LAMC), a Transit Oriented Communities (TOC) Affordable Housing Incentive Program Tier 3 project reserving four dwelling units, equal to 14 percent of the total units, for Very-Low Income Household Occupancy for a period of\u2026"
    }
   ]
+ },
+ {
+  "id": "nc-ndaladottransagenda256201853_12102026pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Transportation Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-10T10:00:00",
+  "location": "100 South Main Street",
+  "online": null,
+  "url": "http://ens.lacity.org/ladot/transagenda/ladottransagenda256201853_12102026.pdf",
+  "agenda_url": "http://ens.lacity.org/ladot/transagenda/ladottransagenda256201853_12102026.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-endaplnsouthvagenda300201785_12102026pdf",

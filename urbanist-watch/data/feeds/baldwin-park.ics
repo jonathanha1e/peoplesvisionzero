@@ -24,39 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:baldwinpark-544@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
-DTSTART;TZID=America/Los_Angeles:20261104T190000
-DTEND;TZID=America/Los_Angeles:20261104T210000
-SUMMARY:Baldwin Park: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
- \nTopics: Housing & transit-oriented development\n\n• 5. Appeal from Pl
- anning Commission denial of a project for development of a 5.22-acre prop
- erty for a multi-family residential project comprised of 20 two-story bui
- ldings and totaling 104 townhome apartment units. The project\, if approv
- ed\, would require a General Plan Amendment\, Zone Change\, Design Review
- \, and Administr…\n\n• …RTMENT UNITS\, GENERAL PLAN AMENDMENT TO CH
- ANGE THE LAND USE DESIGNATION FROM OPEN SPACE TO RESIDENTIAL\, A ZONE CHA
- NGE TO CHANGE THE ZONING FROM OPEN SPACE (OS) TO HIGH-DENSITY RESIDENTIAL
-  (R-3)\, AN ADMINISTRATIVE ADJUSTMENT TO ALLOW FOR A MINOR DEVIATION FROM
-  THE BUILDING LENGTH STANDARDS\, AND A DESIGN REVIEW APPLICATI…\n\n• 
- C. Adopt Resolution No. 2026-031 AMENDING THE LAND USE DESIGNATION IN THE
-  GENERAL PLAN FROM OPEN SPACE TO MULTI-FAMILY RESIDENTIAL FOR THE PROPERT
- Y LOCATED AT 1314 LEBORGNE AVENUE\, ASSESSOR PARCEL NOS. 8558- 023-905\, 
- 8558-023-910\, AND 8558-015-900.\n\n• …TOWNHOME APARTMENT UNITS\, A G
- ENERAL PLAN AMENDMENT TO CHANGE THE LAND USE DESIGNATION FROM OPEN SPACE 
- TO MULTI-FAMILY RESIDENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FROM OPE
- N SPACE (OS) TO HIGH-DENSITY RESIDENTIAL (R-3)\, AN ADMINISTRATIVE ADJUST
- MENT TO ALLOW FOR A MINOR DEVIATION FROM THE BUILDING LENGTH STANDARDS\, 
- A…\n\nAgenda: https://baldwinparkca.portal.civicclerk.com/event/544/fil
- es\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:4640 Maine Ave.\, Baldwin Park Performing Art Center\, Baldwin Pa
- rk / https://baldwinparkca.zoomgov.com/j/1654054143
-URL:https://baldwinparkca.portal.civicclerk.com/event/544/files
-END:VEVENT
-BEGIN:VEVENT
 UID:baldwinpark-569@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting
@@ -87,7 +56,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/569/files
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-545@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261202T190000
 DTEND;TZID=America/Los_Angeles:20261202T210000
 SUMMARY:Baldwin Park: City Council Regular Meeting

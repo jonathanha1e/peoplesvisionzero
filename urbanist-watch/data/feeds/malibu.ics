@@ -24,55 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:malibu-2814@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
-DTSTART;TZID=America/Los_Angeles:20261104T170000
-DTEND;TZID=America/Los_Angeles:20261104T190000
-SUMMARY:Malibu: November 4\, 2026 Regular Meeting
-DESCRIPTION:Topics: Street safety & redesign\n\n• …up tabletop exercis
- e with school officials. He reported that the Pacific Coast Highway (PCH)
-  quick-build roundabout project\, led by the Public Works Department\, ha
- s been appealed and is expected to be considered by the\n\n• …n eithe
- r January 26 or February 9. He expressed concern regarding the potential 
- impacts of the project on traffic safety and emergency evacuation operati
- ons along PCH. He stated that emergency response agencies were not repres
- ented during the Planning Commission's meeting to discuss the project in 
- December and emphasiz…\n\n• …___ Public Safety Director Dueñas upd
- ates regarding the General Plan Safety Element Update and the City's Spee
- d Safety Camera Program. She reported that staff are currently conducting
-  interviews to select a vendor for the speed camera system and anticipate
- s executing a contract within the coming month. She explained th…\n\n
- • …enforcement presence and traffic controls in the area are intended
-  to enhance the safety of children and pedestrians. She also relayed conc
- erns from female employees of who reportedly feel unsafe walking to their
-  vehicles late at night due to inadequate lighting in the parking lot. Sh
- e stated that residents have reque…\n\n• …by the City Council on Mo
- nday. She also reported that staff are finalizing a contract with the ven
- dor for speed cameras\, with the contract expected to go to the City Coun
- cil in March. Emergency Services Coordinator Flores reported that in Janu
- ary\, Public Safety conducted Emergency Operations Center (EOC) training 
- for C…\n\n• …any years. She adds that she has advocated for the ins
- tallation of guardrails\, K-rails\, and other roadway safety improvements
-  where feasible\, and urged continued coordination among the multiple jur
- isdictions that are responsible for the canyon passages. She also encoura
- ged the City and partner agencies to pursue safety…\n\n• …ported th
- at the traffic signal synchronization project is complete\, with related 
- adaptive signal work and speed camera installation underway. She also dis
- cussed upcoming construction for Latigo Canyon Road retaining wall repair
- s and Westward Beach Road shoulder repairs\; ongoing and planned Pacific 
- Coast Highway safety…\n\n• …n with the Fire Safety Liaisons on Home
-  Wildfire Assessments. Commissioner Aria asked whether an overhead pedest
- rian crossing had been considered as an alternative to an underground fac
- ility. Commissioner Aria also cited reports concerning potential safety h
- azards associated with underground crossings\, including one fr…\n\nAge
- nda: https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814\n
- More: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:
-URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11042026-2814
-END:VEVENT
-BEGIN:VEVENT
 UID:malibu-2822@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261116T143000
 DTEND;TZID=America/Los_Angeles:20261116T163000
 SUMMARY:Malibu: November 16\, 2026 Special Meeting
@@ -95,7 +48,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Malibu: PDF
@@ -109,7 +62,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Malibu: PDF
@@ -120,5 +73,47 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 8. Item
  /peoplesvisionzero.org/urbanist-watch
 LOCATION:3822 Cross Creek Road
 URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831
+END:VEVENT
+BEGIN:VEVENT
+UID:malibu-2838@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261205T090453Z
+DTSTART;TZID=America/Los_Angeles:20261208T103000
+DTEND;TZID=America/Los_Angeles:20261208T123000
+SUMMARY:Malibu: December 8\, 2026 Special Meeting
+DESCRIPTION:Topics: Street safety & redesign\n\n• A. Addition of One FTE
+  for the PCH Speed Safety Camera Program Recommended Action: Make a recom
+ mendation to the City Council on the addition of one full-time limited-te
+ rm Administrative Assistant position in the Public Safety Department for 
+ the Pacific Coast Highway (PCH) Speed Safety Camera program. Staff Contac
+ t: Jes…\n\n• …r Date prepared: December 4\, 2026 Meeting date: Dece
+ mber 8\, 2026 Subject: Addition of One FTE for the PCH Speed Safety Camer
+ a Program RECOMMENDED ACTION: Make a recommendation to the City Council o
+ n the addition of one full-time limited-term Administrative Assistant pos
+ ition in the Public Safety Department for the Paci…\n\n• position wil
+ l be limited to the authorized five years of the speed camera program or 
+ January 1\, 2032\, whichever is sooner. The City is expected to be able t
+ o process 6\,000-8\,000 violations a week with two FTEs assigned to the S
+ peed Safety Camera program. The number of weekly violations is expected t
+ o drop-off after the…\n\nAgenda: https://malibucity.org/AgendaCenter/Vi
+ ewFile/Agenda/_12082026-2838\nMore: https://peoplesvisionzero.org/urbanis
+ t-watch
+LOCATION:23825 Stuart Ranch Road
+URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12082026-2838
+END:VEVENT
+BEGIN:VEVENT
+UID:malibu-2837@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261205T090453Z
+DTSTART;TZID=America/Los_Angeles:20261210T170000
+DTEND;TZID=America/Los_Angeles:20261210T190000
+SUMMARY:Malibu: December 10\, 2026 Special Meeting
+DESCRIPTION:Topics: Street safety & redesign\n\n• 3. Transportation and 
+ Roadway Safety – Implement safety measures on PCH and other roadways th
+ rough improved coordination with Caltrans and other partners. a. Speed Ca
+ mera Pilot Program b. Caltrans Capital Preventive Maintenance (CAPM) Phas
+ e 1 c. Las Flores/Rambla Pacifico Intersection Redesign\n\nAgenda: https:
+ //malibucity.org/AgendaCenter/ViewFile/Agenda/_12102026-2837\nMore: https
+ ://peoplesvisionzero.org/urbanist-watch
+LOCATION:23825 Stuart Ranch Road
+URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12102026-2837
 END:VEVENT
 END:VCALENDAR

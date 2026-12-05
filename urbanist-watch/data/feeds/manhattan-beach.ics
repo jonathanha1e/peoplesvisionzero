@@ -24,28 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:manhattanbeach-2307@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
-DTSTART;TZID=America/Los_Angeles:20261104T180000
-DTEND;TZID=America/Los_Angeles:20261104T200000
-SUMMARY:Manhattan Beach: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1601321409 · Meeting 
- ID 160 132 1409 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …rs
-  and Time Limits of Paid Parking Enforcement for Paid Parking Zones on Ci
- ty-Owned or Controlled On- and Off-Street Parking Facilities in the City
- ’s Coastal Zone\; and b) A Resolution Establishing Paid Parking Zones a
- nd Setting the Days\, Hours\, and Time Limits of Paid Parking Enforcement
-  for Paid Parking Zones on City-…\n\nAgenda: https://manhattanbeach.leg
- istar.com/MeetingDetail.aspx?LEGID=2307&GID=220&G=4737B63A-EDCA-43AB-9027
- -7F6B835262A1\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:City Council Chambers and Zoom / https://www.zoomgov.com/j/160132
- 1409
-URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2307&GID=
- 220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1
-END:VEVENT
-BEGIN:VEVENT
 UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting

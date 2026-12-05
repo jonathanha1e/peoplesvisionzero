@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:redondo-2166@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261110T180000
 DTEND;TZID=America/Los_Angeles:20261110T200000
 SUMMARY:Redondo Beach: City Council
@@ -43,7 +43,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Redondo Beach: City Council
@@ -63,7 +63,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261119T183000
 DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Redondo Beach: Planning Commission
@@ -83,7 +83,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2168@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261204T213612Z
+DTSTAMP:20261205T090453Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Redondo Beach: Public Works\, Safety and Sustainability Commission
@@ -99,6 +99,30 @@ DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
 LOCATION:https://redondo.zoomgov.com/webinar/register/WN_K9JFlSeqTIOurairw
  rOMPA
 URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G=0
+ FF8EA0E-184A-4E37-8673-86207AD4398E
+END:VEVENT
+BEGIN:VEVENT
+UID:redondo-2172@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261205T090453Z
+DTSTART;TZID=America/Los_Angeles:20261208T180000
+DTEND;TZID=America/Los_Angeles:20261208T200000
+SUMMARY:Redondo Beach: City Council
+DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
+ t8jPPUm6RbCHd-6sH6nE3A\n\nTopics: Bike lanes & cycling\, Parking\n\n• A
+ DOPT BY TITLE ONLY RESOLUTION NO CC-2612-108\, A RESOLUTION OF THE CITY C
+ OUNCIL OF THE CITY OF REDONDO BEACH\, CALIFORNIA\, APPROVING THE WAIVER O
+ F PARKING METER FEES WITHIN THE RIVIERA VILLAGE AREA FROM DECEMBER 19\, 2
+ 026 THROUGH DECEMBER 26\, 2026\n\n• …REEMENT WITH SOUTHERN CALIFORNIA
+  EDISON (SCE) FOR USE OF THE SCE RIGHT-OF-WAY FOR THE NORTH REDONDO BEACH
+  BIKEWAY FOR A TOTAL EXPENSE OF $31\,392 AND A FIVE-YEAR TERM FROM MARCH 
+ 1\, 2027 TO FEBRUARY 29\, 2032 APPROVE A LICENSE AGREEMENT WITH SOUTHERN 
+ CALIFORNIA EDISON (SCE) FOR USE OF THE SCE RIGHT-OF-WAY FOR THE BILL BRA
+ …\n\nAgenda: https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2172
+ &GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E\nMore: https://peoplesvis
+ ionzero.org/urbanist-watch
+LOCATION:https://redondo.zoomgov.com/webinar/register/WN_t8jPPUm6RbCHd-6sH
+ 6nE3A
+URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2172&GID=739&G=0
  FF8EA0E-184A-4E37-8673-86207AD4398E
 END:VEVENT
 END:VCALENDAR

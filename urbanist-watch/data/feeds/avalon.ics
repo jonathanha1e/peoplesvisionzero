@@ -23,4 +23,48 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:avalon-197@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261205T090453Z
+DTSTART;TZID=America/Los_Angeles:20261209T170000
+DTEND;TZID=America/Los_Angeles:20261209T190000
+SUMMARY:Avalon: Planning Commission December 9\, 2026
+DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
+  & redesign\n\n• …of the Avalon Municipal Code\, implementing housing
+  Program 14 as set forth in the 6th Cycle General Plan Housing Element. T
+ he proposed project is exempt from environmental review under Public Reso
+ urces Code § 21080.17.\n\n• …ree single-story masonry buildings\, co
+ vered walkways\, an adjacent parking and passenger loading area\, and ped
+ estrian connections to Pebbly Beach Road. A vicinity map\, including adja
+ cent property land use and zoning information\, is provided as Attachment
+  2 of this report. PROJECT DESCRIPTION: In 2021\, the Planning Commi…\n
+ \n• …ity of Avalon (the “City”) proposes to undertake Phase II im
+ provements to reconfigure structures\, improve pedestrian and passenger g
+ athering and queuing areas\, and adjacent transportation circulation impr
+ ovements to facilitate multimodal connectivity (“Project”) at the exi
+ sting Cabrillo Mole Ferry Intermodal Terminal\,…\n\n• …ng Law). BAC
+ KGROUND: On September 20\, 2022\, the City Council adopted the 2021-2029/
+ 6th Cycle General Plan Housing Element. The Housing Element is a state-ma
+ ndated section of the General Plan which identifies the housing needs\, o
+ pportunities\, and constraints in the City of Avalon. The Housing Plan se
+ ction of the Housing…\n\n• …nitor the extent of ADU production to e
+ nsure that the ordinance modifications are successful and that the Housin
+ g Element goals can be met. AB 956 and SB1117\, adopted in 2026\, are the
+  most recent legislative acts that update State ADU law which clarify the
+  development requirements for ADUs. Below is a summary of the su…\n\n
+ • …endments comply with existing State law concerning ADUs and fully 
+ implements Program #14 of the 6th Cycle Housing Element. GENERAL PLAN\, L
+ AND USE\, AND ZONING COMPLIANCE: Compliant pursuant to Government Code se
+ ction 66314(c). The proposed amendments to the AMC are consistent with th
+ e City’s General Plan because they wi…\n\n• …mmitted to implement
+ ation of the housing programs adopted as part of the 2021-2029 6th Cycle 
+ General Plan Housing Element\, including Program #14 (Accessory Dwelling 
+ Units)\; and WHEREAS\, the Planning Commission reviewed the proposed Ordi
+ nance\, attached as Exhibit A\, and the effects and demands of such regul
+ ations and ot…\n\nAgenda: https://cityofavalon.com/AgendaCenter/ViewFil
+ e/Agenda/_12092026-197\nMore: https://peoplesvisionzero.org/urbanist-watc
+ h
+LOCATION:410 Avalon Canyon Road.
+URL:https://cityofavalon.com/AgendaCenter/ViewFile/Agenda/_12092026-197
+END:VEVENT
 END:VCALENDAR
