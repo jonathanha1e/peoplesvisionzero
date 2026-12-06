@@ -23,4 +23,54 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Bel Air-Beverly Crest NC: Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81960416466 · Meeting
+  ID 819 6041 6466 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …
+ new 523 sq ft SFD on a substandard RE15-1 lot. CU1 for a reduced number o
+ f additional off-street required parking spaces per LAMC Section 12.21 C.
+ 10(g)(2). Requested Entitlement: - Pursuant to LAMC Section 13 B.5.3 of C
+ h. 1A a Zone Variance to waive the area requirements of the RE15 Zone. - 
+ Pursuant to LAMC Section 12.…\n\nAgenda: http://ens.lacity.org/ensnc/be
+ lairbc/ensncbelairbc1020201867_12082026.pdf\nMore: https://peoplesvisionz
+ ero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/81960416466
+URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201867_12082026.
+ pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
+DESCRIPTION:Join on Zoom: https://zoom.us/j/81960416466 · Meeting ID 819 
+ 6041 6466 · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented
+  development\, Parking\n\n• 6. Discussion and Possible Action on “Mis
+ sing Middle LA” (Attachment B: CIS Letter) Presiding: Jamie Hall\, Co-C
+ hair. Background Mr. Hall described Missing Middle LA as a package of pro
+ posed ordinances intended to make it easier to build certain types of hou
+ sing throughout the City\, including in single-family zones\, and…\n\n
+ • …nsistent with the Brown Act. • Mr. Kemp suggested that the Commi
+ ttee recommend that the full Board oppose Missing Middle LA “as current
+ ly drafted” so that a letter could issue from the full Board. Mr. Hall 
+ agreed and proposed that the letter include a background section on the h
+ istory of natural disasters in the hillsi…\n\n• …mpleted it are inc
+ omplete\, and that members who have not should notify her. • Nickie Min
+ er asked how the “Missing Middle” name originated. Mr. Hall explained
+  that the term refers to housing between subsidized low-income units and 
+ luxury units. A general discussion followed on housing affordability\, ho
+ meownership\, housi…\n\nAgenda: http://ens.lacity.org/ensnc/belairbc/en
+ sncbelairbc1020201868_12082026.pdf\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:https://zoom.us/j/81960416466
+URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201868_12082026.
+ pdf
+END:VEVENT
 END:VCALENDAR

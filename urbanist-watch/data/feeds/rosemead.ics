@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:rosemead-clip_id3696@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
-DTSTART;TZID=America/Los_Angeles:20261105T190000
-DTEND;TZID=America/Los_Angeles:20261105T210000
-SUMMARY:Rosemead: Traffic Commission Meeting
-DESCRIPTION:Join on Zoom: https://zoom.us/j/87382231729 · Meeting ID 873 
- 8223 1729 · Passcode 710971 · Call in (669) 900-9128\n\nTopics: Street 
- safety & redesign\n\n• A. CITY’S SPEED HUMP POLICY UPDATE SUMMARY In 
- response to the Council’s direction\, staff conducted a review of the p
- olicy and identified several proposed modifications intended to provide g
- reater flexibility while maintaining appropriate engineering and safety c
- onsiderations. Staff Report 5. COMMISSIONER REPORTS\n\nAgenda: https://ci
- tyofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id=3696\nMore: 
- https://peoplesvisionzero.org/urbanist-watch
-LOCATION:8838 E. Valley Boulevard / https://zoom.us/j/87382231729
-URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id
- =3696
-END:VEVENT
-BEGIN:VEVENT
 UID:rosemead-clip_id3701@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Rosemead: City Council Regular Meeting

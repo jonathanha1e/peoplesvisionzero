@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:longbeach-7009@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
-DTSTART;TZID=America/Los_Angeles:20261105T170000
-DTEND;TZID=America/Los_Angeles:20261105T190000
-SUMMARY:City of Long Beach: Planning Commission
-DESCRIPTION:Join on Zoom: https://longbeach-gov.zoom.us/j/93410964133 · M
- eeting ID 934 1096 4133 · Call in (213) 338-8477\n\nTopics: Bike lanes &
-  cycling\, Parking\n\n• …ict. Site improvements are also modified to 
- accommodate modifications to Hangar 1 and Office 1\, including reduction 
- of parking stalls (117 to 84 stalls)\, increase in bicycle parking (10 to
-  18 bicycle parking stalls)\, reduction of landscaping (23\,763 to 19\,55
- 7 sq. ft.)\, reduction of total hardscape (226\,298 to 159\,819 s…\n\nA
- genda: https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37
- 528\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/93410964
- 133
-URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528
-END:VEVENT
-BEGIN:VEVENT
 UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -78,7 +59,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261111T100000
 DTEND;TZID=America/Los_Angeles:20261111T120000
 SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
@@ -94,7 +75,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -109,7 +90,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -128,7 +109,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -151,7 +132,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7055@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261210T160000
 DTEND;TZID=America/Los_Angeles:20261210T180000
 SUMMARY:City of Long Beach: Climate Resilient and Sustainable City Commiss

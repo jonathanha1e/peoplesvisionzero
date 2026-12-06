@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:rollinghillsestates-2095@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Rolling Hills Estates: City Council
@@ -44,7 +44,7 @@ URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
 END:VEVENT
 BEGIN:VEVENT
 UID:rollinghillsestates-2094@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:Rolling Hills Estates: City Council

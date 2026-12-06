@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T21:16:35+00:00",
+ "generated_at": "2026-12-06T08:49:45+00:00",
  "window": {
-  "start": "2026-11-05",
-  "end": "2027-04-04"
+  "start": "2026-11-06",
+  "end": "2027-04-05"
  },
  "regions": {
   "Countywide": [
@@ -143,7 +143,7 @@
    "subregion": "LA Metro",
    "how": "website",
    "ok": true,
-   "checked": 19,
+   "checked": 18,
    "flagged": 4
   },
   {
@@ -250,8 +250,8 @@
    "subregion": "Rancho Palos Verdes",
    "how": "website",
    "ok": true,
-   "checked": 10,
-   "flagged": 2
+   "checked": 9,
+   "flagged": 1
   },
   {
    "name": "Redondo Beach",
@@ -259,7 +259,7 @@
    "subregion": "Redondo Beach",
    "how": "website",
    "ok": true,
-   "checked": 15,
+   "checked": 14,
    "flagged": 5
   },
   {
@@ -286,7 +286,7 @@
    "subregion": "Torrance",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 7,
    "flagged": 2
   },
   {
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 35,
+   "checked": 34,
    "flagged": 2
   },
   {
@@ -349,8 +349,8 @@
    "subregion": "Lakewood",
    "how": "website",
    "ok": true,
-   "checked": 1,
-   "flagged": 1
+   "checked": 0,
+   "flagged": 0
   },
   {
    "name": "City of Long Beach",
@@ -358,8 +358,8 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 42,
-   "flagged": 7
+   "checked": 37,
+   "flagged": 6
   },
   {
    "name": "Lynwood",
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 23,
+   "checked": 22,
    "flagged": 3
   },
   {
@@ -403,7 +403,7 @@
    "subregion": "Paramount",
    "how": "website",
    "ok": true,
-   "checked": 3,
+   "checked": 2,
    "flagged": 1
   },
   {
@@ -502,7 +502,7 @@
    "subregion": "El Monte",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 7,
    "flagged": 4
   },
   {
@@ -565,8 +565,8 @@
    "subregion": "Rosemead",
    "how": "website",
    "ok": true,
-   "checked": 4,
-   "flagged": 2
+   "checked": 3,
+   "flagged": 1
   },
   {
    "name": "San Dimas",
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 29,
+   "checked": 27,
    "flagged": 2
   },
   {
@@ -673,7 +673,7 @@
    "subregion": "Calabasas",
    "how": "website",
    "ok": true,
-   "checked": 16,
+   "checked": 15,
    "flagged": 3
   },
   {
@@ -691,7 +691,7 @@
    "subregion": "Malibu",
    "how": "website",
    "ok": true,
-   "checked": 16,
+   "checked": 15,
    "flagged": 5
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 17,
-   "flagged": 17
+   "checked": 23,
+   "flagged": 23
   },
   {
    "name": "West Hollywood",
@@ -940,197 +940,6 @@
   }
  ],
  "meetings": [
-  {
-   "id": "longbeach-7009",
-   "body": "Planning Commission",
-   "start": "2026-11-05T17:00:00",
-   "location": "411 W. Ocean Boulevard",
-   "online": {
-    "url": "https://longbeach-gov.zoom.us/j/93410964133",
-    "service": "Zoom",
-    "meeting_id": "934 1096 4133",
-    "phone": "(213) 338-8477"
-   },
-   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528",
-   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37528&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "bike",
-      "parking"
-     ],
-     "terms": [
-      "bicycle parking",
-      "parking stalls",
-      "reduction of parking"
-     ],
-     "snippet": "…ict. Site improvements are also modified to accommodate modifications to Hangar 1 and Office 1, including reduction of parking stalls (117 to 84 stalls), increase in bicycle parking (10 to 18 bicycle parking stalls), reduction of landscaping (23,763 to 19,557 sq. ft.), reduction of total hardscape (226,298 to 159,819 s…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37528"
-    }
-   ],
-   "pending": false,
-   "agency": "City of Long Beach",
-   "region": "Gateway Cities",
-   "subregion": "Long Beach",
-   "topics": [
-    "bike",
-    "parking"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "lakewood-3917a43d-e5c",
-   "body": "Committee Meeting",
-   "start": "2026-11-05T17:30:44",
-   "location": "Virtual",
-   "online": {
-    "url": "https://signin.webex.com/join",
-    "service": "Webex"
-   },
-   "url": "https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=3917a43d-e5cd-40a3-a167-643e02a9794c",
-   "agenda_url": "https://pub-lakewood.escribemeetings.com/Meeting.aspx?Id=3917a43d-e5cd-40a3-a167-643e02a9794c&Agenda=Agenda&lang=English",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "safe routes to school",
-      "sidewalk"
-     ],
-     "snippet": "…on Of The Township Of Lakewood, County Of Ocean, State Of New Jersey Authorizing The Township Of Lakewood Safe Routes To School Project And The Application For Safe Routes To School Funding To Make Infrastructure Improvements That Will Improve The Walking Environment For Students 1. 2026-362 Safe Sidewalk Grant Applica…",
-     "url": "https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=3917a43d-e5cd-40a3-a167-643e02a9794c"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike"
-     ],
-     "terms": [
-      "bike path"
-     ],
-     "snippet": "2026-363 Resolution Of The Township Of Lakewood, County Of Ocean, State Of New Jersey, Authorizing The Approval To Submit An Award Extension For 2024-Bike-00003 - LA-2024 Bike Lakewood Township Lake Carasaljo Bike Path 15 To The New Jersey Department Of Transportation",
-     "url": "https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=3917a43d-e5cd-40a3-a167-643e02a9794c"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike"
-     ],
-     "terms": [
-      "bike path"
-     ],
-     "snippet": "1. 2026-363 Resolution NJDOT Extention Lake Carasaljo Bike Path.pdf E.18",
-     "url": "https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=3917a43d-e5cd-40a3-a167-643e02a9794c"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "1. 2026-361 Resolution Shared Service Agreement For FY27 Child Restraint Grant Program.pdf 1. 2026-362 Safe Sidewalk Grant Application.pdf",
-     "url": "https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=3917a43d-e5cd-40a3-a167-643e02a9794c"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike"
-     ],
-     "terms": [
-      "bike path"
-     ],
-     "snippet": "1. 2026-363 Resolution NJDOT Extention Lake Carasaljo Bike Path.pdf",
-     "url": "https://pub-lakewood.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=3917a43d-e5cd-40a3-a167-643e02a9794c"
-    }
-   ],
-   "pending": false,
-   "agency": "Lakewood",
-   "region": "Gateway Cities",
-   "subregion": "Lakewood",
-   "topics": [
-    "bike",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "ranchopalosverdes-clip_id5091",
-   "body": "City Council Meeting",
-   "start": "2026-11-05T18:00:00",
-   "location": "",
-   "online": {
-    "url": "https://rpvca.zoom.us/j/81973489719",
-    "service": "Zoom"
-   },
-   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091",
-   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "bike"
-     ],
-     "terms": [
-      "bikeways"
-     ],
-     "snippet": "…lan thereby consolidating and updating the Trails Network Plan (1984), Conceptual Trails Plan, Conceptual Bikeways Plan, and Preserve Public Use Master Plan into one planning document. Agenda Report PowerPoint Presentation",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091"
-    }
-   ],
-   "pending": false,
-   "agency": "Rancho Palos Verdes",
-   "region": "South Bay",
-   "subregion": "Rancho Palos Verdes",
-   "topics": [
-    "bike"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "rosemead-clip_id3696",
-   "body": "Traffic Commission Meeting",
-   "start": "2026-11-05T19:00:00",
-   "location": "8838 E. Valley Boulevard",
-   "online": {
-    "url": "https://zoom.us/j/87382231729",
-    "service": "Zoom",
-    "meeting_id": "873 8223 1729",
-    "passcode": "710971",
-    "phone": "(669) 900-9128"
-   },
-   "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id=3696",
-   "agenda_url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id=3696",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "speed hump"
-     ],
-     "snippet": "A. CITY’S SPEED HUMP POLICY UPDATE SUMMARY In response to the Council’s direction, staff conducted a review of the policy and identified several proposed modifications intended to provide greater flexibility while maintaining appropriate engineering and safety considerations. Staff Report 5. COMMISSIONER REPORTS",
-     "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id=3696"
-    }
-   ],
-   "pending": false,
-   "agency": "Rosemead",
-   "region": "San Gabriel Valley",
-   "subregion": "Rosemead",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
   {
    "id": "beverlyhills-481",
    "body": "LA28 Standing Committee Special Meeting",
@@ -5950,6 +5759,40 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
+   "id": "nc-nsncatwatervillage1021201861_12052026pdf",
+   "agency": "Atwater Village NC",
+   "body": "AVNC River Committee Special Meeting",
+   "region": "City of Los Angeles",
+   "subregion": "East & Northeast LA",
+   "start": "2026-12-05T19:00:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/82805918376",
+    "service": "Zoom",
+    "meeting_id": "828 0591 8376",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201861_12052026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201861_12052026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "D. Discussion and possible action: Living Wall – Potential living wall and park across from Red Car Pedestrian Bridge (EV gateway park photos for discussion) • Update if available"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-06T08:49:45+00:00"
+  },
+  {
    "id": "nc-sncnorthridgeastnc2413201817_12062026pdf",
    "agency": "Northridge East NC",
    "body": "JOINT BOARD SPECIAL MEETING AGENDA",
@@ -7049,6 +6892,102 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
+   "id": "nc-wnlaensncdowntownla793201871_12082026pdf",
+   "agency": "Downtown Los Angeles NC",
+   "body": "VIRTUAL MEETING AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "Central LA & Hollywood",
+   "start": "2026-12-08T18:30:00",
+   "location": "",
+   "online": {
+    "url": "https://meet.google.com/zsy-jsis-vvc",
+    "service": "Google Meet"
+   },
+   "url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201871_12082026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201871_12082026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "streetscape"
+     ],
+     "snippet": "…stentions ii. Discussion and possible action submit a letter in opposition of termination of the Broadway Streetscape Project and reallocation of funding towards the 7th Street Streetscape Project. Livability Committee Vote: 6 Yays, 0 Nays, 0 Abstentions iii. Discussion and possible action to submit a letter in support…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking",
+      "safety"
+     ],
+     "terms": [
+      "parking garage",
+      "pedestrian",
+      "pedestrian safety",
+      "pedestrians",
+      "sidewalk"
+     ],
+     "snippet": "…ase Number: DIR-2026-5898-CDO Staff Assigned: Jonathan Ayon Project Name / Location: St. Vincent Building Parking Garage, 639 S Broadway Project Contact: Chad Harrison [Company: LA Buildworks] Applicant: Nejdeh Avedian [Company: Los Angeles United Investment Co] Neighborhood: Historic Core Project Description: Retail s…"
+    }
+   ],
+   "topics": [
+    "parking",
+    "safety"
+   ],
+   "first_seen": "2026-12-06T08:49:45+00:00"
+  },
+  {
+   "id": "nc-wnlaensncdowntownla793201873_12082026pdf",
+   "agency": "Downtown Los Angeles NC",
+   "body": "VIRTUAL MEETING AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "Central LA & Hollywood",
+   "start": "2026-12-08T18:30:00",
+   "location": "",
+   "online": {
+    "url": "https://meet.google.com/zsy-jsis-vvc",
+    "service": "Google Meet"
+   },
+   "url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201873_12082026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201873_12082026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "streetscape"
+     ],
+     "snippet": "…stentions ii. Discussion and possible action submit a letter in opposition of termination of the Broadway Streetscape Project and reallocation of funding towards the 7th Street Streetscape Project. Livability Committee Vote: 6 Yays, 0 Nays, 0 Abstentions iii. Discussion and possible action to submit a letter in support…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking",
+      "safety"
+     ],
+     "terms": [
+      "parking garage",
+      "pedestrian",
+      "pedestrian safety",
+      "pedestrians",
+      "sidewalk"
+     ],
+     "snippet": "…ase Number: DIR-2026-5898-CDO Staff Assigned: Jonathan Ayon Project Name / Location: St. Vincent Building Parking Garage, 639 S Broadway Project Contact: Chad Harrison [Company: LA Buildworks] Applicant: Nejdeh Avedian [Company: Los Angeles United Investment Co] Neighborhood: Historic Core Project Description: Retail s…"
+    }
+   ],
+   "topics": [
+    "parking",
+    "safety"
+   ],
+   "first_seen": "2026-12-06T08:49:45+00:00"
+  },
+  {
    "id": "culvercity-6198",
    "body": "Standing Mobility Subcommittee",
    "start": "2026-12-08T19:00:00",
@@ -7244,6 +7183,99 @@
    "subregion": "San Dimas",
    "topics": [],
    "first_seen": "2026-12-05T08:59:03+00:00"
+  },
+  {
+   "id": "nc-airbcensncbelairbc1020201867_12082026pdf",
+   "agency": "Bel Air-Beverly Crest NC",
+   "body": "Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2026-12-08T19:00:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/81960416466",
+    "service": "Zoom",
+    "meeting_id": "819 6041 6466",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201867_12082026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201867_12082026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "off-street parking",
+      "parking spaces"
+     ],
+     "snippet": "…new 523 sq ft SFD on a substandard RE15-1 lot. CU1 for a reduced number of additional off-street required parking spaces per LAMC Section 12.21 C.10(g)(2). Requested Entitlement: - Pursuant to LAMC Section 13 B.5.3 of Ch. 1A a Zone Variance to waive the area requirements of the RE15 Zone. - Pursuant to LAMC Section 12.…"
+    }
+   ],
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-06T08:49:45+00:00"
+  },
+  {
+   "id": "nc-airbcensncbelairbc1020201868_12082026pdf",
+   "agency": "Bel Air-Beverly Crest NC",
+   "body": "DRAFT MINUTES OF VIRTUAL MEETING",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2026-12-08T19:00:00",
+   "location": "",
+   "online": {
+    "url": "https://zoom.us/j/81960416466",
+    "service": "Zoom",
+    "meeting_id": "819 6041 6466",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201868_12082026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201868_12082026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "parking"
+     ],
+     "terms": [
+      "missing middle",
+      "parking requirements",
+      "sb 684"
+     ],
+     "snippet": "6. Discussion and Possible Action on “Missing Middle LA” (Attachment B: CIS Letter) Presiding: Jamie Hall, Co-Chair. Background Mr. Hall described Missing Middle LA as a package of proposed ordinances intended to make it easier to build certain types of housing throughout the City, including in single-family zones, and…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "missing middle"
+     ],
+     "snippet": "…nsistent with the Brown Act. • Mr. Kemp suggested that the Committee recommend that the full Board oppose Missing Middle LA “as currently drafted” so that a letter could issue from the full Board. Mr. Hall agreed and proposed that the letter include a background section on the history of natural disasters in the hillsi…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "missing middle"
+     ],
+     "snippet": "…mpleted it are incomplete, and that members who have not should notify her. • Nickie Miner asked how the “Missing Middle” name originated. Mr. Hall explained that the term refers to housing between subsidized low-income units and luxury units. A general discussion followed on housing affordability, homeownership, housi…"
+    }
+   ],
+   "topics": [
+    "housing",
+    "parking"
+   ],
+   "first_seen": "2026-12-06T08:49:45+00:00"
   },
   {
    "id": "glendale-10874",
@@ -7628,6 +7660,35 @@
     "housing"
    ],
    "first_seen": "2026-12-04T01:58:23+00:00"
+  },
+  {
+   "id": "nc-cveniceensncvenice3141201865_12092026pdf",
+   "agency": "Venice NC",
+   "body": "Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2026-12-09T18:00:00",
+   "location": "501 Venice Boulevard",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "al fresco"
+     ],
+     "snippet": "6. REVIEW AND DISCUSSION OF CITY PLANNING’S AL FRESCO DINING STUDY BY WALKER CONSULTANTS"
+    }
+   ],
+   "topics": [
+    "publicspace"
+   ],
+   "first_seen": "2026-12-06T08:49:45+00:00"
   },
   {
    "id": "westlakevillage-503",

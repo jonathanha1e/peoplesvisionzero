@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:beverlyhills-481@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Beverly Hills: LA28 Standing Committee Special Meeting
@@ -40,7 +40,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11062026-481
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
@@ -60,7 +60,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -75,7 +75,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-484@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Beverly Hills: Small Business Assistance Task Force Committee
@@ -91,7 +91,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1496@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261117T173000
 DTEND;TZID=America/Los_Angeles:20261117T193000
 SUMMARY:Santa Monica: City Council
@@ -122,7 +122,7 @@ URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=149
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261118T160000
 DTEND;TZID=America/Los_Angeles:20261118T180000
 SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
@@ -174,7 +174,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -190,7 +190,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
@@ -226,7 +226,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1507@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261208T173000
 DTEND;TZID=America/Los_Angeles:20261208T193000
 SUMMARY:Santa Monica: City Council
@@ -243,7 +243,7 @@ URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=150
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Culver City: Standing Mobility Subcommittee
@@ -269,8 +269,72 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6198&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Bel Air-Beverly Crest NC: Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81960416466 · Meeting
+  ID 819 6041 6466 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …
+ new 523 sq ft SFD on a substandard RE15-1 lot. CU1 for a reduced number o
+ f additional off-street required parking spaces per LAMC Section 12.21 C.
+ 10(g)(2). Requested Entitlement: - Pursuant to LAMC Section 13 B.5.3 of C
+ h. 1A a Zone Variance to waive the area requirements of the RE15 Zone. - 
+ Pursuant to LAMC Section 12.…\n\nAgenda: http://ens.lacity.org/ensnc/be
+ lairbc/ensncbelairbc1020201867_12082026.pdf\nMore: https://peoplesvisionz
+ ero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/81960416466
+URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201867_12082026.
+ pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
+DESCRIPTION:Join on Zoom: https://zoom.us/j/81960416466 · Meeting ID 819 
+ 6041 6466 · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented
+  development\, Parking\n\n• 6. Discussion and Possible Action on “Mis
+ sing Middle LA” (Attachment B: CIS Letter) Presiding: Jamie Hall\, Co-C
+ hair. Background Mr. Hall described Missing Middle LA as a package of pro
+ posed ordinances intended to make it easier to build certain types of hou
+ sing throughout the City\, including in single-family zones\, and…\n\n
+ • …nsistent with the Brown Act. • Mr. Kemp suggested that the Commi
+ ttee recommend that the full Board oppose Missing Middle LA “as current
+ ly drafted” so that a letter could issue from the full Board. Mr. Hall 
+ agreed and proposed that the letter include a background section on the h
+ istory of natural disasters in the hillsi…\n\n• …mpleted it are inc
+ omplete\, and that members who have not should notify her. • Nickie Min
+ er asked how the “Missing Middle” name originated. Mr. Hall explained
+  that the term refers to housing between subsidized low-income units and 
+ luxury units. A general discussion followed on housing affordability\, ho
+ meownership\, housi…\n\nAgenda: http://ens.lacity.org/ensnc/belairbc/en
+ sncbelairbc1020201868_12082026.pdf\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:https://zoom.us/j/81960416466
+URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201868_12082026.
+ pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Venice NC: Agenda
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• 6. REV
+ IEW AND DISCUSSION OF CITY PLANNING’S AL FRESCO DINING STUDY BY WALKER 
+ CONSULTANTS\n\nAgenda: http://ens.lacity.org/ensnc/venice/ensncvenice3141
+ 201865_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:501 Venice Boulevard
+URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:culvercity-5981@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: PLANNING COMMISSION
@@ -288,7 +352,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=5981&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6047@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: FINANCE ADVISORY COMMITTEE

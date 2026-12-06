@@ -23,4 +23,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Venice NC: Agenda
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• 6. REV
+ IEW AND DISCUSSION OF CITY PLANNING’S AL FRESCO DINING STUDY BY WALKER 
+ CONSULTANTS\n\nAgenda: http://ens.lacity.org/ensnc/venice/ensncvenice3141
+ 201865_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:501 Venice Boulevard
+URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf
+END:VEVENT
 END:VCALENDAR

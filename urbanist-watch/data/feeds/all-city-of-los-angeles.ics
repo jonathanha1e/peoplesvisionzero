@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -50,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -75,7 +75,7 @@ URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -112,9 +112,27 @@ URL:http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.p
  df
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-nsncatwatervillage1021201861_12052026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261205T190000
+DTEND;TZID=America/Los_Angeles:20261205T210000
+SUMMARY:Atwater Village NC: AVNC River Committee Special Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82805918376 · Meeting
+  ID 828 0591 8376 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• D. Discussion and possible action: Living Wall – Potentia
+ l living wall and park across from Red Car Pedestrian Bridge (EV gateway 
+ park photos for discussion) • Update if available\n\nAgenda: http://ens
+ .lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201861_12052026.p
+ df\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82805918376
+URL:http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage10212018
+ 61_12052026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261206T153000
 DTEND;TZID=America/Los_Angeles:20261206T173000
 SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
@@ -135,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201800_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261207T100000
 DTEND;TZID=America/Los_Angeles:20261207T120000
 SUMMARY:12/07/2026 10:00 AM - Board of Public Works Agenda: AGENDA
@@ -155,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncrampartvillage3140201830_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
 SUMMARY:Rampart Village NC: Executive Committee Meeting
@@ -179,7 +197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgesouth3134201787_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Northridge South NC: Board of Directors Agenda Preparation Meeting
@@ -199,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncwoodlandhillsnc776201832_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Woodland Hills-Warner Center Neighborhood Council: Meeting Agenda
@@ -222,7 +240,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201850_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Reseda NC: AGENDA
@@ -257,7 +275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201842_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -275,9 +293,107 @@ URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201842_12072026.p
  df
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-wnlaensncdowntownla793201871_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T203000
+SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
+DESCRIPTION:Join on Google Meet: https://meet.google.com/zsy-jsis-vvc\n\nT
+ opics: Parking\, Street safety & redesign\n\n• …stentions ii. Discuss
+ ion and possible action submit a letter in opposition of termination of t
+ he Broadway Streetscape Project and reallocation of funding towards the 7
+ th Street Streetscape Project. Livability Committee Vote: 6 Yays\, 0 Nays
+ \, 0 Abstentions iii. Discussion and possible action to submit a letter i
+ n support…\n\n• …ase Number: DIR-2026-5898-CDO Staff Assigned: Jona
+ than Ayon Project Name / Location: St. Vincent Building Parking Garage\, 
+ 639 S Broadway Project Contact: Chad Harrison [Company: LA Buildworks] Ap
+ plicant: Nejdeh Avedian [Company: Los Angeles United Investment Co] Neigh
+ borhood: Historic Core Project Description: Retail s…\n\nAgenda: http:/
+ /ens.lacity.org/ensnc/downtownla/ensncdowntownla793201871_12082026.pdf\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://meet.google.com/zsy-jsis-vvc
+URL:http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201871_120820
+ 26.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-wnlaensncdowntownla793201873_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T203000
+SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
+DESCRIPTION:Join on Google Meet: https://meet.google.com/zsy-jsis-vvc\n\nT
+ opics: Parking\, Street safety & redesign\n\n• …stentions ii. Discuss
+ ion and possible action submit a letter in opposition of termination of t
+ he Broadway Streetscape Project and reallocation of funding towards the 7
+ th Street Streetscape Project. Livability Committee Vote: 6 Yays\, 0 Nays
+ \, 0 Abstentions iii. Discussion and possible action to submit a letter i
+ n support…\n\n• …ase Number: DIR-2026-5898-CDO Staff Assigned: Jona
+ than Ayon Project Name / Location: St. Vincent Building Parking Garage\, 
+ 639 S Broadway Project Contact: Chad Harrison [Company: LA Buildworks] Ap
+ plicant: Nejdeh Avedian [Company: Los Angeles United Investment Co] Neigh
+ borhood: Historic Core Project Description: Retail s…\n\nAgenda: http:/
+ /ens.lacity.org/ensnc/downtownla/ensncdowntownla793201873_12082026.pdf\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://meet.google.com/zsy-jsis-vvc
+URL:http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201873_120820
+ 26.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Bel Air-Beverly Crest NC: Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81960416466 · Meeting
+  ID 819 6041 6466 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …
+ new 523 sq ft SFD on a substandard RE15-1 lot. CU1 for a reduced number o
+ f additional off-street required parking spaces per LAMC Section 12.21 C.
+ 10(g)(2). Requested Entitlement: - Pursuant to LAMC Section 13 B.5.3 of C
+ h. 1A a Zone Variance to waive the area requirements of the RE15 Zone. - 
+ Pursuant to LAMC Section 12.…\n\nAgenda: http://ens.lacity.org/ensnc/be
+ lairbc/ensncbelairbc1020201867_12082026.pdf\nMore: https://peoplesvisionz
+ ero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/81960416466
+URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201867_12082026.
+ pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
+DESCRIPTION:Join on Zoom: https://zoom.us/j/81960416466 · Meeting ID 819 
+ 6041 6466 · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented
+  development\, Parking\n\n• 6. Discussion and Possible Action on “Mis
+ sing Middle LA” (Attachment B: CIS Letter) Presiding: Jamie Hall\, Co-C
+ hair. Background Mr. Hall described Missing Middle LA as a package of pro
+ posed ordinances intended to make it easier to build certain types of hou
+ sing throughout the City\, including in single-family zones\, and…\n\n
+ • …nsistent with the Brown Act. • Mr. Kemp suggested that the Commi
+ ttee recommend that the full Board oppose Missing Middle LA “as current
+ ly drafted” so that a letter could issue from the full Board. Mr. Hall 
+ agreed and proposed that the letter include a background section on the h
+ istory of natural disasters in the hillsi…\n\n• …mpleted it are inc
+ omplete\, and that members who have not should notify her. • Nickie Min
+ er asked how the “Missing Middle” name originated. Mr. Hall explained
+  that the term refers to housing between subsidized low-income units and 
+ luxury units. A general discussion followed on housing affordability\, ho
+ meownership\, housi…\n\nAgenda: http://ens.lacity.org/ensnc/belairbc/en
+ sncbelairbc1020201868_12082026.pdf\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:https://zoom.us/j/81960416466
+URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201868_12082026.
+ pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201839_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261209T100000
 DTEND;TZID=America/Los_Angeles:20261209T120000
 SUMMARY:12/09/2026 10:00 AM - Board of Public Works Agenda: AGENDA
@@ -305,7 +421,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplneastlaagenda288201822_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261209T163000
 DTEND;TZID=America/Los_Angeles:20261209T183000
 SUMMARY:City of Los Angeles: East Los Angeles Area Planning Commission
@@ -325,7 +441,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncnwsanpedronc773201820_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Northwest San Pedro Neighborhood Councils: VIRTUAL MEETING
@@ -342,9 +458,23 @@ URL:http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201820_12
  092026.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:Venice NC: Agenda
+DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• 6. REV
+ IEW AND DISCUSSION OF CITY PLANNING’S AL FRESCO DINING STUDY BY WALKER 
+ CONSULTANTS\n\nAgenda: http://ens.lacity.org/ensnc/venice/ensncvenice3141
+ 201865_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:501 Venice Boulevard
+URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-lmarncensncsylmarnc839201824_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Sylmar NC: PLANNING AND LAND USE COMMITTEE AGENDA
@@ -364,7 +494,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -416,7 +546,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplnsouthvagenda300201785_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261210T163000
 DTEND;TZID=America/Los_Angeles:20261210T183000
 SUMMARY:City of Los Angeles: South Valley Area Planning Commission

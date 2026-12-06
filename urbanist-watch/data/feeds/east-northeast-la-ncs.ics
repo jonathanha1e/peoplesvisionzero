@@ -24,9 +24,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:nc-nsncatwatervillage1021201861_12052026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261205T190000
+DTEND;TZID=America/Los_Angeles:20261205T210000
+SUMMARY:Atwater Village NC: AVNC River Committee Special Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82805918376 · Meeting
+  ID 828 0591 8376 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• D. Discussion and possible action: Living Wall – Potentia
+ l living wall and park across from Red Car Pedestrian Bridge (EV gateway 
+ park photos for discussion) • Update if available\n\nAgenda: http://ens
+ .lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201861_12052026.p
+ df\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82805918376
+URL:http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage10212018
+ 61_12052026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-nsncrampartvillage3140201830_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
 SUMMARY:Rampart Village NC: Executive Committee Meeting

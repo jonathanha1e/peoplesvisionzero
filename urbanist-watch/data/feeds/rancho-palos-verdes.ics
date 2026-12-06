@@ -24,24 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ranchopalosverdes-clip_id5091@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
-DTSTART;TZID=America/Los_Angeles:20261105T180000
-DTEND;TZID=America/Los_Angeles:20261105T200000
-SUMMARY:Rancho Palos Verdes: City Council Meeting
-DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
- ike lanes & cycling\n\n• …lan thereby consolidating and updating the 
- Trails Network Plan (1984)\, Conceptual Trails Plan\, Conceptual Bikeways
-  Plan\, and Preserve Public Use Master Plan into one planning document. A
- genda Report PowerPoint Presentation\n\nAgenda: https://rpv.granicus.com/
- AgendaViewer.php?view_id=1&clip_id=5091\nMore: https://peoplesvisionzero.
- org/urbanist-watch
-LOCATION:https://rpvca.zoom.us/j/81973489719
-URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5091
-END:VEVENT
-BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5102@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261205T212344Z
+DTSTAMP:20261206T085945Z
 DTSTART;TZID=America/Los_Angeles:20261202T184500
 DTEND;TZID=America/Los_Angeles:20261202T204500
 SUMMARY:Rancho Palos Verdes: City Council Meeting

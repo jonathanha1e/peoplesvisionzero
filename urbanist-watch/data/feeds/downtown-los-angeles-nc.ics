@@ -23,4 +23,52 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-wnlaensncdowntownla793201871_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T203000
+SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
+DESCRIPTION:Join on Google Meet: https://meet.google.com/zsy-jsis-vvc\n\nT
+ opics: Parking\, Street safety & redesign\n\n• …stentions ii. Discuss
+ ion and possible action submit a letter in opposition of termination of t
+ he Broadway Streetscape Project and reallocation of funding towards the 7
+ th Street Streetscape Project. Livability Committee Vote: 6 Yays\, 0 Nays
+ \, 0 Abstentions iii. Discussion and possible action to submit a letter i
+ n support…\n\n• …ase Number: DIR-2026-5898-CDO Staff Assigned: Jona
+ than Ayon Project Name / Location: St. Vincent Building Parking Garage\, 
+ 639 S Broadway Project Contact: Chad Harrison [Company: LA Buildworks] Ap
+ plicant: Nejdeh Avedian [Company: Los Angeles United Investment Co] Neigh
+ borhood: Historic Core Project Description: Retail s…\n\nAgenda: http:/
+ /ens.lacity.org/ensnc/downtownla/ensncdowntownla793201871_12082026.pdf\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://meet.google.com/zsy-jsis-vvc
+URL:http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201871_120820
+ 26.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-wnlaensncdowntownla793201873_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T085945Z
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T203000
+SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
+DESCRIPTION:Join on Google Meet: https://meet.google.com/zsy-jsis-vvc\n\nT
+ opics: Parking\, Street safety & redesign\n\n• …stentions ii. Discuss
+ ion and possible action submit a letter in opposition of termination of t
+ he Broadway Streetscape Project and reallocation of funding towards the 7
+ th Street Streetscape Project. Livability Committee Vote: 6 Yays\, 0 Nays
+ \, 0 Abstentions iii. Discussion and possible action to submit a letter i
+ n support…\n\n• …ase Number: DIR-2026-5898-CDO Staff Assigned: Jona
+ than Ayon Project Name / Location: St. Vincent Building Parking Garage\, 
+ 639 S Broadway Project Contact: Chad Harrison [Company: LA Buildworks] Ap
+ plicant: Nejdeh Avedian [Company: Los Angeles United Investment Co] Neigh
+ borhood: Historic Core Project Description: Retail s…\n\nAgenda: http:/
+ /ens.lacity.org/ensnc/downtownla/ensncdowntownla793201873_12082026.pdf\nM
+ ore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://meet.google.com/zsy-jsis-vvc
+URL:http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201873_120820
+ 26.pdf
+END:VEVENT
 END:VCALENDAR

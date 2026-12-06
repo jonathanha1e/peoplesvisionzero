@@ -296,6 +296,36 @@
   "items": []
  },
  {
+  "id": "nc-nsncatwatervillage1021201861_12052026pdf",
+  "agency": "Atwater Village NC",
+  "body": "AVNC River Committee Special Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-05T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82805918376",
+   "service": "Zoom",
+   "meeting_id": "828 0591 8376",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201861_12052026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201861_12052026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "pedestrian"
+    ],
+    "snippet": "D. Discussion and possible action: Living Wall \u2013 Potential living wall and park across from Red Car Pedestrian Bridge (EV gateway park photos for discussion) \u2022 Update if available"
+   }
+  ]
+ },
+ {
   "id": "nc-sncnorthridgeastnc2413201817_12062026pdf",
   "agency": "Northridge East NC",
   "body": "JOINT BOARD SPECIAL MEETING AGENDA",
@@ -746,6 +776,25 @@
   "items": []
  },
  {
+  "id": "nc-rkensnchighlandpark801201874_12072026pdf",
+  "agency": "Historic Highland Park NC",
+  "body": "Special Rules Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-07T19:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/86984995422",
+   "service": "Zoom",
+   "meeting_id": "869 8499 5422",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801201874_12072026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801201874_12072026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-295618",
   "agency": "City of Los Angeles",
   "body": "United to House LA Citizen Oversight Committee",
@@ -822,6 +871,38 @@
   "items": []
  },
  {
+  "id": "nc-nsncnorthridgewest2414201863_12082026pdf",
+  "agency": "Northridge West NC",
+  "body": "General Board Meeting &",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-08T18:00:00",
+  "location": "200 N. Spring Street Nicolas Haddad Los Angeles, CA 90012",
+  "online": {
+   "url": "https://us02web.zoom.us/webinar/register/WN_PP1w1y4nQyiqS39Vt8Kvrg#/registration",
+   "service": "Zoom",
+   "phone": "(213) 978-1551"
+  },
+  "url": "http://ens.lacity.org/ensnc/northridgewest/ensncnorthridgewest2414201863_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/northridgewest/ensncnorthridgewest2414201863_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ensncgriffithparknc803201864_12082026pdf",
+  "agency": "Los Feliz NC",
+  "body": "COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-08T18:00:00",
+  "location": "9758 1874 Hilhurst Ave",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803201864_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803201864_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-sncensncwesthillsnc770201786_12082026pdf",
   "agency": "West Hills Neighborhood Councils",
   "body": "COMMITTEE MEETING AGENDA",
@@ -892,6 +973,140 @@
   "items": []
  },
  {
+  "id": "nc-rkensnchighlandpark801201869_12052026pdf",
+  "agency": "Historic Highland Park NC",
+  "body": "Arts & Culture Committee MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-08T18:30:00",
+  "location": "125 South Avenue",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801201869_12052026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801201869_12052026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-rkensnchighlandpark801201870_12082026pdf",
+  "agency": "Historic Highland Park NC",
+  "body": "Arts & Culture Committee MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-08T18:30:00",
+  "location": "125 South Avenue",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801201870_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801201870_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-wnlaensncdowntownla793201871_12082026pdf",
+  "agency": "Downtown Los Angeles NC",
+  "body": "VIRTUAL MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-08T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://meet.google.com/zsy-jsis-vvc",
+   "service": "Google Meet"
+  },
+  "url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201871_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201871_12082026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "streetscape"
+    ],
+    "snippet": "\u2026stentions ii. Discussion and possible action submit a letter in opposition of termination of the Broadway Streetscape Project and reallocation of funding towards the 7th Street Streetscape Project. Livability Committee Vote: 6 Yays, 0 Nays, 0 Abstentions iii. Discussion and possible action to submit a letter in support\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking",
+     "safety"
+    ],
+    "terms": [
+     "parking garage",
+     "pedestrian",
+     "pedestrian safety",
+     "pedestrians",
+     "sidewalk"
+    ],
+    "snippet": "\u2026ase Number: DIR-2026-5898-CDO Staff Assigned: Jonathan Ayon Project Name / Location: St. Vincent Building Parking Garage, 639 S Broadway Project Contact: Chad Harrison [Company: LA Buildworks] Applicant: Nejdeh Avedian [Company: Los Angeles United Investment Co] Neighborhood: Historic Core Project Description: Retail s\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-kancensncwinnetkanc845201872_12082026pdf",
+  "agency": "Winnetka NC",
+  "body": "GENERAL BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-08T18:30:00",
+  "location": "Winnetka Recreation Center, 8401",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81541994845?pwd=Nmw5MjRkL1pjUjRKbGhOeWY1SVN6Zz09",
+   "service": "Zoom",
+   "meeting_id": "815 4199 4845",
+   "passcode": "WNCBOARD",
+   "phone": "(877) 853-5257"
+  },
+  "url": "http://ens.lacity.org/ensnc/winnetkanc/ensncwinnetkanc845201872_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/winnetkanc/ensncwinnetkanc845201872_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-wnlaensncdowntownla793201873_12082026pdf",
+  "agency": "Downtown Los Angeles NC",
+  "body": "VIRTUAL MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-08T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://meet.google.com/zsy-jsis-vvc",
+   "service": "Google Meet"
+  },
+  "url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201873_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201873_12082026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "streetscape"
+    ],
+    "snippet": "\u2026stentions ii. Discussion and possible action submit a letter in opposition of termination of the Broadway Streetscape Project and reallocation of funding towards the 7th Street Streetscape Project. Livability Committee Vote: 6 Yays, 0 Nays, 0 Abstentions iii. Discussion and possible action to submit a letter in support\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking",
+     "safety"
+    ],
+    "terms": [
+     "parking garage",
+     "pedestrian",
+     "pedestrian safety",
+     "pedestrians",
+     "sidewalk"
+    ],
+    "snippet": "\u2026ase Number: DIR-2026-5898-CDO Staff Assigned: Jonathan Ayon Project Name / Location: St. Vincent Building Parking Garage, 639 S Broadway Project Contact: Chad Harrison [Company: LA Buildworks] Applicant: Nejdeh Avedian [Company: Los Angeles United Investment Co] Neighborhood: Historic Core Project Description: Retail s\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-arkensnccypresspark827201805_12082026pdf",
   "agency": "Greater Cypress Park NC",
   "body": "GOVERNING BOARD CALIFORNIA GREATER CYPRESS PARK",
@@ -939,6 +1154,104 @@
   "online": null,
   "url": "http://ens.lacity.org/ensnc/tarzananc/ensnctarzananc830201854_12082026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/tarzananc/ensnctarzananc830201854_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-airbcensncbelairbc1020201867_12082026pdf",
+  "agency": "Bel Air-Beverly Crest NC",
+  "body": "Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-08T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81960416466",
+   "service": "Zoom",
+   "meeting_id": "819 6041 6466",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201867_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201867_12082026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "off-street parking",
+     "parking spaces"
+    ],
+    "snippet": "\u2026new 523 sq ft SFD on a substandard RE15-1 lot. CU1 for a reduced number of additional off-street required parking spaces per LAMC Section 12.21 C.10(g)(2). Requested Entitlement: - Pursuant to LAMC Section 13 B.5.3 of Ch. 1A a Zone Variance to waive the area requirements of the RE15 Zone. - Pursuant to LAMC Section 12.\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-airbcensncbelairbc1020201868_12082026pdf",
+  "agency": "Bel Air-Beverly Crest NC",
+  "body": "DRAFT MINUTES OF VIRTUAL MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-08T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://zoom.us/j/81960416466",
+   "service": "Zoom",
+   "meeting_id": "819 6041 6466",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201868_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201868_12082026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing",
+     "parking"
+    ],
+    "terms": [
+     "missing middle",
+     "parking requirements",
+     "sb 684"
+    ],
+    "snippet": "6. Discussion and Possible Action on \u201cMissing Middle LA\u201d (Attachment B: CIS Letter) Presiding: Jamie Hall, Co-Chair. Background Mr. Hall described Missing Middle LA as a package of proposed ordinances intended to make it easier to build certain types of housing throughout the City, including in single-family zones, and\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "missing middle"
+    ],
+    "snippet": "\u2026nsistent with the Brown Act. \u2022 Mr. Kemp suggested that the Committee recommend that the full Board oppose Missing Middle LA \u201cas currently drafted\u201d so that a letter could issue from the full Board. Mr. Hall agreed and proposed that the letter include a background section on the history of natural disasters in the hillsi\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "missing middle"
+    ],
+    "snippet": "\u2026mpleted it are incomplete, and that members who have not should notify her. \u2022 Nickie Miner asked how the \u201cMissing Middle\u201d name originated. Mr. Hall explained that the term refers to housing between subsidized low-income units and luxury units. A general discussion followed on housing affordability, homeownership, housi\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-ensncgriffithparknc803201875_12082026pdf",
+  "agency": "Los Feliz NC",
+  "body": "Misty LeGrande COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-08T19:30:00",
+  "location": "1824 Hillhurst Ave, Los Angeles, CA 90027",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803201875_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803201875_12082026.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -1026,6 +1339,20 @@
   ]
  },
  {
+  "id": "nc-cveniceensncvenice3141201866_12092026pdf",
+  "agency": "Venice NC",
+  "body": "REGULAR MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-09T17:30:00",
+  "location": "501 S. Venice Boulevard",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201866_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201866_12092026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-ncensncnwsanpedronc773201820_12092026pdf",
   "agency": "Northwest San Pedro Neighborhood Councils",
   "body": "VIRTUAL MEETING",
@@ -1052,6 +1379,50 @@
      "community plan"
     ],
     "snippet": "\u2026tober 14) d. Planning for Upcoming Meetings \u2014 January 13, 2027 Committee meeting, including the San Pedro Community Plan and Zoning Code Update (CF 26-1355); 2027 Joint PLU schedule and chair rotation; Regional Water Board and DTSC presentation options"
+   }
+  ]
+ },
+ {
+  "id": "nc-cveniceensncvenice3141201862_12092026pdf",
+  "agency": "Venice NC",
+  "body": "Administrative Committee Meeting (AdCom)",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-09T18:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82782143933",
+   "service": "Zoom",
+   "meeting_id": "827 8214 3933",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201862_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201862_12092026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-cveniceensncvenice3141201865_12092026pdf",
+  "agency": "Venice NC",
+  "body": "Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-09T18:00:00",
+  "location": "501 Venice Boulevard",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "al fresco"
+    ],
+    "snippet": "6. REVIEW AND DISCUSSION OF CITY PLANNING\u2019S AL FRESCO DINING STUDY BY WALKER CONSULTANTS"
    }
   ]
  },
