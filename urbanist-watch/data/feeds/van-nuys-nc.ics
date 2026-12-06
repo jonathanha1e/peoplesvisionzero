@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -45,6 +45,31 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81081618471 · Call in
  nzero.org/urbanist-watch
 LOCATION:https://us02web.zoom.us/j/81081618471
 URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
+ .pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-uysncensncvannuysnc808201879_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T212504Z
+DTSTART;TZID=America/Los_Angeles:20261209T190000
+DTEND;TZID=America/Los_Angeles:20261209T210000
+SUMMARY:Van Nuys NC: General Board Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\, Transit & bus
+  lanes\n\n• 5. Metro Project Updates a. Metro staff: Construction updat
+ es regarding the ESFV Light Rail Transit project – Raymond Acevedo Acev
+ edoRa@metro.net b. Metro staff: Construction updates regarding constructi
+ on in Van Nuys related to G Line Improvements – Jessica Legaspi Legaspi
+ J@metro.net 6. Budget Advocate Report (Pam Bin…\n\n• 11. PLUM Committ
+ ee Report on current planning issues. a. Concerns related to Draft SE Val
+ ley Community Plan Update. b. Concerns related to Sepulveda Transit Corri
+ dor proposed options for location of Management and Storage Facility (MSF
+ ) and updates from Metro Page 4 of 6\n\n• c. Input regarding CD 6 propo
+ sal for Prop 4 funds for Van Nuys Civic Center park. d. Report from Nov. 
+ 17 Metro meeting regarding parking needs and the ESFV Light Rail Transit 
+ project.\n\nAgenda: http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc8
+ 08201879_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:6262 Van Nuys Blvd
+URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201879_12092026
  .pdf
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
@@ -45,7 +45,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -60,7 +60,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -76,7 +76,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Culver City: Standing Mobility Subcommittee
@@ -103,7 +103,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6198&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-5981@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: PLANNING COMMISSION
@@ -121,7 +121,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=5981&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6047@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: FINANCE ADVISORY COMMITTEE

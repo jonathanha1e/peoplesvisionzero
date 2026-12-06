@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -49,7 +49,7 @@ URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -88,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261206T153000
 DTEND;TZID=America/Los_Angeles:20261206T173000
 SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
@@ -109,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgesouth3134201787_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Northridge South NC: Board of Directors Agenda Preparation Meeting
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncwoodlandhillsnc776201832_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Woodland Hills-Warner Center Neighborhood Council: Meeting Agenda
@@ -152,7 +152,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201850_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Reseda NC: AGENDA
@@ -187,7 +187,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201842_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -205,9 +205,54 @@ URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201842_12072026.p
  df
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-ncensncstudiocitync824201878_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T212504Z
+DTSTART;TZID=America/Los_Angeles:20261208T193000
+DTEND;TZID=America/Los_Angeles:20261208T213000
+SUMMARY:Studio City NC: Virtual Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82129007655 · Meeting
+  ID 821 2900 7655 · Call in (669) 900-6833\n\nTopics: Parking\, Street s
+ afety & redesign\n\n• …curity Office at 818-655-5085. All Stakeholder
+ s are required to park in (or walk into) the studios' Sater parking struc
+ ture at 4200 Radford Avenue. There are a limited number of accessible par
+ king spaces in front of the meeting room and while there is no direct pat
+ h of travel to the meeting room via a sidewalk\, the stu…\n\n• (1st) 
+ level of the Sater parking structure near the elevators at the completion
+  of the event. No personal pets are allowed at any time on the Studio lot
+ . If\, at any time\, an audience member or guest\, wanders away from thei
+ r event or meeting space\, into an unauthorized area\, that person is sub
+ ject to immediate dismissal…\n\nAgenda: http://ens.lacity.org/ensnc/stu
+ diocitync/ensncstudiocitync824201878_12082026.pdf\nMore: https://peoplesv
+ isionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82129007655
+URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201878_12
+ 082026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-cinoccensncencinocc818201876_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T212504Z
+DTSTART;TZID=America/Los_Angeles:20261209T160000
+DTEND;TZID=America/Los_Angeles:20261209T180000
+SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82116408490 · Meeting
+  ID 821 1640 8490 · Call in (877) 853-5257\n\nTopics: Street safety & re
+ design\n\n• …Field Deputy. a. Survey closed - November 30\, 2026. Nex
+ t steps &results. b. Phase 3 Next Final Steps. i. Speed bumps on Lanai. -
+  see map ii. Speed bumps on Hayvenhurst Drive between Lanai & Balina Driv
+ e\, Safety signage “School Zone” signage iii. Status & locations of a
+ dditional “No Access” signs iv. East Encino - Addi…\n\nAgenda: http
+ ://ens.lacity.org/ensnc/encinocc/ensncencinocc818201876_12092026.pdf\nMor
+ e: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82116408490
+URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201876_12092026.p
+ df
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-lmarncensncsylmarnc839201824_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Sylmar NC: PLANNING AND LAND USE COMMITTEE AGENDA
@@ -223,5 +268,30 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84419966911 · Call in
 LOCATION:13521 Hubbard Street / https://us02web.zoom.us/j/84419966911
 URL:http://ens.lacity.org/ensnc/sylmarnc/ensncsylmarnc839201824_12092026.p
  df
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-uysncensncvannuysnc808201879_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T212504Z
+DTSTART;TZID=America/Los_Angeles:20261209T190000
+DTEND;TZID=America/Los_Angeles:20261209T210000
+SUMMARY:Van Nuys NC: General Board Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\, Transit & bus
+  lanes\n\n• 5. Metro Project Updates a. Metro staff: Construction updat
+ es regarding the ESFV Light Rail Transit project – Raymond Acevedo Acev
+ edoRa@metro.net b. Metro staff: Construction updates regarding constructi
+ on in Van Nuys related to G Line Improvements – Jessica Legaspi Legaspi
+ J@metro.net 6. Budget Advocate Report (Pam Bin…\n\n• 11. PLUM Committ
+ ee Report on current planning issues. a. Concerns related to Draft SE Val
+ ley Community Plan Update. b. Concerns related to Sepulveda Transit Corri
+ dor proposed options for location of Management and Storage Facility (MSF
+ ) and updates from Metro Page 4 of 6\n\n• c. Input regarding CD 6 propo
+ sal for Prop 4 funds for Van Nuys Civic Center park. d. Report from Nov. 
+ 17 Metro meeting regarding parking needs and the ESFV Light Rail Transit 
+ project.\n\nAgenda: http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc8
+ 08201879_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:6262 Van Nuys Blvd
+URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201879_12092026
+ .pdf
 END:VEVENT
 END:VCALENDAR

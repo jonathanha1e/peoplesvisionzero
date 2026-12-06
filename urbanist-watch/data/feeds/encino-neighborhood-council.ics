@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201842_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T085945Z
+DTSTAMP:20261206T212504Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -41,6 +41,26 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/87050942391 · Meeting
  : https://peoplesvisionzero.org/urbanist-watch
 LOCATION:https://us02web.zoom.us/j/87050942391
 URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201842_12072026.p
+ df
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-cinoccensncencinocc818201876_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T212504Z
+DTSTART;TZID=America/Los_Angeles:20261209T160000
+DTEND;TZID=America/Los_Angeles:20261209T180000
+SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82116408490 · Meeting
+  ID 821 1640 8490 · Call in (877) 853-5257\n\nTopics: Street safety & re
+ design\n\n• …Field Deputy. a. Survey closed - November 30\, 2026. Nex
+ t steps &results. b. Phase 3 Next Final Steps. i. Speed bumps on Lanai. -
+  see map ii. Speed bumps on Hayvenhurst Drive between Lanai & Balina Driv
+ e\, Safety signage “School Zone” signage iii. Status & locations of a
+ dditional “No Access” signs iv. East Encino - Addi…\n\nAgenda: http
+ ://ens.lacity.org/ensnc/encinocc/ensncencinocc818201876_12092026.pdf\nMor
+ e: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82116408490
+URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201876_12092026.p
  df
 END:VEVENT
 END:VCALENDAR

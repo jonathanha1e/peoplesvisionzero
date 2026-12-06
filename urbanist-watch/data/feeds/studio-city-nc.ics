@@ -23,4 +23,29 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ncensncstudiocitync824201878_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261206T212504Z
+DTSTART;TZID=America/Los_Angeles:20261208T193000
+DTEND;TZID=America/Los_Angeles:20261208T213000
+SUMMARY:Studio City NC: Virtual Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82129007655 · Meeting
+  ID 821 2900 7655 · Call in (669) 900-6833\n\nTopics: Parking\, Street s
+ afety & redesign\n\n• …curity Office at 818-655-5085. All Stakeholder
+ s are required to park in (or walk into) the studios' Sater parking struc
+ ture at 4200 Radford Avenue. There are a limited number of accessible par
+ king spaces in front of the meeting room and while there is no direct pat
+ h of travel to the meeting room via a sidewalk\, the stu…\n\n• (1st) 
+ level of the Sater parking structure near the elevators at the completion
+  of the event. No personal pets are allowed at any time on the Studio lot
+ . If\, at any time\, an audience member or guest\, wanders away from thei
+ r event or meeting space\, into an unauthorized area\, that person is sub
+ ject to immediate dismissal…\n\nAgenda: http://ens.lacity.org/ensnc/stu
+ diocitync/ensncstudiocitync824201878_12082026.pdf\nMore: https://peoplesv
+ isionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82129007655
+URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201878_12
+ 082026.pdf
+END:VEVENT
 END:VCALENDAR

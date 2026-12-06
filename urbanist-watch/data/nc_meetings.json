@@ -903,6 +903,20 @@
   "items": []
  },
  {
+  "id": "nc-wattsncensncwattsnc828201877_12082026pdf",
+  "agency": "Watts NC",
+  "body": "General Board Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-08T18:00:00",
+  "location": "1657 E Century Blvd., Los Angeles, CA 90002",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/wattsnc/ensncwattsnc828201877_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/wattsnc/ensncwattsnc828201877_12082026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-sncensncwesthillsnc770201786_12082026pdf",
   "agency": "West Hills Neighborhood Councils",
   "body": "COMMITTEE MEETING AGENDA",
@@ -1087,7 +1101,7 @@
     "terms": [
      "streetscape"
     ],
-    "snippet": "\u2026stentions ii. Discussion and possible action submit a letter in opposition of termination of the Broadway Streetscape Project and reallocation of funding towards the 7th Street Streetscape Project. Livability Committee Vote: 6 Yays, 0 Nays, 0 Abstentions iii. Discussion and possible action to submit a letter in support\u2026"
+    "snippet": "\u2026Abstentions ii. Discussion and possible action submit letter in opposition of termination of the Broadway Streetscape Project and reallocation of funding towards the 7th Street Streetscape Project. Livability Committee Vote: 6 Yays, 0 Nays, 0 Abstentions iii. Discussion and possible action to submit a letter in support\u2026"
    },
    {
     "title": null,
@@ -1256,6 +1270,49 @@
   "items": []
  },
  {
+  "id": "nc-ncensncstudiocitync824201878_12082026pdf",
+  "agency": "Studio City NC",
+  "body": "Virtual Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-08T19:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82129007655",
+   "service": "Zoom",
+   "meeting_id": "821 2900 7655",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201878_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201878_12082026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "parking",
+     "safety"
+    ],
+    "terms": [
+     "parking spaces",
+     "parking structure",
+     "sidewalk"
+    ],
+    "snippet": "\u2026curity Office at 818-655-5085. All Stakeholders are required to park in (or walk into) the studios' Sater parking structure at 4200 Radford Avenue. There are a limited number of accessible parking spaces in front of the meeting room and while there is no direct path of travel to the meeting room via a sidewalk, the stu\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "parking structure"
+    ],
+    "snippet": "(1st) level of the Sater parking structure near the elevators at the completion of the event. No personal pets are allowed at any time on the Studio lot. If, at any time, an audience member or guest, wanders away from their event or meeting space, into an unauthorized area, that person is subject to immediate dismissal\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-bpwagendasbpwagendas86201839_12092026pdf",
   "agency": "12/09/2026 10:00 AM - Board of Public Works Agenda",
   "body": "AGENDA",
@@ -1304,6 +1361,36 @@
      "street trees"
     ],
     "snippet": "3. REVIEW and APPROVE this tree removal permit request for the removal of thirty\u00adfour street trees for the construction of the North Hollywood to Pasadena Bus Rapid Transit Project. Tree replacements are required. (CONTINUED FROM WEDNESDAY, DECEMBER 2, 2026) JOINT REPORT(S)"
+   }
+  ]
+ },
+ {
+  "id": "nc-cinoccensncencinocc818201876_12092026pdf",
+  "agency": "Encino Neighborhood Council",
+  "body": "NOTICE AND AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-09T16:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82116408490",
+   "service": "Zoom",
+   "meeting_id": "821 1640 8490",
+   "phone": "(877) 853-5257"
+  },
+  "url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201876_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201876_12092026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "speed bumps"
+    ],
+    "snippet": "\u2026Field Deputy. a. Survey closed - November 30, 2026. Next steps &results. b. Phase 3 Next Final Steps. i. Speed bumps on Lanai. - see map ii. Speed bumps on Hayvenhurst Drive between Lanai & Balina Drive, Safety signage \u201cSchool Zone\u201d signage iii. Status & locations of additional \u201cNo Access\u201d signs iv. East Encino - Addi\u2026"
    }
   ]
  },
@@ -1381,25 +1468,6 @@
     "snippet": "\u2026tober 14) d. Planning for Upcoming Meetings \u2014 January 13, 2027 Committee meeting, including the San Pedro Community Plan and Zoning Code Update (CF 26-1355); 2027 Joint PLU schedule and chair rotation; Regional Water Board and DTSC presentation options"
    }
   ]
- },
- {
-  "id": "nc-cveniceensncvenice3141201862_12092026pdf",
-  "agency": "Venice NC",
-  "body": "Administrative Committee Meeting (AdCom)",
-  "region": "City of Los Angeles",
-  "subregion": "Westside (City of LA)",
-  "start": "2026-12-09T18:00:00",
-  "location": "",
-  "online": {
-   "url": "https://us02web.zoom.us/j/82782143933",
-   "service": "Zoom",
-   "meeting_id": "827 8214 3933",
-   "phone": "(669) 900-6833"
-  },
-  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201862_12092026.pdf",
-  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201862_12092026.pdf",
-  "has_agenda": true,
-  "items": []
  },
  {
   "id": "nc-cveniceensncvenice3141201865_12092026pdf",
@@ -1485,6 +1553,54 @@
      "sb 684"
     ],
     "snippet": "8. Follow Up Discussion and Possible Action: 13750 Fenton \u2013 SHRA/SB 684/1123 to divide lot into 10 parcels with 1-SFD and 1-JADU per lot with a remainder parcel. Kambiz Eghball, CSE Management Group cameron@usgamesdist.com 310-709-4513 info@121designbuild.com 424-600-2100 http://planning.lacity.org/pdiscaseinfo/numeric\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-uysncensncvannuysnc808201879_12092026pdf",
+  "agency": "Van Nuys NC",
+  "body": "General Board Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-09T19:00:00",
+  "location": "6262 Van Nuys Blvd",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201879_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201879_12092026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "g line",
+     "light rail"
+    ],
+    "snippet": "5. Metro Project Updates a. Metro staff: Construction updates regarding the ESFV Light Rail Transit project \u2013 Raymond Acevedo AcevedoRa@metro.net b. Metro staff: Construction updates regarding construction in Van Nuys related to G Line Improvements \u2013 Jessica Legaspi LegaspiJ@metro.net 6. Budget Advocate Report (Pam Bin\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing",
+     "transit"
+    ],
+    "terms": [
+     "community plan",
+     "sepulveda transit corridor"
+    ],
+    "snippet": "11. PLUM Committee Report on current planning issues. a. Concerns related to Draft SE Valley Community Plan Update. b. Concerns related to Sepulveda Transit Corridor proposed options for location of Management and Storage Facility (MSF) and updates from Metro Page 4 of 6"
+   },
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "light rail"
+    ],
+    "snippet": "c. Input regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. d. Report from Nov. 17 Metro meeting regarding parking needs and the ESFV Light Rail Transit project."
    }
   ]
  },
@@ -1702,6 +1818,25 @@
     "snippet": "\u2026single- family dwelling with an attached 314 square-foot two-car carport, and a 489 square-foot attached Accessory Dwelling Unit (ADU), with decks, and retaining walls on an undeveloped lot totaling approximately 10,535 square feet in the Mulholland Scenic Corridor Specific Plan (Outer Corridor). The total proposed Re\u2026"
    }
   ]
+ },
+ {
+  "id": "nc-cveniceensncvenice3141201862_12092026pdf",
+  "agency": "Venice NC",
+  "body": "Administrative Committee Meeting (AdCom)",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-10T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82782143933",
+   "service": "Zoom",
+   "meeting_id": "827 8214 3933",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201862_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201862_12092026.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-cveniceensncvenice3141201829_12102026pdf",
