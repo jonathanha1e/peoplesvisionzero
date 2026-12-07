@@ -123,6 +123,22 @@ def _subject_start(subject: str) -> str | None:
         return None
 
 
+def _clerk_start(subject: str, text: str) -> str | None:
+    """City Clerk subjects: "New regular agenda: City Council meeting on December 9, 2026"."""
+    m = MONTH_RE.search(subject)
+    if not m:
+        return None
+    try:
+        d = datetime.strptime(" ".join(m.groups()), "%B %d %Y").date()
+    except ValueError:
+        return None
+    t = TIME_RE.search(text[:3000])
+    if t:
+        h = int(t.group(1)) % 12 + (12 if t.group(3).upper() == "P" else 0)
+        return f"{d.isoformat()}T{h:02d}:{t.group(2)}:00"
+    return d.isoformat()
+
+
 def _title(text: str, subject: str) -> str:
     lines = [l.strip() for l in text.splitlines()[:40] if 4 < len(l.strip()) < 120]
     for pat in (r"meeting|agenda|town hall", r"committee|board"):
@@ -159,8 +175,19 @@ def collect(data_dir: str) -> list[dict]:
     conn = imaplib.IMAP4_SSL(os.environ.get("NC_IMAP_HOST", "imap.gmail.com"), 993)
     # Strip spaces: Google shows app passwords as "abcd efgh ijkl mnop".
     conn.login(os.environ["NC_IMAP_USERNAME"].strip(), "".join(os.environ["NC_IMAP_APP_PASSWORD"].split()))
-    sender = os.environ.get("NC_SENDER_FILTER", "lacity.org").lower()
+    # LA City mail: ENS (NCs, boards) from lacity.org; City Clerk (Council, committees) from
+    # subscriptions.clerk.lacity.gov.
+    senders = [x.strip().lower() for x in os.environ.get("NC_SENDER_FILTER", "lacity.org,lacity.gov").split(",") if x.strip()]
     by_id = {m["id"]: m for m in stored}
+
+    # One-time: Clerk emails that arrived before we accepted lacity.gov were marked seen and
+    # dropped. Forget them so they're read again.
+    if "migrated:clerk-v1" not in seen:
+        for folder, prefix in (("INBOX", ""), ('"[Gmail]/Spam"', "spam:")):
+            if conn.select(folder, readonly=True)[0] == "OK":
+                _, d = conn.uid("search", None, '(FROM "clerk.lacity.gov")')
+                seen -= {prefix + x.decode() for x in d[0].split()}
+        seen.add("migrated:clerk-v1")
 
     # Read the inbox AND spam: city bulk mail often lands in Gmail's spam folder.
     # Seen-keys are "<uid>" for the inbox (as before) and "spam:<uid>" for spam.
@@ -184,7 +211,9 @@ def collect(data_dir: str) -> list[dict]:
         subject = " ".join(str(msg.get("Subject") or "").split())
         domain = (re.search(r"@([\w.-]+)", msg.get("From") or "") or [None, "?"])[1].lower()
         other = None
-        if sender not in (msg.get("From") or "").lower():
+        from_ = (msg.get("From") or "").lower()
+        clerk = "clerk.lacity.gov" in from_
+        if not any(x in from_ for x in senders):
             other = _inbox_source(msg.get("From") or "", subject)
             if not other:
                 print(f"   - ignored (from {domain}): {subject[:80]}")
@@ -236,10 +265,17 @@ def collect(data_dir: str) -> list[dict]:
                     text, links = pdf_to_text(data), pdf_links(data) + html_links(body_text)
             except Exception as e:
                 print(f"   ! NC PDF failed ({link}): {e}")
-                continue
+                if not clerk:
+                    continue
+                # The Clerk's agenda site blocks robots: still list the meeting, from the email.
+                from fetch import html_to_text
+                text, links = html_to_text(body_text), html_links(body_text)
+            if clerk:
+                print(f"   . clerk email: {subject[:70]} | links: {[l for l in links if 'unsubscribe' not in l.lower()][:4]}")
+                print("     " + " ".join(text.split())[:500])
             # Email didn't say who it's from? Look in the agenda's header; else label it a generic NC.
-            if not council and "lms.lacity.gov" in (msg.get("From") or "") + body_text:
-                council = _la_council_body(subject, text)
+            if clerk or (not council and "lms.lacity.gov" in (msg.get("From") or "") + body_text):
+                council = _la_council_body(subject, text) or council
             council = council or _council(text[:2500]) or {
                 "name": re.sub(r"(?i)^(ens|fw|fwd)\s*:\s*", "", subject).strip()[:80] or "Neighborhood Council",
                 "subregion": "Citywide"}
@@ -251,7 +287,7 @@ def collect(data_dir: str) -> list[dict]:
                 "body": _title(text, subject) if council.get("source") or not council.get("board") else council["name"],
                 "region": council.get("region", "City of Los Angeles"),
                 "subregion": council["subregion"],
-                "start": _subject_start(subject) or _meeting_start(text, received),
+                "start": _subject_start(subject) or _clerk_start(subject, text) or _meeting_start(text, received),
                 "location": find_in_person(text),
                 "online": find_online(text[:15000], links),
                 "url": page or "https://lacity.gov/government/subscribe-agendas",
