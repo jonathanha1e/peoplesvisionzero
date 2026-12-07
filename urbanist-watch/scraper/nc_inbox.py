@@ -182,12 +182,12 @@ def collect(data_dir: str) -> list[dict]:
 
     # One-time: Clerk emails that arrived before we accepted lacity.gov were marked seen and
     # dropped. Forget them so they're read again.
-    if "migrated:clerk-v1" not in seen:
+    if "migrated:clerk-v2" not in seen:
         for folder, prefix in (("INBOX", ""), ('"[Gmail]/Spam"', "spam:")):
             if conn.select(folder, readonly=True)[0] == "OK":
                 _, d = conn.uid("search", None, '(FROM "clerk.lacity.gov")')
                 seen -= {prefix + x.decode() for x in d[0].split()}
-        seen.add("migrated:clerk-v1")
+        seen.add("migrated:clerk-v2")
 
     # Read the inbox AND spam: city bulk mail often lands in Gmail's spam folder.
     # Seen-keys are "<uid>" for the inbox (as before) and "spam:<uid>" for spam.
@@ -270,9 +270,6 @@ def collect(data_dir: str) -> list[dict]:
                 # The Clerk's agenda site blocks robots: still list the meeting, from the email.
                 from fetch import html_to_text
                 text, links = html_to_text(body_text), html_links(body_text)
-            if clerk:
-                print(f"   . clerk email: {subject[:70]} | links: {[l for l in links if 'unsubscribe' not in l.lower()][:4]}")
-                print("     " + " ".join(text.split())[:500])
             # Email didn't say who it's from? Look in the agenda's header; else label it a generic NC.
             if clerk or (not council and "lms.lacity.gov" in (msg.get("From") or "") + body_text):
                 council = _la_council_body(subject, text) or council
@@ -295,6 +292,11 @@ def collect(data_dir: str) -> list[dict]:
                 "has_agenda": True,
                 "items": tag_blocks(split_blocks(text)),
             }
+            if clerk:
+                # The email only says the agenda is out; the agenda itself is on lms.lacity.gov, which
+                # blocks automated reading. List Council/committee meetings anyway, with the link.
+                by_id[mid].update(always=True, items=[], location=by_id[mid]["location"] or "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
+                                  note="The agenda is on the City Clerk's site. Open it to see what's on it.")
             print(f"   - agenda: {council['name']} | {by_id[mid]['start']} | "
                   f"{len(by_id[mid]['items'])} flagged items | {subject[:60]}")
     conn.logout()

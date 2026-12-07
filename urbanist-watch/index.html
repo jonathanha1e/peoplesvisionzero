@@ -14,7 +14,7 @@
   :root {
     --ink: #111111; --text: #444444; --muted: #6b6b6b; --line: #e8e8e8; --bg: #ffffff; --card: #fff;
     --accent: #F5C800; --accent-dk: #e0b600; --soft: #fff8d6; --red: #c0122f;
-    --font: "Comic Neue", "Comic Sans MS", "Comic Sans", cursive;
+    --font: "Comic Neue", "Comic Sans MS", "Comic Sans", "Chalkboard SE", "Chalkboard", sans-serif;
     --t-bike: #1f77b4; --t-safety: #c0122f; --t-transit: #2a9d55; --t-parking: #7a4fc9;
     --t-housing: #d9730d; --t-publicspace: #0f8b8d;
   }
@@ -69,7 +69,7 @@
     text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
 
   /* where picker */
-  .picker-btn { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 260px; max-width: 340px;
+  .picker-btn { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 270px; min-width: 0;
     border: 2px solid var(--ink); border-radius: 0; padding: 6px 10px; background: #fff; cursor: pointer; min-height: 38px; text-align: left; font-weight: 700; color: var(--ink); }
   .picker-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .picker-btn.on { background: var(--accent); }
@@ -103,7 +103,7 @@
   .picker-foot { padding: 8px 10px; border-top: 2px solid var(--ink); display: flex; flex-wrap: wrap; gap: 6px; justify-content: space-between; align-items: center; font-size: 13.5px; color: var(--muted); }
 
   /* address */
-  .addr { min-width: 280px; flex: 1; }
+  .addr { min-width: 240px; flex: 1; }
   .addr .box { display: flex; gap: 6px; }
   .addr input { flex: 1; min-width: 0; }
   .addr .btn-small { border-width: 2px; }
@@ -136,7 +136,9 @@
   .card h3 { margin: 2px 0 6px; font-size: 19px; line-height: 1.3; }
   .card h3 small { font-weight: 400; color: var(--muted); }
   .tag { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 3px; padding: 1px 6px; color: #fff; background: var(--c, #777); }
-  .place { background: var(--accent); color: var(--ink); border: 1.5px solid var(--ink); padding: 0 6px; }
+  .cardtop { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+  .cardtop .time { font-size: 16px; }
+  .place { display: inline-block; background: var(--accent); color: var(--ink); border: 2px solid var(--ink); padding: 3px 12px; font-size: 17px; font-weight: 700; line-height: 1.3; }
   .new { background: var(--accent); color: var(--ink); border: 1.5px solid var(--ink); padding: 0 6px; }
   .items { list-style: none; padding: 0; margin: 10px 0 8px; display: grid; gap: 8px; }
   .items li { padding: 2px 0; font-size: 15px; color: var(--text); }
@@ -234,7 +236,28 @@
     .cal .cell { min-height: 64px; }
     .cal .ev { font-size: 0; height: 6px; padding: 0; border-left-width: 0; background: var(--c); }
     #map { height: 420px; }
+    header { padding: 12px 16px; }
+    header .brand { gap: 10px; }
+    header p { font-size: 14.5px; margin-top: 6px; }
+    .hbtns { width: 100%; flex-wrap: nowrap; }
+    .hbtns .btn { flex: 1; justify-content: center; text-align: center; padding: 8px 6px; font-size: 14.5px; }
+    .controls { padding: 10px 16px; }
+    .controls .row + .row { margin-top: 8px; }
+    .controls:not(.open) .mf { display: none; }
+    .controls:not(.open) .row:has(#view) { align-items: flex-end; flex-wrap: nowrap; }
+    .controls.open .mfbtn { flex: 1 1 100%; }
+    .controls .row:has(#view) .field:has(#view) { flex: 1 1 auto; }
+    #view { display: flex; width: 100%; }
+    #view button, #when button { flex: 1; padding: 6px 6px; font-size: 14px; }
+    #when { display: flex; width: 100%; }
+    .mfbtn { display: inline-block !important; white-space: nowrap; min-height: 38px; border-width: 2px; }
+    .reset { margin-left: 0; }
+    main.wrap { padding-left: 14px; padding-right: 14px; }
+    .card { padding: 12px 13px; }
+    .card h3 { font-size: 17.5px; }
+    .place { font-size: 16px; }
   }
+  .mfbtn { display: none; }
 </style>
 </head>
 <body>
@@ -272,7 +295,7 @@
           <div class="picker-foot"><span id="pickerCount"></span><span><button class="btn btn-small" id="pickerAll">Select all</button> <button class="btn btn-small" id="pickerClear">Select none</button> <button class="btn btn-small btn-dark" id="pickerDone">Done</button></span></div>
         </div>
       </div>
-      <div class="field">
+      <div class="field mf">
         <span class="lbl">When</span>
         <div class="seg" id="when">
           <button data-v="7">Next 7 days</button>
@@ -283,7 +306,7 @@
       </div>
     </div>
     <div class="row">
-      <div class="field" style="flex:1">
+      <div class="field mf" style="flex:1">
         <label for="q">Search</label>
         <input id="q" type="search" placeholder="Street, project, keyword…">
       </div>
@@ -295,8 +318,9 @@
           <button data-v="map">Map</button>
         </div>
       </div>
+      <button type="button" class="btn btn-small mfbtn" id="mfBtn" aria-expanded="false">⚙ More filters</button>
     </div>
-    <div class="row">
+    <div class="row mf">
       <span class="lbl">Topics</span>
       <div class="chips" id="topics"></div>
       <span class="quick"><button type="button" class="linkbtn" id="topicsAll">Select all</button><button type="button" class="linkbtn" id="topicsNone">Select none</button></span>
@@ -454,6 +478,17 @@ function pickerLabel() {
   return parts.length <= 2 ? parts.join(" + ") : `${parts[0]} + ${parts.length - 1} more`;
 }
 
+function setupMoreFilters() {
+  const b = $("#mfBtn"), c = document.querySelector(".controls");
+  const label = () => {
+    const n = (state.when !== "all" ? 1 : 0) + (state.q ? 1 : 0) + (allTopicsOn() ? 0 : 1);
+    b.textContent = (c.classList.contains("open") ? "▴ Fewer filters" : "⚙ More filters") + (n ? ` (${n})` : "");
+  };
+  b.onclick = () => { c.classList.toggle("open"); b.setAttribute("aria-expanded", c.classList.contains("open")); label(); };
+  return label;
+}
+let mfLabel = () => {};
+
 function setupPicker() {
   const btn = $("#pickerBtn"), panel = $("#picker");
   const open = (v) => { panel.hidden = !v; btn.setAttribute("aria-expanded", v); if (v) { renderTree(); $("#pickerQ").focus(); } };
@@ -529,7 +564,7 @@ function showReps(label, lon, lat) {
   if (isLA) {
     sel.add(LA_CITY_LEAF);
     items.push(`<li><span class="k">City</span>City of Los Angeles</li>`);
-    if (h.nc) { sel.add(h.nc.name); items.push(`<li><span class="k">Neighborhood Council</span>${esc(h.nc.name)}${h.nc.web ? ` · <a href="${esc(h.nc.web)}" target="_blank" rel="noopener">website ↗</a>` : ""}</li>`); }
+    if (h.nc) { sel.add(h.nc.name); state.home.nc = { name: h.nc.name, subregion: h.nc.subregion }; items.push(`<li><span class="k">Neighborhood Council</span>${esc(h.nc.name)}${h.nc.web ? ` · <a href="${esc(h.nc.web)}" target="_blank" rel="noopener">website ↗</a>` : ""}</li>`); }
     if (h.cd) items.push(`<li><span class="k">City Council</span>District ${h.cd.district}${h.cd.member ? ` · ${esc(h.cd.member)}` : ""}</li>`);
   } else if (h.city && h.city.name !== "Unincorporated LA County") {
     const tracked = TRACKED().has(h.city.name);
@@ -675,11 +710,25 @@ function buildControls() {
 }
 function setView(v) { state.view = v; $("#view").sync(); render(); }
 
+/* LA has 7 Area Planning Commissions. With an address entered, show only the one for that address. */
+const SOUTH_VALLEY_NCS = new Set(["Canoga Park NC", "Encino Neighborhood Council", "Greater Toluca Lake NC", "Greater Valley Glen Council",
+  "Lake Balboa Neighborhood Council", "NoHo Neighborhood Council", "North Hollywood Northeast Neighborhood Council",
+  "North Hollywood West Neighborhood Council", "Reseda NC", "Sherman Oaks NC", "Studio City NC", "Tarzana NC", "Valley Village NC",
+  "Van Nuys NC", "West Hills Neighborhood Councils", "Winnetka NC", "Woodland Hills-Warner Center Neighborhood Council"]);
+function apcMatches(m) {
+  const nc = state.home?.nc;
+  if (!nc || !/Area Planning Commission/i.test(m.body || "")) return true;
+  if (m.subregion !== nc.subregion) return false;
+  if (nc.subregion !== "San Fernando Valley") return true;
+  return /South Valley/i.test(m.body) === SOUTH_VALLEY_NCS.has(nc.name);
+}
+
 function filtered({ ignoreWhen = false, ignorePlace = false } = {}) {
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const q = state.q.toLowerCase();
   return DATA.meetings.filter((m) => {
     if (!ignorePlace && state.places.size && !state.places.has(leafOf(m))) return false;
+    if (!ignorePlace && !apcMatches(m)) return false;
     if (!allTopicsOn() && !m.topics.some((t) => state.topics.has(t))) return false;
     if (q) {
       const hay = [m.agency, m.body, m.location, m.subregion, ...m.items.map((i) => i.snippet)].join(" ").toLowerCase();
@@ -783,11 +832,10 @@ function card(m) {
       <span class="itags">${it.topics.map((t) => `<span class="tag" style="--c:${TOPIC_COLORS[t]}">${esc(SHORT[t] || t)}</span>`).join("")}</span>${highlight(it.snippet, it.terms)}
       ${it.url && it.url !== m.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">details ↗</a>` : ""}</li>`;
   return `<article class="card">
-    <div class="meta"><span class="time">${esc(time)}</span>
-      <span class="tag place">${esc(m.subregion === "by council" ? m.agency : m.subregion)}</span>
-      ${whereHtml(m)}</div>
+    <div class="cardtop"><span class="place">📍 ${esc(m.subregion === "by council" ? m.agency : m.subregion === "Citywide" && m.region === LA_CITY ? "City of LA (citywide)" : m.subregion)}</span><span class="time">${esc(time)}</span></div>
     <h3>${esc(m.body)} <small>· ${esc(m.agency)}</small></h3>
-    ${m.pending ? `<p class="pending">🕒 Agenda not posted yet — agencies usually post 3–10 days before. We'll flag it here if it covers street safety, transit, parking or housing.</p>` : `<ul class="items">${items.map(li).join("")}</ul>`}
+    <div class="meta">${whereHtml(m)}</div>
+    ${m.note && !items.length ? `<p class="pending">📄 ${esc(m.note)}</p>` : m.pending ? `<p class="pending">🕒 Agenda not posted yet — agencies usually post 3–10 days before. We'll flag it here if it covers street safety, transit, parking or housing.</p>` : `<ul class="items">${items.map(li).join("")}</ul>`}
     ${items.length > shown ? `<button class="more" data-more>Show ${items.length - shown} more item${items.length - shown > 1 ? "s" : ""}</button>` : ""}
     <div class="actions">
       <a class="btn btn-small" href="${esc(m.url)}" target="_blank" rel="noopener">Read agenda ↗</a>
@@ -955,7 +1003,8 @@ function renderMap(list) {
 function render() {
   writeHash();
   if (EPREFS && !$("#subForm").dataset.touched) renderPrefs();
-  $("#pickerLabel").textContent = pickerLabel();
+  mfLabel();
+  $("#pickerLabel").textContent = pickerLabel(); $("#pickerBtn").title = selectionParts().join(", ") || "All of LA County";
   $("#pickerBtn").classList.toggle("on", state.places.size > 0);
   const out = $("#out");
   let list;
@@ -1120,7 +1169,7 @@ Promise.all([
   fetch("scraper/email_prefs.json").then((r) => r.json()).catch(() => null),
 ]).then(([d, g, p]) => {
   DATA = d; GEO = g; EPREFS = p;
-  buildTree(); buildControls(); setupPicker(); footer(); renderPrefs();
+  buildTree(); buildControls(); setupPicker(); mfLabel = setupMoreFilters(); footer(); renderPrefs();
   if (GEO) setupAddress(); else $("#addr").closest(".field").hidden = true;
   render();
 }).catch(() => { $("#summary").textContent = "Couldn't load meetings right now. Please refresh in a minute."; });

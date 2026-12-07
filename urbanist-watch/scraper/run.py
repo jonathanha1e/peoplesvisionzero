@@ -242,7 +242,7 @@ def main():
                 if not nc_inbox.enabled():
                     return [], {**base, "ok": None, "note": "not set up yet"}
                 prefix = "nc-" if src["platform"] == "nc_inbox" else src["id"] + "-"
-                found = [m for m in inbox_meetings() if m["id"].startswith(prefix) and m["items"]
+                found = [m for m in inbox_meetings() if m["id"].startswith(prefix) and (m["items"] or m.get("always"))
                          and start.isoformat() <= (m["start"] or "")[:10] <= end.isoformat()]
                 checked = len(found)
             else:
