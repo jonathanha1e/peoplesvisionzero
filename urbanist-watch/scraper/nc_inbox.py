@@ -123,6 +123,34 @@ def _subject_start(subject: str) -> str | None:
         return None
 
 
+CLERK_PDF = "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/{year}/{slug}-v{n}.pdf"
+
+
+def _clerk_pdf(page: str | None) -> tuple[str, bytes] | None:
+    """The latest agenda PDF for a City Clerk meeting, or None.
+
+    The Clerk's emails link to lms.lacity.gov/meetings/<slug>. That site blocks robots, but the
+    agenda PDFs themselves are public files on the Clerk's CloudFront file server, at
+    .../agendas/<year>/<slug>-v<n>.pdf (v1 = first agenda, v2 = first revision ...).
+    Missing versions return 403, so step up from v1 and keep the last one that exists.
+    """
+    import requests
+    m = re.search(r"lms\.lacity\.gov/meetings/((\d{4})-\d\d-\d\d-[\w-]+)", page or "")
+    if not m:
+        return None
+    best = None
+    for n in range(1, 15):
+        url = CLERK_PDF.format(year=m[2], slug=m[1], n=n)
+        try:
+            r = requests.get(url, timeout=60, headers={"User-Agent": "UrbanistWatch/1.0 (+https://peoplesvisionzero.org)"})
+        except requests.RequestException:
+            break
+        if r.status_code != 200 or not r.content.startswith(b"%PDF"):
+            break
+        best = (url, r.content)
+    return best
+
+
 def _clerk_start(subject: str, text: str) -> str | None:
     """City Clerk subjects: "New regular agenda: City Council meeting on December 9, 2026"."""
     m = MONTH_RE.search(subject)
@@ -184,13 +212,14 @@ def collect(data_dir: str) -> list[dict]:
 
     # One-time: Clerk emails that arrived before we accepted lacity.gov were marked seen and
     # dropped. Forget them so they're read again.
-    if "migrated:clerk-v3" not in seen:
+    if "migrated:clerk-v4" not in seen:  # v4: re-read them to fetch their agenda PDFs
         by_id = {k: m for k, m in by_id.items() if "lms.lacity.gov/meetings/" not in (m.get("url") or "")}
         for folder, prefix in (("INBOX", ""), ('"[Gmail]/Spam"', "spam:")):
             if conn.select(folder, readonly=True)[0] == "OK":
                 _, d = conn.uid("search", None, '(FROM "clerk.lacity.gov")')
                 seen -= {prefix + x.decode() for x in d[0].split()}
         seen.add("migrated:clerk-v3")
+        seen.add("migrated:clerk-v4")
 
     # Read the inbox AND spam: city bulk mail often lands in Gmail's spam folder.
     # Seen-keys are "<uid>" for the inbox (as before) and "spam:<uid>" for spam.
@@ -260,8 +289,11 @@ def collect(data_dir: str) -> list[dict]:
         else:
             pdfs = [(link, blob, link) for link, blob in pdfs]
         for link, blob, page in pdfs:
+            clerk_pdf = None
             try:
-                if link == "__body__":
+                if link == "__body__" and clerk and (clerk_pdf := _clerk_pdf(page)):
+                    text, links = pdf_to_text(clerk_pdf[1]), pdf_links(clerk_pdf[1]) + html_links(body_text)
+                elif link == "__body__":
                     text, links = blob.decode("utf-8"), html_links(body_text)
                 else:
                     data = blob if blob is not None else get(link).content
@@ -287,7 +319,8 @@ def collect(data_dir: str) -> list[dict]:
                 "body": _title(text, subject) if council.get("source") or not council.get("board") else council["name"],
                 "region": council.get("region", "City of Los Angeles"),
                 "subregion": council["subregion"],
-                "start": _subject_start(subject) or _clerk_start(subject, text) or _meeting_start(text, received),
+                "start": _subject_start(subject) or (_clerk_start(subject, html.unescape(re.sub(r"<[^>]+>", " ", body_text))) if clerk else None)
+                         or _meeting_start(text, received),
                 "location": find_in_person(text),
                 "online": find_online(text[:15000], links),
                 "url": page or "https://lacity.gov/government/subscribe-agendas",
@@ -296,10 +329,13 @@ def collect(data_dir: str) -> list[dict]:
                 "items": tag_blocks(split_blocks(text)),
             }
             if clerk:
-                # The email only says the agenda is out; the agenda itself is on lms.lacity.gov, which
-                # blocks automated reading. List Council/committee meetings anyway, with the link.
-                by_id[mid].update(always=True, items=[], location=by_id[mid]["location"] or "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
-                                  note="The agenda is on the City Clerk's site. Open it to see what's on it.")
+                by_id[mid]["location"] = by_id[mid]["location"] or "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles"
+                if clerk_pdf:
+                    by_id[mid]["agenda_url"] = clerk_pdf[0]
+                else:
+                    # No agenda PDF found: still list the Council/committee meeting, with the link.
+                    by_id[mid].update(always=True, items=[],
+                                      note="The agenda is on the City Clerk's site. Open it to see what's on it.")
             heard[council["name"]] = max(heard.get(council["name"], ""), received)
             print(f"   - agenda: {council['name']} | {by_id[mid]['start']} | "
                   f"{len(by_id[mid]['items'])} flagged items | {subject[:60]}")
