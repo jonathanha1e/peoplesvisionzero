@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261206T212504Z
+DTSTAMP:20261207T020306Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -47,6 +47,42 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/92827811179 · Meeting
 LOCATION:419 N. Larchmont Blvd.\, #331\, Los Angeles\, CA 90004 / https://
  us02web.zoom.us/j/92827811179
 URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
+ 6.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-hireensncgwilshire1024201886_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261207T020306Z
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+DTEND;TZID=America/Los_Angeles:20261209T203000
+SUMMARY:Greater Wilshire NC: Patricia Carroll General Board Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/96677001434 · Call in
+  (877) 853-5257\n\nTopics: Bike lanes & cycling\, Parking\, Parklets\, ou
+ tdoor dining & public space\, Street safety & redesign\, Transit & bus la
+ nes\n\n• 4. Possible Motion to approve up to $800 from the election adv
+ ertising line of the amended 2026-27 budget for election advertising\, in
+ cluding bus bench/bus stop advertising\, printing (flyers/postcards\, doo
+ r hangers) and digital (news/social)\n\n• …recommending that LADOT re
+ view the turn restrictions at 6th St. and Highland Ave. installed during 
+ Metro D Line construction and replace them with permanent safety measures
+ \, such as restoring the original peak-hour left-turn restrictions\, dedi
+ cated left-turn signal phasing\, signal timing adjustments and clearer si
+ gnag…\n\n• F. Shared Scooter and E-Bike Data for the GWNC Area (CF 17
+ -1125 and 26-0431). Possible Motion: The GWNC Board will send a letter to
+  CD13 Councilmember Hugo Soto-Martinez and CD5 Councilmember Katy Yarosla
+ vsky\, with copies to LADOT\, CD2 Councilmember Adrin Nazarian and Daniel
+  Lopez of his office\, requesting that LADOT p…\n\n• …ngineering ev
+ aluation of the Gower/Beverly intersection\, including the westbound left
+ -turn sightlines and red-curb daylighting consistent with AB 413\; and (d
+ ) a speed and volume survey at Beverly and Larchmont\, and that LADOT inc
+ lude Beverly Blvd. at Larchmont Blvd. among the locations considered when
+  Speed Safety Syst…\n\n• …tees to build support for the Board's let
+ ters on cosmetic pesticide use and on compost and mulch for City street t
+ rees.\n\nAgenda: http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024
+ 201886_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:325 N. Larchmont Blvd #196 / https://us02web.zoom.us/j/9667700143
+ 4
+URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201886_1209202
  6.pdf
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:elmonte-1434@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T212504Z
+DTSTAMP:20261207T020306Z
 DTSTART;TZID=America/Los_Angeles:20261110T190000
 DTEND;TZID=America/Los_Angeles:20261110T210000
 SUMMARY:El Monte: Planning Commission
@@ -68,7 +68,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1438@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T212504Z
+DTSTAMP:20261207T020306Z
 DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:El Monte: City Council Regular Meeting for November 18\, 2026
@@ -108,7 +108,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1443@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T212504Z
+DTSTAMP:20261207T020306Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:El Monte: Zoning Review Committee
@@ -154,7 +154,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1442@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261206T212504Z
+DTSTAMP:20261207T020306Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:El Monte: Planning Commission
@@ -173,5 +173,33 @@ DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
  ch
 LOCATION:
 URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1442
+END:VEVENT
+BEGIN:VEVENT
+UID:elmonte-1445@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261207T020306Z
+DTSTART;TZID=America/Los_Angeles:20261209T180000
+DTEND;TZID=America/Los_Angeles:20261209T200000
+SUMMARY:El Monte: City Council Regular Meeting for December 9\, 2026
+DESCRIPTION:Join on Zoom: https://zoom.us/j/89596408208 · Meeting ID 895 
+ 9640 8208 · Passcode 902762 · Call in (669) 444-9171\n\nTopics: Bike la
+ nes & cycling\, Street safety & redesign\, Transit & bus lanes\n\n• …
+ ide free used bicyles to residents in Pasadena\, Pomona and El Monte. If 
+ you are interested in receiving a bicycle please complete the form at bit
+ .ly/DOadoptabike. Bikes will be distributed on a first-come\, first-serve
+ d basis. Priorty will be given to low-income individuals and families. Fo
+ r more information about the M…\n\n• …143009 TIRES FOR PD VEH. N $2
+ \,141.97 46345 46324 D760B 516 MIOVISION TECHNOLOGIES US\, LLC. 117677 11
+ 43089 TRAFFIC SAFETY CAMERAS AND RELATED SVCS/SUBSCPN N $20\,911.00 46351
+  46266 D760C 541 KEVIN'S SMOG INC. 172085 1143082 PW81 - SMOG CHECK FOR P
+ W VEH. N $120.00 46351 46310 D760C 560 JOHNNY CHAU INV-00004918 1143081 B
+ ON…\n\n• …EST- N $162.00 46345 46326 D760B 14601 TOLAR MANUFACTURIN
+ G CO.\, INC. 16488 1142912 ENGRAVE NAME PLATE FOR BUS STOP - TRANSP DIV. 
+ N $264.22 46338 46302 D760A 14617 NAKAMURA 11.20-24.26 1142981 REIMB - HO
+ TEL - CNOA 2026 TRAINING INST. - SD N $966.04 46345 46336 D760B 14686 LEW
+ IS ENGRAVING INC. 41428 1142973 POCKET BADGE/…\n\nAgenda: https://elmon
+ teca.gov/AgendaCenter/ViewFile/Agenda/_12092026-1445\nMore: https://peopl
+ esvisionzero.org/urbanist-watch
+LOCATION:2026 11333 Valley Boulevard / https://zoom.us/j/89596408208
+URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12092026-1445
 END:VEVENT
 END:VCALENDAR
