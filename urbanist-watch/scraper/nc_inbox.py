@@ -68,7 +68,7 @@ def _council(text: str) -> dict | None:
     low = " ".join(text.lower().split())
     for c in _BY_LEN:
         core = re.sub(r"\b(nc|neighborhood councils?|council)\b", "", c["name"], flags=re.I).strip().lower()
-        if c["name"].lower() in low or (len(core) > 4 and core in low):
+        if c["name"].lower() in low or (len(core) > 4 and core in low) or any(x.lower() in low for x in c.get("aliases", [])):
             return c
     return None
 

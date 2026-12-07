@@ -2,7 +2,10 @@
  "bpw_agendas": {
   "name": "Board of Public Works Commissioners",
   "subregion": "Citywide",
-  "board": true
+  "board": true,
+  "aliases": [
+   "Board of Public Works"
+  ]
  },
  "bpw_3530": {
   "name": "Community Forest Advisory Committee",
