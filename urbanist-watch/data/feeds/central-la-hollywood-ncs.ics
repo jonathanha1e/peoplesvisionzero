@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T020306Z
+DTSTAMP:20261207T021315Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201871_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T020306Z
+DTSTAMP:20261207T021315Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -76,7 +76,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201873_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T020306Z
+DTSTAMP:20261207T021315Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -100,7 +100,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-pico_ncensncpico_nc781201885_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T020306Z
+DTSTAMP:20261207T021315Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:P.I.C.O. NC: Sustainability\, Transportation and Mobility Committe
@@ -123,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201886_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T020306Z
+DTSTAMP:20261207T021315Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Greater Wilshire NC: Patricia Carroll General Board Meeting Agenda
