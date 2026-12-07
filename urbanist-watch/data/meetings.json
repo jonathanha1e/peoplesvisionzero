@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T09:46:44+00:00",
+ "generated_at": "2026-12-07T18:43:26+00:00",
  "window": {
   "start": "2026-11-07",
   "end": "2027-04-06"
@@ -351,7 +351,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 37,
+   "checked": 38,
    "flagged": 6
   },
   {
@@ -609,7 +609,7 @@
    "subregion": "Temple City",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 9,
    "flagged": 3
   },
   {
@@ -699,8 +699,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 32,
-   "flagged": 28
+   "checked": 33,
+   "flagged": 33
   },
   {
    "name": "West Hollywood",
@@ -5611,66 +5611,6 @@
    "first_seen": "2026-12-01T19:49:25+00:00"
   },
   {
-   "id": "azusa-event_id1343",
-   "body": "City Council Meeting",
-   "start": "2026-12-04T09:29:00",
-   "location": "213 E. Foothill Blvd.",
-   "online": {
-    "url": "https://teams.microsoft.com/meet/236336485184577?p=HfDIQGfOJ8K7WqrNcB",
-    "service": "Teams",
-    "meeting_id": "254 51 2646"
-   },
-   "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343",
-   "agenda_url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezone",
-      "zone change"
-     ],
-     "snippet": "5. CONSIDERATION OF SECOND READING AND ADOPTION OF AN ORDINANCE ADOPTING ZONE CHANGE NO. Z-2025-01 TO REZONE THE PROPERTY AT 1035 EAST MAUNA LOA AVENUE (APN 8628-004-900) FROM INSTITUTIONAL/SCHOOL TO NEIGHBORHOOD GENERAL 3 – MEDIUM DENSITY (NG3-MED)",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezone",
-      "zone change"
-     ],
-     "snippet": "RECOMMENDED ACTION: Conduct the second reading by title only and adopt Ordinance No. 2026 –08 a Zone Change No. Z-2025-01 to rezone the respective area from Institutional/School (INS) to Neighborhood General 3-Medium Density (NG3-Med) Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343"
-    },
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "street closure"
-     ],
-     "snippet": "RECOMMENDED ACTION: Authorize and adopt Resolution No. 2026 – C78 to allow for the temporary street closure and use of the public right-of way on Azusa Avenue between 5th Street and Foothill Boulevard for the Azusa Night Market series. Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A E.6 - St…",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343"
-    }
-   ],
-   "pending": false,
-   "agency": "Azusa",
-   "region": "San Gabriel Valley",
-   "subregion": "Azusa",
-   "topics": [
-    "housing",
-    "publicspace"
-   ],
-   "first_seen": "2026-12-04T01:58:23+00:00"
-  },
-  {
    "id": "burbank-event_id9575",
    "body": "City Council Meeting - Joint with the Housing Authority - AMENDED",
    "start": "2026-12-04T15:03:00",
@@ -5846,6 +5786,66 @@
     "safety"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "azusa-event_id1343",
+   "body": "City Council Meeting",
+   "start": "2026-12-07T09:44:00",
+   "location": "729 N. Azusa Ave",
+   "online": {
+    "url": "https://teams.microsoft.com/meet/236336485184577?p=HfDIQGfOJ8K7WqrNcB",
+    "service": "Teams",
+    "meeting_id": "254 51 2646"
+   },
+   "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343",
+   "agenda_url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezone",
+      "zone change"
+     ],
+     "snippet": "5. CONSIDERATION OF SECOND READING AND ADOPTION OF AN ORDINANCE ADOPTING ZONE CHANGE NO. Z-2025-01 TO REZONE THE PROPERTY AT 1035 EAST MAUNA LOA AVENUE (APN 8628-004-900) FROM INSTITUTIONAL/SCHOOL TO NEIGHBORHOOD GENERAL 3 – MEDIUM DENSITY (NG3-MED)",
+     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezone",
+      "zone change"
+     ],
+     "snippet": "RECOMMENDED ACTION: Conduct the second reading by title only and adopt Ordinance No. 2026 –08 a Zone Change No. Z-2025-01 to rezone the respective area from Institutional/School (INS) to Neighborhood General 3-Medium Density (NG3-Med) Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A",
+     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "street closure"
+     ],
+     "snippet": "RECOMMENDED ACTION: Authorize and adopt Resolution No. 2026 – C78 to allow for the temporary street closure and use of the public right-of way on Azusa Avenue between 5th Street and Foothill Boulevard for the Azusa Night Market series. Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A E.6 - St…",
+     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343"
+    }
+   ],
+   "pending": false,
+   "agency": "Azusa",
+   "region": "San Gabriel Valley",
+   "subregion": "Azusa",
+   "topics": [
+    "housing",
+    "publicspace"
+   ],
+   "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
    "id": "nc-bpwagendasbpwagendas86201800_12072026pdf",
@@ -6312,12 +6312,202 @@
    "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
    "online": null,
    "url": "https://lms.lacity.gov/meetings/2026-12-08-council",
-   "agenda_url": "https://lms.lacity.gov/meetings/2026-12-08-council",
+   "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
    "has_agenda": true,
-   "items": [],
-   "always": true,
-   "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
-   "topics": [],
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "…TATION COMMITTEE REPORT, RESOLUTION, AND CATEGORICAL EXEMPTION relative to the establishment of Overnight Parking District (OPD) No. 568 in the Oxford Square area in Council District Ten (CD 10). Recommendation(s) for Council action:"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bikeway"
+     ],
+     "snippet": "…· CF 26-1663 Citywide TRANSPORTATION COMMITTEE REPORT relative to implementation of a Class IV Separated Bikeway along Adams Boulevard in connection with the Adams Boulevard Safety Project. Recommendations for Council action, pursuant to Motion (Hutt - McOsker):"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bicyclists",
+      "bike lane",
+      "bikeway"
+     ],
+     "snippet": "…istance of the Bureau of Engineering and the Bureau of Street Services, to implement a Class IV Separated Bikeway along Adams Blvd between Fairfax Avenue and Crenshaw Boulevard by switching the parking lane and the bike lane to protect bicyclists with a row of parked cars and other appropriate barriers."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "active transportation"
+     ],
+     "snippet": "…Ventura Boulevard to Moorpark Street including new crossings, traffic signal modifications, striping, and active transportation; and, the last being the LARiverWay Segment 8 pathway east of Whitsett Avenue."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "safety improvements"
+     ],
+     "snippet": "…with design questions for nearby intersections, including evaluating them for Left Turn phasing and other safety improvements, and all associated striping."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "active transportation",
+      "traffic safety"
+     ],
+     "snippet": "…crossing and connectivity of the LARiverWay as well as the safety and connectivity of Whitsett Avenue for active transportation and for general traffic safety. The contribution of funds from the Harvard-Westlake School supporting the BOE's work on these additional scope elements of the LARiverWay Segment 8 Project does…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "supportive housing"
+     ],
+     "snippet": "…mily conduit revenue bonds, and related actions for the Adda and Paul Safran Senior Housing Apartments, a supportive housing project. Recommendations for Council action, SUBJECT TO THE APPROVAL OF THE MAYOR:"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "multifamily housing"
+     ],
+     "snippet": "1. NOTE and FILE the Housing Department (LAHD) report dated November 5, 2026, attached to the Council file, relative to the issuance of tax-exempt multifamily housing conduit revenue note for the Adda and Paul Safran Senior Housing Apartments (Project)."
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "multifamily housing"
+     ],
+     "snippet": "3. ADOPT the RESOLUTION, provided as Attachment B to the LAHD report, authorizing the issuance of up to $11,189,000 in a tax-exempt multifamily housing conduit revenue note and of up to $8,000,000 in a taxable multifamily housing conduit revenue bond for the Project."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "…tive to updates to the Access Request Prioritization (ARP) Matrix and the Bureau of Street Services (BSS) Sidewalk Maintenance Proposed Prioritization Matrix. Recommendation(s) for Council action:"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "1. APPROVE the Sidewalk Repair Program ARP Prioritization Matrix as detailed in Table 1 of the joint Bureau of Engineering (BOE) and BSS report dated November 5, 2026, attached to the Council file, and BSS Sidewalk Maintenance Proposed Prioritization Matrix in Table 2 of said joint report."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "3. INSTRUCT the BOE to report with a comprehensive list of outstanding Sidewalk Repair Program Access Requests, prioritized in accordance with the updated ARP Matrix and an implementation schedule identifying which requests can be completed within existing funding allocations."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "4. INSTRUCT the BSS to report with a comprehensive list of sidewalk maintenance locations eligible under the proposed BSS Sidewalk Maintenance Prioritization Matrix, including a prioritized list of locations based on the proposed criteria."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "5. INSTRUCT the BSS to report on the performance and measurable outcomes of the Sidewalk Maintenance Program, including: a. The number of sidewalk locations addressed and completed. b. The total expenditures and average cost per location. c. The average time required to complete repairs. d. An assessment of the program…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "safety improvements",
+      "speed tables"
+     ],
+     "snippet": "…t Item 25 · CF 26-0011-S29 CD 15 MOTION (McOSKER - HERNANDEZ) relative to funding for the installation of speed tables and other street safety improvements on Paseo Del Mar, West of Gaffey in Council District 15. Recommendation(s) for Council action, SUBJECT TO THE APPROVAL OF THE MAYOR:"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "safety improvements",
+      "speed tables"
+     ],
+     "snippet": "…pt. 50 to a new Account in the Department of Transportation Trust Fund No. 840/94 entitled “Paseo Del Mar Speed Tables & Safety Improvements”, Account No. TBD for the installation of speed tables and other street safety improvements on Paseo Del Mar, West of Gaffey in Council District 15."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "safety improvements",
+      "speed tables"
+     ],
+     "snippet": "…Fund No. 100/94, Account No. 001090 (Salaries, Overtime), for labor costs related to the installation of speed tables and other street safety improvements on Paseo Del Mar, West of Gaffey in Council District 15."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic safety"
+     ],
+     "snippet": "…r (FY) 2026-27 Selective Traffic Enforcement Program (STEP) Grant from the State of California, Office of Traffic Safety (OTS). Recommendations for Council action, SUBJECT TO THE APPROVAL OF THE MAYOR:"
+    }
+   ],
+   "topics": [
+    "bike",
+    "housing",
+    "parking",
+    "safety"
+   ],
    "first_seen": "2026-12-07T02:14:20+00:00"
   },
   {
@@ -6383,15 +6573,30 @@
    "region": "City of Los Angeles",
    "subregion": "Citywide",
    "start": "2026-12-08T13:00:00",
-   "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
+   "location": "4952 Columbus Avenue.",
    "online": null,
    "url": "https://lms.lacity.gov/meetings/2026-12-08-public-works-2",
-   "agenda_url": "https://lms.lacity.gov/meetings/2026-12-08-public-works-2",
+   "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-public-works-2-v1.pdf",
    "has_agenda": true,
-   "items": [],
-   "always": true,
-   "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
-   "topics": [],
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "g line",
+      "pedestrian",
+      "sidewalks"
+     ],
+     "snippet": "…CD 2 Motion (Nazarian – Jurado) relative to assessing and developing a plan for the North Hollywood B and G line station and the Universal City Metro Station and their surrounding sidewalks, streets, and pedestrian gathering areas to identify locations vulnerable to vehicle intrusion and opportunities for enhanced phys…"
+    }
+   ],
+   "topics": [
+    "safety",
+    "transit"
+   ],
    "first_seen": "2026-12-07T02:14:20+00:00"
   },
   {
@@ -6472,15 +6677,82 @@
    "region": "City of Los Angeles",
    "subregion": "Citywide",
    "start": "2026-12-08T14:00:00",
-   "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
+   "location": "23717 West Victory Boulevard.",
    "online": null,
    "url": "https://lms.lacity.gov/meetings/2026-12-08-planning-and-land-use-management",
-   "agenda_url": "https://lms.lacity.gov/meetings/2026-12-08-planning-and-land-use-management",
+   "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
    "has_agenda": true,
-   "items": [],
-   "always": true,
-   "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
-   "topics": [],
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "community plan",
+      "zone change"
+     ],
+     "snippet": "…uses on all light industrial, industrial, and hybrid industrial zoned properties within the Boyle Heights Community Plan area; and adoption of ICO and Urgency findings. (This item is referred to the Ad Hoc Committee for Boyle Heights Fire Recovery and Planning and Land Use Management Committee.) Fiscal impact statement…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "parking"
+     ],
+     "terms": [
+      "community plan",
+      "parking spaces",
+      "zone change"
+     ],
+     "snippet": "…-0775 CD 15 Department of City Planning reports, City Attorney report, Addendum to the Harbor Los Angeles Community Plans Update (Harbor LA Plans) Environmental Impact Report, modified Mitigation and Monitoring Program, Resolution and Alcohol Permission Area Maps, and draft Zone Change Ordinance, and draft Ordinance am…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zone change"
+     ],
+     "snippet": "…ndings; report from the North Valley Area Planning Commission; and draft Ordinance effectuating a Vesting Zone Change from the RA-1 Zone to the (T)(Q)RD3-1 Zone across the entire property; for the property located at 9236 North Burnet Avenue. (The North Valley Area Planning Commission failed to act on the proposed proj…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking spaces"
+     ],
+     "snippet": "…er to the Hyperion Treatment Plant and the construction of a surface parking lot, providing three on-site parking spaces and seven off-site parking spaces; the Project includes an amendment to the certified Venice Local Coastal Program Land Use Plan map, to re-designate the subject site from Low Medium II Residential t…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "affordable housing",
+      "brt",
+      "bus rapid transit",
+      "g line",
+      "housing element",
+      "mobility plan",
+      "pedestrian",
+      "sidewalks"
+     ],
+     "snippet": "Item 36 · CF 26-1635 CDs 2, 4, 6 Previously certified Housing Element Environmental Impact Report (EIR), State Clearinghouse No. 202101030, Addendum No. 1 (ENV-2020-6762-EIR-ADD1), and Addendum No. 2 (ENV-2020-6762-EIR- ADD2), and a new Addendum No. 3 (ENV-2020-6762-EIR-ADD3), and related Environmental Findings; report…"
+    }
+   ],
+   "topics": [
+    "housing",
+    "parking",
+    "safety",
+    "transit"
+   ],
    "first_seen": "2026-12-07T02:14:20+00:00"
   },
   {
@@ -7450,12 +7722,174 @@
    "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
    "online": null,
    "url": "https://lms.lacity.gov/meetings/2026-12-09-council",
-   "agenda_url": "https://lms.lacity.gov/meetings/2026-12-09-council",
+   "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
    "has_agenda": true,
-   "items": [],
-   "always": true,
-   "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
-   "topics": [],
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking spaces"
+     ],
+     "snippet": "…er to the Hyperion Treatment Plant and the construction of a surface parking lot, providing three on-site parking spaces and seven off-site parking spaces; the Project includes an amendment to the certified Venice Local Coastal Program Land Use Plan map, to re-designate the subject site from Low Medium II Residential t…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "community plan",
+      "housing element"
+     ],
+     "snippet": "Item 4 · CF 25-0774 CD 15 ADDENDUM TO THE HARBOR LOS ANGELES COMMUNITY PLANS UPDATE ENVIRONMENTAL IMPACT REPORT and MODIFIED MITIGATION AND MONITORING PROGRAM; COMMUNICATIONS FROM THE DEPARTMENT OF CITY PLANNING, and CITY ATTORNEY, RESOLUTION and ALCOHOL PERMISSION AREA MAPS, and ORDINANCES FIRST CONSIDERATION relative…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "housing",
+      "parking",
+      "publicspace",
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "affordable housing",
+      "bicycle lane",
+      "brt",
+      "bus rapid transit",
+      "g line",
+      "mobility plan",
+      "parking structure",
+      "street trees",
+      "zone change"
+     ],
+     "snippet": "…and technical corrections; 5) proposed amendments to the District NoHo Specific Plan; 6) proposed building line removal ordinance; and 7) proposed ordinances to add zoning districts and accompanying Zoning Code Maps to LAMC Chapter 1A Zoning Code and to update the following maps: a) Transit-Oriented Incentive Area Map…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "community plan",
+      "zone change"
+     ],
+     "snippet": "…ORTH VALLEY AREA PLANNING COMMISSION and ORDINANCE FIRST CONSIDERATION relative to effectuating a Vesting Zone Change from the RA-1 Zone to the RD3-1 Zone across the entire property; for the property located at 9236 North Burnet Avenue. Applicant: Henry Wang, Vibehen Property, LLC Representative: Eric Lieberman, QES, I…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "hit-and-run"
+     ],
+     "snippet": "…BLIC SAFETY COMMITTEE REPORT relative to the request for payment of reward offer (DR No. 2307-17100) in a hit-and-run case. Recommendations for Council action, SUBJECT TO THE APPROVAL OF THE MAYOR:"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "hit-and-run"
+     ],
+     "snippet": "1. APPROVE the payment of $50,000 for information leading to the identification, apprehension, and conviction of the perpetrator in connection with a hit-and-run case (DR No. 2307-17100)."
+    },
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "d line"
+     ],
+     "snippet": "…itan Transportation Authority (LACMTA) to incorporate additional LAPD law enforcement services at the new D Line stations. Recommendations for Council action:"
+    },
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "d line"
+     ],
+     "snippet": "…with the LACMTA to incorporate additional law enforcement services to be provided by the LAPD at the new D Line (formerly Purple Line) stations that opened on May 8, 2026, which extend into the City of Beverly Hills, as reflected in the updated Service Coverage in Attachment 2 of the proposed Amendment included in the…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "pedestrian",
+      "traffic safety"
+     ],
+     "snippet": "…RHOODS COMMITTEE REPORT relative to the acceptance of grant awards from the State of California Office of Traffic Safety for the Child Passenger Safety Program and the Pedestrian and Bicycle Safety Program. Recommendations for Council action, SUBJECT TO THE APPROVAL OF THE MAYOR:"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "pedestrian",
+      "traffic safety"
+     ],
+     "snippet": "…, or designee, to accept grant awards and execute grant agreements with the State of California Office of Traffic Safety in the amounts of $215,000 for the Child Passenger Safety Program and $200,000 for the Pedestrian and Bicycle Safety Program for the period from October 1, 2026 through September 30, 2027, subject to…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "pedestrian"
+     ],
+     "snippet": "3. APPROVE the funding allocation for the Child Passenger Safety and Pedestrian and Bicycle Safety Programs for the period from October 1, 2026 through September 30, 2027 as follows: a. Salaries: i. Child Passenger Safety Program: $120,207 ii. Pedestrian and Bicycle Safety Program: $119,054 b. Related Costs: i. Child P…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic safety"
+     ],
+     "snippet": "4. REQUEST the Controller to: a. Increase appropriations in the Traffic Safety Education Program Fund No. 45C/21 as follows: i. Account No. 21E121; Community Investment: $74,497.55 ii. Account No. 21E299; Reimbursement of General Fund Costs: $13,622.07 iii. Account No. 21E582; FamilySource Centers – Non-Profit Managed:…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "pedestrian",
+      "traffic safety"
+     ],
+     "snippet": "…term from October 1, 2026 through September 30, 2027 in an amount not to exceed $10,000 to implement the Pedestrian and Bicycle Safety Program, in substantial conformance to the draft agreement attached to said CID report, subject to the approval of the City Attorney as to form, and compliance with the City’s contract…"
+    }
+   ],
+   "topics": [
+    "bike",
+    "housing",
+    "parking",
+    "publicspace",
+    "safety",
+    "transit"
+   ],
    "first_seen": "2026-12-07T02:14:20+00:00"
   },
   {
@@ -8676,6 +9110,45 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
+   "id": "nc-lreyncensncdelreync849201891_12102026pdf",
+   "agency": "Del Rey NC",
+   "body": "Board of Directors General Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2026-12-10T19:00:00",
+   "location": "Jackie Kroskrity, Area C CALIFORNIA 4325 Glencoe Ave #9365",
+   "online": {
+    "url": "https://us02web.zoom.us/j/85401379040",
+    "service": "Zoom",
+    "meeting_id": "854 0137 9040",
+    "phone": "(888) 475-4499"
+   },
+   "url": "http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "safety"
+     ],
+     "terms": [
+      "mixed use",
+      "sidewalk",
+      "sidewalks",
+      "zone change"
+     ],
+     "snippet": "…ed at 4223 Glencoe Ave. b. Motion (LUPC/Doug Barish): The DRNC supports a general plan amendment, vesting zone change, and associated entitlements for the proposed Paseo Marina mixed use project located at 13400 Maxella Ave. and 4305 Glencoe Ave., with the following conditions: • A reasonable effort will be made to sup…"
+    }
+   ],
+   "topics": [
+    "housing",
+    "safety"
+   ],
+   "first_seen": "2026-12-07T18:43:26+00:00"
+  },
+  {
    "id": "rollinghills-824",
    "body": "City Council Meeting",
    "start": "2026-12-14T19:00:00",
@@ -9473,23 +9946,6 @@
    "subregion": "Maywood",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "lapuente-6424",
-   "body": "Planning Commission",
-   "start": "2027-04-06T19:00:00",
-   "location": "15900 E. Main Street, La Puente",
-   "online": null,
-   "url": "https://lapuenteca.portal.civicclerk.com/event/6424/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Puente",
-   "region": "San Gabriel Valley",
-   "subregion": "La Puente",
-   "topics": [],
-   "first_seen": "2026-12-07T01:55:05+00:00"
   }
  ]
 }

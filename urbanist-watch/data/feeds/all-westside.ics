@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261109T190000
 DTEND;TZID=America/Los_Angeles:20261109T210000
 SUMMARY:Culver City: City Council Meeting Agenda
@@ -45,7 +45,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -60,7 +60,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-484@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Beverly Hills: Small Business Assistance Task Force Committee
@@ -76,7 +76,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1496@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261117T173000
 DTEND;TZID=America/Los_Angeles:20261117T193000
 SUMMARY:Santa Monica: City Council
@@ -107,7 +107,7 @@ URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=149
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261118T160000
 DTEND;TZID=America/Los_Angeles:20261118T180000
 SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
@@ -159,7 +159,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -175,7 +175,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
@@ -211,7 +211,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1507@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T173000
 DTEND;TZID=America/Los_Angeles:20261208T193000
 SUMMARY:Santa Monica: City Council
@@ -228,7 +228,7 @@ URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=150
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Culver City: Standing Mobility Subcommittee
@@ -256,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -276,7 +276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -306,7 +306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -319,7 +319,7 @@ URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-5981@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: PLANNING COMMISSION
@@ -337,7 +337,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=5981&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6047@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: FINANCE ADVISORY COMMITTEE
@@ -350,5 +350,27 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• (1) Rece
 LOCATION:Dan Patacchia Meeting Room\, 1st Floor
 URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6047&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261207T185335Z
+DTSTART;TZID=America/Los_Angeles:20261210T190000
+DTEND;TZID=America/Los_Angeles:20261210T210000
+SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85401379040 · Meeting
+  ID 854 0137 9040 · Call in (888) 475-4499\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• …ed at 4223 Glen
+ coe Ave. b. Motion (LUPC/Doug Barish): The DRNC supports a general plan a
+ mendment\, vesting zone change\, and associated entitlements for the prop
+ osed Paseo Marina mixed use project located at 13400 Maxella Ave. and 430
+ 5 Glencoe Ave.\, with the following conditions: • A reasonable effort w
+ ill be made to sup…\n\nAgenda: http://ens.lacity.org/ensnc/delreync/ens
+ ncdelreync849201891_12102026.pdf\nMore: https://peoplesvisionzero.org/urb
+ anist-watch
+LOCATION:Jackie Kroskrity\, Area C CALIFORNIA 4325 Glencoe Ave #9365 / htt
+ ps://us02web.zoom.us/j/85401379040
+URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
+ df
 END:VEVENT
 END:VCALENDAR

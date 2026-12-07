@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -50,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -75,7 +75,7 @@ URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -114,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncatwatervillage1021201861_12052026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
 SUMMARY:Atwater Village NC: AVNC River Committee Special Meeting
@@ -132,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261206T153000
 DTEND;TZID=America/Los_Angeles:20261206T173000
 SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
@@ -153,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201800_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261207T100000
 DTEND;TZID=America/Los_Angeles:20261207T120000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncrampartvillage3140201830_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
 SUMMARY:Rampart Village NC: Executive Committee Meeting
@@ -197,7 +197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgesouth3134201787_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Northridge South NC: Board of Directors Agenda Preparation Meeting
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncwoodlandhillsnc776201832_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Woodland Hills-Warner Center Neighborhood Council: Meeting Agenda
@@ -240,7 +240,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201850_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Reseda NC: AGENDA
@@ -275,7 +275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201842_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -293,9 +293,108 @@ URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201842_12072026.p
  df
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-httpslmslacitygovmeetings20261208council@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261207T185335Z
+DTSTART;TZID=America/Los_Angeles:20261208T100000
+DTEND;TZID=America/Los_Angeles:20261208T120000
+SUMMARY:City of Los Angeles: City Council
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\, Street safety & redesign\n\n• …TATION COMMITTEE R
+ EPORT\, RESOLUTION\, AND CATEGORICAL EXEMPTION relative to the establishm
+ ent of Overnight Parking District (OPD) No. 568 in the Oxford Square area
+  in Council District Ten (CD 10). Recommendation(s) for Council action:\n
+ \n• …· CF 26-1663 Citywide TRANSPORTATION COMMITTEE REPORT relative 
+ to implementation of a Class IV Separated Bikeway along Adams Boulevard i
+ n connection with the Adams Boulevard Safety Project. Recommendations for
+  Council action\, pursuant to Motion (Hutt - McOsker):\n\n• …istance 
+ of the Bureau of Engineering and the Bureau of Street Services\, to imple
+ ment a Class IV Separated Bikeway along Adams Blvd between Fairfax Avenue
+  and Crenshaw Boulevard by switching the parking lane and the bike lane t
+ o protect bicyclists with a row of parked cars and other appropriate barr
+ iers.\n\n• …Ventura Boulevard to Moorpark Street including new crossi
+ ngs\, traffic signal modifications\, striping\, and active transportation
+ \; and\, the last being the LARiverWay Segment 8 pathway east of Whitsett
+  Avenue.\n\n• …with design questions for nearby intersections\, inclu
+ ding evaluating them for Left Turn phasing and other safety improvements\
+ , and all associated striping.\n\n• …crossing and connectivity of the
+  LARiverWay as well as the safety and connectivity of Whitsett Avenue for
+  active transportation and for general traffic safety. The contribution o
+ f funds from the Harvard-Westlake School supporting the BOE's work on the
+ se additional scope elements of the LARiverWay Segment 8 Project does…\
+ n\n• …mily conduit revenue bonds\, and related actions for the Adda a
+ nd Paul Safran Senior Housing Apartments\, a supportive housing project. 
+ Recommendations for Council action\, SUBJECT TO THE APPROVAL OF THE MAYOR
+ :\n\n• 1. NOTE and FILE the Housing Department (LAHD) report dated Nove
+ mber 5\, 2026\, attached to the Council file\, relative to the issuance o
+ f tax-exempt multifamily housing conduit revenue note for the Adda and Pa
+ ul Safran Senior Housing Apartments (Project).\n\nAgenda: https://lms.lac
+ ity.gov/meetings/2026-12-08-council\nMore: https://peoplesvisionzero.org/
+ urbanist-watch
+LOCATION:John Ferraro Council Chamber\, City Hall\, 200 N. Spring St.\, Lo
+ s Angeles
+URL:https://lms.lacity.gov/meetings/2026-12-08-council
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-lmslacitygovmeetings20261208publicworks2@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261207T185335Z
+DTSTART;TZID=America/Los_Angeles:20261208T130000
+DTEND;TZID=America/Los_Angeles:20261208T150000
+SUMMARY:City of Los Angeles: Public Works Committee
+DESCRIPTION:Topics: Street safety & redesign\, Transit & bus lanes\n\n• 
+ …CD 2 Motion (Nazarian – Jurado) relative to assessing and developing
+  a plan for the North Hollywood B and G line station and the Universal Ci
+ ty Metro Station and their surrounding sidewalks\, streets\, and pedestri
+ an gathering areas to identify locations vulnerable to vehicle intrusion 
+ and opportunities for enhanced phys…\n\nAgenda: https://lms.lacity.gov/
+ meetings/2026-12-08-public-works-2\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:4952 Columbus Avenue.
+URL:https://lms.lacity.gov/meetings/2026-12-08-public-works-2
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ings20261208planningandlandusemanagement@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261207T185335Z
+DTSTART;TZID=America/Los_Angeles:20261208T140000
+DTEND;TZID=America/Los_Angeles:20261208T160000
+SUMMARY:City of Los Angeles: Planning and Land Use Management Committee
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\, Str
+ eet safety & redesign\, Transit & bus lanes\n\n• …uses on all light i
+ ndustrial\, industrial\, and hybrid industrial zoned properties within th
+ e Boyle Heights Community Plan area\; and adoption of ICO and Urgency fin
+ dings. (This item is referred to the Ad Hoc Committee for Boyle Heights F
+ ire Recovery and Planning and Land Use Management Committee.) Fiscal impa
+ ct statement…\n\n• …-0775 CD 15 Department of City Planning reports
+ \, City Attorney report\, Addendum to the Harbor Los Angeles Community Pl
+ ans Update (Harbor LA Plans) Environmental Impact Report\, modified Mitig
+ ation and Monitoring Program\, Resolution and Alcohol Permission Area Map
+ s\, and draft Zone Change Ordinance\, and draft Ordinance am…\n\n• 
+ …ndings\; report from the North Valley Area Planning Commission\; and d
+ raft Ordinance effectuating a Vesting Zone Change from the RA-1 Zone to t
+ he (T)(Q)RD3-1 Zone across the entire property\; for the property located
+  at 9236 North Burnet Avenue. (The North Valley Area Planning Commission 
+ failed to act on the proposed proj…\n\n• …er to the Hyperion Treatm
+ ent Plant and the construction of a surface parking lot\, providing three
+  on-site parking spaces and seven off-site parking spaces\; the Project i
+ ncludes an amendment to the certified Venice Local Coastal Program Land U
+ se Plan map\, to re-designate the subject site from Low Medium II Residen
+ tial t…\n\n• Item 36 · CF 26-1635 CDs 2\, 4\, 6 Previously certified
+  Housing Element Environmental Impact Report (EIR)\, State Clearinghouse 
+ No. 202101030\, Addendum No. 1 (ENV-2020-6762-EIR-ADD1)\, and Addendum No
+ . 2 (ENV-2020-6762-EIR- ADD2)\, and a new Addendum No. 3 (ENV-2020-6762-E
+ IR-ADD3)\, and related Environmental Findings\; report…\n\nAgenda: http
+ s://lms.lacity.gov/meetings/2026-12-08-planning-and-land-use-management\n
+ More: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:23717 West Victory Boulevard.
+URL:https://lms.lacity.gov/meetings/2026-12-08-planning-and-land-use-manag
+ ement
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201871_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -319,7 +418,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201873_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -343,7 +442,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -363,7 +462,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -393,7 +492,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncstudiocitync824201878_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T213000
 SUMMARY:Studio City NC: Virtual Meeting
@@ -418,7 +517,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201839_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T100000
 DTEND;TZID=America/Los_Angeles:20261209T120000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -444,9 +543,56 @@ LOCATION:200 North Spring Street Los Angeles\, California 90012 / https://
 URL:http://ens.lacity.org/bpw/agendas/bpwagendas86201839_12092026.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-httpslmslacitygovmeetings20261209council@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261207T185335Z
+DTSTART;TZID=America/Los_Angeles:20261209T100000
+DTEND;TZID=America/Los_Angeles:20261209T120000
+SUMMARY:City of Los Angeles: City Council
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\, Parklets\, outdoor dining & public space\, Street saf
+ ety & redesign\, Transit & bus lanes\n\n• …er to the Hyperion Treatme
+ nt Plant and the construction of a surface parking lot\, providing three 
+ on-site parking spaces and seven off-site parking spaces\; the Project in
+ cludes an amendment to the certified Venice Local Coastal Program Land Us
+ e Plan map\, to re-designate the subject site from Low Medium II Resident
+ ial t…\n\n• Item 4 · CF 25-0774 CD 15 ADDENDUM TO THE HARBOR LOS ANG
+ ELES COMMUNITY PLANS UPDATE ENVIRONMENTAL IMPACT REPORT and MODIFIED MITI
+ GATION AND MONITORING PROGRAM\; COMMUNICATIONS FROM THE DEPARTMENT OF CIT
+ Y PLANNING\, and CITY ATTORNEY\, RESOLUTION and ALCOHOL PERMISSION AREA M
+ APS\, and ORDINANCES FIRST CONSIDERATION relative…\n\n• …and techni
+ cal corrections\; 5) proposed amendments to the District NoHo Specific Pl
+ an\; 6) proposed building line removal ordinance\; and 7) proposed ordina
+ nces to add zoning districts and accompanying Zoning Code Maps to LAMC Ch
+ apter 1A Zoning Code and to update the following maps: a) Transit-Oriente
+ d Incentive Area Map…\n\n• …ORTH VALLEY AREA PLANNING COMMISSION an
+ d ORDINANCE FIRST CONSIDERATION relative to effectuating a Vesting Zone C
+ hange from the RA-1 Zone to the RD3-1 Zone across the entire property\; f
+ or the property located at 9236 North Burnet Avenue. Applicant: Henry Wan
+ g\, Vibehen Property\, LLC Representative: Eric Lieberman\, QES\, I…\n\
+ n• …BLIC SAFETY COMMITTEE REPORT relative to the request for payment 
+ of reward offer (DR No. 2307-17100) in a hit-and-run case. Recommendation
+ s for Council action\, SUBJECT TO THE APPROVAL OF THE MAYOR:\n\n• 1. AP
+ PROVE the payment of $50\,000 for information leading to the identificati
+ on\, apprehension\, and conviction of the perpetrator in connection with 
+ a hit-and-run case (DR No. 2307-17100).\n\n• …itan Transportation Aut
+ hority (LACMTA) to incorporate additional LAPD law enforcement services a
+ t the new D Line stations. Recommendations for Council action:\n\n• …
+ with the LACMTA to incorporate additional law enforcement services to be 
+ provided by the LAPD at the new D Line (formerly Purple Line) stations th
+ at opened on May 8\, 2026\, which extend into the City of Beverly Hills\,
+  as reflected in the updated Service Coverage in Attachment 2 of the prop
+ osed Amendment included in the…\n\nAgenda: https://lms.lacity.gov/meeti
+ ngs/2026-12-09-council\nMore: https://peoplesvisionzero.org/urbanist-watc
+ h
+LOCATION:John Ferraro Council Chamber\, City Hall\, 200 N. Spring St.\, Lo
+ s Angeles
+URL:https://lms.lacity.gov/meetings/2026-12-09-council
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201876_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T160000
 DTEND;TZID=America/Los_Angeles:20261209T180000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -466,7 +612,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplneastlaagenda288201822_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T163000
 DTEND;TZID=America/Los_Angeles:20261209T183000
 SUMMARY:City of Los Angeles: East Los Angeles Area Planning Commission
@@ -486,7 +632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncnwsanpedronc773201820_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Northwest San Pedro Neighborhood Councils: VIRTUAL MEETING
@@ -505,7 +651,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -519,7 +665,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lmarncensncsylmarnc839201824_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Sylmar NC: PLANNING AND LAND USE COMMITTEE AGENDA
@@ -539,7 +685,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-pico_ncensncpico_nc781201885_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:P.I.C.O. NC: Sustainability\, Transportation and Mobility Committe
@@ -562,7 +708,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201886_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Greater Wilshire NC: Patricia Carroll General Board Meeting Agenda
@@ -598,7 +744,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201879_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Van Nuys NC: General Board Meeting
@@ -623,7 +769,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -675,7 +821,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplnsouthvagenda300201785_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261210T163000
 DTEND;TZID=America/Los_Angeles:20261210T183000
 SUMMARY:City of Los Angeles: South Valley Area Planning Commission
@@ -692,5 +838,27 @@ DESCRIPTION:Join on Zoom: https://planning-lacity-org.zoom.us/j/8566778493
 LOCATION:https://planning-lacity-org.zoom.us/j/85667784936
 URL:http://ens.lacity.org/pln/southvagenda/plnsouthvagenda300201785_121020
  26.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261207T185335Z
+DTSTART;TZID=America/Los_Angeles:20261210T190000
+DTEND;TZID=America/Los_Angeles:20261210T210000
+SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85401379040 · Meeting
+  ID 854 0137 9040 · Call in (888) 475-4499\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• …ed at 4223 Glen
+ coe Ave. b. Motion (LUPC/Doug Barish): The DRNC supports a general plan a
+ mendment\, vesting zone change\, and associated entitlements for the prop
+ osed Paseo Marina mixed use project located at 13400 Maxella Ave. and 430
+ 5 Glencoe Ave.\, with the following conditions: • A reasonable effort w
+ ill be made to sup…\n\nAgenda: http://ens.lacity.org/ensnc/delreync/ens
+ ncdelreync849201891_12102026.pdf\nMore: https://peoplesvisionzero.org/urb
+ anist-watch
+LOCATION:Jackie Kroskrity\, Area C CALIFORNIA 4325 Glencoe Ave #9365 / htt
+ ps://us02web.zoom.us/j/85401379040
+URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
+ df
 END:VEVENT
 END:VCALENDAR

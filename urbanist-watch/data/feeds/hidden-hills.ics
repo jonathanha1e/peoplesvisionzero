@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:hiddenhills-clip_id429@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261109T173000
 DTEND;TZID=America/Los_Angeles:20261109T193000
 SUMMARY:Hidden Hills: City Council Regular Meeting - November 9\, 2026

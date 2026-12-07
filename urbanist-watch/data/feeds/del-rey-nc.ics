@@ -23,4 +23,26 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261207T185335Z
+DTSTART;TZID=America/Los_Angeles:20261210T190000
+DTEND;TZID=America/Los_Angeles:20261210T210000
+SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85401379040 · Meeting
+  ID 854 0137 9040 · Call in (888) 475-4499\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• …ed at 4223 Glen
+ coe Ave. b. Motion (LUPC/Doug Barish): The DRNC supports a general plan a
+ mendment\, vesting zone change\, and associated entitlements for the prop
+ osed Paseo Marina mixed use project located at 13400 Maxella Ave. and 430
+ 5 Glencoe Ave.\, with the following conditions: • A reasonable effort w
+ ill be made to sup…\n\nAgenda: http://ens.lacity.org/ensnc/delreync/ens
+ ncdelreync849201891_12102026.pdf\nMore: https://peoplesvisionzero.org/urb
+ anist-watch
+LOCATION:Jackie Kroskrity\, Area C CALIFORNIA 4325 Glencoe Ave #9365 / htt
+ ps://us02web.zoom.us/j/85401379040
+URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
+ df
+END:VEVENT
 END:VCALENDAR

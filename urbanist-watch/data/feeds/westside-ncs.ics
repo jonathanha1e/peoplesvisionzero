@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -76,7 +76,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T095249Z
+DTSTAMP:20261207T185335Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -86,5 +86,27 @@ DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• 6. REV
  201865_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:501 Venice Boulevard
 URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261207T185335Z
+DTSTART;TZID=America/Los_Angeles:20261210T190000
+DTEND;TZID=America/Los_Angeles:20261210T210000
+SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85401379040 · Meeting
+  ID 854 0137 9040 · Call in (888) 475-4499\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• …ed at 4223 Glen
+ coe Ave. b. Motion (LUPC/Doug Barish): The DRNC supports a general plan a
+ mendment\, vesting zone change\, and associated entitlements for the prop
+ osed Paseo Marina mixed use project located at 13400 Maxella Ave. and 430
+ 5 Glencoe Ave.\, with the following conditions: • A reasonable effort w
+ ill be made to sup…\n\nAgenda: http://ens.lacity.org/ensnc/delreync/ens
+ ncdelreync849201891_12102026.pdf\nMore: https://peoplesvisionzero.org/urb
+ anist-watch
+LOCATION:Jackie Kroskrity\, Area C CALIFORNIA 4325 Glencoe Ave #9365 / htt
+ ps://us02web.zoom.us/j/85401379040
+URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
+ df
 END:VEVENT
 END:VCALENDAR
