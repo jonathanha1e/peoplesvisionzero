@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -75,7 +75,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Burbank: City Council Meeting
@@ -94,7 +94,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -120,7 +120,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -138,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -161,7 +161,7 @@ URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -175,7 +175,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -199,7 +199,7 @@ URL:http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.p
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-event_id9575@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261204T150300
 DTEND;TZID=America/Los_Angeles:20261204T170300
 SUMMARY:Burbank: City Council Meeting - Joint with the Housing Authority -
@@ -224,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261206T153000
 DTEND;TZID=America/Los_Angeles:20261206T173000
 SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
@@ -245,7 +245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgesouth3134201787_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Northridge South NC: Board of Directors Agenda Preparation Meeting
@@ -265,7 +265,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncwoodlandhillsnc776201832_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Woodland Hills-Warner Center Neighborhood Council: Meeting Agenda
@@ -288,7 +288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201850_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Reseda NC: AGENDA
@@ -323,7 +323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201842_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -343,7 +343,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncstudiocitync824201878_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T213000
 SUMMARY:Studio City NC: Virtual Meeting
@@ -367,7 +367,7 @@ URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201878_12
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-10874@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261209T093000
 DTEND;TZID=America/Los_Angeles:20261209T113000
 SUMMARY:Glendale: Planning Hearing Officer
@@ -389,7 +389,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201876_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261209T160000
 DTEND;TZID=America/Los_Angeles:20261209T180000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -409,7 +409,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lmarncensncsylmarnc839201824_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Sylmar NC: PLANNING AND LAND USE COMMITTEE AGENDA
@@ -429,7 +429,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201879_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T021315Z
+DTSTAMP:20261207T022110Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Van Nuys NC: General Board Meeting

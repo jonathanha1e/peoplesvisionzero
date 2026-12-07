@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T02:05:50+00:00",
+ "generated_at": "2026-12-07T02:14:20+00:00",
  "window": {
   "start": "2026-11-07",
   "end": "2027-04-06"
@@ -699,7 +699,7 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 34,
+   "checked": 32,
    "flagged": 28
   },
   {
@@ -6303,7 +6303,7 @@
    "first_seen": "2026-12-04T21:28:08+00:00"
   },
   {
-   "id": "nc-76638",
+   "id": "nc-httpslmslacitygovmeetings20261208council",
    "agency": "City of Los Angeles",
    "body": "City Council",
    "region": "City of Los Angeles",
@@ -6318,25 +6318,7 @@
    "always": true,
    "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
    "topics": [],
-   "first_seen": "2026-12-07T02:05:50+00:00"
-  },
-  {
-   "id": "nc-82749",
-   "agency": "City of Los Angeles",
-   "body": "City Council",
-   "region": "City of Los Angeles",
-   "subregion": "Citywide",
-   "start": "2026-12-08T10:00:00",
-   "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
-   "online": null,
-   "url": "https://lms.lacity.gov/meetings/2026-12-08-council",
-   "agenda_url": "https://lms.lacity.gov/meetings/2026-12-08-council",
-   "has_agenda": true,
-   "items": [],
-   "always": true,
-   "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
-   "topics": [],
-   "first_seen": "2026-12-07T02:05:50+00:00"
+   "first_seen": "2026-12-07T02:14:20+00:00"
   },
   {
    "id": "malibu-2838",
@@ -6395,7 +6377,7 @@
    "first_seen": "2026-12-05T08:59:03+00:00"
   },
   {
-   "id": "nc-59679",
+   "id": "nc-lmslacitygovmeetings20261208publicworks2",
    "agency": "City of Los Angeles",
    "body": "Public Works Committee",
    "region": "City of Los Angeles",
@@ -6410,7 +6392,7 @@
    "always": true,
    "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
    "topics": [],
-   "first_seen": "2026-12-07T02:05:50+00:00"
+   "first_seen": "2026-12-07T02:14:20+00:00"
   },
   {
    "id": "inglewood-4686",
@@ -6484,7 +6466,7 @@
    "first_seen": "2026-12-02T22:41:52+00:00"
   },
   {
-   "id": "nc-67721",
+   "id": "nc-ings20261208planningandlandusemanagement",
    "agency": "City of Los Angeles",
    "body": "Planning and Land Use Management Committee",
    "region": "City of Los Angeles",
@@ -6499,7 +6481,7 @@
    "always": true,
    "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
    "topics": [],
-   "first_seen": "2026-12-07T02:05:50+00:00"
+   "first_seen": "2026-12-07T02:14:20+00:00"
   },
   {
    "id": "longbeach-7044",
@@ -7459,7 +7441,7 @@
    "first_seen": "2026-12-04T21:28:08+00:00"
   },
   {
-   "id": "nc-77642",
+   "id": "nc-httpslmslacitygovmeetings20261209council",
    "agency": "City of Los Angeles",
    "body": "City Council",
    "region": "City of Los Angeles",
@@ -7474,25 +7456,7 @@
    "always": true,
    "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
    "topics": [],
-   "first_seen": "2026-12-07T02:05:50+00:00"
-  },
-  {
-   "id": "nc-81747",
-   "agency": "City of Los Angeles",
-   "body": "City Council",
-   "region": "City of Los Angeles",
-   "subregion": "Citywide",
-   "start": "2026-12-09T10:00:00",
-   "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
-   "online": null,
-   "url": "https://lms.lacity.gov/meetings/2026-12-09-council",
-   "agenda_url": "https://lms.lacity.gov/meetings/2026-12-09-council",
-   "has_agenda": true,
-   "items": [],
-   "always": true,
-   "note": "The agenda is on the City Clerk's site. Open it to see what's on it.",
-   "topics": [],
-   "first_seen": "2026-12-07T02:05:50+00:00"
+   "first_seen": "2026-12-07T02:14:20+00:00"
   },
   {
    "id": "nc-cinoccensncencinocc818201876_12092026pdf",

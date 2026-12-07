@@ -795,7 +795,7 @@
   "items": []
  },
  {
-  "id": "nc-76638",
+  "id": "nc-httpslmslacitygovmeetings20261208council",
   "agency": "City of Los Angeles",
   "body": "City Council",
   "region": "City of Los Angeles",
@@ -811,23 +811,7 @@
   "note": "The agenda is on the City Clerk's site. Open it to see what's on it."
  },
  {
-  "id": "nc-82749",
-  "agency": "City of Los Angeles",
-  "body": "City Council",
-  "region": "City of Los Angeles",
-  "subregion": "Citywide",
-  "start": "2026-12-08T10:00:00",
-  "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
-  "online": null,
-  "url": "https://lms.lacity.gov/meetings/2026-12-08-council",
-  "agenda_url": "https://lms.lacity.gov/meetings/2026-12-08-council",
-  "has_agenda": true,
-  "items": [],
-  "always": true,
-  "note": "The agenda is on the City Clerk's site. Open it to see what's on it."
- },
- {
-  "id": "nc-59679",
+  "id": "nc-lmslacitygovmeetings20261208publicworks2",
   "agency": "City of Los Angeles",
   "body": "Public Works Committee",
   "region": "City of Los Angeles",
@@ -843,7 +827,7 @@
   "note": "The agenda is on the City Clerk's site. Open it to see what's on it."
  },
  {
-  "id": "nc-67721",
+  "id": "nc-ings20261208planningandlandusemanagement",
   "agency": "City of Los Angeles",
   "body": "Planning and Land Use Management Committee",
   "region": "City of Los Angeles",
@@ -1447,23 +1431,7 @@
   ]
  },
  {
-  "id": "nc-77642",
-  "agency": "City of Los Angeles",
-  "body": "City Council",
-  "region": "City of Los Angeles",
-  "subregion": "Citywide",
-  "start": "2026-12-09T10:00:00",
-  "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
-  "online": null,
-  "url": "https://lms.lacity.gov/meetings/2026-12-09-council",
-  "agenda_url": "https://lms.lacity.gov/meetings/2026-12-09-council",
-  "has_agenda": true,
-  "items": [],
-  "always": true,
-  "note": "The agenda is on the City Clerk's site. Open it to see what's on it."
- },
- {
-  "id": "nc-81747",
+  "id": "nc-httpslmslacitygovmeetings20261209council",
   "agency": "City of Los Angeles",
   "body": "City Council",
   "region": "City of Los Angeles",
