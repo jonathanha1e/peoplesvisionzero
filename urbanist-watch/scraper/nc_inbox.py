@@ -179,6 +179,8 @@ def collect(data_dir: str) -> list[dict]:
     # subscriptions.clerk.lacity.gov.
     senders = [x.strip().lower() for x in os.environ.get("NC_SENDER_FILTER", "lacity.org,lacity.gov").split(",") if x.strip()]
     by_id = {m["id"]: m for m in stored}
+    heard_path = os.path.join(data_dir, "nc_last_heard.json")  # sender name -> date of its latest agenda email
+    heard = json.load(open(heard_path)) if os.path.exists(heard_path) else {}
 
     # One-time: Clerk emails that arrived before we accepted lacity.gov were marked seen and
     # dropped. Forget them so they're read again.
@@ -297,6 +299,7 @@ def collect(data_dir: str) -> list[dict]:
                 # blocks automated reading. List Council/committee meetings anyway, with the link.
                 by_id[mid].update(always=True, items=[], location=by_id[mid]["location"] or "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
                                   note="The agenda is on the City Clerk's site. Open it to see what's on it.")
+            heard[council["name"]] = max(heard.get(council["name"], ""), received)
             print(f"   - agenda: {council['name']} | {by_id[mid]['start']} | "
                   f"{len(by_id[mid]['items'])} flagged items | {subject[:60]}")
     conn.logout()
@@ -304,4 +307,5 @@ def collect(data_dir: str) -> list[dict]:
     out = sorted(by_id.values(), key=lambda m: m["start"] or "")
     json.dump(out, open(store_path, "w"), indent=1)
     json.dump(sorted(seen), open(seen_path, "w"))
+    json.dump(dict(sorted(heard.items())), open(heard_path, "w"), indent=1)
     return out
