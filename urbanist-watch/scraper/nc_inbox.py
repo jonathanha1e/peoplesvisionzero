@@ -184,12 +184,13 @@ def collect(data_dir: str) -> list[dict]:
 
     # One-time: Clerk emails that arrived before we accepted lacity.gov were marked seen and
     # dropped. Forget them so they're read again.
-    if "migrated:clerk-v2" not in seen:
+    if "migrated:clerk-v3" not in seen:
+        by_id = {k: m for k, m in by_id.items() if "lms.lacity.gov/meetings/" not in (m.get("url") or "")}
         for folder, prefix in (("INBOX", ""), ('"[Gmail]/Spam"', "spam:")):
             if conn.select(folder, readonly=True)[0] == "OK":
                 _, d = conn.uid("search", None, '(FROM "clerk.lacity.gov")')
                 seen -= {prefix + x.decode() for x in d[0].split()}
-        seen.add("migrated:clerk-v2")
+        seen.add("migrated:clerk-v3")
 
     # Read the inbox AND spam: city bulk mail often lands in Gmail's spam folder.
     # Seen-keys are "<uid>" for the inbox (as before) and "spam:<uid>" for spam.
@@ -278,7 +279,7 @@ def collect(data_dir: str) -> list[dict]:
             council = council or _council(text[:2500]) or {
                 "name": re.sub(r"(?i)^(ens|fw|fwd)\s*:\s*", "", subject).strip()[:80] or "Neighborhood Council",
                 "subregion": "Citywide"}
-            key = page if link != "__body__" else None
+            key = page if link != "__body__" or clerk else None  # Clerk: new + revised agenda = one meeting
             mid = (council.get("source") or "nc") + "-" + re.sub(r"\W+", "", (key or f"{u}-{len(text)}"))[-40:]
             by_id[mid] = {
                 "id": mid,
