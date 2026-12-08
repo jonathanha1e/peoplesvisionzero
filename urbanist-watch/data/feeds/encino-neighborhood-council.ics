@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201842_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201876_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261209T160000
 DTEND;TZID=America/Los_Angeles:20261209T180000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -61,6 +61,26 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82116408490 · Meeting
  e: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:https://us02web.zoom.us/j/82116408490
 URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201876_12092026.p
+ df
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-cinoccensncencinocc818201905_12102026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261210T170000
+DTEND;TZID=America/Los_Angeles:20261210T190000
+SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/87050942391 · Meeting
+  ID 870 5094 2391 · Call in (888) 475-4499\n\nTopics: Street safety & re
+ design\n\n• …C Election – Upcoming Neighborhood Council election an
+ d the December 17 training session held by DONE ii. Speed Cameras – Whi
+ te Oak Avenue and Victory Boulevard iii. LA28 – Information and Olympic
+  news iv. Tiny Home Success Story v. Encino Hills Traffic Mitigation Plan
+  a. Valley Meadow area – Speed bumps on Hayvenhurst…\n\nAgenda: http:
+ //ens.lacity.org/ensnc/encinocc/ensncencinocc818201905_12102026.pdf\nMore
+ : https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/87050942391
+URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201905_12102026.p
  df
 END:VEVENT
 END:VCALENDAR

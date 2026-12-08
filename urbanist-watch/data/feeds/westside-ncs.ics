@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -76,7 +76,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -90,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
@@ -108,5 +108,23 @@ LOCATION:Jackie Kroskrity\, Area C CALIFORNIA 4325 Glencoe Ave #9365 / htt
  ps://us02web.zoom.us/j/85401379040
 URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
  df
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-1468059@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261210T190000
+DTEND;TZID=America/Los_Angeles:20261210T210000
+SUMMARY:Palms NC: Transportation & Infrastructure Committee Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/86124126213 · Meeting
+  ID 857 5211 2325 · Call in (669) 900-6833\n\nTopics: Bike lanes & cycli
+ ng\, Street safety & redesign\, Transit & bus lanes\n\n• …mittee memb
+ er updates VI. COMMITTEE BUSINESS a. DISCUSSION & POSSIBLE ACTION on CIS 
+ 23-1224-S1\, regarding first/last mile issues b. DISCUSSION & POSSIBLE AC
+ TION on letter regarding pedestrian crossing infrastructure on Overland A
+ ve and Tabor Ave c. DISCUSSION & POSSIBLE ACTION on letter regarding left
+  turns at Palms Bl…\n\nAgenda: https://lacity.gov/government/subscribe-
+ agendas\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:10008 National Blvd. #210 / https://us02web.zoom.us/j/86124126213
+URL:https://lacity.gov/government/subscribe-agendas
 END:VEVENT
 END:VCALENDAR

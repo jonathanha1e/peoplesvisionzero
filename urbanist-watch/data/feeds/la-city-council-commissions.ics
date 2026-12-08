@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201800_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261207T100000
 DTEND;TZID=America/Los_Angeles:20261207T120000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-httpslmslacitygovmeetings20261208council@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261208T100000
 DTEND;TZID=America/Los_Angeles:20261208T120000
 SUMMARY:City of Los Angeles: City Council
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lmslacitygovmeetings20261208publicworks2@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261208T130000
 DTEND;TZID=America/Los_Angeles:20261208T150000
 SUMMARY:City of Los Angeles: Public Works Committee
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ings20261208planningandlandusemanagement@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:City of Los Angeles: Planning and Land Use Management Committee
@@ -145,7 +145,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201839_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261209T100000
 DTEND;TZID=America/Los_Angeles:20261209T120000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-httpslmslacitygovmeetings20261209council@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261209T100000
 DTEND;TZID=America/Los_Angeles:20261209T120000
 SUMMARY:City of Los Angeles: City Council
@@ -218,9 +218,27 @@ LOCATION:John Ferraro Council Chamber\, City Hall\, 200 N. Spring St.\, Lo
 URL:https://lms.lacity.gov/meetings/2026-12-09-council
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-pw_cfacbpwbpw_cfac3530201913_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261209T140000
+DTEND;TZID=America/Los_Angeles:20261209T160000
+SUMMARY:City of Los Angeles: Board of Public Works Commissioners
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89536583370 · Meeting
+  ID 895 3658 3370 · Passcode required · Call in (669) 444-9171\n\nTopic
+ s: Parklets\, outdoor dining & public space\n\n• A. Special Presentatio
+ n: Travis Longcore\, Ph.D. - The science of urban tree canopy\, the role 
+ of environmental review (CEQA)\, and the Draft Urban Forest Management Pl
+ an (UFMP). (60 minutes\, including Q & A and Discussion)\n\nAgenda: http:
+ //ens.lacity.org/bpw/bpw_cfac/bpwbpw_cfac3530201913_12092026.pdf\nMore: h
+ ttps://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/89536583370
+URL:http://ens.lacity.org/bpw/bpw_cfac/bpwbpw_cfac3530201913_12092026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-endaplneastlaagenda288201822_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261209T163000
 DTEND;TZID=America/Los_Angeles:20261209T183000
 SUMMARY:City of Los Angeles: East Los Angeles Area Planning Commission
@@ -240,7 +258,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -292,7 +310,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplnsouthvagenda300201785_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261210T163000
 DTEND;TZID=America/Los_Angeles:20261210T183000
 SUMMARY:City of Los Angeles: South Valley Area Planning Commission

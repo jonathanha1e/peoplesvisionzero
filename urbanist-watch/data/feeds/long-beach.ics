@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -59,7 +59,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261111T100000
 DTEND;TZID=America/Los_Angeles:20261111T120000
 SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
@@ -75,7 +75,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -90,7 +90,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -109,7 +109,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -132,7 +132,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7055@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261210T160000
 DTEND;TZID=America/Los_Angeles:20261210T180000
 SUMMARY:City of Long Beach: Climate Resilient and Sustainable City Commiss

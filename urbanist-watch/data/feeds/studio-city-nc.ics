@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ncensncstudiocitync824201878_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T213000
 SUMMARY:Studio City NC: Virtual Meeting
@@ -47,5 +47,33 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82129007655 · Meeting
 LOCATION:https://us02web.zoom.us/j/82129007655
 URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201878_12
  082026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ncensncstudiocitync824201907_12102026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261210T190000
+DTEND;TZID=America/Los_Angeles:20261210T210000
+SUMMARY:Studio City NC: CULTURAL AFFAIRS COMMITTEE MEETING
+DESCRIPTION:Topics: Parking\, Street safety & redesign\n\n• …04 (818) 
+ 655-5400 Please use RADFORD GATE (4024 Radford\, just north of Ventura Bl
+ vd). Use the drive on or pedestrian access and follow instructions from R
+ adford Security Stakeholders with disabilities who have a valid DMV placa
+ rd\, use a wheelchair\, walker or cane\, and/or those who have difficulti
+ es walking distances sh…\n\n• …curity Office at 818-655-5085. All S
+ takeholders are required to park in (or walk into) the studios' Sater par
+ king structure at 4200 Radford Avenue. There are a limited number of acce
+ ssible parking spaces in front of the meeting room and while there is no 
+ direct path of travel to the meeting room via a sidewalk\, the stu…\n\n
+ • …ience members will be instructed to pick up their confiscated item
+ s at the first (1st) level of the Sater parking structure near the elevat
+ ors at the completion of the event. No personal pets are allowed at any t
+ ime on the Studio lot. If\, at any time\, an audience member or guest\, w
+ anders away from their event or meetin…\n\nAgenda: http://ens.lacity.or
+ g/ensnc/studiocitync/ensncstudiocitync824201907_12102026.pdf\nMore: https
+ ://peoplesvisionzero.org/urbanist-watch
+LOCATION:4024 Radford Avenue
+URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201907_12
+ 102026.pdf
 END:VEVENT
 END:VCALENDAR

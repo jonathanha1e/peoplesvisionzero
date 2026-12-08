@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T18:43:26+00:00",
+ "generated_at": "2026-12-08T02:56:29+00:00",
  "window": {
-  "start": "2026-11-07",
-  "end": "2027-04-06"
+  "start": "2026-11-08",
+  "end": "2027-04-07"
  },
  "regions": {
   "Countywide": [
@@ -143,7 +143,7 @@
    "subregion": "LA Metro",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/metro/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/metro/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=EventDate&%24top=1"
   },
   {
    "name": "LA County",
@@ -151,7 +151,7 @@
    "subregion": "LA County",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/lacounty/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/lacounty/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=EventDate&%24to"
   },
   {
    "name": "City of Los Angeles",
@@ -176,7 +176,7 @@
    "subregion": "Culver City",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/culver-city/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/culver-city/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=EventDate&%2"
   },
   {
    "name": "Santa Monica",
@@ -229,7 +229,7 @@
    "subregion": "Manhattan Beach",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/manhattanbeach/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/manhattanbeach/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=EventDate"
   },
   {
    "name": "Palos Verdes Estates",
@@ -255,7 +255,7 @@
    "subregion": "Redondo Beach",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/redondo/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/redondo/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=EventDate&%24top"
   },
   {
    "name": "Rolling Hills",
@@ -272,7 +272,7 @@
    "subregion": "Rolling Hills Estates",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/rollinghillsestatesca/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/rollinghillsestatesca/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=Ev"
   },
   {
    "name": "Torrance",
@@ -298,7 +298,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/commerce/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/commerce/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=EventDate&%24to"
   },
   {
    "name": "Hawaiian Gardens",
@@ -324,7 +324,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 4,
+   "checked": 3,
    "flagged": 0
   },
   {
@@ -351,7 +351,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 38,
+   "checked": 40,
    "flagged": 6
   },
   {
@@ -387,7 +387,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 22,
+   "checked": 25,
    "flagged": 3
   },
   {
@@ -405,7 +405,7 @@
    "subregion": "Signal Hill",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/cityofsignalhill/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/cityofsignalhill/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=EventDa"
   },
   {
    "name": "South Gate",
@@ -440,8 +440,8 @@
    "subregion": "Azusa",
    "how": "website",
    "ok": true,
-   "checked": 3,
-   "flagged": 2
+   "checked": 2,
+   "flagged": 1
   },
   {
    "name": "Baldwin Park",
@@ -458,7 +458,7 @@
    "subregion": "Claremont",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/claremontca/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/claremontca/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=EventDate&%2"
   },
   {
    "name": "Covina",
@@ -511,7 +511,7 @@
    "subregion": "Irwindale",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 9,
    "flagged": 1
   },
   {
@@ -547,7 +547,7 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": false,
-   "note": "500 for https://webapi.legistar.com/v1/pomona/events"
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pomona/events?%24filter=EventDate+ge+datetime%272026-11-08%27+and+EventDate+le+datetime%272027-04-07%27&%24orderby=EventDate&%24top="
   },
   {
    "name": "Rosemead",
@@ -654,7 +654,7 @@
    "subregion": "Santa Clarita",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 8,
    "flagged": 2
   },
   {
@@ -672,7 +672,7 @@
    "subregion": "Hidden Hills",
    "how": "website",
    "ok": true,
-   "checked": 2,
+   "checked": 1,
    "flagged": 1
   },
   {
@@ -681,8 +681,8 @@
    "subregion": "Malibu",
    "how": "website",
    "ok": true,
-   "checked": 15,
-   "flagged": 5
+   "checked": 17,
+   "flagged": 7
   },
   {
    "name": "Westlake Village",
@@ -699,8 +699,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 33,
-   "flagged": 33
+   "checked": 40,
+   "flagged": 40
   },
   {
    "name": "West Hollywood",
@@ -5611,53 +5611,6 @@
    "first_seen": "2026-12-01T19:49:25+00:00"
   },
   {
-   "id": "burbank-event_id9575",
-   "body": "City Council Meeting - Joint with the Housing Authority - AMENDED",
-   "start": "2026-12-04T15:03:00",
-   "location": "275 East Olive Avenue",
-   "online": {
-    "url": "https://burbankca.zoom.us/j/82441256228?pwd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1",
-    "service": "Zoom",
-    "meeting_id": "824 4125 6228"
-   },
-   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
-   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "affordable housing"
-     ],
-     "snippet": "9. Acceptance of Grant Funds in the Amount of $105,838 from the Multifamily Low-Income Weatherization Program in Furtherance of the City’s Affordable Housing Electrification Program – Burbank Water and Power Department Recommendation :",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "affordable housing",
-      "multifamily residential"
-     ],
-     "snippet": "Accept grant funds in the amount of $105,838 from the Multifamily Low-Income Weatherization Program (LIWP) for energy efficiency improvements to the Burbank Housing Corporation Multifamily Residential Property Located at 199 W. Elmwood, in furtherance of the City’s Affordable Housing Electrification Program; and",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
-    }
-   ],
-   "pending": false,
-   "agency": "Burbank",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Burbank",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-04T01:58:23+00:00"
-  },
-  {
    "id": "nc-nsncatwatervillage1021201861_12052026pdf",
    "agency": "Atwater Village NC",
    "body": "AVNC River Committee Special Meeting",
@@ -5788,66 +5741,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "azusa-event_id1343",
-   "body": "City Council Meeting",
-   "start": "2026-12-07T09:44:00",
-   "location": "729 N. Azusa Ave",
-   "online": {
-    "url": "https://teams.microsoft.com/meet/236336485184577?p=HfDIQGfOJ8K7WqrNcB",
-    "service": "Teams",
-    "meeting_id": "254 51 2646"
-   },
-   "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343",
-   "agenda_url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezone",
-      "zone change"
-     ],
-     "snippet": "5. CONSIDERATION OF SECOND READING AND ADOPTION OF AN ORDINANCE ADOPTING ZONE CHANGE NO. Z-2025-01 TO REZONE THE PROPERTY AT 1035 EAST MAUNA LOA AVENUE (APN 8628-004-900) FROM INSTITUTIONAL/SCHOOL TO NEIGHBORHOOD GENERAL 3 – MEDIUM DENSITY (NG3-MED)",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezone",
-      "zone change"
-     ],
-     "snippet": "RECOMMENDED ACTION: Conduct the second reading by title only and adopt Ordinance No. 2026 –08 a Zone Change No. Z-2025-01 to rezone the respective area from Institutional/School (INS) to Neighborhood General 3-Medium Density (NG3-Med) Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343"
-    },
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "street closure"
-     ],
-     "snippet": "RECOMMENDED ACTION: Authorize and adopt Resolution No. 2026 – C78 to allow for the temporary street closure and use of the public right-of way on Azusa Avenue between 5th Street and Foothill Boulevard for the Azusa Night Market series. Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A E.6 - St…",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&event_id=1343"
-    }
-   ],
-   "pending": false,
-   "agency": "Azusa",
-   "region": "San Gabriel Valley",
-   "subregion": "Azusa",
-   "topics": [
-    "housing",
-    "publicspace"
-   ],
-   "first_seen": "2026-12-04T01:58:23+00:00"
-  },
-  {
    "id": "nc-bpwagendasbpwagendas86201800_12072026pdf",
    "agency": "City of Los Angeles",
    "body": "Board of Public Works Commissioners",
@@ -5882,37 +5775,50 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
-   "id": "laverne-854",
-   "body": "City Council Meeting (1st Meeting)",
-   "start": "2026-12-07T17:30:00",
-   "location": "3660 D St, City Council Chambers, La Verne",
-   "online": null,
-   "url": "https://laverneca.portal.civicclerk.com/event/854/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Verne",
-   "region": "San Gabriel Valley",
-   "subregion": "La Verne",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "laverne-866",
-   "body": "City Council Meeting (1st Meeting)",
-   "start": "2026-12-07T17:30:00",
-   "location": "3660 D St, City Council Chambers, La Verne",
-   "online": null,
-   "url": "https://laverneca.portal.civicclerk.com/event/866/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Verne",
-   "region": "San Gabriel Valley",
-   "subregion": "La Verne",
-   "topics": [],
+   "id": "burbank-event_id9575",
+   "body": "City Council Meeting - Joint with the Housing Authority - AMENDED",
+   "start": "2026-12-07T15:01:00",
+   "location": "275 East Olive Avenue",
+   "online": {
+    "url": "https://burbankca.zoom.us/j/82441256228?pwd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1",
+    "service": "Zoom",
+    "meeting_id": "824 4125 6228"
+   },
+   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
+   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing"
+     ],
+     "snippet": "9. Acceptance of Grant Funds in the Amount of $105,838 from the Multifamily Low-Income Weatherization Program in Furtherance of the City’s Affordable Housing Electrification Program – Burbank Water and Power Department Recommendation :",
+     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing",
+      "multifamily residential"
+     ],
+     "snippet": "Accept grant funds in the amount of $105,838 from the Multifamily Low-Income Weatherization Program (LIWP) for energy efficiency improvements to the Burbank Housing Corporation Multifamily Residential Property Located at 199 W. Elmwood, in furtherance of the City’s Affordable Housing Electrification Program; and",
+     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
+    }
+   ],
+   "pending": false,
+   "agency": "Burbank",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Burbank",
+   "topics": [
+    "housing"
+   ],
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
@@ -7248,7 +7154,7 @@
      "terms": [
       "streetscape"
      ],
-     "snippet": "…Abstentions ii. Discussion and possible action submit letter in opposition of termination of the Broadway Streetscape Project and reallocation of funding towards the 7th Street Streetscape Project. Livability Committee Vote: 6 Yays, 0 Nays, 0 Abstentions iii. Discussion and possible action to submit a letter in support…"
+     "snippet": "…stentions ii. Discussion and possible action submit a letter in opposition of termination of the Broadway Streetscape Project and reallocation of funding towards the 7th Street Streetscape Project. Livability Committee Vote: 6 Yays, 0 Nays, 0 Abstentions iii. Discussion and possible action to submit a letter in support…"
     },
     {
      "title": null,
@@ -7563,6 +7469,40 @@
    "first_seen": "2026-12-06T08:49:45+00:00"
   },
   {
+   "id": "nc-ensncmissionhillnc2412201914_12082026pdf",
+   "agency": "Mission Hills NC",
+   "body": "Special Board Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-08T19:00:00",
+   "location": "200 N. Spring Street",
+   "online": {
+    "url": "https://us02web.zoom.us/j/88158046275",
+    "service": "Zoom",
+    "meeting_id": "881 5804 6275",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/missionhillnc/ensncmissionhillnc2412201914_12082026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/missionhillnc/ensncmissionhillnc2412201914_12082026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalks"
+     ],
+     "snippet": "…District 7, and the Bureau of Street Services (StreetsLA) requesting an assessment and repair of damaged sidewalks and an evaluation for street resurfacing on the 10200 block of Noble Avenue, Mission Hills. d. Discussion and possible motion to approve a Neighborhood Purposes Grant (NPG) in an amount not to exceed $5,0…"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-08T02:56:29+00:00"
+  },
+  {
    "id": "nc-ncensncstudiocitync824201878_12082026pdf",
    "agency": "Studio City NC",
    "body": "Virtual Meeting",
@@ -7609,6 +7549,68 @@
     "safety"
    ],
    "first_seen": "2026-12-06T21:14:51+00:00"
+  },
+  {
+   "id": "malibu-2840",
+   "body": "12/9/2026 Special Public Safety",
+   "start": "2026-12-09",
+   "location": "",
+   "online": null,
+   "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2840",
+   "agenda_url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2840",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic safety"
+     ],
+     "snippet": "…the city's police and fire services, emergency medical services, animal control, emergency preparedness, traffic safety (including traffic law enforcement and traffic engineering), and such other matters as directed by the city council. ATTACHMENT(S) None Page 1 of 1 Agenda Item # 5.A.",
+     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2840"
+    }
+   ],
+   "pending": false,
+   "agency": "Malibu",
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Malibu",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-08T02:56:29+00:00"
+  },
+  {
+   "id": "malibu-2841",
+   "body": "Special Public Safety Meeting",
+   "start": "2026-12-09",
+   "location": "",
+   "online": null,
+   "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2841",
+   "agenda_url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2841",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic safety"
+     ],
+     "snippet": "…the city's police and fire services, emergency medical services, animal control, emergency preparedness, traffic safety (including traffic law enforcement and traffic engineering), and such other matters as directed by the city council. ATTACHMENT(S) None Page 1 of 1 Agenda Item # 5.A.",
+     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2841"
+    }
+   ],
+   "pending": false,
+   "agency": "Malibu",
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Malibu",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
    "id": "glendale-10874",
@@ -7891,6 +7893,41 @@
     "transit"
    ],
    "first_seen": "2026-12-07T02:14:20+00:00"
+  },
+  {
+   "id": "nc-pw_cfacbpwbpw_cfac3530201913_12092026pdf",
+   "agency": "City of Los Angeles",
+   "body": "Board of Public Works Commissioners",
+   "region": "City of Los Angeles",
+   "subregion": "Citywide",
+   "start": "2026-12-09T14:00:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/89536583370",
+    "service": "Zoom",
+    "meeting_id": "895 3658 3370",
+    "passcode": "required",
+    "phone": "(669) 444-9171"
+   },
+   "url": "http://ens.lacity.org/bpw/bpw_cfac/bpwbpw_cfac3530201913_12092026.pdf",
+   "agenda_url": "http://ens.lacity.org/bpw/bpw_cfac/bpwbpw_cfac3530201913_12092026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "A. Special Presentation: Travis Longcore, Ph.D. - The science of urban tree canopy, the role of environmental review (CEQA), and the Draft Urban Forest Management Plan (UFMP). (60 minutes, including Q & A and Discussion)"
+    }
+   ],
+   "topics": [
+    "publicspace"
+   ],
+   "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
    "id": "nc-cinoccensncencinocc818201876_12092026pdf",
@@ -8957,6 +8994,41 @@
    "first_seen": "2026-12-05T08:59:03+00:00"
   },
   {
+   "id": "nc-cinoccensncencinocc818201905_12102026pdf",
+   "agency": "Encino Neighborhood Council",
+   "body": "NOTICE AND AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-10T17:00:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/87050942391",
+    "service": "Zoom",
+    "meeting_id": "870 5094 2391",
+    "phone": "(888) 475-4499"
+   },
+   "url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201905_12102026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201905_12102026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed bumps",
+      "speed cameras"
+     ],
+     "snippet": "…C Election – Upcoming Neighborhood Council election and the December 17 training session held by DONE ii. Speed Cameras – White Oak Avenue and Victory Boulevard iii. LA28 – Information and Olympic news iv. Tiny Home Success Story v. Encino Hills Traffic Mitigation Plan a. Valley Meadow area – Speed bumps on Hayvenhurst…"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-08T02:56:29+00:00"
+  },
+  {
    "id": "elsegundo-1252",
    "body": "Planning Commission",
    "start": "2026-12-10T17:30:00",
@@ -9147,6 +9219,174 @@
     "safety"
    ],
    "first_seen": "2026-12-07T18:43:26+00:00"
+  },
+  {
+   "id": "nc-ncensncstudiocitync824201907_12102026pdf",
+   "agency": "Studio City NC",
+   "body": "CULTURAL AFFAIRS COMMITTEE MEETING",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-10T19:00:00",
+   "location": "4024 Radford Avenue",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201907_12102026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201907_12102026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "…04 (818) 655-5400 Please use RADFORD GATE (4024 Radford, just north of Ventura Blvd). Use the drive on or pedestrian access and follow instructions from Radford Security Stakeholders with disabilities who have a valid DMV placard, use a wheelchair, walker or cane, and/or those who have difficulties walking distances sh…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking",
+      "safety"
+     ],
+     "terms": [
+      "parking spaces",
+      "parking structure",
+      "sidewalk"
+     ],
+     "snippet": "…curity Office at 818-655-5085. All Stakeholders are required to park in (or walk into) the studios' Sater parking structure at 4200 Radford Avenue. There are a limited number of accessible parking spaces in front of the meeting room and while there is no direct path of travel to the meeting room via a sidewalk, the stu…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking structure"
+     ],
+     "snippet": "…ience members will be instructed to pick up their confiscated items at the first (1st) level of the Sater parking structure near the elevators at the completion of the event. No personal pets are allowed at any time on the Studio lot. If, at any time, an audience member or guest, wanders away from their event or meetin…"
+    }
+   ],
+   "topics": [
+    "parking",
+    "safety"
+   ],
+   "first_seen": "2026-12-08T02:56:29+00:00"
+  },
+  {
+   "id": "nc-sncnorthwestlakenc3217201915_12102026pdf",
+   "agency": "Westlake North NC",
+   "body": "AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "Central LA & Hollywood",
+   "start": "2026-12-10T19:00:00",
+   "location": "",
+   "online": {
+    "url": "https://zoom.us/j/81683284570",
+    "service": "Zoom",
+    "meeting_id": "816 8328 4570",
+    "phone": "(213) 978-1551"
+   },
+   "url": "http://ens.lacity.org/ensnc/northwestlakenc/ensncnorthwestlakenc3217201915_12102026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/northwestlakenc/ensncnorthwestlakenc3217201915_12102026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bicycle"
+     ],
+     "snippet": "…inside. To change, click below. RReedduucece p paackckaagginingg, ,s hshipip i nin m maannuufafacct… 50Ct Bicycle Latex Balloons - BMX Bike Game Birthday Baby Shower Wedding First Birthday Party Supplies Decorations Favors Sports Home Outdoor Decor $9.99 ($0.20 / count) & FREE Returns Ships from Amazon.com Sold by TuRi…"
+    }
+   ],
+   "topics": [
+    "bike"
+   ],
+   "first_seen": "2026-12-08T02:56:29+00:00"
+  },
+  {
+   "id": "nc-1468059",
+   "agency": "Palms NC",
+   "body": "Transportation & Infrastructure Committee Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2026-12-10T19:00:00",
+   "location": "10008 National Blvd. #210",
+   "online": {
+    "url": "https://us02web.zoom.us/j/86124126213",
+    "service": "Zoom",
+    "meeting_id": "857 5211 2325",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://lacity.gov/government/subscribe-agendas",
+   "agenda_url": null,
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "bike share",
+      "crosswalk",
+      "e-bikes",
+      "first/last mile",
+      "pedestrian crossing",
+      "pedestrian safety",
+      "sidewalk"
+     ],
+     "snippet": "…mittee member updates VI. COMMITTEE BUSINESS a. DISCUSSION & POSSIBLE ACTION on CIS 23-1224-S1, regarding first/last mile issues b. DISCUSSION & POSSIBLE ACTION on letter regarding pedestrian crossing infrastructure on Overland Ave and Tabor Ave c. DISCUSSION & POSSIBLE ACTION on letter regarding left turns at Palms Bl…"
+    }
+   ],
+   "topics": [
+    "bike",
+    "safety",
+    "transit"
+   ],
+   "first_seen": "2026-12-08T02:56:29+00:00"
+  },
+  {
+   "id": "nc-nsnccongresscentral783201909_12142026pdf",
+   "agency": "Emp. Congress Central Area NDC",
+   "body": "Virtual Transportation & Public Works Committee Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "South LA",
+   "start": "2026-12-14T18:30:00",
+   "location": "",
+   "online": {
+    "url": "https://us06web.zoom.us/j/85022512435?pwd=Btw69R6fP9qbagDOWp51Sqth3UwnkV.1",
+    "service": "Zoom",
+    "meeting_id": "850 2251 2435",
+    "passcode": "ajQY5h",
+    "phone": "(213) 978-1551"
+   },
+   "url": "http://ens.lacity.org/ensnc/congresscentral/ensnccongresscentral783201909_12142026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/congresscentral/ensnccongresscentral783201909_12142026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian",
+      "sidewalk",
+      "traffic safety"
+     ],
+     "snippet": "V. Street Lights a. Pedestrian and Traffic Safety Concerns b. SLAANC Letter to Mayor elect Nithya Raman c. Discussion on possible recommendations and actions forwarded to the full EC Central NC Board at our January 2027 regular Board meeting VI. Western Ave Revitalization Initiative a. Defining Project Boundaries and O…"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
    "id": "rollinghills-824",
@@ -9504,6 +9744,23 @@
    "subregion": "Redondo Beach",
    "topics": [],
    "first_seen": "2026-12-01T17:43:51+00:00"
+  },
+  {
+   "id": "norwalk-1361",
+   "body": "City Council Regular Meeting",
+   "start": "2027-01-05T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://norwalk.primegov.com/public/portal",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Norwalk",
+   "region": "Gateway Cities",
+   "subregion": "Norwalk",
+   "topics": [],
+   "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
    "id": "lapuente-8466",

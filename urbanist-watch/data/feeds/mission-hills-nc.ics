@@ -23,4 +23,24 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ensncmissionhillnc2412201914_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Mission Hills NC: Special Board Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/88158046275 · Meeting
+  ID 881 5804 6275 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• …District 7\, and the Bureau of Street Services (StreetsL
+ A) requesting an assessment and repair of damaged sidewalks and an evalua
+ tion for street resurfacing on the 10200 block of Noble Avenue\, Mission 
+ Hills. d. Discussion and possible motion to approve a Neighborhood Purpos
+ es Grant (NPG) in an amount not to exceed $5\,0…\n\nAgenda: http://ens.
+ lacity.org/ensnc/missionhillnc/ensncmissionhillnc2412201914_12082026.pdf\
+ nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:200 N. Spring Street / https://us02web.zoom.us/j/88158046275
+URL:http://ens.lacity.org/ensnc/missionhillnc/ensncmissionhillnc2412201914
+ _12082026.pdf
+END:VEVENT
 END:VCALENDAR

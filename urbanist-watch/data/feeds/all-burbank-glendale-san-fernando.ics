@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -75,7 +75,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Burbank: City Council Meeting
@@ -94,7 +94,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -120,7 +120,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -138,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -161,7 +161,7 @@ URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -175,7 +175,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -198,10 +198,31 @@ URL:http://ens.lacity.org/ensnc/resedanc/ensncresedanc820201775_12032026.p
  df
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261206T153000
+DTEND;TZID=America/Los_Angeles:20261206T173000
+SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://zoom.us/j/95547788844 · Meeting ID 955 
+ 4778 8844 · Call in (888) 475-4499\n\nTopics: Transit & bus lanes\n\n•
+  …ions as of 7/15/2025\; one remains as of 11/30/2026 (Etiwanda/Devonsh
+ ire) - update iii. Advertising on new bus shelters (no digital locations 
+ within NENC per DONE) - referred to Election and Outreach committees iv. 
+ Making the NENC website and calendar more user friendly and accurate\, in
+ cluding adding additional contact…\n\nAgenda: http://ens.lacity.org/ens
+ nc/northridgeastnc/ensncnorthridgeastnc2413201817_12062026.pdf\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:9250 Reseda Blvd. #285\, Northridge\, CA 91324 / https://zoom.us/
+ j/95547788844
+URL:http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc241320
+ 1817_12062026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:burbank-event_id9575@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
-DTSTART;TZID=America/Los_Angeles:20261204T150300
-DTEND;TZID=America/Los_Angeles:20261204T170300
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261207T150100
+DTEND;TZID=America/Los_Angeles:20261207T170100
 SUMMARY:Burbank: City Council Meeting - Joint with the Housing Authority -
   AMENDED
 DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/82441256228?pwd=RejE
@@ -222,30 +243,9 @@ LOCATION:275 East Olive Avenue / https://burbankca.zoom.us/j/82441256228?p
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575
 END:VEVENT
 BEGIN:VEVENT
-UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
- onzero.org
-DTSTAMP:20261207T185335Z
-DTSTART;TZID=America/Los_Angeles:20261206T153000
-DTEND;TZID=America/Los_Angeles:20261206T173000
-SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
-DESCRIPTION:Join on Zoom: https://zoom.us/j/95547788844 · Meeting ID 955 
- 4778 8844 · Call in (888) 475-4499\n\nTopics: Transit & bus lanes\n\n•
-  …ions as of 7/15/2025\; one remains as of 11/30/2026 (Etiwanda/Devonsh
- ire) - update iii. Advertising on new bus shelters (no digital locations 
- within NENC per DONE) - referred to Election and Outreach committees iv. 
- Making the NENC website and calendar more user friendly and accurate\, in
- cluding adding additional contact…\n\nAgenda: http://ens.lacity.org/ens
- nc/northridgeastnc/ensncnorthridgeastnc2413201817_12062026.pdf\nMore: htt
- ps://peoplesvisionzero.org/urbanist-watch
-LOCATION:9250 Reseda Blvd. #285\, Northridge\, CA 91324 / https://zoom.us/
- j/95547788844
-URL:http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc241320
- 1817_12062026.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:nc-sncnorthridgesouth3134201787_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Northridge South NC: Board of Directors Agenda Preparation Meeting
@@ -265,7 +265,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncwoodlandhillsnc776201832_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Woodland Hills-Warner Center Neighborhood Council: Meeting Agenda
@@ -288,7 +288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201850_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Reseda NC: AGENDA
@@ -323,7 +323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201842_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -341,9 +341,29 @@ URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201842_12072026.p
  df
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-ensncmissionhillnc2412201914_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T210000
+SUMMARY:Mission Hills NC: Special Board Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/88158046275 · Meeting
+  ID 881 5804 6275 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• …District 7\, and the Bureau of Street Services (StreetsL
+ A) requesting an assessment and repair of damaged sidewalks and an evalua
+ tion for street resurfacing on the 10200 block of Noble Avenue\, Mission 
+ Hills. d. Discussion and possible motion to approve a Neighborhood Purpos
+ es Grant (NPG) in an amount not to exceed $5\,0…\n\nAgenda: http://ens.
+ lacity.org/ensnc/missionhillnc/ensncmissionhillnc2412201914_12082026.pdf\
+ nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:200 N. Spring Street / https://us02web.zoom.us/j/88158046275
+URL:http://ens.lacity.org/ensnc/missionhillnc/ensncmissionhillnc2412201914
+ _12082026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-ncensncstudiocitync824201878_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T213000
 SUMMARY:Studio City NC: Virtual Meeting
@@ -367,7 +387,7 @@ URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201878_12
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-10874@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261209T093000
 DTEND;TZID=America/Los_Angeles:20261209T113000
 SUMMARY:Glendale: Planning Hearing Officer
@@ -389,7 +409,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201876_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261209T160000
 DTEND;TZID=America/Los_Angeles:20261209T180000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -409,7 +429,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lmarncensncsylmarnc839201824_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Sylmar NC: PLANNING AND LAND USE COMMITTEE AGENDA
@@ -429,7 +449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201879_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261207T185335Z
+DTSTAMP:20261208T030638Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Van Nuys NC: General Board Meeting
@@ -450,5 +470,53 @@ DESCRIPTION:Topics: Housing & transit-oriented development\, Transit & bus
 LOCATION:6262 Van Nuys Blvd
 URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201879_12092026
  .pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-cinoccensncencinocc818201905_12102026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261210T170000
+DTEND;TZID=America/Los_Angeles:20261210T190000
+SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/87050942391 · Meeting
+  ID 870 5094 2391 · Call in (888) 475-4499\n\nTopics: Street safety & re
+ design\n\n• …C Election – Upcoming Neighborhood Council election an
+ d the December 17 training session held by DONE ii. Speed Cameras – Whi
+ te Oak Avenue and Victory Boulevard iii. LA28 – Information and Olympic
+  news iv. Tiny Home Success Story v. Encino Hills Traffic Mitigation Plan
+  a. Valley Meadow area – Speed bumps on Hayvenhurst…\n\nAgenda: http:
+ //ens.lacity.org/ensnc/encinocc/ensncencinocc818201905_12102026.pdf\nMore
+ : https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/87050942391
+URL:http://ens.lacity.org/ensnc/encinocc/ensncencinocc818201905_12102026.p
+ df
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ncensncstudiocitync824201907_12102026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261210T190000
+DTEND;TZID=America/Los_Angeles:20261210T210000
+SUMMARY:Studio City NC: CULTURAL AFFAIRS COMMITTEE MEETING
+DESCRIPTION:Topics: Parking\, Street safety & redesign\n\n• …04 (818) 
+ 655-5400 Please use RADFORD GATE (4024 Radford\, just north of Ventura Bl
+ vd). Use the drive on or pedestrian access and follow instructions from R
+ adford Security Stakeholders with disabilities who have a valid DMV placa
+ rd\, use a wheelchair\, walker or cane\, and/or those who have difficulti
+ es walking distances sh…\n\n• …curity Office at 818-655-5085. All S
+ takeholders are required to park in (or walk into) the studios' Sater par
+ king structure at 4200 Radford Avenue. There are a limited number of acce
+ ssible parking spaces in front of the meeting room and while there is no 
+ direct path of travel to the meeting room via a sidewalk\, the stu…\n\n
+ • …ience members will be instructed to pick up their confiscated item
+ s at the first (1st) level of the Sater parking structure near the elevat
+ ors at the completion of the event. No personal pets are allowed at any t
+ ime on the Studio lot. If\, at any time\, an audience member or guest\, w
+ anders away from their event or meetin…\n\nAgenda: http://ens.lacity.or
+ g/ensnc/studiocitync/ensncstudiocitync824201907_12102026.pdf\nMore: https
+ ://peoplesvisionzero.org/urbanist-watch
+LOCATION:4024 Radford Avenue
+URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201907_12
+ 102026.pdf
 END:VEVENT
 END:VCALENDAR

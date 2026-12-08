@@ -23,4 +23,27 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-nsnccongresscentral783201909_12142026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261208T030638Z
+DTSTART;TZID=America/Los_Angeles:20261214T183000
+DTEND;TZID=America/Los_Angeles:20261214T203000
+SUMMARY:Emp. Congress Central Area NDC: Virtual Transportation & Public Wo
+ rks Committee Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/85022512435?pwd=Btw69R
+ 6fP9qbagDOWp51Sqth3UwnkV.1 · Meeting ID 850 2251 2435 · Passcode ajQY5h
+  · Call in (213) 978-1551\n\nTopics: Street safety & redesign\n\n• V. 
+ Street Lights a. Pedestrian and Traffic Safety Concerns b. SLAANC Letter 
+ to Mayor elect Nithya Raman c. Discussion on possible recommendations and
+  actions forwarded to the full EC Central NC Board at our January 2027 re
+ gular Board meeting VI. Western Ave Revitalization Initiative a. Defining
+  Project Boundaries and O…\n\nAgenda: http://ens.lacity.org/ensnc/congr
+ esscentral/ensnccongresscentral783201909_12142026.pdf\nMore: https://peop
+ lesvisionzero.org/urbanist-watch
+LOCATION:https://us06web.zoom.us/j/85022512435?pwd=Btw69R6fP9qbagDOWp51Sqt
+ h3UwnkV.1
+URL:http://ens.lacity.org/ensnc/congresscentral/ensnccongresscentral783201
+ 909_12142026.pdf
+END:VEVENT
 END:VCALENDAR
