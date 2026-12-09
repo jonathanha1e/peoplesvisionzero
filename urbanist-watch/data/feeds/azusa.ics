@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:azusa-clip_id1658@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261116T183000
 DTEND;TZID=America/Los_Angeles:20261116T203000
 SUMMARY:Azusa: City Council Meeting
@@ -44,5 +44,33 @@ DESCRIPTION:Join on Teams: https://teams.microsoft.com/meet/26234401256153
 LOCATION:https://teams.microsoft.com/meet/2623440125615345?p=BfcBPMZ4P1DJE
  4VpAb
 URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658
+END:VEVENT
+BEGIN:VEVENT
+UID:azusa-clip_id1661@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261209T001255Z
+DTSTART;TZID=America/Los_Angeles:20261207T183000
+DTEND;TZID=America/Los_Angeles:20261207T203000
+SUMMARY:Azusa: City Council Meeting
+DESCRIPTION:Join on Teams: https://teams.microsoft.com/meet/23633648518457
+ 7?p=HfDIQGfOJ8K7WqrNcB · Meeting ID 254 51 2646\n\nTopics: Housing & tra
+ nsit-oriented development\, Parklets\, outdoor dining & public space\n\n
+ • 5. CONSIDERATION OF SECOND READING AND ADOPTION OF AN ORDINANCE ADOPT
+ ING ZONE CHANGE NO. Z-2025-01 TO REZONE THE PROPERTY AT 1035 EAST MAUNA L
+ OA AVENUE (APN 8628-004-900) FROM INSTITUTIONAL/SCHOOL TO NEIGHBORHOOD GE
+ NERAL 3 – MEDIUM DENSITY (NG3-MED)\n\n• RECOMMENDED ACTION: Conduct t
+ he second reading by title only and adopt Ordinance No. 2026 –08 a Zone
+  Change No. Z-2025-01 to rezone the respective area from Institutional/Sc
+ hool (INS) to Neighborhood General 3-Medium Density (NG3-Med) Total Cost:
+  N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A\n\n• R
+ ECOMMENDED ACTION: Authorize and adopt Resolution No. 2026 – C78 to all
+ ow for the temporary street closure and use of the public right-of way on
+  Azusa Avenue between 5th Street and Foothill Boulevard for the Azusa Nig
+ ht Market series. Total Cost: N/A Is the cost of this item budgeted? N/A 
+ Fund/Account No: N/A E.6 - St…\n\nAgenda: https://azusa.granicus.com/Ag
+ endaViewer.php?view_id=2&clip_id=1661\nMore: https://peoplesvisionzero.or
+ g/urbanist-watch
+LOCATION:729 N. Azusa Ave / https://teams.microsoft.com/meet/2363364851845
+ 77?p=HfDIQGfOJ8K7WqrNcB
+URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661
 END:VEVENT
 END:VCALENDAR

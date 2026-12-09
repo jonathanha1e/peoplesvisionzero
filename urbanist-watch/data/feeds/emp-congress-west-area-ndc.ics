@@ -23,4 +23,23 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-stensnccongresswest786201935_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261209T001255Z
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+DTEND;TZID=America/Los_Angeles:20261209T203000
+SUMMARY:Emp. Congress West Area NDC: PLEASE KEEP THIS OFFICIAL DOCUMENT PO
+ STED UNTIL [DATE – one day after meeting]
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83521421279 · Meeting
+  ID 835 2142 1279 · Call in (888) 475-4499\n\nTopics: Housing & transit-
+ oriented development\n\n• 8. DISCUSSION: Stakeholder proposal for ECWA 
+ general position letter on transit oriented development 9. FUTURE AGENDA 
+ ITEMS 10. ANNOUNCEMENTS 11. ADJOURNMENT\n\nAgenda: http://ens.lacity.org/
+ ensnc/congresswest/ensnccongresswest786201935_12092026.pdf\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/83521421279
+URL:http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786201935_12
+ 092026.pdf
+END:VEVENT
 END:VCALENDAR

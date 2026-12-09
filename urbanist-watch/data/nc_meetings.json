@@ -1446,6 +1446,51 @@
   "items": []
  },
  {
+  "id": "nc-ensncwestchesternc2415201937_12082026pdf",
+  "agency": "Westchester/Playa del Rey NC",
+  "body": "Board Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-08T18:30:00",
+  "location": "7166 Manchester Avenue, Westchester, CA 90045",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/westchesternc/ensncwestchesternc2415201937_12082026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/westchesternc/ensncwestchesternc2415201937_12082026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "pedestrians"
+    ],
+    "snippet": "\u2026rs, construction workers, and commercial patrons; safety concerns for park users, students, motorists and pedestrians; and related quality-of-life issues).The NCWP further requests that Council District 11 (Councilmember Traci Park) prioritize consistent enforcement in the Westchester/Playa/Ladera area, including evalu\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "measure hla"
+    ],
+    "snippet": "\u2026ppeal process codified under LAMC \u00a7 85.12 was enacted specifically to facilitate the prompt resolution of Measure HLA disputes before civil litigation is filed;WHEREAS, the Board of Public Works (BPW) has improperly delegated authority to the 2 / 4"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "measure hla"
+    ],
+    "snippet": "\u2026ss illusory, forcing residents into court and increasing City litigation costs in direct contradiction of Measure HLA\u2019s stated intent;THEREFORE, BE IT RESOLVED, that [name of NC/CC] requests that the City Council, Mayor, and City Attorney direct the Board of Public Works to immediately comply with LAMC \u00a7 85.12 by agend\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-arkensnccypresspark827201805_12082026pdf",
   "agency": "Greater Cypress Park NC",
   "body": "GOVERNING BOARD CALIFORNIA GREATER CYPRESS PARK",
@@ -1905,6 +1950,45 @@
   ]
  },
  {
+  "id": "nc-ttpslmslacitygovmeetings20261209council2",
+  "agency": "City of Los Angeles",
+  "body": "City Council",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-09T10:45:00",
+  "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
+  "online": null,
+  "url": "https://lms.lacity.gov/meetings/2026-12-09-council-2",
+  "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-2-v1.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing",
+     "parking"
+    ],
+    "terms": [
+     "mixed-use",
+     "parking lots"
+    ],
+    "snippet": "\u2026S, PARKS, AND CITY FACILITIES COMMITTEES' REPORT relative to the evaluation of three City-owned sites and parking lots in Council District 13 as potential high density mixed-use redevelopment opportunities. Recommendations for Council action, pursuant to Motion (Soto-Martinez - Jurado): A. Economic Development and Jobs\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing",
+     "parking"
+    ],
+    "terms": [
+     "mixed use",
+     "parking lots"
+    ],
+    "snippet": "\u2026y Evaluation Checklist for each of the following three sites to evaluate their potential for high density mixed use redevelopment, with a focus on, but not limited to, the provision of affordable and or high density housing, municipal offices, public parking, and additional public benefit uses including potential econo\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-pw_cfacbpwbpw_cfac3530201913_12092026pdf",
   "agency": "City of Los Angeles",
   "body": "Board of Public Works Commissioners",
@@ -1995,6 +2079,20 @@
     "snippet": "\u2026three, and four, and four new Accessory Dwelling Units. The Project will also remove one of two existing street trees and seven of eight existing on-site, non-protected trees. APPEAL: An appeal of the October 23, 2026 Deputy Advisory Agency\u2019s determination, which:"
    }
   ]
+ },
+ {
+  "id": "nc-ncensncchatsworthnc838201933_12092026pdf",
+  "agency": "Chatsworth NC",
+  "body": "Special Meeting and",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-09T17:00:00",
+  "location": "Chatsworth Train Depot, Community Meeting Room 10038 Old Depot Plaza Road,",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/chatsworthnc/ensncchatsworthnc838201933_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/chatsworthnc/ensncchatsworthnc838201933_12092026.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-cveniceensncvenice3141201866_12092026pdf",
@@ -2381,6 +2479,55 @@
   "items": []
  },
  {
+  "id": "nc-ncensnccanogaparknc804201932_12092026pdf",
+  "agency": "Canoga Park NC",
+  "body": "Special Board Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-09T18:30:00",
+  "location": "200 N. Spring Street Board Members CANOGA PARK NEIGHBORHOOD Los Angeles, CA 90012",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84057247600",
+   "service": "Zoom",
+   "meeting_id": "840 5724 7600",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/canogaparknc/ensnccanogaparknc804201932_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/canogaparknc/ensnccanogaparknc804201932_12092026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-stensnccongresswest786201935_12092026pdf",
+  "agency": "Emp. Congress West Area NDC",
+  "body": "PLEASE KEEP THIS OFFICIAL DOCUMENT POSTED UNTIL [DATE \u2013 one day after meeting]",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-09T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83521421279",
+   "service": "Zoom",
+   "meeting_id": "835 2142 1279",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786201935_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786201935_12092026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "transit oriented development"
+    ],
+    "snippet": "8. DISCUSSION: Stakeholder proposal for ECWA general position letter on transit oriented development 9. FUTURE AGENDA ITEMS 10. ANNOUNCEMENTS 11. ADJOURNMENT"
+   }
+  ]
+ },
+ {
   "id": "nc-uysncensncvannuysnc808201879_12092026pdf",
   "agency": "Van Nuys NC",
   "body": "General Board Meeting",
@@ -2476,6 +2623,25 @@
   },
   "url": "http://ens.lacity.org/ensnc/easthollywood/ensnceasthollywood3137201910_12092026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/easthollywood/ensnceasthollywood3137201910_12092026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsncechoparkelysian791201930_12092026pdf",
+  "agency": "Echo Park",
+  "body": "SPECIAL MEETING OF THE EPNC",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-09T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83705100710",
+   "service": "Zoom",
+   "meeting_id": "837 0510 0710",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/echoparkelysian/ensncechoparkelysian791201930_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/echoparkelysian/ensncechoparkelysian791201930_12092026.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -2944,6 +3110,126 @@
     "snippet": "\u2026mittee member updates VI. COMMITTEE BUSINESS a. DISCUSSION & POSSIBLE ACTION on CIS 23-1224-S1, regarding first/last mile issues b. DISCUSSION & POSSIBLE ACTION on letter regarding pedestrian crossing infrastructure on Overland Ave and Tabor Ave c. DISCUSSION & POSSIBLE ACTION on letter regarding left turns at Palms Bl\u2026"
    }
   ]
+ },
+ {
+  "id": "nc-bpwagendasbpwagendas86201923_12112026pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-11T09:00:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": {
+   "url": "https://www.zoomgov.com/j/1616371032",
+   "service": "Zoom",
+   "phone": "(669) 254-5252"
+  },
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201923_12112026.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201923_12112026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-httpslmslacitygovmeetings20261211council",
+  "agency": "City of Los Angeles",
+  "body": "City Council",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-11T10:00:00",
+  "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
+  "online": null,
+  "url": "https://lms.lacity.gov/meetings/2026-12-11-council",
+  "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "affordable housing"
+    ],
+    "snippet": "3. AUTHORIZE the Controller to deposit annual monitoring fees and loan repayment proceeds received from HACLA into the Los Angeles County Affordable Housing Solutions Agency (LACAHSA) Fund No.69A."
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "pedestrian"
+    ],
+    "snippet": "8. INSTRUCT the CAO, with the assistance of the CID, to report in 30 days on ways additional street lighting, pedestrian lighting, solar lighting, air quality monitors and other street lighting amenities can be City Council - December 11, 2026 - Page 21 of 27"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "pedestrian"
+    ],
+    "snippet": "8. INSTRUCT the CAO to report in 30 days on ways additional street lighting, pedestrian lighting, solar lighting, air quality monitors and other street lighting amenities can be funded through mechanisms such as Municipal Improvement Corporation of Los Angeles, Community Development Block Grants, or other City special\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety",
+     "transit"
+    ],
+    "terms": [
+     "g line",
+     "pedestrian",
+     "sidewalks"
+    ],
+    "snippet": "\u2026N OF MOTION (NAZARIAN \u2013 JURADO) relative to assessing and developing a plan for the North Hollywood B and G line station and the Universal City Metro Station and their surrounding sidewalks, streets, and pedestrian gathering areas to identify locations vulnerable to vehicle intrusion and opportunities for enhanced phys\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "crosswalk",
+     "curb extension"
+    ],
+    "snippet": "\u2026n 22500(n), which prohibits parking within 20 feet of the vehicle approach side of any marked or unmarked crosswalk, or within 15 feet of any crosswalk where a curb extension is present. Recommendation for Council action, SUBJECT TO THE APPROVAL OF THE MAYOR:"
+   }
+  ]
+ },
+ {
+  "id": "nc-cveniceensncvenice3141201931_12112026pdf",
+  "agency": "Venice NC",
+  "body": "Venice Arbor Committee (VArb) Special Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-11T11:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81365339037",
+   "service": "Zoom",
+   "meeting_id": "813 6533 9037",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201931_12112026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201931_12112026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-stensnccongresswest786201927_12122026pdf",
+  "agency": "Emp. Congress West Area NDC",
+  "body": "PLEASE KEEP THIS OFFICIAL DOCUMENT POSTED UNTIL [DATE \u2013 one day after meeting]",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-12T10:00:00",
+  "location": "",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786201927_12122026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786201927_12122026.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-nsncatwatervillage1021201918_12122026pdf",

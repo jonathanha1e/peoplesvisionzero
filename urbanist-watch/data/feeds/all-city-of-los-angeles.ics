@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -50,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -75,7 +75,7 @@ URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1613843@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261202T210000
 DTEND;TZID=America/Los_Angeles:20261202T230000
 SUMMARY:Lake Balboa Neighborhood Council: Special Board Meeting Agenda
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201775_12032026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261203T183000
 DTEND;TZID=America/Los_Angeles:20261203T203000
 SUMMARY:Reseda NC: AGENDA
@@ -114,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncatwatervillage1021201861_12052026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
 SUMMARY:Atwater Village NC: AVNC River Committee Special Meeting
@@ -132,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261206T153000
 DTEND;TZID=America/Los_Angeles:20261206T173000
 SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
@@ -153,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201800_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261207T100000
 DTEND;TZID=America/Los_Angeles:20261207T120000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncrampartvillage3140201830_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
 SUMMARY:Rampart Village NC: Executive Committee Meeting
@@ -197,7 +197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgesouth3134201787_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Northridge South NC: Board of Directors Agenda Preparation Meeting
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncwoodlandhillsnc776201832_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Woodland Hills-Warner Center Neighborhood Council: Meeting Agenda
@@ -240,7 +240,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sedancensncresedanc820201850_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Reseda NC: AGENDA
@@ -275,7 +275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201842_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -295,7 +295,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-httpslmslacitygovmeetings20261208council@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261208T100000
 DTEND;TZID=America/Los_Angeles:20261208T120000
 SUMMARY:City of Los Angeles: City Council
@@ -338,7 +338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lmslacitygovmeetings20261208publicworks2@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261208T130000
 DTEND;TZID=America/Los_Angeles:20261208T150000
 SUMMARY:City of Los Angeles: Public Works Committee
@@ -356,7 +356,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ings20261208planningandlandusemanagement@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:City of Los Angeles: Planning and Land Use Management Committee
@@ -394,7 +394,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201871_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -418,7 +418,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201873_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -440,9 +440,36 @@ URL:http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793201873_120820
  26.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-ensncwestchesternc2415201937_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261209T001255Z
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T203000
+SUMMARY:Westchester/Playa del Rey NC: Board Meeting Agenda
+DESCRIPTION:Topics: Street safety & redesign\n\n• …rs\, construction w
+ orkers\, and commercial patrons\; safety concerns for park users\, studen
+ ts\, motorists and pedestrians\; and related quality-of-life issues).The 
+ NCWP further requests that Council District 11 (Councilmember Traci Park)
+  prioritize consistent enforcement in the Westchester/Playa/Ladera area\,
+  including evalu…\n\n• …ppeal process codified under LAMC § 85.12 
+ was enacted specifically to facilitate the prompt resolution of Measure H
+ LA disputes before civil litigation is filed\;WHEREAS\, the Board of Publ
+ ic Works (BPW) has improperly delegated authority to the 2 / 4\n\n• …
+ ss illusory\, forcing residents into court and increasing City litigation
+  costs in direct contradiction of Measure HLA’s stated intent\;THEREFOR
+ E\, BE IT RESOLVED\, that [name of NC/CC] requests that the City Council\
+ , Mayor\, and City Attorney direct the Board of Public Works to immediate
+ ly comply with LAMC § 85.12 by agend…\n\nAgenda: http://ens.lacity.org
+ /ensnc/westchesternc/ensncwestchesternc2415201937_12082026.pdf\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:7166 Manchester Avenue\, Westchester\, CA 90045
+URL:http://ens.lacity.org/ensnc/westchesternc/ensncwestchesternc2415201937
+ _12082026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -462,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -492,7 +519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ensncmissionhillnc2412201914_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Mission Hills NC: Special Board Meeting Agenda
@@ -512,7 +539,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncstudiocitync824201878_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T213000
 SUMMARY:Studio City NC: Virtual Meeting
@@ -537,7 +564,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201839_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T100000
 DTEND;TZID=America/Los_Angeles:20261209T120000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -565,7 +592,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-httpslmslacitygovmeetings20261209council@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T100000
 DTEND;TZID=America/Los_Angeles:20261209T120000
 SUMMARY:City of Los Angeles: City Council
@@ -610,9 +637,32 @@ LOCATION:John Ferraro Council Chamber\, City Hall\, 200 N. Spring St.\, Lo
 URL:https://lms.lacity.gov/meetings/2026-12-09-council
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-ttpslmslacitygovmeetings20261209council2@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261209T001255Z
+DTSTART;TZID=America/Los_Angeles:20261209T104500
+DTEND;TZID=America/Los_Angeles:20261209T124500
+SUMMARY:City of Los Angeles: City Council
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
+ • …S\, PARKS\, AND CITY FACILITIES COMMITTEES' REPORT relative to the
+  evaluation of three City-owned sites and parking lots in Council Distric
+ t 13 as potential high density mixed-use redevelopment opportunities. Rec
+ ommendations for Council action\, pursuant to Motion (Soto-Martinez - Jur
+ ado): A. Economic Development and Jobs…\n\n• …y Evaluation Checklis
+ t for each of the following three sites to evaluate their potential for h
+ igh density mixed use redevelopment\, with a focus on\, but not limited t
+ o\, the provision of affordable and or high density housing\, municipal o
+ ffices\, public parking\, and additional public benefit uses including po
+ tential econo…\n\nAgenda: https://lms.lacity.gov/meetings/2026-12-09-co
+ uncil-2\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:John Ferraro Council Chamber\, City Hall\, 200 N. Spring St.\, Lo
+ s Angeles
+URL:https://lms.lacity.gov/meetings/2026-12-09-council-2
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-pw_cfacbpwbpw_cfac3530201913_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T140000
 DTEND;TZID=America/Los_Angeles:20261209T160000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -630,7 +680,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201876_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T160000
 DTEND;TZID=America/Los_Angeles:20261209T180000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -650,7 +700,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplneastlaagenda288201822_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T163000
 DTEND;TZID=America/Los_Angeles:20261209T183000
 SUMMARY:City of Los Angeles: East Los Angeles Area Planning Commission
@@ -670,7 +720,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncnwsanpedronc773201820_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Northwest San Pedro Neighborhood Councils: VIRTUAL MEETING
@@ -689,7 +739,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -703,7 +753,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lmarncensncsylmarnc839201824_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Sylmar NC: PLANNING AND LAND USE COMMITTEE AGENDA
@@ -723,7 +773,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-pico_ncensncpico_nc781201885_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:P.I.C.O. NC: Sustainability\, Transportation and Mobility Committe
@@ -746,7 +796,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201886_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Greater Wilshire NC: Patricia Carroll General Board Meeting Agenda
@@ -780,9 +830,28 @@ URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201886_1209202
  6.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-stensnccongresswest786201935_12092026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261209T001255Z
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+DTEND;TZID=America/Los_Angeles:20261209T203000
+SUMMARY:Emp. Congress West Area NDC: PLEASE KEEP THIS OFFICIAL DOCUMENT PO
+ STED UNTIL [DATE – one day after meeting]
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83521421279 · Meeting
+  ID 835 2142 1279 · Call in (888) 475-4499\n\nTopics: Housing & transit-
+ oriented development\n\n• 8. DISCUSSION: Stakeholder proposal for ECWA 
+ general position letter on transit oriented development 9. FUTURE AGENDA 
+ ITEMS 10. ANNOUNCEMENTS 11. ADJOURNMENT\n\nAgenda: http://ens.lacity.org/
+ ensnc/congresswest/ensnccongresswest786201935_12092026.pdf\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/83521421279
+URL:http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786201935_12
+ 092026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201879_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Van Nuys NC: General Board Meeting
@@ -807,7 +876,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -859,7 +928,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplnsouthvagenda300201785_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261210T163000
 DTEND;TZID=America/Los_Angeles:20261210T183000
 SUMMARY:City of Los Angeles: South Valley Area Planning Commission
@@ -880,7 +949,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cinoccensncencinocc818201905_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261210T170000
 DTEND;TZID=America/Los_Angeles:20261210T190000
 SUMMARY:Encino Neighborhood Council: NOTICE AND AGENDA
@@ -900,7 +969,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
@@ -922,7 +991,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncstudiocitync824201907_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Studio City NC: CULTURAL AFFAIRS COMMITTEE MEETING
@@ -950,7 +1019,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthwestlakenc3217201915_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Westlake North NC: AGENDA
@@ -969,7 +1038,7 @@ URL:http://ens.lacity.org/ensnc/northwestlakenc/ensncnorthwestlakenc321720
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1468059@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Palms NC: Transportation & Infrastructure Committee Meeting Agenda
@@ -986,9 +1055,43 @@ LOCATION:10008 National Blvd. #210 / https://us02web.zoom.us/j/86124126213
 URL:https://lacity.gov/government/subscribe-agendas
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-httpslmslacitygovmeetings20261211council@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261209T001255Z
+DTSTART;TZID=America/Los_Angeles:20261211T100000
+DTEND;TZID=America/Los_Angeles:20261211T120000
+SUMMARY:City of Los Angeles: City Council
+DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
+  & redesign\, Transit & bus lanes\n\n• 3. AUTHORIZE the Controller to d
+ eposit annual monitoring fees and loan repayment proceeds received from H
+ ACLA into the Los Angeles County Affordable Housing Solutions Agency (LAC
+ AHSA) Fund No.69A.\n\n• 8. INSTRUCT the CAO\, with the assistance of th
+ e CID\, to report in 30 days on ways additional street lighting\, pedestr
+ ian lighting\, solar lighting\, air quality monitors and other street lig
+ hting amenities can be City Council - December 11\, 2026 - Page 21 of 27\
+ n\n• 8. INSTRUCT the CAO to report in 30 days on ways additional street
+  lighting\, pedestrian lighting\, solar lighting\, air quality monitors a
+ nd other street lighting amenities can be funded through mechanisms such 
+ as Municipal Improvement Corporation of Los Angeles\, Community Developme
+ nt Block Grants\, or other City special…\n\n• …N OF MOTION (NAZARIA
+ N – JURADO) relative to assessing and developing a plan for the North H
+ ollywood B and G line station and the Universal City Metro Station and th
+ eir surrounding sidewalks\, streets\, and pedestrian gathering areas to i
+ dentify locations vulnerable to vehicle intrusion and opportunities for e
+ nhanced phys…\n\n• …n 22500(n)\, which prohibits parking within 20 
+ feet of the vehicle approach side of any marked or unmarked crosswalk\, o
+ r within 15 feet of any crosswalk where a curb extension is present. Reco
+ mmendation for Council action\, SUBJECT TO THE APPROVAL OF THE MAYOR:\n\n
+ Agenda: https://lms.lacity.gov/meetings/2026-12-11-council\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:John Ferraro Council Chamber\, City Hall\, 200 N. Spring St.\, Lo
+ s Angeles
+URL:https://lms.lacity.gov/meetings/2026-12-11-council
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-nsnccongresscentral783201909_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261208T030638Z
+DTSTAMP:20261209T001255Z
 DTSTART;TZID=America/Los_Angeles:20261214T183000
 DTEND;TZID=America/Los_Angeles:20261214T203000
 SUMMARY:Emp. Congress Central Area NDC: Virtual Transportation & Public Wo

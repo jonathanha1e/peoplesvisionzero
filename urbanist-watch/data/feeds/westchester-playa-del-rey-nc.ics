@@ -23,4 +23,31 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ensncwestchesternc2415201937_12082026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261209T001255Z
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T203000
+SUMMARY:Westchester/Playa del Rey NC: Board Meeting Agenda
+DESCRIPTION:Topics: Street safety & redesign\n\n• …rs\, construction w
+ orkers\, and commercial patrons\; safety concerns for park users\, studen
+ ts\, motorists and pedestrians\; and related quality-of-life issues).The 
+ NCWP further requests that Council District 11 (Councilmember Traci Park)
+  prioritize consistent enforcement in the Westchester/Playa/Ladera area\,
+  including evalu…\n\n• …ppeal process codified under LAMC § 85.12 
+ was enacted specifically to facilitate the prompt resolution of Measure H
+ LA disputes before civil litigation is filed\;WHEREAS\, the Board of Publ
+ ic Works (BPW) has improperly delegated authority to the 2 / 4\n\n• …
+ ss illusory\, forcing residents into court and increasing City litigation
+  costs in direct contradiction of Measure HLA’s stated intent\;THEREFOR
+ E\, BE IT RESOLVED\, that [name of NC/CC] requests that the City Council\
+ , Mayor\, and City Attorney direct the Board of Public Works to immediate
+ ly comply with LAMC § 85.12 by agend…\n\nAgenda: http://ens.lacity.org
+ /ensnc/westchesternc/ensncwestchesternc2415201937_12082026.pdf\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:7166 Manchester Avenue\, Westchester\, CA 90045
+URL:http://ens.lacity.org/ensnc/westchesternc/ensncwestchesternc2415201937
+ _12082026.pdf
+END:VEVENT
 END:VCALENDAR
