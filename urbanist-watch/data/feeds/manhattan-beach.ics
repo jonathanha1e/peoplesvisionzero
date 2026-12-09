@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting

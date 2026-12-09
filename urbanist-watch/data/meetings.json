@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:02:26+00:00",
+ "generated_at": "2026-12-09T12:42:38+00:00",
  "window": {
   "start": "2026-11-09",
   "end": "2027-04-08"
@@ -206,7 +206,7 @@
    "how": "website",
    "ok": true,
    "checked": 11,
-   "flagged": 1
+   "flagged": 2
   },
   {
    "name": "Inglewood",
@@ -241,8 +241,8 @@
    "subregion": "Palos Verdes Estates",
    "how": "website",
    "ok": true,
-   "checked": 7,
-   "flagged": 2
+   "checked": 6,
+   "flagged": 1
   },
   {
    "name": "Rancho Palos Verdes",
@@ -251,7 +251,7 @@
    "how": "website",
    "ok": true,
    "checked": 10,
-   "flagged": 1
+   "flagged": 2
   },
   {
    "name": "Redondo Beach",
@@ -340,7 +340,7 @@
    "subregion": "La Mirada",
    "how": "website",
    "ok": true,
-   "checked": 4,
+   "checked": 2,
    "flagged": 1
   },
   {
@@ -502,7 +502,7 @@
    "subregion": "El Monte",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 10,
    "flagged": 5
   },
   {
@@ -511,8 +511,8 @@
    "subregion": "Industry",
    "how": "website",
    "ok": true,
-   "checked": 12,
-   "flagged": 3
+   "checked": 13,
+   "flagged": 4
   },
   {
    "name": "Irwindale",
@@ -556,7 +556,7 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 13,
+   "checked": 14,
    "flagged": 6
   },
   {
@@ -565,7 +565,7 @@
    "subregion": "Rosemead",
    "how": "website",
    "ok": true,
-   "checked": 3,
+   "checked": 5,
    "flagged": 1
   },
   {
@@ -618,9 +618,8 @@
    "region": "San Gabriel Valley",
    "subregion": "Temple City",
    "how": "website",
-   "ok": true,
-   "checked": 9,
-   "flagged": 3
+   "ok": false,
+   "note": "HTTPSConnectionPool(host='templecity.us', port=443): Max retries exceeded with url: /AgendaCenter/Search/?term=&CIDs=all&startDate=11%2F09%2F2026&endDate=04%2F08%2F2027&dateRange=&dateSelector= (Cause"
   },
   {
    "name": "Burbank",
@@ -628,7 +627,7 @@
    "subregion": "Burbank",
    "how": "website",
    "ok": true,
-   "checked": 10,
+   "checked": 9,
    "flagged": 4
   },
   {
@@ -690,9 +689,8 @@
    "region": "Malibu & Las Virgenes",
    "subregion": "Malibu",
    "how": "website",
-   "ok": true,
-   "checked": 17,
-   "flagged": 7
+   "ok": false,
+   "note": "HTTPSConnectionPool(host='malibucity.org', port=443): Max retries exceeded with url: /AgendaCenter/Search/?term=&CIDs=all&startDate=11%2F09%2F2026&endDate=04%2F08%2F2027&dateRange=&dateSelector= (Caus"
   },
   {
    "name": "Westlake Village",
@@ -790,8 +788,8 @@
    "subregion": "Cerritos",
    "how": "website",
    "ok": true,
-   "checked": 8,
-   "flagged": 1
+   "checked": 9,
+   "flagged": 2
   },
   {
    "name": "Compton",
@@ -1637,12 +1635,7 @@
    "body": "City Council",
    "start": "2026-11-10T18:30:00",
    "location": "City Council Chamber 225 Second Street Claremont, CA 91711",
-   "online": {
-    "url": "https://zoom.us/j/256208090",
-    "service": "Zoom",
-    "meeting_id": "256 20 8090",
-    "phone": "(213) 338-8477"
-   },
+   "online": null,
    "url": "https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2254&GID=453&G=FC08F05C-69D9-462D-A515-E7142BC634E7",
    "agenda_url": "https://claremontca.legistar1.com/claremontca/meetings/2026/11/2254_A_City_Council__26-11-10_Meeting_Agenda.pdf",
    "has_agenda": true,
@@ -5538,45 +5531,6 @@
    "first_seen": "2026-12-01T17:40:00+00:00"
   },
   {
-   "id": "palosverdesestates-event_id1464",
-   "body": "Regular City Council Meeting",
-   "start": "2026-12-03T18:21:00",
-   "location": "340 Palos Verdes Drive",
-   "online": {
-    "url": "https://us02web.zoom.us/j/85242394151",
-    "service": "Zoom",
-    "meeting_id": "852 4239 4151",
-    "phone": "(669) 900-9128"
-   },
-   "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&event_id=1464",
-   "agenda_url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&event_id=1464",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace",
-      "safety"
-     ],
-     "terms": [
-      "sidewalks",
-      "street trees"
-     ],
-     "snippet": "…CITY OF PALOS VERDES ESTATES, CALIFORNIA, AMENDING SECTION 12.16.030 (PERMIT ISSUANCE) OF CHAPTER 12.16 (STREET TREES) OF TITLE 12 (STREETS, SIDEWALKS, AND PUBLIC PLACES) OF THE PALOS VERDES MUNICIPAL CODE AND FINDING THE SAME EXEMPT FROM THE CALIFORNIA ENVIRONMENTAL QUALITY ACT (CEQA)",
-     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&event_id=1464"
-    }
-   ],
-   "pending": false,
-   "agency": "Palos Verdes Estates",
-   "region": "South Bay",
-   "subregion": "Palos Verdes Estates",
-   "topics": [
-    "publicspace",
-    "safety"
-   ],
-   "first_seen": "2026-12-04T21:28:08+00:00"
-  },
-  {
    "id": "nc-sedancensncresedanc820201775_12032026pdf",
    "agency": "Reseda NC",
    "body": "AGENDA",
@@ -6685,51 +6639,130 @@
    "first_seen": "2026-12-07T02:14:20+00:00"
   },
   {
-   "id": "burbank-event_id9575",
-   "body": "City Council Meeting - Joint with the Housing Authority - AMENDED",
-   "start": "2026-12-08T15:49:00",
-   "location": "275 East Olive Avenue",
+   "id": "hermosabeach-5a06c19d-15b",
+   "body": "City Council",
+   "start": "2026-12-08T17:00:00",
+   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
    "online": {
-    "url": "https://burbankca.zoom.us/j/82441256228?pwd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1",
+    "url": "https://us02web.zoom.us/j/89968207828",
     "service": "Zoom",
-    "meeting_id": "824 4125 6228"
+    "meeting_id": "899 6820 7828",
+    "passcode": "472825"
    },
-   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
-   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575",
+   "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3",
+   "agenda_url": "https://pub-hermosabeach.escribemeetings.com/Meeting.aspx?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3&Agenda=Agenda&lang=English",
    "has_agenda": true,
    "items": [
     {
      "title": null,
      "topics": [
-      "housing"
+      "parking"
      ],
      "terms": [
-      "affordable housing"
+      "parking spaces"
      ],
-     "snippet": "9. Acceptance of Grant Funds in the Amount of $105,838 from the Multifamily Low-Income Weatherization Program in Furtherance of the City’s Affordable Housing Electrification Program – Burbank Water and Power Department Recommendation :",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
+     "snippet": "…ity’s parking regulations show that residential permit holders do not receive exclusive use of underlying parking spaces: * Non-permit holders may park in designated residential one-hour spaces subject to the applicable time restriction. * Other motorists may use yellow-cap meters by paying the applicable meter charge.…",
+     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3"
     },
     {
      "title": null,
      "topics": [
-      "housing"
+      "parking"
      ],
      "terms": [
-      "affordable housing",
-      "multifamily residential"
+      "parking space"
      ],
-     "snippet": "Accept grant funds in the amount of $105,838 from the Multifamily Low-Income Weatherization Program (LIWP) for energy efficiency improvements to the Burbank Housing Corporation Multifamily Residential Property Located at 199 W. Elmwood, in furtherance of the City’s Affordable Housing Electrification Program; and",
-     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=9575"
+     "snippet": "Because a residential permit does not grant exclusive possession of a parking space, its primary function is to exempt holders from otherwise applicable parking restrictions and meter charges. This raises a legitimate question as to whether the permit must be evaluated as a specific government privilege under Article X…",
+     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "on-street parking"
+     ],
+     "snippet": "…rt discussed increasing residential permit fees to improve cost recovery and reflect the value of limited on-street parking. However, publicly presented materials do not appear to provide a detailed cost allocation showing how the new $80 fee relates to the reasonable costs of administering, regulating, and enforcing t…",
+     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed limit",
+      "speed limits"
+     ],
+     "snippet": "Consider the Future Agenda item covering the Citywide Speed Limit Review (Item #13): Initiated by Council Direction on May 12, 2026, this item calls for a comprehensive review of speed limits on major thoroughfares—including 27th Street, Hermosa Avenue, Valley Drive, Ardmore Avenue, and Prospect Avenue. Despite being a…",
+     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "red curb"
+     ],
+     "snippet": "…ns stalled awaiting Public Works Commission review with no Council return date. Street Parking Inventory, Red Curb Standards, & Driveway Permit Study (Item #11): Initiated on September 9, 2025, this resident parking relief study remains stalled under \"Pending staffing availability.\" Downtown Parking Lot A Revenue & Dev…",
+     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed limit"
+     ],
+     "snippet": "…is cited as the primary bottleneck delaying critical safety measures—such as the 27th Street and citywide speed limit reviews, the AB 43 traffic survey, and the Public Safety Commission—it raises serious concerns about institutional priorities when administrative penalty increases are simultaneously fast-tracked withou…",
+     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed limit"
+     ],
+     "snippet": "…t priorities. Direct the City Manager and Public Works Director to prioritize and accelerate the Citywide Speed Limit Review (including 27th Street), the AB 43 Engineering and Traffic Survey, and the Public Safety and Emergency Preparedness Commission ahead of new fee and penalty hikes on residents. tonyhiggins Date: D…",
+     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking meter"
+     ],
+     "snippet": "…the table should list every individual fee and expense line item per event (e.g., Pier Plaza rental fees, parking meter revenue loss, barricades, Police services, Public Works support, and administrative overhead). Different subsidies carry distinct policy, legal, and budget implications—such as recovering direct labor…",
+     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking structure"
+     ],
+     "snippet": "• CIP 611 – Parking Structure (Lot C) Phase 2. RFP prep slipped 4 months to Mar–Jun 2027, pushing design to Jul 2027–Mar 2028, bid to Apr–Jun 2028, and construction out of FY 27-28 into \"Beyond\" (3- to 4-month slip). Engineering Hour Deficits Summary & Peak Bottlenecks",
+     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3"
     }
    ],
    "pending": false,
-   "agency": "Burbank",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Burbank",
+   "agency": "Hermosa Beach",
+   "region": "South Bay",
+   "subregion": "Hermosa Beach",
    "topics": [
-    "housing"
+    "parking",
+    "safety"
    ],
-   "first_seen": "2026-12-04T01:58:23+00:00"
+   "first_seen": "2026-12-09T12:42:38+00:00"
   },
   {
    "id": "longbeach-7044",
@@ -6778,6 +6811,100 @@
     "safety"
    ],
    "first_seen": "2026-12-01T17:40:00+00:00"
+  },
+  {
+   "id": "burbank-clip_id11493",
+   "body": "City Council Meeting - Joint with the Housing Authority - AMENDED",
+   "start": "2026-12-08T17:00:00",
+   "location": "275 East Olive Avenue",
+   "online": {
+    "url": "https://burbankca.zoom.us/j/82441256228?pwd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1",
+    "service": "Zoom",
+    "meeting_id": "824 4125 6228"
+   },
+   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11493",
+   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11493",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing"
+     ],
+     "snippet": "9. Acceptance of Grant Funds in the Amount of $105,838 from the Multifamily Low-Income Weatherization Program in Furtherance of the City’s Affordable Housing Electrification Program – Burbank Water and Power Department Recommendation :",
+     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11493"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing",
+      "multifamily residential"
+     ],
+     "snippet": "Accept grant funds in the amount of $105,838 from the Multifamily Low-Income Weatherization Program (LIWP) for energy efficiency improvements to the Burbank Housing Corporation Multifamily Residential Property Located at 199 W. Elmwood, in furtherance of the City’s Affordable Housing Electrification Program; and",
+     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11493"
+    }
+   ],
+   "pending": false,
+   "agency": "Burbank",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Burbank",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-09T12:42:38+00:00"
+  },
+  {
+   "id": "cerritos-event_id2637",
+   "body": "City Council Meeting",
+   "start": "2026-12-08T17:27:00",
+   "location": "18125 Bloomfield Avenue",
+   "online": {
+    "url": "https://us02web.zoom.us/j/89786911692",
+    "service": "Zoom",
+    "meeting_id": "897 8691 1692",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&event_id=2637",
+   "agenda_url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&event_id=2637",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "7C. Award of contract for CDBG-funded curb ramp and sidewalk repairs at Cerritos Towne Center Phase IV (CDBG Project No. 602800-26), Project No. 24302, Bid No. 1576-26* (COUNCIL). *Pursuant to Section 15301 of the California Environmental Quality Act (CEQA) Guidelines, this project is categorically exempt from CEQA Rev…",
+     "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&event_id=2637"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalks"
+     ],
+     "snippet": "…MENTS AT THE CERRITOS SENIOR CENTER, INCLUDING IMPROVEMENTS TO ACCESSIBLE PARKING AREAS, RAMPS AND CURBS, SIDEWALKS, AND LIGHTING (COUNCIL). Agenda Report 9. New and Old Business",
+     "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&event_id=2637"
+    }
+   ],
+   "pending": false,
+   "agency": "Cerritos",
+   "region": "Gateway Cities",
+   "subregion": "Cerritos",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-09T12:42:38+00:00"
   },
   {
    "id": "santamonica-1507",
@@ -7651,6 +7778,51 @@
     "safety"
    ],
    "first_seen": "2026-12-06T21:14:51+00:00"
+  },
+  {
+   "id": "ranchopalosverdes-event_id3247",
+   "body": "City Council Meeting",
+   "start": "2026-12-08T21:28:00",
+   "location": "",
+   "online": {
+    "url": "https://rpvca.zoom.us/j/81973489719",
+    "service": "Zoom"
+   },
+   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
+   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "L. Consider awarding a Public Works Agreement for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project. (Ascencio)",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "Recommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp Company (Chrisp), in the amount of $259,134, with a contingency of 10% or $25,913, for a total amount…",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
+    }
+   ],
+   "pending": false,
+   "agency": "Rancho Palos Verdes",
+   "region": "South Bay",
+   "subregion": "Rancho Palos Verdes",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-09T12:42:38+00:00"
   },
   {
    "id": "malibu-2840",
@@ -8864,6 +9036,62 @@
     "transit"
    ],
    "first_seen": "2026-12-06T21:14:51+00:00"
+  },
+  {
+   "id": "industry-370",
+   "body": "Special Successor Agency to the Industry Urban Development",
+   "start": "2026-12-10T08:30:00",
+   "location": "Council Chambers, City Hall, 15651 Mayor Dave Way, Industry",
+   "online": null,
+   "url": "https://industryca.portal.civicclerk.com/event/370/files",
+   "agenda_url": "https://industryca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2148,plainText=false)",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "bus shelter",
+      "sidewalk"
+     ],
+     "snippet": "…rovements at Grand Avenue at La Puente Road which comprised of relocating utilities, median improvements, bus shelter relocation and reconstruction, curb, gutter and sidewalk, storm drain improvements, concrete and AC pavement reconstruction and resurfacing, trail restoration, retaining wall, traffic signal upgrades, s…",
+     "url": "https://industryca.portal.civicclerk.com/event/370/files"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "…y bid item. • Change Order No. 75.7 – The total cost for change order 7 is $8,540.31 for added standalone pedestrian pushbutton as a result of relocating the traffic signal pole. This cost has been paid under Contingency bid item. • Change Order No. 75.8 – The total cost for change order 8 is $8,850.00 for replacing on…",
+     "url": "https://industryca.portal.civicclerk.com/event/370/files"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "street improvements"
+     ],
+     "snippet": "…$583,478.74) Total amount of underruns, Deductive Change Order No. 1 is ($855,413.62). Fiscal Impact: The street improvements have been reviewed and coordinated with RKA Engineering and the City of Walnut and have been satisfactorily completed. Table 1 - Summary of Costs Contract (CT&T Concrete Paving) including $4,046…",
+     "url": "https://industryca.portal.civicclerk.com/event/370/files"
+    }
+   ],
+   "pending": false,
+   "agency": "Industry",
+   "region": "San Gabriel Valley",
+   "subregion": "Industry",
+   "topics": [
+    "safety",
+    "transit"
+   ],
+   "first_seen": "2026-12-09T12:42:38+00:00"
   },
   {
    "id": "nc-ndaplncityplnagenda285201776_12102026pdf",
@@ -10118,23 +10346,6 @@
    "subregion": "Norwalk",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "southelmonte-545",
-   "body": "City Council and Successor Agency to the South El Monte Improvement District Meetings",
-   "start": "2027-01-19T18:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://southelmonteca.portal.civicclerk.com/event/545/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "South El Monte",
-   "region": "San Gabriel Valley",
-   "subregion": "South El Monte",
-   "topics": [],
-   "first_seen": "2026-12-09T00:02:26+00:00"
   },
   {
    "id": "rollinghills-813",

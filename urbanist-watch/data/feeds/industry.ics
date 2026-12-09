@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:industry-299@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261110T113000
 DTEND;TZID=America/Los_Angeles:20261110T133000
 SUMMARY:Industry: Planning Commission
@@ -60,7 +60,7 @@ URL:https://industryca.portal.civicclerk.com/event/299/files
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-369@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
@@ -86,8 +86,35 @@ LOCATION:Council Chambers\, City Hall\, 15651 Mayor Dave Way\, Industry
 URL:https://industryca.portal.civicclerk.com/event/369/files
 END:VEVENT
 BEGIN:VEVENT
+UID:industry-370@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261209T125119Z
+DTSTART;TZID=America/Los_Angeles:20261210T083000
+DTEND;TZID=America/Los_Angeles:20261210T103000
+SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
+ nt
+DESCRIPTION:Topics: Street safety & redesign\, Transit & bus lanes\n\n• 
+ …rovements at Grand Avenue at La Puente Road which comprised of relocat
+ ing utilities\, median improvements\, bus shelter relocation and reconstr
+ uction\, curb\, gutter and sidewalk\, storm drain improvements\, concrete
+  and AC pavement reconstruction and resurfacing\, trail restoration\, ret
+ aining wall\, traffic signal upgrades\, s…\n\n• …y bid item. • Ch
+ ange Order No. 75.7 – The total cost for change order 7 is $8\,540.31 f
+ or added standalone pedestrian pushbutton as a result of relocating the t
+ raffic signal pole. This cost has been paid under Contingency bid item. 
+ • Change Order No. 75.8 – The total cost for change order 8 is $8\,85
+ 0.00 for replacing on…\n\n• …$583\,478.74) Total amount of underrun
+ s\, Deductive Change Order No. 1 is ($855\,413.62). Fiscal Impact: The st
+ reet improvements have been reviewed and coordinated with RKA Engineering
+  and the City of Walnut and have been satisfactorily completed. Table 1 -
+  Summary of Costs Contract (CT&T Concrete Paving) including $4\,046…\n\
+ nAgenda: https://industryca.portal.civicclerk.com/event/370/files\nMore: 
+ https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers\, City Hall\, 15651 Mayor Dave Way\, Industry
+URL:https://industryca.portal.civicclerk.com/event/370/files
+END:VEVENT
+BEGIN:VEVENT
 UID:industry-286@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261210T090000
 DTEND;TZID=America/Los_Angeles:20261210T110000
 SUMMARY:Industry: City Council Meeting

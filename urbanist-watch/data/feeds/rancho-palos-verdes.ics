@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5102@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261202T184500
 DTEND;TZID=America/Los_Angeles:20261202T204500
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -40,5 +40,25 @@ DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
  st-watch
 LOCATION:https://rpvca.zoom.us/j/81973489719
 URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102
+END:VEVENT
+BEGIN:VEVENT
+UID:ranchopalosverdes-event_id3247@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261209T125119Z
+DTSTART;TZID=America/Los_Angeles:20261208T212800
+DTEND;TZID=America/Los_Angeles:20261208T232800
+SUMMARY:Rancho Palos Verdes: City Council Meeting
+DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: S
+ treet safety & redesign\n\n• L. Consider awarding a Public Works Agreem
+ ent for the Miraleste Traffic Calming Measures Segment of the Roadway Mai
+ ntenance Program – Palos Verdes Drive East Project. (Ascencio)\n\n• R
+ ecommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste 
+ Traffic Calming Measures Segment of the Roadway Maintenance Program – P
+ alos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp
+  Company (Chrisp)\, in the amount of $259\,134\, with a contingency of 10
+ % or $25\,913\, for a total amount…\n\nAgenda: https://rpv.granicus.com
+ /AgendaViewer.php?view_id=1&event_id=3247\nMore: https://peoplesvisionzer
+ o.org/urbanist-watch
+LOCATION:https://rpvca.zoom.us/j/81973489719
+URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247
 END:VEVENT
 END:VCALENDAR

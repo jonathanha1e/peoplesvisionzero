@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:hermosabeach-fb6dfa09-9d3@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261110T170000
 DTEND;TZID=America/Los_Angeles:20261110T190000
 SUMMARY:Hermosa Beach: City Council
@@ -55,5 +55,58 @@ LOCATION:Council Chambers\, 1315 Valley Drive\, Hermosa Beach\, CA 90254 /
   https://us02web.zoom.us/j/89968207828
 URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
  /Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a
+END:VEVENT
+BEGIN:VEVENT
+UID:hermosabeach-5a06c19d-15b@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261209T125119Z
+DTSTART;TZID=America/Los_Angeles:20261208T170000
+DTEND;TZID=America/Los_Angeles:20261208T190000
+SUMMARY:Hermosa Beach: City Council
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89968207828 · Meeting
+  ID 899 6820 7828 · Passcode 472825\n\nTopics: Parking\, Street safety &
+  redesign\n\n• …ity’s parking regulations show that residential per
+ mit holders do not receive exclusive use of underlying parking spaces: * 
+ Non-permit holders may park in designated residential one-hour spaces sub
+ ject to the applicable time restriction. * Other motorists may use yellow
+ -cap meters by paying the applicable meter charge.…\n\n• Because a re
+ sidential permit does not grant exclusive possession of a parking space\,
+  its primary function is to exempt holders from otherwise applicable park
+ ing restrictions and meter charges. This raises a legitimate question as 
+ to whether the permit must be evaluated as a specific government privileg
+ e under Article X…\n\n• …rt discussed increasing residential permit
+  fees to improve cost recovery and reflect the value of limited on-street
+  parking. However\, publicly presented materials do not appear to provide
+  a detailed cost allocation showing how the new $80 fee relates to the re
+ asonable costs of administering\, regulating\, and enforcing t…\n\n• 
+ Consider the Future Agenda item covering the Citywide Speed Limit Review 
+ (Item #13): Initiated by Council Direction on May 12\, 2026\, this item c
+ alls for a comprehensive review of speed limits on major thoroughfares—
+ including 27th Street\, Hermosa Avenue\, Valley Drive\, Ardmore Avenue\, 
+ and Prospect Avenue. Despite being a…\n\n• …ns stalled awaiting Pub
+ lic Works Commission review with no Council return date. Street Parking I
+ nventory\, Red Curb Standards\, & Driveway Permit Study (Item #11): Initi
+ ated on September 9\, 2025\, this resident parking relief study remains s
+ talled under "Pending staffing availability." Downtown Parking Lot A Reve
+ nue & Dev…\n\n• …is cited as the primary bottleneck delaying critic
+ al safety measures—such as the 27th Street and citywide speed limit rev
+ iews\, the AB 43 traffic survey\, and the Public Safety Commission—it r
+ aises serious concerns about institutional priorities when administrative
+  penalty increases are simultaneously fast-tracked withou…\n\n• …t 
+ priorities. Direct the City Manager and Public Works Director to prioriti
+ ze and accelerate the Citywide Speed Limit Review (including 27th Street)
+ \, the AB 43 Engineering and Traffic Survey\, and the Public Safety and E
+ mergency Preparedness Commission ahead of new fee and penalty hikes on re
+ sidents. tonyhiggins Date: D…\n\n• …the table should list every ind
+ ividual fee and expense line item per event (e.g.\, Pier Plaza rental fee
+ s\, parking meter revenue loss\, barricades\, Police services\, Public Wo
+ rks support\, and administrative overhead). Different subsidies carry dis
+ tinct policy\, legal\, and budget implications—such as recovering direc
+ t labor…\n\nAgenda: https://pub-hermosabeach.escribemeetings.com/Meetin
+ gsCalendarView.aspx/Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3\nMore
+ : https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers\, 1315 Valley Drive\, Hermosa Beach\, CA 90254 /
+  https://us02web.zoom.us/j/89968207828
+URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
+ /Meeting?Id=5a06c19d-15b3-41b1-bb7c-ecb8b94f05d3
 END:VEVENT
 END:VCALENDAR

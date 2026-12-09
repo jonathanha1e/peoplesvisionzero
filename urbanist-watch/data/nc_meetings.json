@@ -2646,6 +2646,25 @@
   "items": []
  },
  {
+  "id": "nc-ensncboyleheightsnc799201941_12092026pdf",
+  "agency": "Boyle Heights NC",
+  "body": "Special Executive Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-09T19:00:00",
+  "location": "2130 East First Street",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81300382398",
+   "service": "Zoom",
+   "meeting_id": "813 0038 2398",
+   "phone": "(213) 978-1551"
+  },
+  "url": "http://ens.lacity.org/ensnc/boyleheightsnc/ensncboyleheightsnc799201941_12092026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/boyleheightsnc/ensncboyleheightsnc799201941_12092026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-ndaplncityplnagenda285201776_12102026pdf",
   "agency": "City of Los Angeles",
   "body": "City Planning Commission",
@@ -3247,6 +3266,20 @@
   },
   "url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201918_12122026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021201918_12122026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-roensnccensanperdro851201938_12142026pdf",
+  "agency": "Central San Pedro NC",
+  "body": "Outreach Committee Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2026-12-14T18:00:00",
+  "location": "1840 S. Gaffey Street",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851201938_12142026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851201938_12142026.pdf",
   "has_agenda": true,
   "items": []
  },

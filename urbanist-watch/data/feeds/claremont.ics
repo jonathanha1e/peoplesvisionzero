@@ -25,27 +25,25 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:claremont-2254@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261110T183000
 DTEND;TZID=America/Los_Angeles:20261110T203000
 SUMMARY:Claremont: City Council
-DESCRIPTION:Join on Zoom: https://zoom.us/j/256208090 · Meeting ID 256 20
-  8090 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\n\n
- • …evard Southern CA Gas Company Easement Through City Right-of-Way a
- t 1700 Danbury Road Claremont Boulevard Complete Streets Project - Foothi
- ll Blvd. to 9th Street Agreement for Gold Line Extension Engineering Supp
- ort Services Agreement for Colby Circle Storm Drain Improvement Project C
- ontract for Citywide Street Sweepin…\n\nAgenda: https://claremontca.leg
- istar.com/MeetingDetail.aspx?LEGID=2254&GID=453&G=FC08F05C-69D9-462D-A515
- -E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
- ps://zoom.us/j/256208090
+DESCRIPTION:Topics: Street safety & redesign\n\n• …evard Southern CA G
+ as Company Easement Through City Right-of-Way at 1700 Danbury Road Clarem
+ ont Boulevard Complete Streets Project - Foothill Blvd. to 9th Street Agr
+ eement for Gold Line Extension Engineering Support Services Agreement for
+  Colby Circle Storm Drain Improvement Project Contract for Citywide Stree
+ t Sweepin…\n\nAgenda: https://claremontca.legistar.com/MeetingDetail.as
+ px?LEGID=2254&GID=453&G=FC08F05C-69D9-462D-A515-E7142BC634E7\nMore: https
+ ://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711
 URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2254&GID=453
  &G=FC08F05C-69D9-462D-A515-E7142BC634E7
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261119T190000
 DTEND;TZID=America/Los_Angeles:20261119T210000
 SUMMARY:Claremont: Traffic and Transportation Commission
@@ -64,7 +62,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2267&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2255@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261124T183000
 DTEND;TZID=America/Los_Angeles:20261124T203000
 SUMMARY:Claremont: City Council
@@ -83,7 +81,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2273@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Claremont: City Council\, Financing Authority\, and Successor Agen

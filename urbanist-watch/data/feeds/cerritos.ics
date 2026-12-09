@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cerritos-clip_id6010@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T001255Z
+DTSTAMP:20261209T125119Z
 DTSTART;TZID=America/Los_Angeles:20261109T191500
 DTEND;TZID=America/Los_Angeles:20261109T211500
 SUMMARY:Cerritos: City Council Meeting
@@ -39,5 +39,26 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89786911692 · Meeting
  rg/urbanist-watch
 LOCATION:18125 Bloomfield Avenue / https://us02web.zoom.us/j/89786911692
 URL:https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6010
+END:VEVENT
+BEGIN:VEVENT
+UID:cerritos-event_id2637@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261209T125119Z
+DTSTART;TZID=America/Los_Angeles:20261208T172700
+DTEND;TZID=America/Los_Angeles:20261208T192700
+SUMMARY:Cerritos: City Council Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89786911692 · Meeting
+  ID 897 8691 1692 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• 7C. Award of contract for CDBG-funded curb ramp and sidewal
+ k repairs at Cerritos Towne Center Phase IV (CDBG Project No. 602800-26)\
+ , Project No. 24302\, Bid No. 1576-26* (COUNCIL). *Pursuant to Section 15
+ 301 of the California Environmental Quality Act (CEQA) Guidelines\, this 
+ project is categorically exempt from CEQA Rev…\n\n• …MENTS AT THE C
+ ERRITOS SENIOR CENTER\, INCLUDING IMPROVEMENTS TO ACCESSIBLE PARKING AREA
+ S\, RAMPS AND CURBS\, SIDEWALKS\, AND LIGHTING (COUNCIL). Agenda Report 9
+ . New and Old Business\n\nAgenda: https://cerritos.granicus.com/AgendaVie
+ wer.php?view_id=8&event_id=2637\nMore: https://peoplesvisionzero.org/urba
+ nist-watch
+LOCATION:18125 Bloomfield Avenue / https://us02web.zoom.us/j/89786911692
+URL:https://cerritos.granicus.com/AgendaViewer.php?view_id=8&event_id=2637
 END:VEVENT
 END:VCALENDAR
