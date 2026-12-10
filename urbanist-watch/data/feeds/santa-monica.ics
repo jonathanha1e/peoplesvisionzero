@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:santamonica-1496@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T125119Z
+DTSTAMP:20261210T041505Z
 DTSTART;TZID=America/Los_Angeles:20261117T173000
 DTEND;TZID=America/Los_Angeles:20261117T193000
 SUMMARY:Santa Monica: City Council
@@ -56,7 +56,7 @@ URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=149
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1507@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T125119Z
+DTSTAMP:20261210T041505Z
 DTSTART;TZID=America/Los_Angeles:20261208T173000
 DTEND;TZID=America/Los_Angeles:20261208T193000
 SUMMARY:Santa Monica: City Council
@@ -64,7 +64,7 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/97882903006 · Meeting ID 978
  8290 3006 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …EXPO Lin
  e serve City Hall. Parking is available on Main Street\, on Olympic Drive
  \, and in the Civic Center Parking Structure (validation free). City of S
- anta Monica Generated: 12/8/2026 1:21 PM Page 5\n\nAgenda: https://santam
+ anta Monica Generated: 12/9/2026 8:04 AM Page 5\n\nAgenda: https://santam
  onicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1507\nMore: https://
  peoplesvisionzero.org/urbanist-watch
 LOCATION:https://zoom.us/j/97882903006

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:palosverdesestates-clip_id2352@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T125119Z
+DTSTAMP:20261210T041505Z
 DTSTART;TZID=America/Los_Angeles:20261112T184500
 DTEND;TZID=America/Los_Angeles:20261112T204500
 SUMMARY:Palos Verdes Estates: Parklands Committee Meeting
@@ -35,5 +35,23 @@ DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• 3. PC-
  w_id=1&clip_id=2352\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:340 Palos Verdes Drive
 URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2352
+END:VEVENT
+BEGIN:VEVENT
+UID:palosverdesestates-clip_id2355@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261210T041505Z
+DTSTART;TZID=America/Los_Angeles:20261208T184500
+DTEND;TZID=America/Los_Angeles:20261208T204500
+SUMMARY:Palos Verdes Estates: Regular City Council Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85242394151 · Meeting
+  ID 852 4239 4151 · Call in (669) 900-9128\n\nTopics: Parklets\, outdoor
+  dining & public space\, Street safety & redesign\n\n• …CITY OF PALOS
+  VERDES ESTATES\, CALIFORNIA\, AMENDING SECTION 12.16.030 (PERMIT ISSUANC
+ E) OF CHAPTER 12.16 (STREET TREES) OF TITLE 12 (STREETS\, SIDEWALKS\, AND
+  PUBLIC PLACES) OF THE PALOS VERDES MUNICIPAL CODE AND FINDING THE SAME E
+ XEMPT FROM THE CALIFORNIA ENVIRONMENTAL QUALITY ACT (CEQA)\n\nAgenda: htt
+ ps://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355\nMore
+ : https://peoplesvisionzero.org/urbanist-watch
+LOCATION:340 Palos Verdes Drive / https://us02web.zoom.us/j/85242394151
+URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355
 END:VEVENT
 END:VCALENDAR

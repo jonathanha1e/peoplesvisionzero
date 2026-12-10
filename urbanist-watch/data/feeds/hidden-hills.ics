@@ -23,23 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:hiddenhills-clip_id429@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T125119Z
-DTSTART;TZID=America/Los_Angeles:20261109T173000
-DTEND;TZID=America/Los_Angeles:20261109T193000
-SUMMARY:Hidden Hills: City Council Regular Meeting - November 9\, 2026
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/89573754274 · Meeting
-  ID 895 7375 4274 · Call in (669) 900-6833\n\nTopics: Housing & transit-
- oriented development\n\n• …cle P of the Hidden Hills Municipal Code\,
-  by title only and waive full reading. Item 5.A - Staff Report - ADU Ordi
- nance (new version).pdf Item 5.A - Attachment 1 - Urgency Ord 413.pdf Ite
- m 5.A - Attachment 2 - Ord 414.pdf Item 5.A - Exhibit B - ADU Code Redlin
- e.pdf\n\nAgenda: https://hiddenhillscity.granicus.com/AgendaViewer.php?vi
- ew_id=1&clip_id=429\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:6165 Spring Valley Road\, Hidden Hills\, CA 91302 / https://us06w
- eb.zoom.us/j/89573754274
-URL:https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_i
- d=429
-END:VEVENT
 END:VCALENDAR

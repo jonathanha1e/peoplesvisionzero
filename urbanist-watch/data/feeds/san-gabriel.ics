@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sangabriel-1593@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T125119Z
+DTSTAMP:20261210T041505Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:San Gabriel: AGENDA 11/17/2026 - AMENDED 11/13/2026
@@ -44,7 +44,7 @@ URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_11172026-1593
 END:VEVENT
 BEGIN:VEVENT
 UID:sangabriel-1601@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T125119Z
+DTSTAMP:20261210T041505Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:San Gabriel: 12/7/26 Community Services Commission
@@ -58,5 +58,27 @@ DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• …jor
  o.org/urbanist-watch
 LOCATION:425 South Mission Drive San Gabriel\, California 91776
 URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12072026-1601
+END:VEVENT
+BEGIN:VEVENT
+UID:sangabriel-1603@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261210T041505Z
+DTSTART;TZID=America/Los_Angeles:20261215T183000
+DTEND;TZID=America/Los_Angeles:20261215T203000
+SUMMARY:San Gabriel: AGENDA 12/15/2026
+DESCRIPTION:Join on Zoom: https://zoom.us/j/98165191661 · Meeting ID 981 
+ 6519 1661 · Call in (669) 900-6833\n\nTopics: Street safety & redesign\n
+ \n• …Program and Budget Plan proposes to allocate the funding to the 
+ following programs: Code Enforcement\, the Pedestrian Ramp Improvement Pr
+ ogram\, and a Graffiti Control Program. California Environmental Quality 
+ Act (CEQA) Determination: Not a Project as defined in Section 15378 of th
+ e State CEQA Guidelines\, as grant accep…\n\n• 3. Allocate\, in propo
+ rtioned amounts\, any FY 2027-28 CDBG funds in excess of estimated funds 
+ to the Code Enforcement Program\, Pedestrian Ramp Improvement Program\, a
+ nd/or Graffiti Control Program.\n\nAgenda: https://sangabrielcity.com/Age
+ ndaCenter/ViewFile/Agenda/_12152026-1603\nMore: https://peoplesvisionzero
+ .org/urbanist-watch
+LOCATION:425 South Mission Drive\, San Gabriel\, California 91776 / https:
+ //zoom.us/j/98165191661
+URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12152026-1603
 END:VEVENT
 END:VCALENDAR

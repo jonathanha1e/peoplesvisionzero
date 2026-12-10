@@ -23,20 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:lomita-1659@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261209T125119Z
-DTSTART;TZID=America/Los_Angeles:20261109T180000
-DTEND;TZID=America/Los_Angeles:20261109T200000
-SUMMARY:Lomita: Lomita Planning Commission Meeting
-DESCRIPTION:Topics: Parking\n\n• 4. PUBLIC HEARINGS a. DISCUSSION AND CO
- NSIDERATION OF MINOR CONDITIONAL USE PERMIT NO. 9 TO ALLOW REDUCED PARKIN
- G FROM THE PARKING REQUIREMENTS FOR AN EXPANSION OF AN EXISTING COFFEE SH
- OP (KARAK HOUSE COFFEE CO.) Presented by Ben Johnson\, Assistant Planner 
- RECOMMENDED ACTION: Adopt a resolution approving Minor Conditio…\n\nAge
- nda: https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=434
- 7\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:24300 Narbonne Avenue
-URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4347
-END:VEVENT
 END:VCALENDAR

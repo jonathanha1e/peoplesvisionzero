@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T12:42:38+00:00",
+ "generated_at": "2026-12-10T04:05:32+00:00",
  "window": {
-  "start": "2026-11-09",
-  "end": "2027-04-08"
+  "start": "2026-11-10",
+  "end": "2027-04-09"
  },
  "regions": {
   "Countywide": [
@@ -142,18 +142,16 @@
    "region": "Countywide",
    "subregion": "LA Metro",
    "how": "website",
-   "ok": true,
-   "checked": 18,
-   "flagged": 4
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/metro/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24top=1"
   },
   {
    "name": "LA County",
    "region": "Countywide",
    "subregion": "LA County",
    "how": "website",
-   "ok": true,
-   "checked": 2,
-   "flagged": 0
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/lacounty/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24to"
   },
   {
    "name": "City of Los Angeles",
@@ -177,9 +175,8 @@
    "region": "Westside",
    "subregion": "Culver City",
    "how": "website",
-   "ok": true,
-   "checked": 15,
-   "flagged": 6
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/culver-city/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%2"
   },
   {
    "name": "Santa Monica",
@@ -195,9 +192,8 @@
    "region": "South Bay",
    "subregion": "El Segundo",
    "how": "website",
-   "ok": true,
-   "checked": 11,
-   "flagged": 0
+   "ok": false,
+   "note": "500 for https://elsegundoca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "Hermosa Beach",
@@ -223,17 +219,16 @@
    "subregion": "Lomita",
    "how": "website",
    "ok": true,
-   "checked": 10,
-   "flagged": 1
+   "checked": 9,
+   "flagged": 0
   },
   {
    "name": "Manhattan Beach",
    "region": "South Bay",
    "subregion": "Manhattan Beach",
    "how": "website",
-   "ok": true,
-   "checked": 8,
-   "flagged": 1
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/manhattanbeach/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate"
   },
   {
    "name": "Palos Verdes Estates",
@@ -242,7 +237,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 1
+   "flagged": 2
   },
   {
    "name": "Rancho Palos Verdes",
@@ -250,7 +245,7 @@
    "subregion": "Rancho Palos Verdes",
    "how": "website",
    "ok": true,
-   "checked": 10,
+   "checked": 11,
    "flagged": 2
   },
   {
@@ -258,27 +253,24 @@
    "region": "South Bay",
    "subregion": "Redondo Beach",
    "how": "website",
-   "ok": true,
-   "checked": 14,
-   "flagged": 5
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/redondo/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24top"
   },
   {
    "name": "Rolling Hills",
    "region": "South Bay",
    "subregion": "Rolling Hills",
    "how": "website",
-   "ok": true,
-   "checked": 14,
-   "flagged": 1
+   "ok": false,
+   "note": "500 for https://rollinghillsca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "Rolling Hills Estates",
    "region": "South Bay",
    "subregion": "Rolling Hills Estates",
    "how": "website",
-   "ok": true,
-   "checked": 8,
-   "flagged": 2
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/rollinghillsestatesca/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=Ev"
   },
   {
    "name": "Torrance",
@@ -286,7 +278,7 @@
    "subregion": "Torrance",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 8,
    "flagged": 2
   },
   {
@@ -303,9 +295,8 @@
    "region": "Gateway Cities",
    "subregion": "Commerce",
    "how": "website",
-   "ok": true,
-   "checked": 36,
-   "flagged": 2
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/commerce/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24to"
   },
   {
    "name": "Hawaiian Gardens",
@@ -321,9 +312,8 @@
    "region": "Gateway Cities",
    "subregion": "Huntington Park",
    "how": "website",
-   "ok": true,
-   "checked": 0,
-   "flagged": 0
+   "ok": false,
+   "note": "500 for https://huntingtonparkca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "La Habra Heights",
@@ -331,7 +321,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 3,
+   "checked": 4,
    "flagged": 0
   },
   {
@@ -340,7 +330,7 @@
    "subregion": "La Mirada",
    "how": "website",
    "ok": true,
-   "checked": 2,
+   "checked": 4,
    "flagged": 1
   },
   {
@@ -358,7 +348,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 40,
+   "checked": 38,
    "flagged": 6
   },
   {
@@ -375,18 +365,16 @@
    "region": "Gateway Cities",
    "subregion": "Maywood",
    "how": "website",
-   "ok": true,
-   "checked": 7,
-   "flagged": 0
+   "ok": false,
+   "note": "500 for https://maywoodca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "Montebello",
    "region": "Gateway Cities",
    "subregion": "Montebello",
    "how": "website",
-   "ok": true,
-   "checked": 6,
-   "flagged": 1
+   "ok": false,
+   "note": "500 for https://montebelloca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "Norwalk",
@@ -394,7 +382,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 25,
+   "checked": 24,
    "flagged": 3
   },
   {
@@ -411,9 +399,8 @@
    "region": "Gateway Cities",
    "subregion": "Signal Hill",
    "how": "website",
-   "ok": true,
-   "checked": 8,
-   "flagged": 0
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/cityofsignalhill/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDa"
   },
   {
    "name": "South Gate",
@@ -439,8 +426,8 @@
    "subregion": "Alhambra",
    "how": "website",
    "ok": true,
-   "checked": 5,
-   "flagged": 4
+   "checked": 4,
+   "flagged": 3
   },
   {
    "name": "Azusa",
@@ -456,18 +443,16 @@
    "region": "San Gabriel Valley",
    "subregion": "Baldwin Park",
    "how": "website",
-   "ok": true,
-   "checked": 11,
-   "flagged": 2
+   "ok": false,
+   "note": "500 for https://baldwinparkca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "Claremont",
    "region": "San Gabriel Valley",
    "subregion": "Claremont",
    "how": "website",
-   "ok": true,
-   "checked": 9,
-   "flagged": 4
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/claremontca/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%2"
   },
   {
    "name": "Covina",
@@ -483,18 +468,16 @@
    "region": "San Gabriel Valley",
    "subregion": "Diamond Bar",
    "how": "website",
-   "ok": true,
-   "checked": 15,
-   "flagged": 2
+   "ok": false,
+   "note": "500 for https://diamondbarca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "Duarte",
    "region": "San Gabriel Valley",
    "subregion": "Duarte",
    "how": "website",
-   "ok": true,
-   "checked": 10,
-   "flagged": 1
+   "ok": false,
+   "note": "500 for https://duarteca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "El Monte",
@@ -510,54 +493,48 @@
    "region": "San Gabriel Valley",
    "subregion": "Industry",
    "how": "website",
-   "ok": true,
-   "checked": 13,
-   "flagged": 4
+   "ok": false,
+   "note": "500 for https://industryca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "Irwindale",
    "region": "San Gabriel Valley",
    "subregion": "Irwindale",
    "how": "website",
-   "ok": true,
-   "checked": 10,
-   "flagged": 1
+   "ok": false,
+   "note": "500 for https://irwindaleca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "La Puente",
    "region": "San Gabriel Valley",
    "subregion": "La Puente",
    "how": "website",
-   "ok": true,
-   "checked": 15,
-   "flagged": 1
+   "ok": false,
+   "note": "500 for https://lapuenteca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "La Verne",
    "region": "San Gabriel Valley",
    "subregion": "La Verne",
    "how": "website",
-   "ok": true,
-   "checked": 15,
-   "flagged": 0
+   "ok": false,
+   "note": "500 for https://laverneca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "Monterey Park",
    "region": "San Gabriel Valley",
    "subregion": "Monterey Park",
    "how": "website",
-   "ok": true,
-   "checked": 9,
-   "flagged": 2
+   "ok": false,
+   "note": "500 for https://montereyparkca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "Pomona",
    "region": "San Gabriel Valley",
    "subregion": "Pomona",
    "how": "website",
-   "ok": true,
-   "checked": 14,
-   "flagged": 6
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pomona/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24top="
   },
   {
    "name": "Rosemead",
@@ -574,7 +551,7 @@
    "subregion": "San Dimas",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 8,
    "flagged": 1
   },
   {
@@ -583,8 +560,8 @@
    "subregion": "San Gabriel",
    "how": "website",
    "ok": true,
-   "checked": 7,
-   "flagged": 2
+   "checked": 8,
+   "flagged": 3
   },
   {
    "name": "San Marino",
@@ -592,7 +569,7 @@
    "subregion": "San Marino",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 6,
    "flagged": 0
   },
   {
@@ -600,9 +577,8 @@
    "region": "San Gabriel Valley",
    "subregion": "South El Monte",
    "how": "website",
-   "ok": true,
-   "checked": 8,
-   "flagged": 1
+   "ok": false,
+   "note": "500 for https://southelmonteca.api.civicclerk.com/v1/Events"
   },
   {
    "name": "South Pasadena",
@@ -618,8 +594,9 @@
    "region": "San Gabriel Valley",
    "subregion": "Temple City",
    "how": "website",
-   "ok": false,
-   "note": "HTTPSConnectionPool(host='templecity.us', port=443): Max retries exceeded with url: /AgendaCenter/Search/?term=&CIDs=all&startDate=11%2F09%2F2026&endDate=04%2F08%2F2027&dateRange=&dateSelector= (Cause"
+   "ok": true,
+   "checked": 9,
+   "flagged": 3
   },
   {
    "name": "Burbank",
@@ -654,7 +631,7 @@
    "subregion": "Palmdale",
    "how": "website",
    "ok": true,
-   "checked": 2,
+   "checked": 1,
    "flagged": 0
   },
   {
@@ -663,7 +640,7 @@
    "subregion": "Santa Clarita",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 9,
    "flagged": 2
   },
   {
@@ -681,16 +658,17 @@
    "subregion": "Hidden Hills",
    "how": "website",
    "ok": true,
-   "checked": 1,
-   "flagged": 1
+   "checked": 0,
+   "flagged": 0
   },
   {
    "name": "Malibu",
    "region": "Malibu & Las Virgenes",
    "subregion": "Malibu",
    "how": "website",
-   "ok": false,
-   "note": "HTTPSConnectionPool(host='malibucity.org', port=443): Max retries exceeded with url: /AgendaCenter/Search/?term=&CIDs=all&startDate=11%2F09%2F2026&endDate=04%2F08%2F2027&dateRange=&dateSelector= (Caus"
+   "ok": true,
+   "checked": 16,
+   "flagged": 7
   },
   {
    "name": "Westlake Village",
@@ -698,7 +676,7 @@
    "subregion": "Westlake Village",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 8,
    "flagged": 5
   },
   {
@@ -788,8 +766,8 @@
    "subregion": "Cerritos",
    "how": "website",
    "ok": true,
-   "checked": 9,
-   "flagged": 2
+   "checked": 7,
+   "flagged": 1
   },
   {
    "name": "Compton",
@@ -939,130 +917,6 @@
  ],
  "meetings": [
   {
-   "id": "alhambra-1657",
-   "body": "City Council",
-   "start": "2026-11-09",
-   "location": "111 South First Street",
-   "online": {
-    "url": "https://cityofalhambra-org.zoom.us/j/89728524160?pwd=FywrmCCa1W2HJlly0sTXiDyUvAtwyf.1",
-    "service": "Zoom",
-    "meeting_id": "897 2852 4160",
-    "passcode": "278338",
-    "phone": "(877) 853-5257"
-   },
-   "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11092026-1657",
-   "agenda_url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11092026-1657",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "streetscape"
-     ],
-     "snippet": "…tics. The Development Agreement includes: 1. A Community Benefits Plan with a landscaped community plaza, streetscape improvements, and a flexible creative space managed by a non-profit hosting at least 12 annual events, supported by a $150,000 startup fund. Failure to meet event minimums triggers penalties or City tak…",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11092026-1657"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike",
-      "safety",
-      "transit"
-     ],
-     "terms": [
-      "active transportation",
-      "bicycle",
-      "bike lane",
-      "first/last mile",
-      "pedestrian"
-     ],
-     "snippet": "14. ACCEPTANCE OF GRANT FUNDS FROM THE LOS ANGELES METROPOLITAN TRANSPORTATION UNDER MEASURE M ACTIVE TRANSPORTATION (MAT) FOR BIKE ALHAMBRA PHASE 1 — F2M22–33,F2M26-18, M2M26–170 On March 11, 2024, the City Council adopted the “Walk, Bike, Move Alhambra!” Bicycle and Pedestrian Improvement Plan (ATP Plan), setting a l…",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11092026-1657"
-    }
-   ],
-   "pending": false,
-   "agency": "Alhambra",
-   "region": "San Gabriel Valley",
-   "subregion": "Alhambra",
-   "topics": [
-    "bike",
-    "safety",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "hiddenhills-clip_id429",
-   "body": "City Council Regular Meeting - November 9, 2026",
-   "start": "2026-11-09T17:30:00",
-   "location": "6165 Spring Valley Road, Hidden Hills, CA 91302",
-   "online": {
-    "url": "https://us06web.zoom.us/j/89573754274",
-    "service": "Zoom",
-    "meeting_id": "895 7375 4274",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429",
-   "agenda_url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu ordinance"
-     ],
-     "snippet": "…cle P of the Hidden Hills Municipal Code, by title only and waive full reading. Item 5.A - Staff Report - ADU Ordinance (new version).pdf Item 5.A - Attachment 1 - Urgency Ord 413.pdf Item 5.A - Attachment 2 - Ord 414.pdf Item 5.A - Exhibit B - ADU Code Redline.pdf",
-     "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=429"
-    }
-   ],
-   "pending": false,
-   "agency": "Hidden Hills",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Hidden Hills",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:57:40+00:00"
-  },
-  {
-   "id": "lomita-1659",
-   "body": "Lomita Planning Commission Meeting",
-   "start": "2026-11-09T18:00:00",
-   "location": "24300 Narbonne Avenue",
-   "online": null,
-   "url": "https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4347",
-   "agenda_url": "https://lomitacity.primegov.com/Public/CompiledDocument?meetingTemplateId=4347&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking requirements",
-      "reduced parking"
-     ],
-     "snippet": "4. PUBLIC HEARINGS a. DISCUSSION AND CONSIDERATION OF MINOR CONDITIONAL USE PERMIT NO. 9 TO ALLOW REDUCED PARKING FROM THE PARKING REQUIREMENTS FOR AN EXPANSION OF AN EXISTING COFFEE SHOP (KARAK HOUSE COFFEE CO.) Presented by Ben Johnson, Assistant Planner RECOMMENDED ACTION: Adopt a resolution approving Minor Conditio…",
-     "url": "https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4347"
-    }
-   ],
-   "pending": false,
-   "agency": "Lomita",
-   "region": "South Bay",
-   "subregion": "Lomita",
-   "topics": [
-    "parking"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "culvercity-6002",
    "body": "City Council Meeting Agenda",
    "start": "2026-11-09T19:00:00",
@@ -1104,43 +958,6 @@
     "parking"
    ],
    "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "cerritos-clip_id6010",
-   "body": "City Council Meeting",
-   "start": "2026-11-09T19:15:00",
-   "location": "18125 Bloomfield Avenue",
-   "online": {
-    "url": "https://us02web.zoom.us/j/89786911692",
-    "service": "Zoom",
-    "meeting_id": "897 8691 1692",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6010",
-   "agenda_url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6010",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "southeast gateway line",
-      "transit station"
-     ],
-     "snippet": "9A. Review of a study assessing the feasibility of a Cerritos Transit Station along Metro’s Southeast Gateway Line and consideration of potential next steps for inclusion in Metro’s project scope (COUNCIL). Agenda Report 9A - PowerPoint",
-     "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6010"
-    }
-   ],
-   "pending": false,
-   "agency": "Cerritos",
-   "region": "Gateway Cities",
-   "subregion": "Cerritos",
-   "topics": [
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
    "id": "industry-299",
@@ -6929,7 +6746,7 @@
      "terms": [
       "parking structure"
      ],
-     "snippet": "…EXPO Line serve City Hall. Parking is available on Main Street, on Olympic Drive, and in the Civic Center Parking Structure (validation free). City of Santa Monica Generated: 12/8/2026 1:21 PM Page 5",
+     "snippet": "…EXPO Line serve City Hall. Parking is available on Main Street, on Olympic Drive, and in the Civic Center Parking Structure (validation free). City of Santa Monica Generated: 12/9/2026 8:04 AM Page 5",
      "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1507"
     }
    ],
@@ -7425,6 +7242,45 @@
    "first_seen": "2026-12-09T00:02:26+00:00"
   },
   {
+   "id": "palosverdesestates-clip_id2355",
+   "body": "Regular City Council Meeting",
+   "start": "2026-12-08T18:45:00",
+   "location": "340 Palos Verdes Drive",
+   "online": {
+    "url": "https://us02web.zoom.us/j/85242394151",
+    "service": "Zoom",
+    "meeting_id": "852 4239 4151",
+    "phone": "(669) 900-9128"
+   },
+   "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355",
+   "agenda_url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace",
+      "safety"
+     ],
+     "terms": [
+      "sidewalks",
+      "street trees"
+     ],
+     "snippet": "…CITY OF PALOS VERDES ESTATES, CALIFORNIA, AMENDING SECTION 12.16.030 (PERMIT ISSUANCE) OF CHAPTER 12.16 (STREET TREES) OF TITLE 12 (STREETS, SIDEWALKS, AND PUBLIC PLACES) OF THE PALOS VERDES MUNICIPAL CODE AND FINDING THE SAME EXEMPT FROM THE CALIFORNIA ENVIRONMENTAL QUALITY ACT (CEQA)",
+     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355"
+    }
+   ],
+   "pending": false,
+   "agency": "Palos Verdes Estates",
+   "region": "South Bay",
+   "subregion": "Palos Verdes Estates",
+   "topics": [
+    "publicspace",
+    "safety"
+   ],
+   "first_seen": "2026-12-10T04:05:32+00:00"
+  },
+  {
    "id": "culvercity-6198",
    "body": "Standing Mobility Subcommittee",
    "start": "2026-12-08T19:00:00",
@@ -7778,51 +7634,6 @@
     "safety"
    ],
    "first_seen": "2026-12-06T21:14:51+00:00"
-  },
-  {
-   "id": "ranchopalosverdes-event_id3247",
-   "body": "City Council Meeting",
-   "start": "2026-12-08T21:28:00",
-   "location": "",
-   "online": {
-    "url": "https://rpvca.zoom.us/j/81973489719",
-    "service": "Zoom"
-   },
-   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
-   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic calming"
-     ],
-     "snippet": "L. Consider awarding a Public Works Agreement for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project. (Ascencio)",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic calming"
-     ],
-     "snippet": "Recommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp Company (Chrisp), in the amount of $259,134, with a contingency of 10% or $25,913, for a total amount…",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
-    }
-   ],
-   "pending": false,
-   "agency": "Rancho Palos Verdes",
-   "region": "South Bay",
-   "subregion": "Rancho Palos Verdes",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-09T12:42:38+00:00"
   },
   {
    "id": "malibu-2840",
@@ -8246,6 +8057,51 @@
     "publicspace"
    ],
    "first_seen": "2026-12-08T02:56:29+00:00"
+  },
+  {
+   "id": "ranchopalosverdes-event_id3247",
+   "body": "City Council Meeting",
+   "start": "2026-12-09T14:45:00",
+   "location": "",
+   "online": {
+    "url": "https://rpvca.zoom.us/j/81973489719",
+    "service": "Zoom"
+   },
+   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
+   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "L. Consider awarding a Public Works Agreement for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project. (Ascencio)",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "Recommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp Company (Chrisp), in the amount of $259,134, with a contingency of 10% or $25,913, for a total amount…",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
+    }
+   ],
+   "pending": false,
+   "agency": "Rancho Palos Verdes",
+   "region": "South Bay",
+   "subregion": "Rancho Palos Verdes",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-09T12:42:38+00:00"
   },
   {
    "id": "nc-cinoccensncencinocc818201876_12092026pdf",
@@ -10059,6 +9915,53 @@
    "first_seen": "2026-12-05T08:59:03+00:00"
   },
   {
+   "id": "sangabriel-1603",
+   "body": "AGENDA 12/15/2026",
+   "start": "2026-12-15T18:30:00",
+   "location": "425 South Mission Drive, San Gabriel, California 91776",
+   "online": {
+    "url": "https://zoom.us/j/98165191661",
+    "service": "Zoom",
+    "meeting_id": "981 6519 1661",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12152026-1603",
+   "agenda_url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12152026-1603",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "…Program and Budget Plan proposes to allocate the funding to the following programs: Code Enforcement, the Pedestrian Ramp Improvement Program, and a Graffiti Control Program. California Environmental Quality Act (CEQA) Determination: Not a Project as defined in Section 15378 of the State CEQA Guidelines, as grant accep…",
+     "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12152026-1603"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "3. Allocate, in proportioned amounts, any FY 2027-28 CDBG funds in excess of estimated funds to the Code Enforcement Program, Pedestrian Ramp Improvement Program, and/or Graffiti Control Program.",
+     "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12152026-1603"
+    }
+   ],
+   "pending": false,
+   "agency": "San Gabriel",
+   "region": "San Gabriel Valley",
+   "subregion": "San Gabriel",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-10T04:05:32+00:00"
+  },
+  {
    "id": "glendale-10875",
    "body": "Planning Hearing Officer",
    "start": "2026-12-16T09:30:00",
@@ -10125,6 +10028,23 @@
    "subregion": "Baldwin Park",
    "topics": [],
    "first_seen": "2026-12-05T08:59:03+00:00"
+  },
+  {
+   "id": "sandimas-1063",
+   "body": "Planning Commission Meeting",
+   "start": "2026-12-17T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://sandimasca.primegov.com/public/portal",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "San Dimas",
+   "region": "San Gabriel Valley",
+   "subregion": "San Dimas",
+   "topics": [],
+   "first_seen": "2026-12-10T04:05:32+00:00"
   },
   {
    "id": "calabasas-384",

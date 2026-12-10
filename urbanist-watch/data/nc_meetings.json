@@ -3251,6 +3251,25 @@
   "items": []
  },
  {
+  "id": "nc-nsncparkmesaheights787201943_12122026pdf",
+  "agency": "Park Mesa Heights CC",
+  "body": "GENERAL MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-12T10:00:00",
+  "location": "200 N. Spring Street Los Angeles, CA 90012",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82840123344",
+   "service": "Zoom",
+   "meeting_id": "828 4012 3344",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/parkmesaheights/ensncparkmesaheights787201943_12122026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/parkmesaheights/ensncparkmesaheights787201943_12122026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-nsncatwatervillage1021201918_12122026pdf",
   "agency": "Atwater Village NC",
   "body": "Public Safety Committee meeting:",
@@ -3315,5 +3334,25 @@
     "snippet": "V. Street Lights a. Pedestrian and Traffic Safety Concerns b. SLAANC Letter to Mayor elect Nithya Raman c. Discussion on possible recommendations and actions forwarded to the full EC Central NC Board at our January 2027 regular Board meeting VI. Western Ave Revitalization Initiative a. Defining Project Boundaries and O\u2026"
    }
   ]
+ },
+ {
+  "id": "nc-endaplnwestlaagenda303201945_12162026pdf",
+  "agency": "City of Los Angeles",
+  "body": "West Los Angeles Area Planning Commission",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-16T16:30:00",
+  "location": "",
+  "online": {
+   "url": "https://planning-lacity-org.zoom.us/j/89542928909",
+   "service": "Zoom",
+   "meeting_id": "895 4292 8909",
+   "passcode": "499654",
+   "phone": "(213) 338-8477"
+  },
+  "url": "http://ens.lacity.org/pln/westlaagenda/plnwestlaagenda303201945_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/pln/westlaagenda/plnwestlaagenda303201945_12162026.pdf",
+  "has_agenda": true,
+  "items": []
  }
 ]
