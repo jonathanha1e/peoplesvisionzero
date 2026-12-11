@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calabasas-360@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T210000
-SUMMARY:Calabasas: City Council Special Meeting
-DESCRIPTION:Join on Zoom: https://cityofcalabasas.zoom.us/webinar/register
- /WN_fETwlGydQlCCHHOMayrfLA · Meeting ID 863 9021 0128 · Passcode 775861
-  · Call in (669) 900-9128\n\nTopics: Housing & transit-oriented developm
- ent\n\n• Provide direction on whether to pursue: (a) a comprehensive Ge
- neral Plan update coordinated with the 7th Cycle RHNA process\; or (b) a 
- focused Housing Element update with only the related amendments necessary
-  for legal compliance and internal consistency.\n\nAgenda: https://calaba
- sas.primegov.com/Portal/Meeting?meetingTemplateId=1857\nMore: https://peo
- plesvisionzero.org/urbanist-watch
-LOCATION:https://cityofcalabasas.zoom.us/webinar/register/WN_fETwlGydQlCCH
- HOMayrfLA
-URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857
-END:VEVENT
-BEGIN:VEVENT
 UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -63,7 +44,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-390@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Calabasas: Development Review Committee Special Meeting

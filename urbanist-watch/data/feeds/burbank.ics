@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -75,7 +75,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Burbank: City Council Meeting
@@ -94,7 +94,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -111,7 +111,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11493@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:Burbank: City Council Meeting - Joint with the Housing Authority -
@@ -132,5 +132,24 @@ DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/82441256228?pwd=RejE
 LOCATION:275 East Olive Avenue / https://burbankca.zoom.us/j/82441256228?p
  wd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11493
+END:VEVENT
+BEGIN:VEVENT
+UID:burbank-event_id9489@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261210T143300
+DTEND;TZID=America/Los_Angeles:20261210T163300
+SUMMARY:Burbank: Transportation Commission Special Meeting
+DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/85127327766?pwd=aG4s
+ Om1bOlUt2QEMnhbj1m9a4X2xxd.1 · Meeting ID 851 2732 7766 · Call in (669)
+  444-9171\n\nTopics: Street safety & redesign\n\n• 1. Citywide Complete
+  Streets Plan Projects Update Staff requests that the Transportation Comm
+ ission receive an update on the City’s implementation of the 2020 Cityw
+ ide Complete Streets Plan and provide input on future implementation of C
+ ity’s Complete Streets Plan goals\,\n\nAgenda: https://burbank.granicus
+ .com/AgendaViewer.php?view_id=11&event_id=9489\nMore: https://peoplesvisi
+ onzero.org/urbanist-watch
+LOCATION:150 North Third Street / https://burbankca.zoom.us/j/85127327766?
+ pwd=aG4sOm1bOlUt2QEMnhbj1m9a4X2xxd.1
+URL:https://burbank.granicus.com/AgendaViewer.php?view_id=11&event_id=9489
 END:VEVENT
 END:VCALENDAR

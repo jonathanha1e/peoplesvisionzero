@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:covina-a0ea7e0d-2e0@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T210000
-SUMMARY:Covina: Planning Commission Regular Meeting
-DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• …bli
- sh a food hall within an existing 7\,500-square-foot commercial building\
- , including a 2\,750-square-foot outdoor dining area featuring four (4) A
- irstream trailers\, approval of a “Type 47” ABC license for the onsit
- e sale and service of beer\, wine\, and distilled spirits\, and associate
- d site improvements\, located at 138-…\n\nAgenda: https://pub-covinaca.
- escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a0ea7e0d-2e0a-48
- e9-a881-2e68f61e6070\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:125 E. College Street\, Covina\, California \, Council Chamber of
-  City Hall
-URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
- ting?Id=a0ea7e0d-2e0a-48e9-a881-2e68f61e6070
-END:VEVENT
-BEGIN:VEVENT
 UID:covina-a66e2738-b7a@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T183000
 DTEND;TZID=America/Los_Angeles:20261117T203000
 SUMMARY:Covina: Regular City Council Joint Meeting
@@ -74,5 +55,30 @@ LOCATION:125 E. College Street\, Covina\, California \, Council Chamber of
   City Hall / https://us02web.zoom.us/j/81196095705
 URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
  ting?Id=a66e2738-b7a7-4cef-89bc-2b869bf9336c
+END:VEVENT
+BEGIN:VEVENT
+UID:covina-19d8d7b5-437@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261215T193000
+DTEND;TZID=America/Los_Angeles:20261215T213000
+SUMMARY:Covina: Regular City Council Joint Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82183232552 · Call in
+  (669) 900-6833\n\nTopics: Parking\n\n• Approve and Adopt Resolution CC
+  2026-136 appropriating $25\,106.80 from available Municipal Parking Dist
+ rict Funds. CC 8. Adoption of Ordinance 26-09 1. Ord 26-09 Second Reading
+ .pdf 2. Attachment A - Ordinance 26-09.pdf Staff Recommendation:\n\n• N
+ B 1. Parking Restrictions at the City-Owned Senior Center / Sunkist Park 
+ Parking Lots\n\n• …approval of Resolution CC 2026-140 – Parking Res
+ trictions at the City-Owned Senior Center / Sunkist Park Parking Lots and
+  subject to penalties in the amount set forth in the City’s adopted sch
+ edule for parking penalties for parking violations and late payment penal
+ ties per CC Resolution 2026-51. ADJOURNMENT\n\nAgenda: https://pub-covina
+ ca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=19d8d7b5-437d
+ -4c8f-95a3-9aeb5ddb1865\nMore: https://peoplesvisionzero.org/urbanist-wat
+ ch
+LOCATION:125 E. College Street\, Covina\, California \, Council Chamber of
+  City Hall / https://us02web.zoom.us/j/82183232552
+URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
+ ting?Id=19d8d7b5-437d-4c8f-95a3-9aeb5ddb1865
 END:VEVENT
 END:VCALENDAR

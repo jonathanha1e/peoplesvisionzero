@@ -23,20 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:rosemead-clip_id3701@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T210000
-SUMMARY:Rosemead: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://zoom.us/j/81150179931 · Meeting ID 811 
- 5017 9931 · Passcode 120146 · Call in (669) 900-9128\n\nTopics: Street 
- safety & redesign\n\n• A. Overview and Discussion on Proposed Changes t
- o City’s Speed Hump Policy\n\nAgenda: https://cityofrosemead.granicus.c
- om/AgendaViewer.php?view_id=2&clip_id=3701\nMore: https://peoplesvisionze
- ro.org/urbanist-watch
-LOCATION:8838 E. Valley Boulevard / https://zoom.us/j/81150179931
-URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id
- =3701
-END:VEVENT
 END:VCALENDAR

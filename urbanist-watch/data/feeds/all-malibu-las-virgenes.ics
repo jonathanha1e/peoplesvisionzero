@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calabasas-360@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T210000
-SUMMARY:Calabasas: City Council Special Meeting
-DESCRIPTION:Join on Zoom: https://cityofcalabasas.zoom.us/webinar/register
- /WN_fETwlGydQlCCHHOMayrfLA · Meeting ID 863 9021 0128 · Passcode 775861
-  · Call in (669) 900-9128\n\nTopics: Housing & transit-oriented developm
- ent\n\n• Provide direction on whether to pursue: (a) a comprehensive Ge
- neral Plan update coordinated with the 7th Cycle RHNA process\; or (b) a 
- focused Housing Element update with only the related amendments necessary
-  for legal compliance and internal consistency.\n\nAgenda: https://calaba
- sas.primegov.com/Portal/Meeting?meetingTemplateId=1857\nMore: https://peo
- plesvisionzero.org/urbanist-watch
-LOCATION:https://cityofcalabasas.zoom.us/webinar/register/WN_fETwlGydQlCCH
- HOMayrfLA
-URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857
-END:VEVENT
-BEGIN:VEVENT
 UID:malibu-2822@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261116T143000
 DTEND;TZID=America/Los_Angeles:20261116T163000
 SUMMARY:Malibu: November 16\, 2026 Special Meeting
@@ -67,7 +48,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-495@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261118T183000
 DTEND;TZID=America/Los_Angeles:20261118T203000
 SUMMARY:Westlake Village: City Council
@@ -85,7 +66,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11182026-495
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-497@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261119T153000
 DTEND;TZID=America/Los_Angeles:20261119T173000
 SUMMARY:Westlake Village: Public Safety Committee
@@ -98,7 +79,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Malibu: PDF
@@ -112,7 +93,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -131,7 +112,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
@@ -155,7 +136,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Westlake Village: City Council (Special Meeting)
@@ -178,7 +159,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Malibu: PDF
@@ -192,7 +173,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2838@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T103000
 DTEND;TZID=America/Los_Angeles:20261208T123000
 SUMMARY:Malibu: December 8\, 2026 Special Meeting
@@ -218,7 +199,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12082026-2838
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-390@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Calabasas: Development Review Committee Special Meeting
@@ -235,7 +216,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=2023
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2840@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: 12/9/2026 Special Public Safety
@@ -251,7 +232,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2840
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2841@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: Special Public Safety Meeting
@@ -267,7 +248,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2841
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-503@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Westlake Village: City Council Annual Reorganization
@@ -286,7 +267,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12092026-503
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2837@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261210T170000
 DTEND;TZID=America/Los_Angeles:20261210T190000
 SUMMARY:Malibu: December 10\, 2026 Special Meeting
@@ -299,5 +280,19 @@ DESCRIPTION:Topics: Street safety & redesign\n\n• 3. Transportation and
  ://peoplesvisionzero.org/urbanist-watch
 LOCATION:23825 Stuart Ranch Road
 URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12102026-2837
+END:VEVENT
+BEGIN:VEVENT
+UID:malibu-2839@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Malibu: PDF
+DESCRIPTION:Topics: Street safety & redesign\n\n• 11. Item 1B11 Addition
+  of One FTE Office Assistant Position for the PCH Speed Safety Camera Pro
+ gram Documents: CC261214_ITEM 1B11.PDF 1. Agenda Documents: CC261214_AGEN
+ DA_AMENDED.PDF\n\nAgenda: https://malibucity.org/AgendaCenter/ViewFile/Ag
+ enda/_12142026-2839\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:
+URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12142026-2839
 END:VEVENT
 END:VCALENDAR

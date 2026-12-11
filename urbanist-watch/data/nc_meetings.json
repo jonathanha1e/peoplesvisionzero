@@ -2949,6 +2949,20 @@
   "items": []
  },
  {
+  "id": "nc-hensnccongressnorth792201961_12102026pdf",
+  "agency": "Emp. Congress North Area NDC",
+  "body": "Special General Board Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-10T18:30:00",
+  "location": "1116 W. 24th Street Los Angeles, CA 90007",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/congressnorth/ensnccongressnorth792201961_12102026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/congressnorth/ensnccongressnorth792201961_12102026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-lreyncensncdelreync849201891_12102026pdf",
   "agency": "Del Rey NC",
   "body": "Board of Directors General Meeting Agenda",
@@ -3149,6 +3163,24 @@
   "items": []
  },
  {
+  "id": "nc-bpwagendasbpwagendas86201955_12112026pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-11T09:15:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": {
+   "url": "https://www.zoomgov.com/j/1616371032",
+   "service": "Zoom",
+   "phone": "(669) 254-5252"
+  },
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201955_12112026.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201955_12112026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-httpslmslacitygovmeetings20261211council",
   "agency": "City of Los Angeles",
   "body": "City Council",
@@ -3218,6 +3250,20 @@
   ]
  },
  {
+  "id": "nc-ttpslmslacitygovmeetings20261211council2",
+  "agency": "City of Los Angeles",
+  "body": "City Council",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-11T10:15:00",
+  "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
+  "online": null,
+  "url": "https://lms.lacity.gov/meetings/2026-12-11-council-2",
+  "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-2-v1.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-cveniceensncvenice3141201931_12112026pdf",
   "agency": "Venice NC",
   "body": "Venice Arbor Committee (VArb) Special Meeting Agenda",
@@ -3235,6 +3281,46 @@
   "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201931_12112026.pdf",
   "has_agenda": true,
   "items": []
+ },
+ {
+  "id": "nc-cveniceensncvenice3141201969_12112026pdf",
+  "agency": "Venice NC",
+  "body": "LUPC SPECIAL MEETING - AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-11T18:00:00",
+  "location": "301 Washington Blvd",
+  "online": {
+   "url": "https://us02web.zoom.us/j/88140324783",
+   "service": "Zoom",
+   "meeting_id": "881 4032 4783",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201969_12112026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201969_12112026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "al fresco"
+    ],
+    "snippet": "\u20262026-2703-CDP, ENV-2026-2704-EAF, ADM-2026-2705-CZW Case on hold Planner: Sienna Kuo Project Description: Al Fresco Dining at existing parking lot & construction of new coverings for portions of the patios. LUPC Staff: Jen Kurland & Sarah Wauters"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "mixed-use"
+    ],
+    "snippet": "\u20262033,EAF Case NOT on hold Planner: Luis.c.Lopez@lacity.org Project Description: construction of a 4-story mixed-use structure with 30 dwelling units including 5 units reserved for low-income (LI) units, with 9,000 sf ground floor commercial. LUPC Staff: Mark Mack & David Turnbull"
+   }
+  ]
  },
  {
   "id": "nc-stensnccongresswest786201927_12122026pdf",
@@ -3289,6 +3375,76 @@
   "items": []
  },
  {
+  "id": "nc-bpwagendasbpwagendas86201952_12142026pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-14T10:00:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": {
+   "url": "https://www.zoomgov.com/j/1616371032",
+   "service": "Zoom",
+   "phone": "(669) 254-5252"
+  },
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201952_12142026.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201952_12142026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "measure hla",
+     "sidewalks"
+    ],
+    "snippet": "\u2026m Nuisance Abatement City of Murals Tech & Innovation Commercial Sewer Connection Above Ground Facilities Sidewalks Charter Reform Measure HLA Appeals Los Angeles Convention Center Expansion Update Sidewalks Executive Steering Committee Palisades Recovery ORAL REPORT Commissioner reports on community meetings, contacts\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-airbcensncbelairbc1020201965_12142026pdf",
+  "agency": "Bel Air-Beverly Crest NC",
+  "body": "AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-14T17:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84621676036",
+   "service": "Zoom",
+   "meeting_id": "847 3691 4517",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201965_12142026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201965_12142026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "urban forest"
+    ],
+    "snippet": "\u2026o one (1) minute per speaker, unless waived by the presiding officer. 3.Chair Report New Business 4.Draft Urban Forest Management Plan Los Angeles City Planning just released the draft Urban Forest Management Plan (UFMP) and it is available for public comment. Click on the hot link UFMP below to read it. The public com\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "urban forest"
+    ],
+    "snippet": "property trees, and treats our urban forest\u2019s estimated 10 million trees as vital, living public infrastructure assets that require active management and care in order to enhance their health and the benefits provided to Angelenos. Discussion and Possible Action: Review, edit, complete and approve the draft letter for\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-roensnccensanperdro851201938_12142026pdf",
   "agency": "Central San Pedro NC",
   "body": "Outreach Committee Meeting",
@@ -3299,6 +3455,20 @@
   "online": null,
   "url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851201938_12142026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851201938_12142026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ncensncnwsanpedronc773201971_12102026pdf",
+  "agency": "Northwest San Pedro Neighborhood Councils",
+  "body": "Board and Stakeholder Public Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2026-12-14T18:00:00",
+  "location": "560 N. Western Avenue, San Pedro, CA 90732",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201971_12102026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201971_12102026.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -3336,6 +3506,113 @@
   ]
  },
  {
+  "id": "nc-nsncwoodlandhillsnc776201970_12142026pdf",
+  "agency": "Woodland Hills-Warner Center Neighborhood Council",
+  "body": "Zoom Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-14T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83306039704",
+   "service": "Zoom",
+   "meeting_id": "833 0603 9704",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776201970_12142026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776201970_12142026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-hireensncgwilshire1024201956_12152026pdf",
+  "agency": "Greater Wilshire NC",
+  "body": "Area 12 - Western-Wilton: MJ Anderson Meeting Agenda \ud2b9\ubcc4\ud68c\uc758 \uc758\uc81c",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-15T17:30:00",
+  "location": "325 N. Larchmont Blvd., #196, Los Angeles, CA 90004",
+  "online": {
+   "url": "https://us02web.zoom.us/j/91527869326",
+   "service": "Zoom",
+   "meeting_id": "915 2786 9326",
+   "phone": "(213) 978-1551"
+  },
+  "url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201956_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201956_12152026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "sb 79"
+    ],
+    "snippet": "A. SB 79 Implementation and related Cleanup Legislation (Discussion and Possible Motion, Presentation by Cindy Chvatal) Stakeholders within the GWNC are working to urge the City to support cleanup legislation in Sacramento to modify SB 79 to achieve the following:"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "sb 79"
+    ],
+    "snippet": "2. Immediately synchronize ZIMAS SB 79 eligibility mapping layers with SCAG's updated October 29, 2026 TOD dataset so homeowners, tenants, neighborhood councils, and location scouts have accurate parcel boundary data."
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "sb 79"
+    ],
+    "snippet": "3. Support state legislation prior to 2030 establishing a permanent statutory exemption from SB 79 for municipally designated historic districts (HPOZs) located within the 30-Mile Studio Zone, paired with a local capacity-reallocation provision that preserves statewide RHNA targets while protecting RSO housing, urban t\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-ncensncsilverlakenc833201959_12152026pdf",
+  "agency": "Silver Lake NC",
+  "body": "Meeting Agenda | Zoom Only: https://us02web.zoom.us/j/88577733976",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-15T17:30:00",
+  "location": "200 N. Spring Street VACA",
+  "online": {
+   "url": "https://us02web.zoom.us/j/88577733976",
+   "service": "Zoom",
+   "meeting_id": "885 7773 3976",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833201959_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833201959_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-tensnccongressseast785201974_12152026pdf",
+  "agency": "Emp. Congress Southeast Area NDC",
+  "body": "SPECIAL BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-15T18:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82649073307",
+   "service": "Zoom",
+   "meeting_id": "826 4907 3307",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/congressseast/ensnccongressseast785201974_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/congressseast/ensnccongressseast785201974_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-endaplnwestlaagenda303201945_12162026pdf",
   "agency": "City of Los Angeles",
   "body": "West Los Angeles Area Planning Commission",
@@ -3352,6 +3629,111 @@
   },
   "url": "http://ens.lacity.org/pln/westlaagenda/plnwestlaagenda303201945_12162026.pdf",
   "agenda_url": "http://ens.lacity.org/pln/westlaagenda/plnwestlaagenda303201945_12162026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-roensnccensanperdro851201966_12162026pdf",
+  "agency": "Central San Pedro NC",
+  "body": "HYBRID MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2026-12-16T18:00:00",
+  "location": "390 W. 7th Street, San Pedro, CA 90731",
+  "online": {
+   "url": "https://zoom.us/j/89095512946",
+   "service": "Zoom",
+   "meeting_id": "890 9551 2946",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851201966_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851201966_12162026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-roncensncsanpedronc768201967_12162026pdf",
+  "agency": "Coastal San Pedro NC",
+  "body": "HYBRID MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2026-12-16T18:00:00",
+  "location": "390 W. 7th Street, San Pedro, CA 90731",
+  "online": {
+   "url": "https://zoom.us/j/89095512946",
+   "service": "Zoom",
+   "meeting_id": "890 9551 2946",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/sanpedronc/ensncsanpedronc768201967_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/sanpedronc/ensncsanpedronc768201967_12162026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ncensncnwsanpedronc773201968_12162026pdf",
+  "agency": "Northwest San Pedro Neighborhood Councils",
+  "body": "HYBRID MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2026-12-16T18:00:00",
+  "location": "390 W. 7th Street, San Pedro, CA 90731",
+  "online": {
+   "url": "https://zoom.us/j/89095512946",
+   "service": "Zoom",
+   "meeting_id": "890 9551 2946",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201968_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201968_12162026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ccensncvalleyglencc811201953_12162026pdf",
+  "agency": "Greater Valley Glen Council",
+  "body": "SPECIAL Joint Meeting of GVGC Board & Parks, Medians and Improvements Committee",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-16T19:00:00",
+  "location": "200 N. Spring Street Robin Lev Los Angeles, CA 90012",
+  "online": {
+   "url": "https://us02web.zoom.us/j/89699282486",
+   "service": "Zoom",
+   "meeting_id": "896 9928 2486",
+   "phone": "(877) 853-5257"
+  },
+  "url": "http://ens.lacity.org/ensnc/valleyglencc/ensncvalleyglencc811201953_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/valleyglencc/ensncvalleyglencc811201953_12162026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "bike"
+    ],
+    "terms": [
+     "e-bikes"
+    ],
+    "snippet": "13. Ongoing concerns re E-Bikes and E-Scooters in parks, especially on walking paths IV. NEW BUSINESS"
+   }
+  ]
+ },
+ {
+  "id": "nc-nsnccentralhollywoo790201964_12162026pdf",
+  "agency": "Central Hollywood NC",
+  "body": "Randy Fletcher Small Business Affairs Committee To join meeting online:",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-16T19:00:00",
+  "location": "6501 Fountain Ave Los Angeles, CA 90028",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81301075493",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790201964_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790201964_12162026.pdf",
   "has_agenda": true,
   "items": []
  }

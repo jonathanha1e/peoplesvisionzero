@@ -24,41 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hermosabeach-fb6dfa09-9d3@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T170000
-DTEND;TZID=America/Los_Angeles:20261110T190000
-SUMMARY:Hermosa Beach: City Council
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89968207828 · Meeting
-  ID 899 6820 7828 · Passcode 472825\n\nTopics: Parking\, Parklets\, outd
- oor dining & public space\n\n• …\, visitors\, and local businesses lo
- ok forward to every year. Seeing those iconic red bags placed over the pa
- rking meters signals the start of the holiday season. It creates a sense 
- of community\, encourages people to shop and dine locally\, and sends a m
- eaningful message that our city stands behind its small businesses.\n\n
- • Although we are fortunate enough to have access to one parking space 
- behind our shop through our landlord\, we make an effort to give that spa
- ce to our employee whenever possible. To do that\, my husband and I typic
- ally purchase an additional couple of parking permits for ourselves so th
- at we have somewhere to park when…\n\n• …-limit fine over the 124-d
- ay seasonal period (May 15 to September 15) but even if their are only ha
- lf the parking spaces the numbers are still quite favorable.\n\n• …t 
- clear standards for community benefit\, economic impact\, financial need\
- , sponsorships\, costs\, and use of public space\, how can Council explai
- n different outcomes?\n\n• 1. ADOPT AN ORDINANCE AMENDING HERMOSA BEACH
-  MUNICIPAL CODE 10.36.010 PARKING METER ZONES ESTABLISHED - 26-CMO-061.pd
- f 2. Attachment 1 - Green Curb Parking Zones Map.pdf 3. Attachment 2 - Or
- dinance.pdf\n\nAgenda: https://pub-hermosabeach.escribemeetings.com/Meeti
- ngsCalendarView.aspx/Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a\nMor
- e: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chambers\, 1315 Valley Drive\, Hermosa Beach\, CA 90254 /
-  https://us02web.zoom.us/j/89968207828
-URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
- /Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a
-END:VEVENT
-BEGIN:VEVENT
 UID:hermosabeach-5a06c19d-15b@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:Hermosa Beach: City Council

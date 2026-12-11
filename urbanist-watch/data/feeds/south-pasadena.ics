@@ -23,4 +23,36 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:southpasadena-event_id392@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261210T212600
+DTEND;TZID=America/Los_Angeles:20261210T232600
+SUMMARY:South Pasadena: Regular City Council Meeting
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/82599992830 · Meeting
+  ID 825 9999 2830 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• …ER APPLICATION 
+ OF CALIFORNIA SENATE BILL 79 UNTIL ONE YEAR FOLLOWING ADOPTION OF THE CIT
+ Y’S SEVENTH CYCLE HOUSING ELEMENT PURSUANT TO STATE LAW AND AMENDING TH
+ E CITY'S OFFICIAL ZONING MAP Recommendation\n\n• It is recommended that
+  the City Council adopt Ordinance No. 2422 to delay effectuation of SB 79
+  and exclude newly eligible sites containing a historic resource or contr
+ ibuting sites to a historical district in the State Historical Resources 
+ Inventory pursuant to California Assembly Bill 2576 and amend the City's 
+ zoning…\n\n• 26. CONSIDERATION TO APPROVE AN AGREEMENT WITH MONUMENT 
+ FOR RIGHT OF WAY SERVICES RELATED TO THE FREMONT AVENUE CORRIDOR IMPROVEM
+ ENTS PROJECT Recommendation\n\n• 27. CONSIDERATION TO AUTHORIZE THE SUB
+ MITTAL OF A GRANT APPLICATION IN THE AMOUNT OF $65\,000.00 TO THE CALIFOR
+ NIA OFFICE OF TRAFFIC SAFETY FOR THE STRATEGIC TRAFFIC ENFORCEMENT PROGRA
+ M Recommendation\n\n• It is recommended that the City Council authorize
+  the submittal of a grant application in the amount of $65\,000.00 to the
+  California Office of Traffic Safety for the Strategic Traffic Enforcemen
+ t Program. Staff will return to the City Council if the grant is awarded.
+ \n\nAgenda: https://southpasadena.granicus.com/AgendaViewer.php?view_id=1
+ &event_id=392\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:1424 Mission Street\, South Pasadena\, CA 91030 / https://us06web
+ .zoom.us/j/82599992830
+URL:https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id
+ =392
+END:VEVENT
 END:VCALENDAR

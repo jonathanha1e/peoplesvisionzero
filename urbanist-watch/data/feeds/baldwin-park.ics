@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:baldwinpark-569@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261118T190000
 DTEND;TZID=America/Los_Angeles:20261118T210000
 SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting
@@ -56,7 +56,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/569/files
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-545@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261202T190000
 DTEND;TZID=America/Los_Angeles:20261202T210000
 SUMMARY:Baldwin Park: City Council Regular Meeting
@@ -76,5 +76,22 @@ DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
 LOCATION:5121 Lante Street\, Valley County Water District\, Baldwin Park /
   https://baldwinparkca.zoomgov.com/j/1654054143
 URL:https://baldwinparkca.portal.civicclerk.com/event/545/files
+END:VEVENT
+BEGIN:VEVENT
+UID:baldwinpark-1627@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261216T190000
+DTEND;TZID=America/Los_Angeles:20261216T210000
+SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting
+DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
+ \nTopics: Street safety & redesign\n\n• 4. Recommend Acceptance of the 
+ Project and Authorize the Filing of a Notice of Completion for FY26 CDBG 
+ Citywide Sidewalk Replacement Project (CIP26-005-55047) It is recommended
+  that the City Council:\n\nAgenda: https://baldwinparkca.portal.civiccler
+ k.com/event/1627/files\nMore: https://peoplesvisionzero.org/urbanist-watc
+ h
+LOCATION:5121 Lante St\, Baldwin Park / https://baldwinparkca.zoomgov.com/
+ j/1654054143
+URL:https://baldwinparkca.portal.civicclerk.com/event/1627/files
 END:VEVENT
 END:VCALENDAR

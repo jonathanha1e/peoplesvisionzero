@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201871_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -76,7 +76,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201873_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -100,7 +100,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-pico_ncensncpico_nc781201885_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:P.I.C.O. NC: Sustainability\, Transportation and Mobility Committe
@@ -123,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201886_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Greater Wilshire NC: Patricia Carroll General Board Meeting Agenda
@@ -159,7 +159,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthwestlakenc3217201915_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Westlake North NC: AGENDA
@@ -175,5 +175,34 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/81683284570 · Meeting ID 816
 LOCATION:https://zoom.us/j/81683284570
 URL:http://ens.lacity.org/ensnc/northwestlakenc/ensncnorthwestlakenc321720
  1915_12102026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-hireensncgwilshire1024201956_12152026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261215T173000
+DTEND;TZID=America/Los_Angeles:20261215T193000
+SUMMARY:Greater Wilshire NC: Area 12 - Western-Wilton: MJ Anderson Meeting
+  Agenda 특별회의 의제
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/91527869326 · Meeting
+  ID 915 2786 9326 · Call in (213) 978-1551\n\nTopics: Housing & transit-
+ oriented development\n\n• A. SB 79 Implementation and related Cleanup L
+ egislation (Discussion and Possible Motion\, Presentation by Cindy Chvata
+ l) Stakeholders within the GWNC are working to urge the City to support c
+ leanup legislation in Sacramento to modify SB 79 to achieve the following
+ :\n\n• 2. Immediately synchronize ZIMAS SB 79 eligibility mapping layer
+ s with SCAG's updated October 29\, 2026 TOD dataset so homeowners\, tenan
+ ts\, neighborhood councils\, and location scouts have accurate parcel bou
+ ndary data.\n\n• 3. Support state legislation prior to 2030 establishin
+ g a permanent statutory exemption from SB 79 for municipally designated h
+ istoric districts (HPOZs) located within the 30-Mile Studio Zone\, paired
+  with a local capacity-reallocation provision that preserves statewide RH
+ NA targets while protecting RSO housing\, urban t…\n\nAgenda: http://en
+ s.lacity.org/ensnc/gwilshire/ensncgwilshire1024201956_12152026.pdf\nMore:
+  https://peoplesvisionzero.org/urbanist-watch
+LOCATION:325 N. Larchmont Blvd.\, #196\, Los Angeles\, CA 90004 / https://
+ us02web.zoom.us/j/91527869326
+URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201956_1215202
+ 6.pdf
 END:VEVENT
 END:VCALENDAR

@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:templecity-175@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T210000
-SUMMARY:Temple City: Regular Meeting Agenda
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …he st
- udio will operate seven days a week from 6 :00 A.M. to 10:00 P.M. The pro
- perty is located within the Mixed -Use Medium (MU-M) zoning district . Pr
- oject Planner: Patrick Smith \, Assistant Planner Address: 5934 Temple Ci
- ty Boulevard Recommendation: Adopt the attached Resolution finding that t
- he project is exempt fro…\n\nAgenda: https://templecity.us/AgendaCenter
- /ViewFile/Agenda/_11102026-175\nMore: https://peoplesvisionzero.org/urban
- ist-watch
-LOCATION:5934 Temple City Boulevard
-URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11102026-175
-END:VEVENT
-BEGIN:VEVENT
 UID:templecity-176@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T190000
 DTEND;TZID=America/Los_Angeles:20261117T210000
 SUMMARY:Temple City: City Council
@@ -63,7 +46,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-181@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T190000
 DTEND;TZID=America/Los_Angeles:20261201T210000
 SUMMARY:Temple City: City Council Regular Meeting
@@ -76,5 +59,42 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
 LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
  b.zoom.us/j/82314933364
 URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181
+END:VEVENT
+BEGIN:VEVENT
+UID:templecity-187@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261215T190000
+DTEND;TZID=America/Los_Angeles:20261215T210000
+SUMMARY:Temple City: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
+  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• C. ACCEPTANCE OF T
+ HE STREET POLE INSTALLATION AND ILLUMINATED ENTRY SIGNS FOR THE LAS TUNAS
+  DRIVE STREETSCAPE PROJECT\, CIP NO. P24-06 The City Council is requested
+  to accept the Completion of the Street Pole Installation and Illuminated
+  Entry Signs for the Las Tunas Drive Streetscape Project\, CIP No. P24-06
+ . Recommenda…\n\n• 1. Accept project completion for the Street Pole I
+ nstallation and Illuminated Entry Signs for the Las Tunas Drive Streetsca
+ pe Project\, Project No. P24-06 as performed by Square Signs LLC dba Fron
+ t Signs for a total amount of $141\,545\;\n\n• D. ACCEPTANCE OF THE LAS
+  TUNAS DRIVE STREET FURNITURE AND FIXTURE PAINTING FOR THE LAS TUNAS DRIV
+ E STREETSCAPE PROJECT\, CIP NO. P24- 06 The City Council is requested to 
+ accept the completion of the Las Tunas Drive Streetscape Furniture and Fi
+ xture Painting for the Las Tunas Drive Streetscape Project\, CIP No. P24-
+ 06. Re…\n\n• City Council Agenda December 15\, 2026 Page 5 of 7 Paint
+ ing for the Las Tunas Drive Streetscape Project\, Project No. P24-06 as p
+ erformed by Streetlight Restoration Specialists\, Inc. for a total amount
+  of $424\,007\;\n\n• …-1094 AND RESOLUTION NO. 26-5905 ESTABLISHING O
+ BJECTIVE DESIGN STANDARDS FOR HIGH-DENSITY RESIDENTIAL AND MIXED-USE DEVE
+ LOPMENTS The City Council is requested to continue the public hearing for
+  the adoption of Ordinance No. 26-1094 and Resolution No. 26-5905 from De
+ cember 15\, 2026\, to January 19\, 2027. Presenter: Assoc…\n\n• F. LA
+ S TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro Tem Chen and Counci
+ lmember Yu) – Formed 5/16/23\n\nAgenda: https://templecity.us/AgendaCen
+ ter/ViewFile/Agenda/_12152026-187\nMore: https://peoplesvisionzero.org/ur
+ banist-watch
+LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
+ b.zoom.us/j/82314933364
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187
 END:VEVENT
 END:VCALENDAR

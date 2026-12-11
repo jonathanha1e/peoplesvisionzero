@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T04:05:32+00:00",
+ "generated_at": "2026-12-11T06:34:24+00:00",
  "window": {
-  "start": "2026-11-10",
-  "end": "2027-04-09"
+  "start": "2026-11-11",
+  "end": "2027-04-10"
  },
  "regions": {
   "Countywide": [
@@ -142,16 +142,18 @@
    "region": "Countywide",
    "subregion": "LA Metro",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/metro/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24top=1"
+   "ok": true,
+   "checked": 17,
+   "flagged": 4
   },
   {
    "name": "LA County",
    "region": "Countywide",
    "subregion": "LA County",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/lacounty/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24to"
+   "ok": true,
+   "checked": 2,
+   "flagged": 0
   },
   {
    "name": "City of Los Angeles",
@@ -175,8 +177,9 @@
    "region": "Westside",
    "subregion": "Culver City",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/culver-city/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%2"
+   "ok": true,
+   "checked": 16,
+   "flagged": 4
   },
   {
    "name": "Santa Monica",
@@ -184,16 +187,17 @@
    "subregion": "Santa Monica",
    "how": "website",
    "ok": true,
-   "checked": 3,
-   "flagged": 2
+   "checked": 4,
+   "flagged": 3
   },
   {
    "name": "El Segundo",
    "region": "South Bay",
    "subregion": "El Segundo",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://elsegundoca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 12,
+   "flagged": 0
   },
   {
    "name": "Hermosa Beach",
@@ -202,7 +206,7 @@
    "how": "website",
    "ok": true,
    "checked": 11,
-   "flagged": 2
+   "flagged": 1
   },
   {
    "name": "Inglewood",
@@ -210,7 +214,7 @@
    "subregion": "Inglewood",
    "how": "website",
    "ok": true,
-   "checked": 15,
+   "checked": 14,
    "flagged": 3
   },
   {
@@ -227,8 +231,9 @@
    "region": "South Bay",
    "subregion": "Manhattan Beach",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/manhattanbeach/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate"
+   "ok": true,
+   "checked": 11,
+   "flagged": 1
   },
   {
    "name": "Palos Verdes Estates",
@@ -236,7 +241,7 @@
    "subregion": "Palos Verdes Estates",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 5,
    "flagged": 2
   },
   {
@@ -245,7 +250,7 @@
    "subregion": "Rancho Palos Verdes",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 8,
    "flagged": 2
   },
   {
@@ -253,24 +258,27 @@
    "region": "South Bay",
    "subregion": "Redondo Beach",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/redondo/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24top"
+   "ok": true,
+   "checked": 15,
+   "flagged": 4
   },
   {
    "name": "Rolling Hills",
    "region": "South Bay",
    "subregion": "Rolling Hills",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://rollinghillsca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 14,
+   "flagged": 1
   },
   {
    "name": "Rolling Hills Estates",
    "region": "South Bay",
    "subregion": "Rolling Hills Estates",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/rollinghillsestatesca/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=Ev"
+   "ok": true,
+   "checked": 7,
+   "flagged": 0
   },
   {
    "name": "Torrance",
@@ -295,8 +303,9 @@
    "region": "Gateway Cities",
    "subregion": "Commerce",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/commerce/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24to"
+   "ok": true,
+   "checked": 36,
+   "flagged": 2
   },
   {
    "name": "Hawaiian Gardens",
@@ -304,7 +313,7 @@
    "subregion": "Hawaiian Gardens",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 3,
    "flagged": 1
   },
   {
@@ -312,8 +321,9 @@
    "region": "Gateway Cities",
    "subregion": "Huntington Park",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://huntingtonparkca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 0,
+   "flagged": 0
   },
   {
    "name": "La Habra Heights",
@@ -321,7 +331,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 4,
+   "checked": 5,
    "flagged": 0
   },
   {
@@ -330,8 +340,8 @@
    "subregion": "La Mirada",
    "how": "website",
    "ok": true,
-   "checked": 4,
-   "flagged": 1
+   "checked": 2,
+   "flagged": 0
   },
   {
    "name": "Lakewood",
@@ -348,8 +358,8 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 38,
-   "flagged": 6
+   "checked": 36,
+   "flagged": 5
   },
   {
    "name": "Lynwood",
@@ -365,16 +375,18 @@
    "region": "Gateway Cities",
    "subregion": "Maywood",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://maywoodca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 7,
+   "flagged": 0
   },
   {
    "name": "Montebello",
    "region": "Gateway Cities",
    "subregion": "Montebello",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://montebelloca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 5,
+   "flagged": 1
   },
   {
    "name": "Norwalk",
@@ -382,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 24,
+   "checked": 23,
    "flagged": 3
   },
   {
@@ -391,16 +403,17 @@
    "subregion": "Paramount",
    "how": "website",
    "ok": true,
-   "checked": 2,
-   "flagged": 1
+   "checked": 1,
+   "flagged": 0
   },
   {
    "name": "Signal Hill",
    "region": "Gateway Cities",
    "subregion": "Signal Hill",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/cityofsignalhill/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDa"
+   "ok": true,
+   "checked": 5,
+   "flagged": 0
   },
   {
    "name": "South Gate",
@@ -409,7 +422,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 0
+   "flagged": 2
   },
   {
    "name": "Vernon",
@@ -417,8 +430,8 @@
    "subregion": "Vernon",
    "how": "website",
    "ok": true,
-   "checked": 5,
-   "flagged": 0
+   "checked": 7,
+   "flagged": 1
   },
   {
    "name": "Alhambra",
@@ -426,7 +439,7 @@
    "subregion": "Alhambra",
    "how": "website",
    "ok": true,
-   "checked": 4,
+   "checked": 5,
    "flagged": 3
   },
   {
@@ -435,7 +448,7 @@
    "subregion": "Azusa",
    "how": "website",
    "ok": true,
-   "checked": 3,
+   "checked": 4,
    "flagged": 2
   },
   {
@@ -443,16 +456,18 @@
    "region": "San Gabriel Valley",
    "subregion": "Baldwin Park",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://baldwinparkca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 11,
+   "flagged": 3
   },
   {
    "name": "Claremont",
    "region": "San Gabriel Valley",
    "subregion": "Claremont",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/claremontca/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%2"
+   "ok": true,
+   "checked": 7,
+   "flagged": 3
   },
   {
    "name": "Covina",
@@ -468,16 +483,18 @@
    "region": "San Gabriel Valley",
    "subregion": "Diamond Bar",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://diamondbarca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 15,
+   "flagged": 2
   },
   {
    "name": "Duarte",
    "region": "San Gabriel Valley",
    "subregion": "Duarte",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://duarteca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 9,
+   "flagged": 1
   },
   {
    "name": "El Monte",
@@ -485,56 +502,62 @@
    "subregion": "El Monte",
    "how": "website",
    "ok": true,
-   "checked": 10,
-   "flagged": 5
+   "checked": 9,
+   "flagged": 4
   },
   {
    "name": "Industry",
    "region": "San Gabriel Valley",
    "subregion": "Industry",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://industryca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 10,
+   "flagged": 3
   },
   {
    "name": "Irwindale",
    "region": "San Gabriel Valley",
    "subregion": "Irwindale",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://irwindaleca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 10,
+   "flagged": 1
   },
   {
    "name": "La Puente",
    "region": "San Gabriel Valley",
    "subregion": "La Puente",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://lapuenteca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 15,
+   "flagged": 1
   },
   {
    "name": "La Verne",
    "region": "San Gabriel Valley",
    "subregion": "La Verne",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://laverneca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 15,
+   "flagged": 0
   },
   {
    "name": "Monterey Park",
    "region": "San Gabriel Valley",
    "subregion": "Monterey Park",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://montereyparkca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 9,
+   "flagged": 2
   },
   {
    "name": "Pomona",
    "region": "San Gabriel Valley",
    "subregion": "Pomona",
    "how": "website",
-   "ok": false,
-   "note": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pomona/events?%24filter=EventDate+ge+datetime%272026-11-10%27+and+EventDate+le+datetime%272027-04-09%27&%24orderby=EventDate&%24top="
+   "ok": true,
+   "checked": 14,
+   "flagged": 7
   },
   {
    "name": "Rosemead",
@@ -542,8 +565,8 @@
    "subregion": "Rosemead",
    "how": "website",
    "ok": true,
-   "checked": 5,
-   "flagged": 1
+   "checked": 3,
+   "flagged": 0
   },
   {
    "name": "San Dimas",
@@ -560,8 +583,8 @@
    "subregion": "San Gabriel",
    "how": "website",
    "ok": true,
-   "checked": 8,
-   "flagged": 3
+   "checked": 9,
+   "flagged": 4
   },
   {
    "name": "San Marino",
@@ -577,8 +600,9 @@
    "region": "San Gabriel Valley",
    "subregion": "South El Monte",
    "how": "website",
-   "ok": false,
-   "note": "500 for https://southelmonteca.api.civicclerk.com/v1/Events"
+   "ok": true,
+   "checked": 8,
+   "flagged": 1
   },
   {
    "name": "South Pasadena",
@@ -586,8 +610,8 @@
    "subregion": "South Pasadena",
    "how": "website",
    "ok": true,
-   "checked": 0,
-   "flagged": 0
+   "checked": 2,
+   "flagged": 1
   },
   {
    "name": "Temple City",
@@ -595,7 +619,7 @@
    "subregion": "Temple City",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 11,
    "flagged": 3
   },
   {
@@ -605,7 +629,7 @@
    "how": "website",
    "ok": true,
    "checked": 9,
-   "flagged": 4
+   "flagged": 5
   },
   {
    "name": "Glendale",
@@ -613,8 +637,8 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 27,
-   "flagged": 2
+   "checked": 29,
+   "flagged": 3
   },
   {
    "name": "Lancaster",
@@ -623,7 +647,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 1
+   "flagged": 0
   },
   {
    "name": "Palmdale",
@@ -641,7 +665,7 @@
    "how": "website",
    "ok": true,
    "checked": 9,
-   "flagged": 2
+   "flagged": 3
   },
   {
    "name": "Calabasas",
@@ -650,7 +674,7 @@
    "how": "website",
    "ok": true,
    "checked": 15,
-   "flagged": 3
+   "flagged": 2
   },
   {
    "name": "Hidden Hills",
@@ -667,8 +691,8 @@
    "subregion": "Malibu",
    "how": "website",
    "ok": true,
-   "checked": 16,
-   "flagged": 7
+   "checked": 17,
+   "flagged": 8
   },
   {
    "name": "Westlake Village",
@@ -685,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 44,
-   "flagged": 44
+   "checked": 49,
+   "flagged": 49
   },
   {
    "name": "West Hollywood",
@@ -766,7 +790,7 @@
    "subregion": "Cerritos",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 5,
    "flagged": 1
   },
   {
@@ -916,975 +940,6 @@
   }
  ],
  "meetings": [
-  {
-   "id": "culvercity-6002",
-   "body": "City Council Meeting Agenda",
-   "start": "2026-11-09T19:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575",
-   "agenda_url": "https://culver-city.legistar1.com/culver-city/meetings/2026/11/6002_A_City_Council_Meeting_Agenda_26-11-09_Meeting_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item C-5.",
-     "topics": [
-      "bike"
-     ],
-     "terms": [
-      "bicycle"
-     ],
-     "snippet": "…ed Budget Amendment to Allocate and Appropriate the Grant Funds to CIP Projects PS029 (Overland-Playa Ped-Bicycle Imp) and PZ923 (Fox Hills Parking Supply Augment). Accept CPF Grant for Overland/Fox Hills",
-     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=34912&GUID=BF76CC8A-CFF3-4E2C-937A-FC42BF0B4D8A"
-    },
-    {
-     "title": "Item PH-1.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "off-street parking"
-     ],
-     "snippet": "…Exemption Pursuant to CEQA Section 15183; and Amend the Culver City Municipal Code (CCMC) Chapter 17.320, Off-Street Parking and Loading, to Implement Citywide Maximum Parking Ratios for New Development and Redevelopment Projects.",
-     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35446&GUID=F49225AB-465A-414C-ABA4-E88DCB3189A4"
-    }
-   ],
-   "pending": false,
-   "agency": "Culver City",
-   "region": "Westside",
-   "subregion": "Culver City",
-   "topics": [
-    "bike",
-    "parking"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "industry-299",
-   "body": "Planning Commission",
-   "start": "2026-11-10T11:30:00",
-   "location": "15651 Mayor Dave Way",
-   "online": null,
-   "url": "https://industryca.portal.civicclerk.com/event/299/files",
-   "agenda_url": "https://industryca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2100,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking spaces"
-     ],
-     "snippet": "…to the existing water tank, the Project Site contains a well known as “Well 2A”, and is improved with two parking spaces, and landscaping around the perimeter. The El Monte portion of the Bassett Reservoir has additional water treatment infrastructure that supports the overall operations as a water treatment facility.…",
-     "url": "https://industryca.portal.civicclerk.com/event/299/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking spaces"
-     ],
-     "snippet": "…cape Coverage 12% 12.2% Yes Required 21,850 sf 22,214 sf Minimum Drive Aisle Width 26’ 26-30’ Yes Minimum Parking Spaces 1 2 Yes Building Coverage: Per Section 17.36.060.W of the City’s Code, the maximum lot coverage permitted on any lot or parcel of land for industrial zoned sites consisting of sixty thousand square f…",
-     "url": "https://industryca.portal.civicclerk.com/event/299/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking requirements",
-      "parking space",
-      "parking spaces"
-     ],
-     "snippet": "parking space. There are two existing parking spaces at the Project Site, therefore parking requirements are met. Access to the Project site will continue from Gilman Road to the west, through an existing chain link gate and via the access drive aisles that currently connect the existing wells and tanks. It is anticipa…",
-     "url": "https://industryca.portal.civicclerk.com/event/299/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike",
-      "safety"
-     ],
-     "terms": [
-      "bicycle",
-      "pedestrian",
-      "traffic safety"
-     ],
-     "snippet": "…h a program, plan, or ordinance, or policy addressing the circulation system, including transit, roadway, bicycle, and pedestrian facilities. As set forth below, conditions of approval are incorporated to prevent the Project from having any adverse effects on the public health, safety, and general welfare of neighborin…",
-     "url": "https://industryca.portal.civicclerk.com/event/299/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking requirements",
-      "parking space",
-      "parking spaces"
-     ],
-     "snippet": "…other than during installation and for periodic maintenance. Per Section 17.36.060.K of the City’s Code, parking spaces must be provided for every building. As set forth above, the Property is developed with a 388 square foot building, which requires one parking space. There are two existing parking spaces at the Proj…",
-     "url": "https://industryca.portal.civicclerk.com/event/299/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Industry",
-   "region": "San Gabriel Valley",
-   "subregion": "Industry",
-   "topics": [
-    "bike",
-    "parking",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "lancaster-1680",
-   "body": "City Council Regular Meeting",
-   "start": "2026-11-10T13:30:00",
-   "location": "Council Chambers - Lancaster City Hall",
-   "online": null,
-   "url": "https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateId=7886",
-   "agenda_url": "https://cityoflancasterca.primegov.com/Public/CompiledDocument?meetingTemplateId=7886&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic safety"
-     ],
-     "snippet": "100 public safety cameras ($580,000): Expand camera coverage to support crime prevention, suspect identification, investigations, and traffic safety through the Department’s Intelligence and Crime Center.",
-     "url": "https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateId=7886"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike"
-     ],
-     "terms": [
-      "bike path"
-     ],
-     "snippet": "…position A and the General Fund, and replaced landscaping and irrigation systems along the Sierra Highway Bike Path from Avenue J to Avenue M. Construction of the project has been completed to the satisfaction of the Director of Public Works. The project was substantially completed on March 4, 2026, which was within th…",
-     "url": "https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateId=7886"
-    }
-   ],
-   "pending": false,
-   "agency": "Lancaster",
-   "region": "North County",
-   "subregion": "Lancaster",
-   "topics": [
-    "bike",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "hermosabeach-fb6dfa09-9d3",
-   "body": "City Council",
-   "start": "2026-11-10T17:00:00",
-   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
-   "online": {
-    "url": "https://us02web.zoom.us/j/89968207828",
-    "service": "Zoom",
-    "meeting_id": "899 6820 7828",
-    "passcode": "472825"
-   },
-   "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a",
-   "agenda_url": "https://pub-hermosabeach.escribemeetings.com/Meeting.aspx?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a&Agenda=Agenda&lang=English",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking meters"
-     ],
-     "snippet": "…, visitors, and local businesses look forward to every year. Seeing those iconic red bags placed over the parking meters signals the start of the holiday season. It creates a sense of community, encourages people to shop and dine locally, and sends a meaningful message that our city stands behind its small businesses.",
-     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking space"
-     ],
-     "snippet": "Although we are fortunate enough to have access to one parking space behind our shop through our landlord, we make an effort to give that space to our employee whenever possible. To do that, my husband and I typically purchase an additional couple of parking permits for ourselves so that we have somewhere to park when…",
-     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking spaces"
-     ],
-     "snippet": "…-limit fine over the 124-day seasonal period (May 15 to September 15) but even if their are only half the parking spaces the numbers are still quite favorable.",
-     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a"
-    },
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "public space"
-     ],
-     "snippet": "…t clear standards for community benefit, economic impact, financial need, sponsorships, costs, and use of public space, how can Council explain different outcomes?",
-     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking meter"
-     ],
-     "snippet": "1. ADOPT AN ORDINANCE AMENDING HERMOSA BEACH MUNICIPAL CODE 10.36.010 PARKING METER ZONES ESTABLISHED - 26-CMO-061.pdf 2. Attachment 1 - Green Curb Parking Zones Map.pdf 3. Attachment 2 - Ordinance.pdf",
-     "url": "https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a"
-    }
-   ],
-   "pending": false,
-   "agency": "Hermosa Beach",
-   "region": "South Bay",
-   "subregion": "Hermosa Beach",
-   "topics": [
-    "parking",
-    "publicspace"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "rollinghillsestates-2095",
-   "body": "City Council",
-   "start": "2026-11-10T17:00:00",
-   "location": "Council Chamber",
-   "online": {
-    "url": "https://us02web.zoom.us/j/81230087615?pwd=UEH27AumElOrSbrvK4zWDSM4Y4PmAf.1",
-    "service": "Zoom",
-    "meeting_id": "812 3008 7615",
-    "passcode": "052440",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=2095&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8",
-   "agenda_url": "https://rollinghillsestatesca.legistar1.com/rollinghillsestatesca/meetings/2026/11/2095_A_City_Council_26-11-10_Adjourned_Meeting_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item A.",
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "density bonus",
-      "infill housing"
-     ],
-     "snippet": "NAVIGATING STATE AND LOCAL DENSITY BONUS LAWS AND EXPLORING NEW CEQA EXEMPTIONS FOR INFILL HOUSING DEVELOPMENT LOCATION: CITYWIDE",
-     "url": "https://rollinghillsestatesca.legistar.com/LegislationDetail.aspx?ID=5130&GUID=A1B65C8B-CFD5-4F59-9773-8AC04B841FE8"
-    }
-   ],
-   "pending": false,
-   "agency": "Rolling Hills Estates",
-   "region": "South Bay",
-   "subregion": "Rolling Hills Estates",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "longbeach-7003",
-   "body": "City Council - Revised",
-   "start": "2026-11-10T17:00:00",
-   "location": "411 W. Ocean Boulevard",
-   "online": {
-    "url": "https://longbeach-gov.zoom.us/j/92878731826",
-    "service": "Zoom",
-    "meeting_id": "928 7873 1826",
-    "phone": "(213) 338-8477"
-   },
-   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487",
-   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37487&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "affordable housing"
-     ],
-     "snippet": "…om CEQA under State CEQA Guidelines Categorical Exemption, Section 15192 (Residential Infill Projects and Affordable Housing), 15194 (Affordable Housing), and 15195 (Residential Infill Exemption) of the California Environmental Quality Act (CEQA) Guidelines. Accept the filed Notice of Exemption No. CE23-072 prepared in…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety",
-      "transit"
-     ],
-     "terms": [
-      "bus shelter",
-      "sidewalk",
-      "street improvements"
-     ],
-     "snippet": "…the Long Beach Community College District, to accept and expend a financial contribution of $532,129, for sidewalk, curb, driveway, bus pad, bus shelter and related street improvements to be constructed within Long Beach City College property on Clark Avenue between Conant Street and Lew Davis Street; and Increase appr…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike",
-      "safety"
-     ],
-     "terms": [
-      "active transportation",
-      "cycle track"
-     ],
-     "snippet": "…-7279 and award a contract to All American Asphalt, of Corona, CA, for construction of the Pacific Avenue Cycle Track Project, in a contract amount of $12,174,471, authorize a 15-percent contingency in the amount of $1,826,171, for a total contract amount not to exceed $14,000,642; authorize City Manager, or designee,…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "corridor improvements"
-     ],
-     "snippet": "…award a contract to Sully-Miller Contracting Company, of Brea, CA, for construction of the Pacific Avenue Corridor Improvements Project, in a total amount of $17,117,131, authorize a 15 percent contingency in the amount of $2,567,570, for a total contract amount not to exceed $19,684,701; authorize City Manager, or des…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487"
-    }
-   ],
-   "pending": false,
-   "agency": "City of Long Beach",
-   "region": "Gateway Cities",
-   "subregion": "Long Beach",
-   "topics": [
-    "bike",
-    "housing",
-    "safety",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "redondo-2166",
-   "body": "City Council",
-   "start": "2026-11-10T18:00:00",
-   "location": "City Council Chamber",
-   "online": {
-    "url": "https://redondo.zoomgov.com/webinar/register/WN_t8jPPUm6RbCHd-6sH6nE3A",
-    "service": "Zoom"
-   },
-   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
-   "agenda_url": "https://redondo.legistar1.com/redondo/meetings/2026/11/2166_A_City_Council_26-11-10_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item H.5.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking study"
-     ],
-     "snippet": "APPROVE AN AGREEMENT WITH FEHR & PEERS, INC. TO COMPLETE THE AVIATION BOULEVARD PARKING STUDY FOR AN AMOUNT NOT TO EXCEED $41,458 AND THE TERM NOVEMBER 11, 2026 TO NOVEMBER 9, 2029",
-     "url": "https://redondo.legistar.com/LegislationDetail.aspx?ID=14013&GUID=308C921E-6625-4E1A-B20E-1AF1668BD66B"
-    }
-   ],
-   "pending": false,
-   "agency": "Redondo Beach",
-   "region": "South Bay",
-   "subregion": "Redondo Beach",
-   "topics": [
-    "parking"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "paramount-198",
-   "body": "City Council Meeting",
-   "start": "2026-11-10T18:00:00",
-   "location": "16400 Colorado Avenue Paramount, CA 90723",
-   "online": {
-    "url": "https://us06web.zoom.us/j/89366891403%20\\o%20https://us06web.zoom.us/j/89366891403",
-    "service": "Zoom",
-    "meeting_id": "893 6689 1403",
-    "phone": "(669) 444-9171"
-   },
-   "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953",
-   "agenda_url": "https://paramountcity.primegov.com/Public/CompiledDocument?meetingTemplateId=953&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "accessory dwelling unit",
-      "zoning ordinance"
-     ],
-     "snippet": "AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF PARAMOUNT APPROVING ZONING ORDINANCE TEXT AMENDMENT NO. 44, AMENDING THE PARAMOUNT MUNICIPAL CODE REGARDING ACCESSORY DWELLING UNIT (ADU) AND JUNIOR ACCESSORY DWELLING UNIT (JADU) REGULATIONS; AND MAKING A FINDING OF EXEMPTION UNDER THE CALIFORNIA ENVIRONMENTAL QUALITY AC…",
-     "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "speed limit"
-     ],
-     "snippet": "AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF PARAMOUNT ESTABLISHING 20 MILES PER HOUR (MPH) SPEED LIMIT IN SCHOOL ZONES Recommended Action: Adopt Ordinance No. 1221. Agenda Report Agenda Report 2026_10_27 Combine item's attachments into one PDF and view 15. Resolution 26:030",
-     "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "permit parking"
-     ],
-     "snippet": "UPDATE TO THE NEIGHBORHOOD PERMIT PARKING PROGRAM FOR THE 15100 BLOCK OF COLORADO AVENUE",
-     "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "permit parking"
-     ],
-     "snippet": "Recommended Action: Approve the proposed modification to the Neighborhood Permit Parking Program for the 15100 block of Colorado Avenue by removing the permit parking restriction on the east side between Somerset Boulevard and Adams Street, while retaining the restriction on the west side. Agenda Report Resolution No.…",
-     "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953"
-    },
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "west santa ana branch"
-     ],
-     "snippet": "AUTHORIZATION AND REIMBURSEMENT AGREEMENT WITH UNION PACIFIC RAILROAD COMPANY FOR PUBLIC ROAD CROSSING IMPROVEMENTS – SURFACE, SIGNAL, AND SIGNAL INTERCONNECT – RELATED TO THE WEST SANTA ANA BRANCH (WSAB) PHASE 2 PROJECT (CITY PROJECT NO. 9932)",
-     "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike",
-      "transit"
-     ],
-     "terms": [
-      "bikeway",
-      "west santa ana branch"
-     ],
-     "snippet": "Recommended Action: Authorize the City Manager to execute the Authorization and Reimbursement Agreement for Public Road Crossing Improvements with Union Pacific Railroad, for work related to the West Santa Ana Branch Bikeway Trail project, in a form approved by the City Attorney. Agenda Report",
-     "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning ordinance"
-     ],
-     "snippet": "CONSIDERATION OF AN ORDINANCE APPROVING ZONING ORDINANCE TEXT AMENDMENT NO. 43, A REQUEST BY TODD SHORT C/O WALMART REAL ESTATE BUSINESS TRUST FOR AN ORDINANCE TO ALLOW COMMERCIAL DRONE DELIVERY AS A USE PERMITTED SUBJECT TO CONDITIONAL USE PERMIT IN THE C-3 (GENERAL COMMERCIAL) ZONE; AND MAKING A FINDING OF EXEMPTION…",
-     "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "AGREEMENT WITH SOUTHERN CALIFORNIA PRECISION CONCRETE INC. DBA PRECISION CONCRETE CUTTING FOR CITYWIDE SIDEWALK INSPECTION AND REPAIRS",
-     "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…nded Action: Approve the agreement with Precision Concrete Cutting, Chino Hills, California, for citywide sidewalk inspections and repairs, in the amount of $61,752 per fiscal year for an initial two (2) year term, with an option to renew administratively for two (2) additional two-year periods, for a maximum term of s…",
-     "url": "https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=953"
-    }
-   ],
-   "pending": false,
-   "agency": "Paramount",
-   "region": "Gateway Cities",
-   "subregion": "Paramount",
-   "topics": [
-    "bike",
-    "housing",
-    "parking",
-    "safety",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "claremont-2254",
-   "body": "City Council",
-   "start": "2026-11-10T18:30:00",
-   "location": "City Council Chamber 225 Second Street Claremont, CA 91711",
-   "online": null,
-   "url": "https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2254&GID=453&G=FC08F05C-69D9-462D-A515-E7142BC634E7",
-   "agenda_url": "https://claremontca.legistar1.com/claremontca/meetings/2026/11/2254_A_City_Council__26-11-10_Meeting_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "complete streets"
-     ],
-     "snippet": "…evard Southern CA Gas Company Easement Through City Right-of-Way at 1700 Danbury Road Claremont Boulevard Complete Streets Project - Foothill Blvd. to 9th Street Agreement for Gold Line Extension Engineering Support Services Agreement for Colby Circle Storm Drain Improvement Project Contract for Citywide Street Sweepin…",
-     "url": null
-    }
-   ],
-   "pending": false,
-   "agency": "Claremont",
-   "region": "San Gabriel Valley",
-   "subregion": "Claremont",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "lamirada-clip_id786",
-   "body": "CITY COUNCIL MEETING",
-   "start": "2026-11-10T18:45:00",
-   "location": "",
-   "online": {
-    "url": "https://zoom.us/j/89781210338",
-    "service": "Zoom",
-    "meeting_id": "897 8121 0338",
-    "phone": "(669) 444-9171"
-   },
-   "url": "https://cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id=786",
-   "agenda_url": "https://cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id=786",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zoning ordinance"
-     ],
-     "snippet": "9.2 SECOND READING AND ADOPTION OF ORDINANCE NO. 751 APPROVING ZONING ORDINANCE AMENDMENT NO. 59 AND ORDINANCE NO. 752 APPROVING THE SPECIFIC PLAN AMENDMENT NO. 2026-01 – ESTABLISHING DISCOUNT SALES (DISCOUNT STORE) REGULATIONS AND RENUMBERING THE LOW-BARRIER NAVIGATION CENTERS PROVISIONS – It is recommended the City C…",
-     "url": "https://cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id=786"
-    }
-   ],
-   "pending": false,
-   "agency": "La Mirada",
-   "region": "Gateway Cities",
-   "subregion": "La Mirada",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "rollinghillsestates-2094",
-   "body": "City Council",
-   "start": "2026-11-10T19:00:00",
-   "location": "Council Chamber",
-   "online": {
-    "url": "https://us02web.zoom.us/j/81230087615?pwd=UEH27AumElOrSbrvK4zWDSM4Y4PmAf.1",
-    "service": "Zoom",
-    "meeting_id": "812 3008 7615",
-    "passcode": "052440",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=2094&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8",
-   "agenda_url": "https://rollinghillsestatesca.legistar1.com/rollinghillsestatesca/meetings/2026/11/2094_A_City_Council_26-11-10_Regular_Meeting_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item A.",
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "speed limits"
-     ],
-     "snippet": "SECOND READING AND ADOPTION OF ORDINANCE NO. 765 ADOPTING SPEED LIMITS IN SPECIAL SPEED ZONES ON PALOS VERDES DRIVE EAST AND UPDATING THE CITY’S SPECIAL SPEED ZONE TABLE",
-     "url": "https://rollinghillsestatesca.legistar.com/LegislationDetail.aspx?ID=9071&GUID=4961C7C4-E5A9-40E7-9373-C5268F8B9D3C"
-    }
-   ],
-   "pending": false,
-   "agency": "Rolling Hills Estates",
-   "region": "South Bay",
-   "subregion": "Rolling Hills Estates",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "alhambra-1655",
-   "body": "Design Review Board",
-   "start": "2026-11-10T19:00:00",
-   "location": "111 South First Street",
-   "online": null,
-   "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655",
-   "agenda_url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "outdoor dining"
-     ],
-     "snippet": "…nt: Seongjun Park • Request: This is an application for the construction of a new 325 SF detached covered outdoor dining patio in the rear parking lot of an existing restaurant known as “Kopan Sushi & Ramen.” • Recommended Action: APPROVE. The proposed project is approved without conditions. MOTION: • Moved to approve…",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "mixed-use"
-     ],
-     "snippet": "…P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT Drawing Scale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUILDING \"A\" - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY/ PATIOS F.H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING \"B\" - CSC PACE ADULT DAYCARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655"
-    }
-   ],
-   "pending": false,
-   "agency": "Alhambra",
-   "region": "San Gabriel Valley",
-   "subregion": "Alhambra",
-   "topics": [
-    "housing",
-    "publicspace"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "covina-a0ea7e0d-2e0",
-   "body": "Planning Commission Regular Meeting",
-   "start": "2026-11-10T19:00:00",
-   "location": "125 E. College Street, Covina, California , Council Chamber of City Hall",
-   "online": null,
-   "url": "https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a0ea7e0d-2e0a-48e9-a881-2e68f61e6070",
-   "agenda_url": "https://pub-covinaca.escribemeetings.com/Meeting.aspx?Id=a0ea7e0d-2e0a-48e9-a881-2e68f61e6070&Agenda=Agenda&lang=English",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "outdoor dining"
-     ],
-     "snippet": "…blish a food hall within an existing 7,500-square-foot commercial building, including a 2,750-square-foot outdoor dining area featuring four (4) Airstream trailers, approval of a “Type 47” ABC license for the onsite sale and service of beer, wine, and distilled spirits, and associated site improvements, located at 138-…",
-     "url": "https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a0ea7e0d-2e0a-48e9-a881-2e68f61e6070"
-    }
-   ],
-   "pending": false,
-   "agency": "Covina",
-   "region": "San Gabriel Valley",
-   "subregion": "Covina",
-   "topics": [
-    "publicspace"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "duarte-664",
-   "body": "Joint City Council/Financing/Housing Authorities Regular Meeting | 6:00 PM Closed Session",
-   "start": "2026-11-10T19:00:00",
-   "location": "City Council Chambers, 1600 Huntington Drive, Duarte",
-   "online": {
-    "url": "https://zoom.us/j/82437395412",
-    "service": "Zoom",
-    "meeting_id": "824 3739 5412",
-    "phone": "(646) 558-8656"
-   },
-   "url": "https://duarteca.portal.civicclerk.com/event/664/files",
-   "agenda_url": "https://duarteca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3048,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "microtransit"
-     ],
-     "snippet": "…ion of Discontinuation of the Duarte EBus and Award of Contract to Via Transportation, Inc. for On-Demand Microtransit Service Recommended Action: 1) Request that Foothill Transit initiate the process to discontinue Line 861 (Duarte EBus) and authorize the City Manager to terminate the City’s Memorandum of Understandin…",
-     "url": "https://duarteca.portal.civicclerk.com/event/664/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…enance Services Agreement with Precision Concrete Cutting in the amount of $34,728 to expand the scope of sidewalk repairs to include City Parks & Facilities.",
-     "url": "https://duarteca.portal.civicclerk.com/event/664/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Duarte",
-   "region": "San Gabriel Valley",
-   "subregion": "Duarte",
-   "topics": [
-    "safety",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "elmonte-1434",
-   "body": "Planning Commission",
-   "start": "2026-11-10T19:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434",
-   "agenda_url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "housing element"
-     ],
-     "snippet": "…language to demonstrate compliance with the implementation of Program No. 1 of the 2021-2029 General Plan Housing Element Update. Additionally, AMEND No. 4-2026 includes language to simplify and clarify information to improve readability. CEQA Recommendation: Categorical Exemption – The Amendment is exempt from the Cal…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing",
-      "parking"
-     ],
-     "terms": [
-      "housing element",
-      "reduced parking"
-     ],
-     "snippet": "…background on this amendment. On February 1st 2022, the city council approved the 2021-2029 general plan housing element update. In May of 2023, city council adopted ordinance no. 3023 to implement program no. 5 of the housing element. In May 2025, city council adopted ordinance no. 3053 to implement Program no. 1. Pr…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing",
-      "parking"
-     ],
-     "terms": [
-      "100% affordable",
-      "housing element",
-      "mixed use",
-      "parking requirements"
-     ],
-     "snippet": "…uage that was previously adopted in the ordinance be further refined; the language used must specify that mixed use sites must permit 100% residential development and must require that a minimum of 50% of the total square footage be dedicated to residential uses. Refined language must also include that the site must pe…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing",
-      "parking"
-     ],
-     "terms": [
-      "affordable housing",
-      "loss of parking",
-      "parking spaces"
-     ],
-     "snippet": "…ses have at least 1 sign to facilitate the location of the business. The slide for Division 10 highlights affordable housing. Wording was added that established owner-occupied and rental multi-family uses are allowed by right. Division 11 addresses the added standards consistent with the tobacco ordinance. Subsection 1…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "apartment building"
-     ],
-     "snippet": "…-Family Residential associated with apartment Dwelling) building West: R-3 (Medium-Density Medium-Density Apartment building Multiple-Family Residential Dwelling) ZONING & AERIAL PHOTO: DR NO. 19-2025 & DA NO. 4-2025 | 11204 Asher Street | 2",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "ed-1"
-     ],
-     "snippet": "…gh revitalization efforts, increasing business value, improving sales and generating new revenues; • Goal ED-1: Policy ED-1.5 – Funding. Explore, develop and use alternative funding sources to pay for and provide incentives for economic development activities for which the City lacks sufficient resources; and • Goal ED…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking spaces"
-     ],
-     "snippet": "…caping required by the Zoning Code; Finding of Fact: The base of the billboard will impact two (2) onsite parking spaces, which are considered surplus parking spaces. No landscape areas will be impacted on the Subject Property. SECTION 4 – CONDITIONS OF APPROVAL. The Planning Commission does hereby recommend that the C…",
-     "url": "https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434"
-    }
-   ],
-   "pending": false,
-   "agency": "El Monte",
-   "region": "San Gabriel Valley",
-   "subregion": "El Monte",
-   "topics": [
-    "housing",
-    "parking"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "rosemead-clip_id3701",
-   "body": "City Council Regular Meeting",
-   "start": "2026-11-10T19:00:00",
-   "location": "8838 E. Valley Boulevard",
-   "online": {
-    "url": "https://zoom.us/j/81150179931",
-    "service": "Zoom",
-    "meeting_id": "811 5017 9931",
-    "passcode": "120146",
-    "phone": "(669) 900-9128"
-   },
-   "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id=3701",
-   "agenda_url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id=3701",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "speed hump"
-     ],
-     "snippet": "A. Overview and Discussion on Proposed Changes to City’s Speed Hump Policy",
-     "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&clip_id=3701"
-    }
-   ],
-   "pending": false,
-   "agency": "Rosemead",
-   "region": "San Gabriel Valley",
-   "subregion": "Rosemead",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "templecity-175",
-   "body": "Regular Meeting Agenda",
-   "start": "2026-11-10T19:00:00",
-   "location": "5934 Temple City Boulevard",
-   "online": null,
-   "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_11102026-175",
-   "agenda_url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_11102026-175",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "mixed -use"
-     ],
-     "snippet": "…he studio will operate seven days a week from 6 :00 A.M. to 10:00 P.M. The property is located within the Mixed -Use Medium (MU-M) zoning district . Project Planner: Patrick Smith , Assistant Planner Address: 5934 Temple City Boulevard Recommendation: Adopt the attached Resolution finding that the project is exempt fro…",
-     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_11102026-175"
-    }
-   ],
-   "pending": false,
-   "agency": "Temple City",
-   "region": "San Gabriel Valley",
-   "subregion": "Temple City",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "calabasas-360",
-   "body": "City Council Special Meeting",
-   "start": "2026-11-10T19:00:00",
-   "location": "",
-   "online": {
-    "url": "https://cityofcalabasas.zoom.us/webinar/register/WN_fETwlGydQlCCHHOMayrfLA",
-    "service": "Zoom",
-    "meeting_id": "863 9021 0128",
-    "passcode": "775861",
-    "phone": "(669) 900-9128"
-   },
-   "url": "https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857",
-   "agenda_url": null,
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "housing element"
-     ],
-     "snippet": "Provide direction on whether to pursue: (a) a comprehensive General Plan update coordinated with the 7th Cycle RHNA process; or (b) a focused Housing Element update with only the related amendments necessary for legal compliance and internal consistency.",
-     "url": "https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1857"
-    }
-   ],
-   "pending": false,
-   "agency": "Calabasas",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Calabasas",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
   {
    "id": "longbeach-7022",
    "body": "Advisory Commission on Aging - Special Meeting",
@@ -6604,7 +5659,7 @@
      "terms": [
       "sidewalk"
      ],
-     "snippet": "Authorize City Manager, or designee, to accept the dedication of two easement deeds from Long Beach SS Investors LLC, owner of the property located at 1700 Santa Fe Avenue, for sidewalk dedication purposes; and",
+     "snippet": "…sement deeds from Long Beach SS Investors LLC, owner of the property located at 1700 Santa Fe Avenue, for sidewalk dedication purposes; and Authorize City Manager, or designee, to accept an easement deed from Long Beach SS Investors LLC, owner of the property located at 1700 Santa Fe Avenue, for public utility installa…",
      "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755"
     },
     {
@@ -8059,51 +7114,6 @@
    "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
-   "id": "ranchopalosverdes-event_id3247",
-   "body": "City Council Meeting",
-   "start": "2026-12-09T14:45:00",
-   "location": "",
-   "online": {
-    "url": "https://rpvca.zoom.us/j/81973489719",
-    "service": "Zoom"
-   },
-   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
-   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic calming"
-     ],
-     "snippet": "L. Consider awarding a Public Works Agreement for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project. (Ascencio)",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic calming"
-     ],
-     "snippet": "Recommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp Company (Chrisp), in the amount of $259,134, with a contingency of 10% or $25,913, for a total amount…",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
-    }
-   ],
-   "pending": false,
-   "agency": "Rancho Palos Verdes",
-   "region": "South Bay",
-   "subregion": "Rancho Palos Verdes",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-09T12:42:38+00:00"
-  },
-  {
    "id": "nc-cinoccensncencinocc818201876_12092026pdf",
    "agency": "Encino Neighborhood Council",
    "body": "NOTICE AND AGENDA",
@@ -8778,37 +7788,6 @@
    "first_seen": "2026-12-05T08:59:03+00:00"
   },
   {
-   "id": "culvercity-6047",
-   "body": "FINANCE ADVISORY COMMITTEE",
-   "start": "2026-12-09T19:00:00",
-   "location": "Dan Patacchia Meeting Room, 1st Floor",
-   "online": null,
-   "url": "https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6047&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575",
-   "agenda_url": "https://culver-city.legistar1.com/culver-city/meetings/2026/12/6047_A_FINANCE_ADVISORY_COMMITTEE_26-12-09_Meeting_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item A-4",
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "affordable housing"
-     ],
-     "snippet": "(1) Receive Final Report from the Affordable Housing Ad Hoc Subcommittee, AND (2) Dissolve the Affordable Housing Ad Hoc Subcommittee, If Desired Ad Hoc Subcommittee Dissolution",
-     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35347&GUID=5B935D92-A22E-48BA-BC41-B7B57621E8DC"
-    }
-   ],
-   "pending": false,
-   "agency": "Culver City",
-   "region": "Westside",
-   "subregion": "Culver City",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-05T08:59:03+00:00"
-  },
-  {
    "id": "pomona-3082",
    "body": "Planning Commission",
    "start": "2026-12-09T19:00:00",
@@ -9161,6 +8140,87 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
+   "id": "ranchopalosverdes-event_id3247",
+   "body": "City Council Meeting",
+   "start": "2026-12-10T10:05:00",
+   "location": "",
+   "online": {
+    "url": "https://rpvca.zoom.us/j/81973489719",
+    "service": "Zoom"
+   },
+   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
+   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "L. Consider awarding a Public Works Agreement for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project. (Ascencio)",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "Recommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp Company (Chrisp), in the amount of $259,134, with a contingency of 10% or $25,913, for a total amount…",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
+    }
+   ],
+   "pending": false,
+   "agency": "Rancho Palos Verdes",
+   "region": "South Bay",
+   "subregion": "Rancho Palos Verdes",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-09T12:42:38+00:00"
+  },
+  {
+   "id": "burbank-event_id9489",
+   "body": "Transportation Commission Special Meeting",
+   "start": "2026-12-10T14:33:00",
+   "location": "150 North Third Street",
+   "online": {
+    "url": "https://burbankca.zoom.us/j/85127327766?pwd=aG4sOm1bOlUt2QEMnhbj1m9a4X2xxd.1",
+    "service": "Zoom",
+    "meeting_id": "851 2732 7766",
+    "phone": "(669) 444-9171"
+   },
+   "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=11&event_id=9489",
+   "agenda_url": "https://burbank.granicus.com/AgendaViewer.php?view_id=11&event_id=9489",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "complete streets"
+     ],
+     "snippet": "1. Citywide Complete Streets Plan Projects Update Staff requests that the Transportation Commission receive an update on the City’s implementation of the 2020 Citywide Complete Streets Plan and provide input on future implementation of City’s Complete Streets Plan goals,",
+     "url": "https://burbank.granicus.com/AgendaViewer.php?view_id=11&event_id=9489"
+    }
+   ],
+   "pending": false,
+   "agency": "Burbank",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Burbank",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
    "id": "longbeach-7055",
    "body": "Climate Resilient and Sustainable City Commission - Special Meeting",
    "start": "2026-12-10T16:00:00",
@@ -9178,7 +8238,7 @@
      "terms": [
       "long beach transit"
      ],
-     "snippet": "Recommendation to receive and file a presentation from City staff, Long Beach Transit, and the Building Decarbonization Coalition on the Climate Action Plan mitigation sectors Building and Energy, Transportation, and Waste. Suggested Action: Approve recommendation. 12102026-crscc-item 2-PowerPoint View Item Details 3.…",
+     "snippet": "Recommendation to receive and file a presentation from City staff, Long Beach Transit, and the Building Decarbonization Coalition on the Climate Action Plan mitigation sectors Building and Energy, Transportation, and Waste. Suggested Action: Approve recommendation. 12102026-crscc-item 2-PowerPoint 12102026-crscc-item 2…",
      "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37835"
     }
    ],
@@ -9291,159 +8351,6 @@
     "safety"
    ],
    "first_seen": "2026-12-08T02:56:29+00:00"
-  },
-  {
-   "id": "elsegundo-1252",
-   "body": "Planning Commission",
-   "start": "2026-12-10T17:30:00",
-   "location": "City Council Chamber, 350 Main Street , El Segundo",
-   "online": null,
-   "url": "https://elsegundoca.portal.civicclerk.com/event/1252/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "El Segundo",
-   "region": "South Bay",
-   "subregion": "El Segundo",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "diamondbar-2391",
-   "body": "Traffic and Transportation Commission Special Meeting",
-   "start": "2026-12-10T18:30:00",
-   "location": "21810 Copley Drive, Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/2391/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "diamondbar-2397",
-   "body": "Traffic and Transportation Commission Special Meeting",
-   "start": "2026-12-10T18:30:00",
-   "location": "21810 Copley Drive, Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/2397/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "diamondbar-2403",
-   "body": "Traffic and Transportation Commission Special Meeting",
-   "start": "2026-12-10T18:30:00",
-   "location": "21810 Copley Drive, Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/2403/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "diamondbar-2409",
-   "body": "Traffic and Transportation Commission Special Meeting",
-   "start": "2026-12-10T18:30:00",
-   "location": "21810 Copley Drive, Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/2409/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "diamondbar-2415",
-   "body": "Traffic and Transportation Commission Meeting",
-   "start": "2026-12-10T18:30:00",
-   "location": "21810 Copley Drive, Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/2415/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "diamondbar-2421",
-   "body": "Traffic and Transportation Commission Meeting",
-   "start": "2026-12-10T18:30:00",
-   "location": "21810 Copley Drive, Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/2421/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "diamondbar-2427",
-   "body": "Traffic and Transportation Commission Meeting",
-   "start": "2026-12-10T18:30:00",
-   "location": " 21810 Copley Drive, Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/2427/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-04T01:58:23+00:00"
-  },
-  {
-   "id": "diamondbar-2433",
-   "body": "Traffic and Transportation Commission Special Meeting",
-   "start": "2026-12-10T18:30:00",
-   "location": "21810 Copley Drive, Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/2433/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
    "id": "nc-lreyncensncdelreync849201891_12102026pdf",
@@ -9616,6 +8523,87 @@
    "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
+   "id": "southpasadena-event_id392",
+   "body": "Regular City Council Meeting",
+   "start": "2026-12-10T21:26:00",
+   "location": "1424 Mission Street, South Pasadena, CA 91030",
+   "online": {
+    "url": "https://us06web.zoom.us/j/82599992830",
+    "service": "Zoom",
+    "meeting_id": "825 9999 2830",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=392",
+   "agenda_url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=392",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "housing element"
+     ],
+     "snippet": "…ER APPLICATION OF CALIFORNIA SENATE BILL 79 UNTIL ONE YEAR FOLLOWING ADOPTION OF THE CITY’S SEVENTH CYCLE HOUSING ELEMENT PURSUANT TO STATE LAW AND AMENDING THE CITY'S OFFICIAL ZONING MAP Recommendation",
+     "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=392"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "sb 79"
+     ],
+     "snippet": "It is recommended that the City Council adopt Ordinance No. 2422 to delay effectuation of SB 79 and exclude newly eligible sites containing a historic resource or contributing sites to a historical district in the State Historical Resources Inventory pursuant to California Assembly Bill 2576 and amend the City's zoning…",
+     "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=392"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "corridor improvements"
+     ],
+     "snippet": "26. CONSIDERATION TO APPROVE AN AGREEMENT WITH MONUMENT FOR RIGHT OF WAY SERVICES RELATED TO THE FREMONT AVENUE CORRIDOR IMPROVEMENTS PROJECT Recommendation",
+     "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=392"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic safety"
+     ],
+     "snippet": "27. CONSIDERATION TO AUTHORIZE THE SUBMITTAL OF A GRANT APPLICATION IN THE AMOUNT OF $65,000.00 TO THE CALIFORNIA OFFICE OF TRAFFIC SAFETY FOR THE STRATEGIC TRAFFIC ENFORCEMENT PROGRAM Recommendation",
+     "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=392"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic safety"
+     ],
+     "snippet": "It is recommended that the City Council authorize the submittal of a grant application in the amount of $65,000.00 to the California Office of Traffic Safety for the Strategic Traffic Enforcement Program. Staff will return to the City Council if the grant is awarded.",
+     "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=392"
+    }
+   ],
+   "pending": false,
+   "agency": "South Pasadena",
+   "region": "San Gabriel Valley",
+   "subregion": "South Pasadena",
+   "topics": [
+    "housing",
+    "safety"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
    "id": "nc-httpslmslacitygovmeetings20261211council",
    "agency": "City of Los Angeles",
    "body": "City Council",
@@ -9691,6 +8679,288 @@
    "first_seen": "2026-12-09T00:02:26+00:00"
   },
   {
+   "id": "nc-cveniceensncvenice3141201969_12112026pdf",
+   "agency": "Venice NC",
+   "body": "LUPC SPECIAL MEETING - AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2026-12-11T18:00:00",
+   "location": "301 Washington Blvd",
+   "online": {
+    "url": "https://us02web.zoom.us/j/88140324783",
+    "service": "Zoom",
+    "meeting_id": "881 4032 4783",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201969_12112026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141201969_12112026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "al fresco"
+     ],
+     "snippet": "…2026-2703-CDP, ENV-2026-2704-EAF, ADM-2026-2705-CZW Case on hold Planner: Sienna Kuo Project Description: Al Fresco Dining at existing parking lot & construction of new coverings for portions of the patios. LUPC Staff: Jen Kurland & Sarah Wauters"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "mixed-use"
+     ],
+     "snippet": "…2033,EAF Case NOT on hold Planner: Luis.c.Lopez@lacity.org Project Description: construction of a 4-story mixed-use structure with 30 dwelling units including 5 units reserved for low-income (LI) units, with 9,000 sf ground floor commercial. LUPC Staff: Mark Mack & David Turnbull"
+    }
+   ],
+   "topics": [
+    "housing",
+    "publicspace"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "alhambra-1671",
+   "body": "City Council Adjourned",
+   "start": "2026-12-14",
+   "location": "111 South First Street",
+   "online": {
+    "url": "https://cityofalhambra-org.zoom.us/j/89728524160?pwd=FywrmCCa1W2HJlly0sTXiDyUvAtwyf.1",
+    "service": "Zoom",
+    "meeting_id": "897 2852 4160",
+    "passcode": "278338",
+    "phone": "(877) 853-5257"
+   },
+   "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671",
+   "agenda_url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "3. UPDATED RESOLUTION R2M26-36 FOR THE HELLMAN AVENUE NEIGHBORHOOD PREFERRED PARKING DISTRICT — F2M26-44, R2M26-27, R2M26-36 Following the adoption of Resolution R2M26-27 on September 28, 2026, staff identified a jurisdictional boundary issue involving Hathaway Avenue whereby a portion of the right of way along Hathawa…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "…Resolution R2M26-27 to revise the Hathaway Avenue boundaries of the Hellman Avenue Neighborhood Preferred Parking District (PPD), limiting the District on Hathaway Avenue to the 2200-2216 block, with all other provisions of Resolution R2M26-27, including enforcement hours and the two-hour parking accommodation, remaini…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "…is action, the City Council approved $374,114 in revenue and expenditure appropriations for the 2025 CDBG Sidewalk Improvement Project. Due to a staff oversight, these funds were inadvertently excluded from the September 28, 2026 year-end budget carryover process and the previously approved carryover resolution. Staff…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "bus stops",
+      "pedestrian",
+      "sidewalks"
+     ],
+     "snippet": "…g all relevant codes. This involves surveying 30 City parks and facilities, inspecting about 271 miles of sidewalks, curb ramps, pedestrian signals, and bus stops. DAC will also assess City programs, services, websites, publications, events, and other potential accessibility barriers. After the survey, DAC will provide…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "…E IMPROVEMENT PROJECT – F2M26- 69, N2M26-349 The proposed project includes repair of broken and off-grade sidewalk, curb and gutters, ADA Ramps and off-grade driveway approaches. The funds will be used to repair approximately 10,000 square feet of broken and off-grade sidewalk improvements; to repair approximately 700…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalks"
+     ],
+     "snippet": "…comprises pavement resurfacing on 7 streets. Additional work includes the repair of damaged or off-grade sidewalks, curb and gutter replacement, driveway approach reconstruction, and Americans with Disabilities Act (ADA) accessibility upgrades. Plans and specifications have been prepared and reviewed for this project;…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671"
+    }
+   ],
+   "pending": false,
+   "agency": "Alhambra",
+   "region": "San Gabriel Valley",
+   "subregion": "Alhambra",
+   "topics": [
+    "parking",
+    "safety",
+    "transit"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "malibu-2839",
+   "body": "PDF",
+   "start": "2026-12-14",
+   "location": "",
+   "online": null,
+   "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12142026-2839",
+   "agenda_url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12142026-2839",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed safety camera"
+     ],
+     "snippet": "11. Item 1B11 Addition of One FTE Office Assistant Position for the PCH Speed Safety Camera Program Documents: CC261214_ITEM 1B11.PDF 1. Agenda Documents: CC261214_AGENDA_AMENDED.PDF",
+     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12142026-2839"
+    }
+   ],
+   "pending": false,
+   "agency": "Malibu",
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Malibu",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "nc-bpwagendasbpwagendas86201952_12142026pdf",
+   "agency": "City of Los Angeles",
+   "body": "Board of Public Works Commissioners",
+   "region": "City of Los Angeles",
+   "subregion": "Citywide",
+   "start": "2026-12-14T10:00:00",
+   "location": "200 North Spring Street Los Angeles, California 90012",
+   "online": {
+    "url": "https://www.zoomgov.com/j/1616371032",
+    "service": "Zoom",
+    "phone": "(669) 254-5252"
+   },
+   "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201952_12142026.pdf",
+   "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86201952_12142026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "measure hla",
+      "sidewalks"
+     ],
+     "snippet": "…m Nuisance Abatement City of Murals Tech & Innovation Commercial Sewer Connection Above Ground Facilities Sidewalks Charter Reform Measure HLA Appeals Los Angeles Convention Center Expansion Update Sidewalks Executive Steering Committee Palisades Recovery ORAL REPORT Commissioner reports on community meetings, contacts…"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "nc-airbcensncbelairbc1020201965_12142026pdf",
+   "agency": "Bel Air-Beverly Crest NC",
+   "body": "AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2026-12-14T17:00:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/84621676036",
+    "service": "Zoom",
+    "meeting_id": "847 3691 4517",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201965_12142026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201965_12142026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "…o one (1) minute per speaker, unless waived by the presiding officer. 3.Chair Report New Business 4.Draft Urban Forest Management Plan Los Angeles City Planning just released the draft Urban Forest Management Plan (UFMP) and it is available for public comment. Click on the hot link UFMP below to read it. The public com…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "property trees, and treats our urban forest’s estimated 10 million trees as vital, living public infrastructure assets that require active management and care in order to enhance their health and the benefits provided to Angelenos. Discussion and Possible Action: Review, edit, complete and approve the draft letter for…"
+    }
+   ],
+   "topics": [
+    "publicspace"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "sangabriel-1604",
+   "body": "12/14/2026 Planning Commission",
+   "start": "2026-12-14T18:30:00",
+   "location": "425 South Mission Drive San Gabriel, California 91776",
+   "online": null,
+   "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12142026-1604",
+   "agenda_url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12142026-1604",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "mixed-use"
+     ],
+     "snippet": "…) in a proposed restaurant within an existing commercial shopping center. The project site is zoned MU/C (Mixed-Use Corridor) within the Valley Boulevard Specific Plan area and has a land use designation of Commercial Specific Plan. This project is exempt from the requirements of California Environmental Quality Act (C…",
+     "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12142026-1604"
+    }
+   ],
+   "pending": false,
+   "agency": "San Gabriel",
+   "region": "San Gabriel Valley",
+   "subregion": "San Gabriel",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
    "id": "nc-nsnccongresscentral783201909_12142026pdf",
    "agency": "Emp. Congress Central Area NDC",
    "body": "Virtual Transportation & Public Works Committee Meeting Agenda",
@@ -9728,38 +8998,102 @@
    "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
-   "id": "rollinghills-824",
-   "body": "City Council Meeting",
-   "start": "2026-12-14T19:00:00",
-   "location": "2 Portuguese Bend Road, Rolling Hills",
-   "online": null,
-   "url": "https://rollinghillsca.portal.civicclerk.com/event/824/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Rolling Hills",
-   "region": "South Bay",
-   "subregion": "Rolling Hills",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "duarte-655",
    "body": "Planning and Economic Development Commission - Special Meeting",
    "start": "2026-12-14T19:00:00",
    "location": "Duarte Community Center , 1600 Huntington Drive, Duarte",
    "online": null,
    "url": "https://duarteca.portal.civicclerk.com/event/655/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
+   "agenda_url": "https://duarteca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3092,plainText=false)",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing",
+      "apartment building",
+      "density bonus"
+     ],
+     "snippet": "A. Site Plan and Design Review (SPDR) 26-36: A request to construct a 36 unit, three- story, multi-family apartment building with a surface parking lot, outdoor open space and amenities located at 2400-2414 Huntington Drive. The development also includes a density bonus and development code waivers per California Gover…",
+     "url": "https://duarteca.portal.civicclerk.com/event/655/files"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "multi-family housing"
+     ],
+     "snippet": "…F THE CITY OF DUARTE APPROVING SITE PLAN AND DESIGN REVIEW CASE 26- 36 FOR THE CONSTRUCTION OF A 36 UNIT, MULTI-FAMILY HOUSING DEVELOPMENT LOCATED AT 2400-2414 HUNTINGTON DRIVE 6. BUSINESS ITEMS 7. ITEMS FROM DIRECTOR 8. ITEMS FROM COMMISSIONERS",
+     "url": "https://duarteca.portal.civicclerk.com/event/655/files"
+    }
+   ],
+   "pending": false,
    "agency": "Duarte",
    "region": "San Gabriel Valley",
    "subregion": "Duarte",
-   "topics": [],
+   "topics": [
+    "housing"
+   ],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "vernon-543",
+   "body": "Regular City Council Meeting",
+   "start": "2026-12-15T09:00:00",
+   "location": "4305 S. Santa Fe Avenue, Vernon, California",
+   "online": null,
+   "url": "https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=2976",
+   "agenda_url": "https://cityofvernon.primegov.com/Public/CompiledDocument?meetingTemplateId=2978&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking structure"
+     ],
+     "snippet": "Receive and file the report on the contract for emergency parking structure repairs with Jon Kertes Construction, Inc., for a total amount of $42,040 as approved by the City Administrator pursuant to Vernon Municipal Code Section 3.32.250. Agenda Report Combine item's attachments into one PDF and view 9.",
+     "url": "https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=2976"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "vision zero"
+     ],
+     "snippet": "…tem's attachments into one PDF and view NEW BUSINESS Combine item's attachments into one PDF and view 19. Vision Zero Action Plan Recommendation:",
+     "url": "https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=2976"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "vision zero"
+     ],
+     "snippet": "Adopt the proposed City of Vernon Vision Zero Action Plan, which establishes a framework and strategies to improve roadway safety and work toward eliminating traffic-related fatalities and serious injuries. Agenda Report 1. Presentation - Vision Zero Action Plan 2. City of Vernon Vision Zero Action Plan Combine item's…",
+     "url": "https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=2976"
+    }
+   ],
+   "pending": false,
+   "agency": "Vernon",
+   "region": "Gateway Cities",
+   "subregion": "Vernon",
+   "topics": [
+    "parking",
+    "safety"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
    "id": "elsegundo-1335",
@@ -9779,23 +9113,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "hermosabeach-d41a4c32-212",
-   "body": "Planning Commission",
-   "start": "2026-12-15T17:00:00",
-   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
-   "online": null,
-   "url": "",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Hermosa Beach",
-   "region": "South Bay",
-   "subregion": "Hermosa Beach",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "norwalk-1337",
    "body": "City Council Regular Meeting",
    "start": "2026-12-15T17:00:00",
@@ -9811,6 +9128,119 @@
    "subregion": "Norwalk",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "santamonica-1508",
+   "body": "City Council",
+   "start": "2026-12-15T17:30:00",
+   "location": "",
+   "online": {
+    "url": "https://zoom.us/j/97882903006",
+    "service": "Zoom",
+    "meeting_id": "978 8290 3006",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1508",
+   "agenda_url": "https://santamonicacityca.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1479",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing"
+     ],
+     "snippet": "…Councilmember Torosis that the City Council direct staff to return with an ordinance making the Off-Site Affordable Housing Incentive Program an ongoing part of the City's Affordable Housing Production Program - New Item Received. 12/10/2026 16.F. Appointments of City Council Voting and Alternate Delegates to Regional…",
+     "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1508"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing"
+     ],
+     "snippet": "6. Westside Cities Affordable Housing Trust (WSCAHT): One (1) Voting City of Santa Monica Generated: 12/10/2026 9:00 PM Page 19",
+     "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1508"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking structure"
+     ],
+     "snippet": "…EXPO Line serve City Hall. Parking is available on Main Street, on Olympic Drive, and in the Civic Center Parking Structure (validation free). City of Santa Monica Generated: 12/10/2026 9:00 PM Page 20",
+     "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1508"
+    }
+   ],
+   "pending": false,
+   "agency": "Santa Monica",
+   "region": "Westside",
+   "subregion": "Santa Monica",
+   "topics": [
+    "housing",
+    "parking"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "nc-hireensncgwilshire1024201956_12152026pdf",
+   "agency": "Greater Wilshire NC",
+   "body": "Area 12 - Western-Wilton: MJ Anderson Meeting Agenda 특별회의 의제",
+   "region": "City of Los Angeles",
+   "subregion": "Central LA & Hollywood",
+   "start": "2026-12-15T17:30:00",
+   "location": "325 N. Larchmont Blvd., #196, Los Angeles, CA 90004",
+   "online": {
+    "url": "https://us02web.zoom.us/j/91527869326",
+    "service": "Zoom",
+    "meeting_id": "915 2786 9326",
+    "phone": "(213) 978-1551"
+   },
+   "url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201956_12152026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201956_12152026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "sb 79"
+     ],
+     "snippet": "A. SB 79 Implementation and related Cleanup Legislation (Discussion and Possible Motion, Presentation by Cindy Chvatal) Stakeholders within the GWNC are working to urge the City to support cleanup legislation in Sacramento to modify SB 79 to achieve the following:"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "sb 79"
+     ],
+     "snippet": "2. Immediately synchronize ZIMAS SB 79 eligibility mapping layers with SCAG's updated October 29, 2026 TOD dataset so homeowners, tenants, neighborhood councils, and location scouts have accurate parcel boundary data."
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "sb 79"
+     ],
+     "snippet": "3. Support state legislation prior to 2030 establishing a permanent statutory exemption from SB 79 for municipally designated historic districts (HPOZs) located within the 30-Mile Studio Zone, paired with a local capacity-reallocation provision that preserves statewide RHNA targets while protecting RSO housing, urban t…"
+    }
+   ],
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
    "id": "elsegundo-1347",
@@ -9847,21 +9277,64 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "southelmonte-544",
-   "body": "City Council and Successor Agency to the South El Monte Improvement District Meetings",
+   "id": "lapuente-9478",
+   "body": "Special Planning Commission Meeting",
    "start": "2026-12-15T18:00:00",
-   "location": "",
+   "location": "15900 E. Main  Street, La Puente",
    "online": null,
-   "url": "https://southelmonteca.portal.civicclerk.com/event/544/files",
+   "url": "https://lapuenteca.portal.civicclerk.com/event/9478/files",
    "agenda_url": null,
    "has_agenda": false,
    "items": [],
    "pending": true,
-   "agency": "South El Monte",
+   "agency": "La Puente",
    "region": "San Gabriel Valley",
-   "subregion": "South El Monte",
+   "subregion": "La Puente",
    "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "glendale-10798",
+   "body": "City Council",
+   "start": "2026-12-15T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=40858",
+   "agenda_url": "https://glendaleca.primegov.com/Public/CompiledDocument?meetingTemplateId=40858&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "A Request from Councilmember Bartrosouf for the Council to Request that Staff Explore Reopening a Pedestrian Bridge Over the 134 Freeway Near Wilson Middle School b.",
+     "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=40858"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "housing development"
+     ],
+     "snippet": "…2026. Development Impact Fee Disclosure Information for the Parks & Libraries Development Impact Fee and Housing Development Impact Fee for the Fiscal Year ended June 30, 2026, pursuant to California Government Code (GC) Section 66006",
+     "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=40858"
+    }
+   ],
+   "pending": false,
+   "agency": "Glendale",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Glendale",
+   "topics": [
+    "housing",
+    "safety"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
    "id": "santaclarita-ac2bbc9f-fe8",
@@ -9869,33 +9342,41 @@
    "start": "2026-12-15T18:00:00",
    "location": "City Council Chambers, 23920 Valencia Blvd., Santa Clarita, CA 91355",
    "online": null,
-   "url": "",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
+   "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=ac2bbc9f-fe8f-4656-8a9b-c2b13115e79f",
+   "agenda_url": "https://pub-santaclarita.escribemeetings.com/Meeting.aspx?Id=ac2bbc9f-fe8f-4656-8a9b-c2b13115e79f&Agenda=Agenda&lang=English",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "mixed-use"
+     ],
+     "snippet": "…pplicants, Renaud and Sue Veluzat, are requesting approval for the construction of the Golden Valley Road Mixed-Use Project, consisting of the following three components: a four-story, 60-room hotel; a four-story, 151-room assisted living facility; and 73 two-story, age-qualified (55 years and older), single-family con…",
+     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=ac2bbc9f-fe8f-4656-8a9b-c2b13115e79f"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "mixed-use"
+     ],
+     "snippet": "…E DEVELOPMENT REVIEW 421-001, MINOR USE PERMIT 21-002, AND TENTATIVE MAP 68203, FOR THE CONSTRUCTION OF A MIXED-USE DEVELOPMENT LOCATED AT THE NORTHWEST CORNER OF GOLDEN VALLEY ROAD AND SIERRA HIGHWAY (ASSESSOR’S PARCEL NUMBERS: 2836-013-106, -107, -111, -128, -141, AND -175; 2836-020-058, -078, -086, AND -087), IN THE…",
+     "url": "https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=ac2bbc9f-fe8f-4656-8a9b-c2b13115e79f"
+    }
+   ],
+   "pending": false,
    "agency": "Santa Clarita",
    "region": "North County",
    "subregion": "Santa Clarita",
-   "topics": [],
+   "topics": [
+    "housing"
+   ],
    "first_seen": "2026-12-09T00:02:26+00:00"
-  },
-  {
-   "id": "montebello-1935",
-   "body": "Planning Commission",
-   "start": "2026-12-15T18:30:00",
-   "location": "1600 W. Beverly Boulevard, Montebello",
-   "online": null,
-   "url": "https://montebelloca.portal.civicclerk.com/event/1935/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Montebello",
-   "region": "Gateway Cities",
-   "subregion": "Montebello",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
    "id": "diamondbar-1369",
@@ -9916,7 +9397,7 @@
   },
   {
    "id": "sangabriel-1603",
-   "body": "AGENDA 12/15/2026",
+   "body": "AGENDA 12/15/2026 - Amended 12/10/2026",
    "start": "2026-12-15T18:30:00",
    "location": "425 South Mission Drive, San Gabriel, California 91776",
    "online": {
@@ -9962,6 +9443,155 @@
    "first_seen": "2026-12-10T04:05:32+00:00"
   },
   {
+   "id": "templecity-187",
+   "body": "City Council Regular Meeting",
+   "start": "2026-12-15T19:00:00",
+   "location": "9701 Las Tunas Drive, Temple City, California.",
+   "online": {
+    "url": "https://us02web.zoom.us/j/82314933364",
+    "service": "Zoom",
+    "meeting_id": "823 1493 3364",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187",
+   "agenda_url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "streetscape"
+     ],
+     "snippet": "C. ACCEPTANCE OF THE STREET POLE INSTALLATION AND ILLUMINATED ENTRY SIGNS FOR THE LAS TUNAS DRIVE STREETSCAPE PROJECT, CIP NO. P24-06 The City Council is requested to accept the Completion of the Street Pole Installation and Illuminated Entry Signs for the Las Tunas Drive Streetscape Project, CIP No. P24-06. Recommenda…",
+     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "streetscape"
+     ],
+     "snippet": "1. Accept project completion for the Street Pole Installation and Illuminated Entry Signs for the Las Tunas Drive Streetscape Project, Project No. P24-06 as performed by Square Signs LLC dba Front Signs for a total amount of $141,545;",
+     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "streetscape"
+     ],
+     "snippet": "D. ACCEPTANCE OF THE LAS TUNAS DRIVE STREET FURNITURE AND FIXTURE PAINTING FOR THE LAS TUNAS DRIVE STREETSCAPE PROJECT, CIP NO. P24- 06 The City Council is requested to accept the completion of the Las Tunas Drive Streetscape Furniture and Fixture Painting for the Las Tunas Drive Streetscape Project, CIP No. P24-06. Re…",
+     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "streetscape"
+     ],
+     "snippet": "City Council Agenda December 15, 2026 Page 5 of 7 Painting for the Las Tunas Drive Streetscape Project, Project No. P24-06 as performed by Streetlight Restoration Specialists, Inc. for a total amount of $424,007;",
+     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "mixed-use"
+     ],
+     "snippet": "…-1094 AND RESOLUTION NO. 26-5905 ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR HIGH-DENSITY RESIDENTIAL AND MIXED-USE DEVELOPMENTS The City Council is requested to continue the public hearing for the adoption of Ordinance No. 26-1094 and Resolution No. 26-5905 from December 15, 2026, to January 19, 2027. Presenter: Assoc…",
+     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "streetscape"
+     ],
+     "snippet": "F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro Tem Chen and Councilmember Yu) – Formed 5/16/23",
+     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
+    }
+   ],
+   "pending": false,
+   "agency": "Temple City",
+   "region": "San Gabriel Valley",
+   "subregion": "Temple City",
+   "topics": [
+    "housing",
+    "safety"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "covina-19d8d7b5-437",
+   "body": "Regular City Council Joint Meeting",
+   "start": "2026-12-15T19:30:00",
+   "location": "125 E. College Street, Covina, California , Council Chamber of City Hall",
+   "online": {
+    "url": "https://us02web.zoom.us/j/82183232552",
+    "service": "Zoom",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=19d8d7b5-437d-4c8f-95a3-9aeb5ddb1865",
+   "agenda_url": "https://pub-covinaca.escribemeetings.com/Meeting.aspx?Id=19d8d7b5-437d-4c8f-95a3-9aeb5ddb1865&Agenda=Agenda&lang=English",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "Approve and Adopt Resolution CC 2026-136 appropriating $25,106.80 from available Municipal Parking District Funds. CC 8. Adoption of Ordinance 26-09 1. Ord 26-09 Second Reading.pdf 2. Attachment A - Ordinance 26-09.pdf Staff Recommendation:",
+     "url": "https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=19d8d7b5-437d-4c8f-95a3-9aeb5ddb1865"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking lots"
+     ],
+     "snippet": "NB 1. Parking Restrictions at the City-Owned Senior Center / Sunkist Park Parking Lots",
+     "url": "https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=19d8d7b5-437d-4c8f-95a3-9aeb5ddb1865"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking lots"
+     ],
+     "snippet": "…approval of Resolution CC 2026-140 – Parking Restrictions at the City-Owned Senior Center / Sunkist Park Parking Lots and subject to penalties in the amount set forth in the City’s adopted schedule for parking penalties for parking violations and late payment penalties per CC Resolution 2026-51. ADJOURNMENT",
+     "url": "https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=19d8d7b5-437d-4c8f-95a3-9aeb5ddb1865"
+    }
+   ],
+   "pending": false,
+   "agency": "Covina",
+   "region": "San Gabriel Valley",
+   "subregion": "Covina",
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
    "id": "glendale-10875",
    "body": "Planning Hearing Officer",
    "start": "2026-12-16T09:30:00",
@@ -9984,16 +9614,119 @@
    "start": "2026-12-16T10:30:00",
    "location": "Electronic Participation",
    "online": null,
-   "url": "",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
+   "url": "https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=d09f1879-0668-43a9-adfd-b98d69098f1c",
+   "agenda_url": "https://pub-southgate.escribemeetings.com/Meeting.aspx?Id=d09f1879-0668-43a9-adfd-b98d69098f1c&Agenda=Agenda&lang=English",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezoning"
+     ],
+     "snippet": "The Effect of the rezoning is to permit a 750 square metres dry industrial shop with 500 square metres storage in a 4,000 square metre operating area on the subject lot. 2.2.2 Application and Notice of Public Meeting 1. C15-26 Application_Redacted.pdf 2. C15-26 Floor Plan - Updated (Oct. 8, 2026)_Redacted.pdf 3. C15-26…",
+     "url": "https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=d09f1879-0668-43a9-adfd-b98d69098f1c"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezone",
+      "rezoning"
+     ],
+     "snippet": "The Purpose of the proposed Zoning By-law Amendment is to rezone the lands from Agricultural 2 (A2) and parts of the site in an Environmental Protection (EP) Zone to a site specific residential zone. The rezoning would allow low rise residential development on the southwest part of the site. Other zoning rules will be…",
+     "url": "https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=d09f1879-0668-43a9-adfd-b98d69098f1c"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezone"
+     ],
+     "snippet": "The Effect of application is to rezone the southwest part of the site to allow low rise residential development and to establish zoning categories and regulations for the rest of the site. The lands are subject to official plan amendment OPA3-25. 2.3.2 Application and Notice of Public Meeting",
+     "url": "https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=d09f1879-0668-43a9-adfd-b98d69098f1c"
+    }
+   ],
+   "pending": false,
    "agency": "South Gate",
    "region": "Gateway Cities",
    "subregion": "South Gate",
-   "topics": [],
+   "topics": [
+    "housing"
+   ],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "southgate-44c3920c-46c",
+   "body": "Council Meeting",
+   "start": "2026-12-16T12:00:00",
+   "location": "Holstein Council Chambers",
+   "online": null,
+   "url": "https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=44c3920c-46c5-4d9e-a9fd-a96178e167cc",
+   "agenda_url": "https://pub-southgate.escribemeetings.com/Meeting.aspx?Id=44c3920c-46c5-4d9e-a9fd-a96178e167cc&Agenda=Agenda&lang=English",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezone"
+     ],
+     "snippet": "That Council consider approval of By-law 2026-095 to rezone parcels in the severance File B9-26 to recognize the minimum retained lot area of ±20.6-hectares with existing farm cluster with ±200 metres frontage along Southgate Road 08 and depth of ±1,010; and",
+     "url": "https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=44c3920c-46c5-4d9e-a9fd-a96178e167cc"
+    }
+   ],
+   "pending": false,
+   "agency": "South Gate",
+   "region": "Gateway Cities",
+   "subregion": "South Gate",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "pomona-3322",
+   "body": "Zoning Administrator",
+   "start": "2026-12-16T15:00:00",
+   "location": "Council Chambers",
+   "online": null,
+   "url": "https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3322&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B",
+   "agenda_url": "https://pomona.legistar1.com/pomona/meetings/2026/12/3322_A_Zoning_Administrator_26-12-16_Regular_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "parking"
+     ],
+     "terms": [
+      "housing development",
+      "parking spaces",
+      "residential units"
+     ],
+     "snippet": "…Jimenez, Senior Planner Council District: CC District No. 2 A request for a Development Plan Review for a housing development project with limited commercial spaces consisting of two 5-story mixed-used complexes, one building includes 51 residential units and 3 commercial units, and a second building includes 48 reside…",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13277&GUID=B0133BFE-E4A1-4A41-B138-3D1B7FCB9F6A"
+    }
+   ],
+   "pending": false,
+   "agency": "Pomona",
+   "region": "San Gabriel Valley",
+   "subregion": "Pomona",
+   "topics": [
+    "housing",
+    "parking"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
    "id": "maywood-690",
@@ -10016,18 +9749,69 @@
    "id": "baldwinpark-1627",
    "body": "City Council Regular_FA_HA Meeting",
    "start": "2026-12-16T19:00:00",
-   "location": "",
-   "online": null,
+   "location": "5121 Lante St, Baldwin Park",
+   "online": {
+    "url": "https://baldwinparkca.zoomgov.com/j/1654054143",
+    "service": "Zoom"
+   },
    "url": "https://baldwinparkca.portal.civicclerk.com/event/1627/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
+   "agenda_url": "https://baldwinparkca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9086,plainText=false)",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "4. Recommend Acceptance of the Project and Authorize the Filing of a Notice of Completion for FY26 CDBG Citywide Sidewalk Replacement Project (CIP26-005-55047) It is recommended that the City Council:",
+     "url": "https://baldwinparkca.portal.civicclerk.com/event/1627/files"
+    }
+   ],
+   "pending": false,
    "agency": "Baldwin Park",
    "region": "San Gabriel Valley",
    "subregion": "Baldwin Park",
-   "topics": [],
+   "topics": [
+    "safety"
+   ],
    "first_seen": "2026-12-05T08:59:03+00:00"
+  },
+  {
+   "id": "nc-ccensncvalleyglencc811201953_12162026pdf",
+   "agency": "Greater Valley Glen Council",
+   "body": "SPECIAL Joint Meeting of GVGC Board & Parks, Medians and Improvements Committee",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-16T19:00:00",
+   "location": "200 N. Spring Street Robin Lev Los Angeles, CA 90012",
+   "online": {
+    "url": "https://us02web.zoom.us/j/89699282486",
+    "service": "Zoom",
+    "meeting_id": "896 9928 2486",
+    "phone": "(877) 853-5257"
+   },
+   "url": "http://ens.lacity.org/ensnc/valleyglencc/ensncvalleyglencc811201953_12162026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/valleyglencc/ensncvalleyglencc811201953_12162026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "e-bikes"
+     ],
+     "snippet": "13. Ongoing concerns re E-Bikes and E-Scooters in parks, especially on walking paths IV. NEW BUSINESS"
+    }
+   ],
+   "topics": [
+    "bike"
+   ],
+   "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
    "id": "sandimas-1063",
@@ -10132,6 +9916,23 @@
    "first_seen": "2026-12-01T17:43:51+00:00"
   },
   {
+   "id": "elsegundo-1289",
+   "body": "City Council Meeting",
+   "start": "2027-01-05T16:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://elsegundoca.portal.civicclerk.com/event/1289/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "El Segundo",
+   "region": "South Bay",
+   "subregion": "El Segundo",
+   "topics": [],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
    "id": "norwalk-1361",
    "body": "City Council Regular Meeting",
    "start": "2027-01-05T18:00:00",
@@ -10147,6 +9948,23 @@
    "subregion": "Norwalk",
    "topics": [],
    "first_seen": "2026-12-08T02:56:29+00:00"
+  },
+  {
+   "id": "diamondbar-1356",
+   "body": "City Council Meeting",
+   "start": "2027-01-05T18:30:00",
+   "location": "South Coast Air Quality Management District, 21865 Copley Dr., Diamond Bar",
+   "online": null,
+   "url": "https://diamondbarca.portal.civicclerk.com/event/1356/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Diamond Bar",
+   "region": "San Gabriel Valley",
+   "subregion": "Diamond Bar",
+   "topics": [],
+   "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
    "id": "lapuente-8466",
@@ -10266,6 +10084,23 @@
    "subregion": "Norwalk",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "southelmonte-545",
+   "body": "City Council and Successor Agency to the South El Monte Improvement District Meetings",
+   "start": "2027-01-19T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://southelmonteca.portal.civicclerk.com/event/545/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "South El Monte",
+   "region": "San Gabriel Valley",
+   "subregion": "South El Monte",
+   "topics": [],
+   "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
    "id": "rollinghills-813",
@@ -10557,6 +10392,23 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
+   "id": "rollinghills-827",
+   "body": "City Council Meeting",
+   "start": "2027-03-08T19:00:00",
+   "location": "2 Portuguese Bend Road, Rolling Hills",
+   "online": null,
+   "url": "https://rollinghillsca.portal.civicclerk.com/event/827/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Rolling Hills",
+   "region": "South Bay",
+   "subregion": "Rolling Hills",
+   "topics": [],
+   "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
    "id": "duarte-668",
    "body": "Joint City Council/Financing/Housing Authorities Regular Meeting",
    "start": "2027-03-09T19:00:00",
@@ -10606,6 +10458,23 @@
    "subregion": "Maywood",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "lapuente-6424",
+   "body": "Planning Commission",
+   "start": "2027-04-06T19:00:00",
+   "location": "15900 E. Main Street, La Puente",
+   "online": null,
+   "url": "https://lapuenteca.portal.civicclerk.com/event/6424/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "La Puente",
+   "region": "San Gabriel Valley",
+   "subregion": "La Puente",
+   "topics": [],
+   "first_seen": "2026-12-11T06:34:24+00:00"
   }
  ]
 }

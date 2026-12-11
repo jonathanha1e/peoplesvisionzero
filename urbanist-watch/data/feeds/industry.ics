@@ -24,43 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:industry-299@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T113000
-DTEND;TZID=America/Los_Angeles:20261110T133000
-SUMMARY:Industry: Planning Commission
-DESCRIPTION:Topics: Bike lanes & cycling\, Parking\, Street safety & redes
- ign\n\n• …to the existing water tank\, the Project Site contains a we
- ll known as “Well 2A”\, and is improved with two parking spaces\, and
-  landscaping around the perimeter. The El Monte portion of the Bassett Re
- servoir has additional water treatment infrastructure that supports the o
- verall operations as a water treatment facility.…\n\n• …cape Covera
- ge 12% 12.2% Yes Required 21\,850 sf 22\,214 sf Minimum Drive Aisle Width
-  26’ 26-30’ Yes Minimum Parking Spaces 1 2 Yes Building Coverage: Per
-  Section 17.36.060.W of the City’s Code\, the maximum lot coverage perm
- itted on any lot or parcel of land for industrial zoned sites consisting 
- of sixty thousand square f…\n\n• parking space. There are two existin
- g parking spaces at the Project Site\, therefore parking requirements are
-  met. Access to the Project site will continue from Gilman Road to the we
- st\, through an existing chain link gate and via the access drive aisles 
- that currently connect the existing wells and tanks. It is anticipa…\n\
- n• …h a program\, plan\, or ordinance\, or policy addressing the circ
- ulation system\, including transit\, roadway\, bicycle\, and pedestrian f
- acilities. As set forth below\, conditions of approval are incorporated t
- o prevent the Project from having any adverse effects on the public healt
- h\, safety\, and general welfare of neighborin…\n\n• …other than du
- ring installation and for periodic maintenance. Per Section 17.36.060.K o
- f the City’s Code\, parking spaces must be provided for every building.
-  As set forth above\, the Property is developed with a 388 square foot bu
- ilding\, which requires one parking space. There are two existing parking
-  spaces at the Proj…\n\nAgenda: https://industryca.portal.civicclerk.co
- m/event/299/files\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:15651 Mayor Dave Way
-URL:https://industryca.portal.civicclerk.com/event/299/files
-END:VEVENT
-BEGIN:VEVENT
 UID:industry-369@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261112T090000
 DTEND;TZID=America/Los_Angeles:20261112T110000
 SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
@@ -87,7 +52,7 @@ URL:https://industryca.portal.civicclerk.com/event/369/files
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-370@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
@@ -114,7 +79,7 @@ URL:https://industryca.portal.civicclerk.com/event/370/files
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-286@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261210T090000
 DTEND;TZID=America/Los_Angeles:20261210T110000
 SUMMARY:Industry: City Council Meeting

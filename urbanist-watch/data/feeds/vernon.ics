@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:vernon-543@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261215T090000
+DTEND;TZID=America/Los_Angeles:20261215T110000
+SUMMARY:Vernon: Regular City Council Meeting
+DESCRIPTION:Topics: Parking\, Street safety & redesign\n\n• Receive and 
+ file the report on the contract for emergency parking structure repairs w
+ ith Jon Kertes Construction\, Inc.\, for a total amount of $42\,040 as ap
+ proved by the City Administrator pursuant to Vernon Municipal Code Sectio
+ n 3.32.250. Agenda Report Combine item's attachments into one PDF and vie
+ w 9.\n\n• …tem's attachments into one PDF and view NEW BUSINESS Combi
+ ne item's attachments into one PDF and view 19. Vision Zero Action Plan R
+ ecommendation:\n\n• Adopt the proposed City of Vernon Vision Zero Actio
+ n Plan\, which establishes a framework and strategies to improve roadway 
+ safety and work toward eliminating traffic-related fatalities and serious
+  injuries. Agenda Report 1. Presentation - Vision Zero Action Plan 2. Cit
+ y of Vernon Vision Zero Action Plan Combine item's…\n\nAgenda: https://
+ cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=2976\nMore: ht
+ tps://peoplesvisionzero.org/urbanist-watch
+LOCATION:4305 S. Santa Fe Avenue\, Vernon\, California
+URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=297
+ 6
+END:VEVENT
 END:VCALENDAR

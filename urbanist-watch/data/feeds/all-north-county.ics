@@ -24,29 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:lancaster-1680@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T133000
-DTEND;TZID=America/Los_Angeles:20261110T153000
-SUMMARY:Lancaster: City Council Regular Meeting
-DESCRIPTION:Topics: Bike lanes & cycling\, Street safety & redesign\n\n•
-  100 public safety cameras ($580\,000): Expand camera coverage to support
-  crime prevention\, suspect identification\, investigations\, and traffic
-  safety through the Department’s Intelligence and Crime Center.\n\n• 
- …position A and the General Fund\, and replaced landscaping and irrigat
- ion systems along the Sierra Highway Bike Path from Avenue J to Avenue M.
-  Construction of the project has been completed to the satisfaction of th
- e Director of Public Works. The project was substantially completed on Ma
- rch 4\, 2026\, which was within th…\n\nAgenda: https://cityoflancasterc
- a.primegov.com/Portal/Meeting?meetingTemplateId=7886\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:Council Chambers - Lancaster City Hall
-URL:https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateI
- d=7886
-END:VEVENT
-BEGIN:VEVENT
 UID:santaclarita-64d6cdbe-537@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261124T180002
 DTEND;TZID=America/Los_Angeles:20261124T200002
 SUMMARY:Santa Clarita: City Council - Regular Meeting
@@ -89,7 +68,7 @@ URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:santaclarita-1b1355a7-213@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T180050
 DTEND;TZID=America/Los_Angeles:20261208T200050
 SUMMARY:Santa Clarita: City Council - Regular Meeting
@@ -121,5 +100,29 @@ LOCATION:City Council Chambers\, 23920 Valencia Blvd.\, Santa Clarita\, CA
   91355 / https://santaclarita.zoomgov.com/j/1610783536
 URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
  /Meeting?Id=1b1355a7-2131-4fca-9ad8-1e45c9773da6
+END:VEVENT
+BEGIN:VEVENT
+UID:santaclarita-ac2bbc9f-fe8@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261215T180000
+DTEND;TZID=America/Los_Angeles:20261215T200000
+SUMMARY:Santa Clarita: Planning Commission Regular Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …pplic
+ ants\, Renaud and Sue Veluzat\, are requesting approval for the construct
+ ion of the Golden Valley Road Mixed-Use Project\, consisting of the follo
+ wing three components: a four-story\, 60-room hotel\; a four-story\, 151-
+ room assisted living facility\; and 73 two-story\, age-qualified (55 year
+ s and older)\, single-family con…\n\n• …E DEVELOPMENT REVIEW 421-00
+ 1\, MINOR USE PERMIT 21-002\, AND TENTATIVE MAP 68203\, FOR THE CONSTRUCT
+ ION OF A MIXED-USE DEVELOPMENT LOCATED AT THE NORTHWEST CORNER OF GOLDEN 
+ VALLEY ROAD AND SIERRA HIGHWAY (ASSESSOR’S PARCEL NUMBERS: 2836-013-106
+ \, -107\, -111\, -128\, -141\, AND -175\; 2836-020-058\, -078\, -086\, AN
+ D -087)\, IN THE…\n\nAgenda: https://pub-santaclarita.escribemeetings.c
+ om/MeetingsCalendarView.aspx/Meeting?Id=ac2bbc9f-fe8f-4656-8a9b-c2b13115e
+ 79f\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:City Council Chambers\, 23920 Valencia Blvd.\, Santa Clarita\, CA
+  91355
+URL:https://pub-santaclarita.escribemeetings.com/MeetingsCalendarView.aspx
+ /Meeting?Id=ac2bbc9f-fe8f-4656-8a9b-c2b13115e79f
 END:VEVENT
 END:VCALENDAR

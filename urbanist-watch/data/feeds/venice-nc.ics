@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -36,5 +36,28 @@ DESCRIPTION:Topics: Parklets\, outdoor dining & public space\n\n• 6. REV
  201865_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:501 Venice Boulevard
 URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-cveniceensncvenice3141201969_12112026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261211T180000
+DTEND;TZID=America/Los_Angeles:20261211T200000
+SUMMARY:Venice NC: LUPC SPECIAL MEETING - AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/88140324783 · Meeting
+  ID 881 4032 4783 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\, Parklets\, outdoor dining & public space\n\n• 
+ …2026-2703-CDP\, ENV-2026-2704-EAF\, ADM-2026-2705-CZW Case on hold Pla
+ nner: Sienna Kuo Project Description: Al Fresco Dining at existing parkin
+ g lot & construction of new coverings for portions of the patios. LUPC St
+ aff: Jen Kurland & Sarah Wauters\n\n• …2033\,EAF Case NOT on hold Pla
+ nner: Luis.c.Lopez@lacity.org Project Description: construction of a 4-st
+ ory mixed-use structure with 30 dwelling units including 5 units reserved
+  for low-income (LI) units\, with 9\,000 sf ground floor commercial. LUPC
+  Staff: Mark Mack & David Turnbull\n\nAgenda: http://ens.lacity.org/ensnc
+ /venice/ensncvenice3141201969_12112026.pdf\nMore: https://peoplesvisionze
+ ro.org/urbanist-watch
+LOCATION:301 Washington Blvd / https://us02web.zoom.us/j/88140324783
+URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201969_12112026.pdf
 END:VEVENT
 END:VCALENDAR

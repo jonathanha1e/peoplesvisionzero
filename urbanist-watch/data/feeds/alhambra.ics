@@ -24,30 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:alhambra-1655@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T210000
-SUMMARY:Alhambra: Design Review Board
-DESCRIPTION:Topics: Housing & transit-oriented development\, Parklets\, ou
- tdoor dining & public space\n\n• …nt: Seongjun Park • Request: This
-  is an application for the construction of a new 325 SF detached covered 
- outdoor dining patio in the rear parking lot of an existing restaurant kn
- own as “Kopan Sushi & Ramen.” • Recommended Action: APPROVE. The pr
- oposed project is approved without conditions. MOTION: • Moved to appro
- ve…\n\n• …P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT Drawing Sc
- ale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUILDING "A" 
- - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY/ PATIOS F
- .H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING "B" - CSC PACE ADULT DAY
- CARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…\n\nAgenda: https://cityofal
- hambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655\nMore: https://peo
- plesvisionzero.org/urbanist-watch
-LOCATION:111 South First Street
-URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11102026-1655
-END:VEVENT
-BEGIN:VEVENT
 UID:alhambra-1664@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261124T190000
 DTEND;TZID=America/Los_Angeles:20261124T210000
 SUMMARY:Alhambra: Design Review Board
@@ -75,7 +53,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1667@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Alhambra: Design Review Board
@@ -103,5 +81,49 @@ DESCRIPTION:Topics: Bike lanes & cycling\, Parking\, Street safety & redes
  g/urbanist-watch
 LOCATION:111 South First Street
 URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12082026-1667
+END:VEVENT
+BEGIN:VEVENT
+UID:alhambra-1671@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Alhambra: City Council Adjourned
+DESCRIPTION:Join on Zoom: https://cityofalhambra-org.zoom.us/j/89728524160
+ ?pwd=FywrmCCa1W2HJlly0sTXiDyUvAtwyf.1 · Meeting ID 897 2852 4160 · Pass
+ code 278338 · Call in (877) 853-5257\n\nTopics: Parking\, Street safety 
+ & redesign\, Transit & bus lanes\n\n• 3. UPDATED RESOLUTION R2M26-36 FO
+ R THE HELLMAN AVENUE NEIGHBORHOOD PREFERRED PARKING DISTRICT — F2M26-44
+ \, R2M26-27\, R2M26-36 Following the adoption of Resolution R2M26-27 on S
+ eptember 28\, 2026\, staff identified a jurisdictional boundary issue inv
+ olving Hathaway Avenue whereby a portion of the right of way along Hathaw
+ a…\n\n• …Resolution R2M26-27 to revise the Hathaway Avenue boundari
+ es of the Hellman Avenue Neighborhood Preferred Parking District (PPD)\, 
+ limiting the District on Hathaway Avenue to the 2200-2216 block\, with al
+ l other provisions of Resolution R2M26-27\, including enforcement hours a
+ nd the two-hour parking accommodation\, remaini…\n\n• …is action\, 
+ the City Council approved $374\,114 in revenue and expenditure appropriat
+ ions for the 2025 CDBG Sidewalk Improvement Project. Due to a staff overs
+ ight\, these funds were inadvertently excluded from the September 28\, 20
+ 26 year-end budget carryover process and the previously approved carryove
+ r resolution. Staff…\n\n• …g all relevant codes. This involves surv
+ eying 30 City parks and facilities\, inspecting about 271 miles of sidewa
+ lks\, curb ramps\, pedestrian signals\, and bus stops. DAC will also asse
+ ss City programs\, services\, websites\, publications\, events\, and othe
+ r potential accessibility barriers. After the survey\, DAC will provide
+ …\n\n• …E IMPROVEMENT PROJECT – F2M26- 69\, N2M26-349 The propose
+ d project includes repair of broken and off-grade sidewalk\, curb and gut
+ ters\, ADA Ramps and off-grade driveway approaches. The funds will be use
+ d to repair approximately 10\,000 square feet of broken and off-grade sid
+ ewalk improvements\; to repair approximately 700…\n\n• …comprises p
+ avement resurfacing on 7 streets. Additional work includes the repair of 
+ damaged or off-grade sidewalks\, curb and gutter replacement\, driveway a
+ pproach reconstruction\, and Americans with Disabilities Act (ADA) access
+ ibility upgrades. Plans and specifications have been prepared and reviewe
+ d for this project\;…\n\nAgenda: https://cityofalhambra.org/AgendaCente
+ r/ViewFile/Agenda/_12142026-1671\nMore: https://peoplesvisionzero.org/urb
+ anist-watch
+LOCATION:111 South First Street / https://cityofalhambra-org.zoom.us/j/897
+ 28524160?pwd=FywrmCCa1W2HJlly0sTXiDyUvAtwyf.1
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671
 END:VEVENT
 END:VCALENDAR

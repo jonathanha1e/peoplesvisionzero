@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:glendale-11068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Glendale: City Council
@@ -51,7 +51,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=42256
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-10874@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T093000
 DTEND;TZID=America/Los_Angeles:20261209T113000
 SUMMARY:Glendale: Planning Hearing Officer
@@ -69,5 +69,23 @@ DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
  etingTemplateId=41175\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:613 E. Broadway\, 2nd Floor
 URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41175
+END:VEVENT
+BEGIN:VEVENT
+UID:glendale-10798@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261215T180000
+DTEND;TZID=America/Los_Angeles:20261215T200000
+SUMMARY:Glendale: City Council
+DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
+  & redesign\n\n• A Request from Councilmember Bartrosouf for the Counci
+ l to Request that Staff Explore Reopening a Pedestrian Bridge Over the 13
+ 4 Freeway Near Wilson Middle School b.\n\n• …2026. Development Impact
+  Fee Disclosure Information for the Parks & Libraries Development Impact 
+ Fee and Housing Development Impact Fee for the Fiscal Year ended June 30\
+ , 2026\, pursuant to California Government Code (GC) Section 66006\n\nAge
+ nda: https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=408
+ 58\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:
+URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=40858
 END:VEVENT
 END:VCALENDAR

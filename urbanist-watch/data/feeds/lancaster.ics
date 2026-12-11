@@ -23,25 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:lancaster-1680@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T133000
-DTEND;TZID=America/Los_Angeles:20261110T153000
-SUMMARY:Lancaster: City Council Regular Meeting
-DESCRIPTION:Topics: Bike lanes & cycling\, Street safety & redesign\n\n•
-  100 public safety cameras ($580\,000): Expand camera coverage to support
-  crime prevention\, suspect identification\, investigations\, and traffic
-  safety through the Department’s Intelligence and Crime Center.\n\n• 
- …position A and the General Fund\, and replaced landscaping and irrigat
- ion systems along the Sierra Highway Bike Path from Avenue J to Avenue M.
-  Construction of the project has been completed to the satisfaction of th
- e Director of Public Works. The project was substantially completed on Ma
- rch 4\, 2026\, which was within th…\n\nAgenda: https://cityoflancasterc
- a.primegov.com/Portal/Meeting?meetingTemplateId=7886\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:Council Chambers - Lancaster City Hall
-URL:https://cityoflancasterca.primegov.com/Portal/Meeting?meetingTemplateI
- d=7886
-END:VEVENT
 END:VCALENDAR

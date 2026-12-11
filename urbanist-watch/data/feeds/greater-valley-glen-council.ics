@@ -23,4 +23,23 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ccensncvalleyglencc811201953_12162026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261216T190000
+DTEND;TZID=America/Los_Angeles:20261216T210000
+SUMMARY:Greater Valley Glen Council: SPECIAL Joint Meeting of GVGC Board &
+  Parks\, Medians and Improvements Committee
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89699282486 · Meeting
+  ID 896 9928 2486 · Call in (877) 853-5257\n\nTopics: Bike lanes & cycli
+ ng\n\n• 13. Ongoing concerns re E-Bikes and E-Scooters in parks\, espec
+ ially on walking paths IV. NEW BUSINESS\n\nAgenda: http://ens.lacity.org/
+ ensnc/valleyglencc/ensncvalleyglencc811201953_12162026.pdf\nMore: https:/
+ /peoplesvisionzero.org/urbanist-watch
+LOCATION:200 N. Spring Street Robin Lev Los Angeles\, CA 90012 / https://u
+ s02web.zoom.us/j/89699282486
+URL:http://ens.lacity.org/ensnc/valleyglencc/ensncvalleyglencc811201953_12
+ 162026.pdf
+END:VEVENT
 END:VCALENDAR

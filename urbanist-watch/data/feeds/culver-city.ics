@@ -24,28 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:culvercity-6002@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261109T190000
-DTEND;TZID=America/Los_Angeles:20261109T210000
-SUMMARY:Culver City: City Council Meeting Agenda
-DESCRIPTION:Topics: Bike lanes & cycling\, Parking\n\n• …ed Budget Ame
- ndment to Allocate and Appropriate the Grant Funds to CIP Projects PS029 
- (Overland-Playa Ped-Bicycle Imp) and PZ923 (Fox Hills Parking Supply Augm
- ent). Accept CPF Grant for Overland/Fox Hills\n\n• …Exemption Pursuan
- t to CEQA Section 15183\; and Amend the Culver City Municipal Code (CCMC)
-  Chapter 17.320\, Off-Street Parking and Loading\, to Implement Citywide 
- Maximum Parking Ratios for New Development and Redevelopment Projects.\n\
- nAgenda: https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&G
- ID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisio
- nzero.org/urbanist-watch
-LOCATION:
-URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6002&GID=535
- &G=3B694AEB-5377-435E-A801-C8AA214B3575
-END:VEVENT
-BEGIN:VEVENT
 UID:culvercity-6234@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261111T160000
 DTEND;TZID=America/Los_Angeles:20261111T180000
 SUMMARY:Culver City: Standing Housing and Homelessness Subcommittee
@@ -60,7 +40,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6234&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -76,7 +56,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Culver City: Standing Mobility Subcommittee
@@ -103,7 +83,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6198&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-5981@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: PLANNING COMMISSION
@@ -117,22 +97,6 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …Appro
  B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:Mike Balkman Council Chambers – 9770 Culver Blvd
 URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=5981&GID=535
- &G=3B694AEB-5377-435E-A801-C8AA214B3575
-END:VEVENT
-BEGIN:VEVENT
-UID:culvercity-6047@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261209T190000
-DTEND;TZID=America/Los_Angeles:20261209T210000
-SUMMARY:Culver City: FINANCE ADVISORY COMMITTEE
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• (1) Rece
- ive Final Report from the Affordable Housing Ad Hoc Subcommittee\, AND (2
- ) Dissolve the Affordable Housing Ad Hoc Subcommittee\, If Desired Ad Hoc
-  Subcommittee Dissolution\n\nAgenda: https://culver-city.legistar.com/Mee
- tingDetail.aspx?LEGID=6047&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575
- \nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Dan Patacchia Meeting Room\, 1st Floor
-URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6047&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
 END:VEVENT
 END:VCALENDAR

@@ -24,25 +24,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:duarte-664@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T210000
-SUMMARY:Duarte: Joint City Council/Financing/Housing Authorities Regular M
- eeting | 6:00 PM Closed Session
-DESCRIPTION:Join on Zoom: https://zoom.us/j/82437395412 · Meeting ID 824 
- 3739 5412 · Call in (646) 558-8656\n\nTopics: Street safety & redesign\,
-  Transit & bus lanes\n\n• …ion of Discontinuation of the Duarte EBus 
- and Award of Contract to Via Transportation\, Inc. for On-Demand Microtra
- nsit Service Recommended Action: 1) Request that Foothill Transit initiat
- e the process to discontinue Line 861 (Duarte EBus) and authorize the Cit
- y Manager to terminate the City’s Memorandum of Understandin…\n\n• 
- …enance Services Agreement with Precision Concrete Cutting in the amoun
- t of $34\,728 to expand the scope of sidewalk repairs to include City Par
- ks & Facilities.\n\nAgenda: https://duarteca.portal.civicclerk.com/event/
- 664/files\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:City Council Chambers\, 1600 Huntington Drive\, Duarte / https://
- zoom.us/j/82437395412
-URL:https://duarteca.portal.civicclerk.com/event/664/files
+UID:duarte-655@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261214T190000
+DTEND;TZID=America/Los_Angeles:20261214T210000
+SUMMARY:Duarte: Planning and Economic Development Commission - Special Mee
+ ting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• A. Site 
+ Plan and Design Review (SPDR) 26-36: A request to construct a 36 unit\, t
+ hree- story\, multi-family apartment building with a surface parking lot\
+ , outdoor open space and amenities located at 2400-2414 Huntington Drive.
+  The development also includes a density bonus and development code waive
+ rs per California Gover…\n\n• …F THE CITY OF DUARTE APPROVING SITE 
+ PLAN AND DESIGN REVIEW CASE 26- 36 FOR THE CONSTRUCTION OF A 36 UNIT\, MU
+ LTI-FAMILY HOUSING DEVELOPMENT LOCATED AT 2400-2414 HUNTINGTON DRIVE 6. B
+ USINESS ITEMS 7. ITEMS FROM DIRECTOR 8. ITEMS FROM COMMISSIONERS\n\nAgend
+ a: https://duarteca.portal.civicclerk.com/event/655/files\nMore: https://
+ peoplesvisionzero.org/urbanist-watch
+LOCATION:Duarte Community Center \, 1600 Huntington Drive\, Duarte
+URL:https://duarteca.portal.civicclerk.com/event/655/files
 END:VEVENT
 END:VCALENDAR

@@ -24,97 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hermosabeach-fb6dfa09-9d3@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T170000
-DTEND;TZID=America/Los_Angeles:20261110T190000
-SUMMARY:Hermosa Beach: City Council
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89968207828 · Meeting
-  ID 899 6820 7828 · Passcode 472825\n\nTopics: Parking\, Parklets\, outd
- oor dining & public space\n\n• …\, visitors\, and local businesses lo
- ok forward to every year. Seeing those iconic red bags placed over the pa
- rking meters signals the start of the holiday season. It creates a sense 
- of community\, encourages people to shop and dine locally\, and sends a m
- eaningful message that our city stands behind its small businesses.\n\n
- • Although we are fortunate enough to have access to one parking space 
- behind our shop through our landlord\, we make an effort to give that spa
- ce to our employee whenever possible. To do that\, my husband and I typic
- ally purchase an additional couple of parking permits for ourselves so th
- at we have somewhere to park when…\n\n• …-limit fine over the 124-d
- ay seasonal period (May 15 to September 15) but even if their are only ha
- lf the parking spaces the numbers are still quite favorable.\n\n• …t 
- clear standards for community benefit\, economic impact\, financial need\
- , sponsorships\, costs\, and use of public space\, how can Council explai
- n different outcomes?\n\n• 1. ADOPT AN ORDINANCE AMENDING HERMOSA BEACH
-  MUNICIPAL CODE 10.36.010 PARKING METER ZONES ESTABLISHED - 26-CMO-061.pd
- f 2. Attachment 1 - Green Curb Parking Zones Map.pdf 3. Attachment 2 - Or
- dinance.pdf\n\nAgenda: https://pub-hermosabeach.escribemeetings.com/Meeti
- ngsCalendarView.aspx/Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a\nMor
- e: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chambers\, 1315 Valley Drive\, Hermosa Beach\, CA 90254 /
-  https://us02web.zoom.us/j/89968207828
-URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
- /Meeting?Id=fb6dfa09-9d39-4118-bf74-b161c9627c2a
-END:VEVENT
-BEGIN:VEVENT
-UID:rollinghillsestates-2095@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T170000
-DTEND;TZID=America/Los_Angeles:20261110T190000
-SUMMARY:Rolling Hills Estates: City Council
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81230087615?pwd=UEH27A
- umElOrSbrvK4zWDSM4Y4PmAf.1 · Meeting ID 812 3008 7615 · Passcode 052440
-  · Call in (669) 900-6833\n\nTopics: Housing & transit-oriented developm
- ent\n\n• NAVIGATING STATE AND LOCAL DENSITY BONUS LAWS AND EXPLORING NE
- W CEQA EXEMPTIONS FOR INFILL HOUSING DEVELOPMENT LOCATION: CITYWIDE\n\nAg
- enda: https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID
- =2095&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:Council Chamber / https://us02web.zoom.us/j/81230087615?pwd=UEH27
- AumElOrSbrvK4zWDSM4Y4PmAf.1
-URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
- 95&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8
-END:VEVENT
-BEGIN:VEVENT
-UID:redondo-2166@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T180000
-DTEND;TZID=America/Los_Angeles:20261110T200000
-SUMMARY:Redondo Beach: City Council
-DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
- t8jPPUm6RbCHd-6sH6nE3A\n\nTopics: Parking\n\n• APPROVE AN AGREEMENT WIT
- H FEHR & PEERS\, INC. TO COMPLETE THE AVIATION BOULEVARD PARKING STUDY FO
- R AN AMOUNT NOT TO EXCEED $41\,458 AND THE TERM NOVEMBER 11\, 2026 TO NOV
- EMBER 9\, 2029\n\nAgenda: https://redondo.legistar.com/MeetingDetail.aspx
- ?LEGID=2166&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E\nMore: https:/
- /peoplesvisionzero.org/urbanist-watch
-LOCATION:City Council Chamber / https://redondo.zoomgov.com/webinar/regist
- er/WN_t8jPPUm6RbCHd-6sH6nE3A
-URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2166&GID=739&G=0
- FF8EA0E-184A-4E37-8673-86207AD4398E
-END:VEVENT
-BEGIN:VEVENT
-UID:rollinghillsestates-2094@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T210000
-SUMMARY:Rolling Hills Estates: City Council
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81230087615?pwd=UEH27A
- umElOrSbrvK4zWDSM4Y4PmAf.1 · Meeting ID 812 3008 7615 · Passcode 052440
-  · Call in (669) 900-6833\n\nTopics: Street safety & redesign\n\n• SEC
- OND READING AND ADOPTION OF ORDINANCE NO. 765 ADOPTING SPEED LIMITS IN SP
- ECIAL SPEED ZONES ON PALOS VERDES DRIVE EAST AND UPDATING THE CITY’S SP
- ECIAL SPEED ZONE TABLE\n\nAgenda: https://rollinghillsestatesca.legistar.
- com/MeetingDetail.aspx?LEGID=2094&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183F
- C61A6B8\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chamber / https://us02web.zoom.us/j/81230087615?pwd=UEH27
- AumElOrSbrvK4zWDSM4Y4PmAf.1
-URL:https://rollinghillsestatesca.legistar.com/MeetingDetail.aspx?LEGID=20
- 94&GID=604&G=CCE245BB-1D2D-4982-8E7D-F183FC61A6B8
-END:VEVENT
-BEGIN:VEVENT
 UID:palosverdesestates-clip_id2352@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261112T184500
 DTEND;TZID=America/Los_Angeles:20261112T204500
 SUMMARY:Palos Verdes Estates: Parklands Committee Meeting
@@ -127,7 +38,7 @@ URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2352
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T130000
 DTEND;TZID=America/Los_Angeles:20261117T150000
 SUMMARY:Inglewood: 11-17-2026 CITY COUNCIL
@@ -147,7 +58,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-550@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Torrance: City Council Meeting
@@ -168,7 +79,7 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2754
 END:VEVENT
 BEGIN:VEVENT
 UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Manhattan Beach: City Council Regular Meeting
@@ -186,7 +97,7 @@ URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2211&GID=
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Redondo Beach: City Council
@@ -206,7 +117,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261119T183000
 DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Redondo Beach: Planning Commission
@@ -226,7 +137,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261124T140000
 DTEND;TZID=America/Los_Angeles:20261124T160000
 SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL
@@ -257,7 +168,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026
 END:VEVENT
 BEGIN:VEVENT
 UID:torrance-551@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Torrance: City Council Meeting
@@ -273,7 +184,7 @@ URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2759
 END:VEVENT
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5102@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261202T184500
 DTEND;TZID=America/Los_Angeles:20261202T204500
 SUMMARY:Rancho Palos Verdes: City Council Meeting
@@ -291,7 +202,7 @@ URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102
 END:VEVENT
 BEGIN:VEVENT
 UID:rollinghills-847@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261207T080000
 DTEND;TZID=America/Los_Angeles:20261207T100000
 SUMMARY:Rolling Hills: Traffic Commission
@@ -307,7 +218,7 @@ URL:https://rollinghillsca.portal.civicclerk.com/event/847/files
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2168@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Redondo Beach: Public Works\, Safety and Sustainability Commission
@@ -327,7 +238,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4686@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Inglewood: 12-8-2026 CITY COUNCIL
@@ -345,7 +256,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12082026
 END:VEVENT
 BEGIN:VEVENT
 UID:hermosabeach-5a06c19d-15b@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:Hermosa Beach: City Council
@@ -398,7 +309,7 @@ URL:https://pub-hermosabeach.escribemeetings.com/MeetingsCalendarView.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2172@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:Redondo Beach: City Council
@@ -422,7 +333,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2172&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:palosverdesestates-clip_id2355@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T184500
 DTEND;TZID=America/Los_Angeles:20261208T204500
 SUMMARY:Palos Verdes Estates: Regular City Council Meeting
@@ -439,29 +350,9 @@ LOCATION:340 Palos Verdes Drive / https://us02web.zoom.us/j/85242394151
 URL:https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355
 END:VEVENT
 BEGIN:VEVENT
-UID:ranchopalosverdes-event_id3247@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261209T144500
-DTEND;TZID=America/Los_Angeles:20261209T164500
-SUMMARY:Rancho Palos Verdes: City Council Meeting
-DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: S
- treet safety & redesign\n\n• L. Consider awarding a Public Works Agreem
- ent for the Miraleste Traffic Calming Measures Segment of the Roadway Mai
- ntenance Program – Palos Verdes Drive East Project. (Ascencio)\n\n• R
- ecommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste 
- Traffic Calming Measures Segment of the Roadway Maintenance Program – P
- alos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp
-  Company (Chrisp)\, in the amount of $259\,134\, with a contingency of 10
- % or $25\,913\, for a total amount…\n\nAgenda: https://rpv.granicus.com
- /AgendaViewer.php?view_id=1&event_id=3247\nMore: https://peoplesvisionzer
- o.org/urbanist-watch
-LOCATION:https://rpvca.zoom.us/j/81973489719
-URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247
-END:VEVENT
-BEGIN:VEVENT
 UID:nc-ncensncnwsanpedronc773201820_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Northwest San Pedro Neighborhood Councils: VIRTUAL MEETING
@@ -476,5 +367,25 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82606153901 · Meeting
 LOCATION:https://us02web.zoom.us/j/82606153901
 URL:http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773201820_12
  092026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ranchopalosverdes-event_id3247@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261210T100500
+DTEND;TZID=America/Los_Angeles:20261210T120500
+SUMMARY:Rancho Palos Verdes: City Council Meeting
+DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: S
+ treet safety & redesign\n\n• L. Consider awarding a Public Works Agreem
+ ent for the Miraleste Traffic Calming Measures Segment of the Roadway Mai
+ ntenance Program – Palos Verdes Drive East Project. (Ascencio)\n\n• R
+ ecommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste 
+ Traffic Calming Measures Segment of the Roadway Maintenance Program – P
+ alos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp
+  Company (Chrisp)\, in the amount of $259\,134\, with a contingency of 10
+ % or $25\,913\, for a total amount…\n\nAgenda: https://rpv.granicus.com
+ /AgendaViewer.php?view_id=1&event_id=3247\nMore: https://peoplesvisionzer
+ o.org/urbanist-watch
+LOCATION:https://rpvca.zoom.us/j/81973489719
+URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247
 END:VEVENT
 END:VCALENDAR

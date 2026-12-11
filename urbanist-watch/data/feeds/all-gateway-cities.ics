@@ -24,107 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:longbeach-7003@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T170000
-DTEND;TZID=America/Los_Angeles:20261110T190000
-SUMMARY:City of Long Beach: City Council - Revised
-DESCRIPTION:Join on Zoom: https://longbeach-gov.zoom.us/j/92878731826 · M
- eeting ID 928 7873 1826 · Call in (213) 338-8477\n\nTopics: Bike lanes &
-  cycling\, Housing & transit-oriented development\, Street safety & redes
- ign\, Transit & bus lanes\n\n• …om CEQA under State CEQA Guidelines C
- ategorical Exemption\, Section 15192 (Residential Infill Projects and Aff
- ordable Housing)\, 15194 (Affordable Housing)\, and 15195 (Residential In
- fill Exemption) of the California Environmental Quality Act (CEQA) Guidel
- ines. Accept the filed Notice of Exemption No. CE23-072 prepared in…\n\
- n• …the Long Beach Community College District\, to accept and expend 
- a financial contribution of $532\,129\, for sidewalk\, curb\, driveway\, 
- bus pad\, bus shelter and related street improvements to be constructed w
- ithin Long Beach City College property on Clark Avenue between Conant Str
- eet and Lew Davis Street\; and Increase appr…\n\n• …-7279 and award
-  a contract to All American Asphalt\, of Corona\, CA\, for construction o
- f the Pacific Avenue Cycle Track Project\, in a contract amount of $12\,1
- 74\,471\, authorize a 15-percent contingency in the amount of $1\,826\,17
- 1\, for a total contract amount not to exceed $14\,000\,642\; authorize C
- ity Manager\, or designee\,…\n\n• …award a contract to Sully-Miller
-  Contracting Company\, of Brea\, CA\, for construction of the Pacific Ave
- nue Corridor Improvements Project\, in a total amount of $17\,117\,131\, 
- authorize a 15 percent contingency in the amount of $2\,567\,570\, for a 
- total contract amount not to exceed $19\,684\,701\; authorize City Manage
- r\, or des…\n\nAgenda: https://longbeach.primegov.com/Portal/Meeting?me
- etingTemplateId=37487\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/92878731
- 826
-URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37487
-END:VEVENT
-BEGIN:VEVENT
-UID:paramount-198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T180000
-DTEND;TZID=America/Los_Angeles:20261110T200000
-SUMMARY:Paramount: City Council Meeting
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/89366891403%20\\o%20ht
- tps://us06web.zoom.us/j/89366891403 · Meeting ID 893 6689 1403 · Call i
- n (669) 444-9171\n\nTopics: Bike lanes & cycling\, Housing & transit-orie
- nted development\, Parking\, Street safety & redesign\, Transit & bus lan
- es\n\n• AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF PARAMOUNT APPRO
- VING ZONING ORDINANCE TEXT AMENDMENT NO. 44\, AMENDING THE PARAMOUNT MUNI
- CIPAL CODE REGARDING ACCESSORY DWELLING UNIT (ADU) AND JUNIOR ACCESSORY D
- WELLING UNIT (JADU) REGULATIONS\; AND MAKING A FINDING OF EXEMPTION UNDER
-  THE CALIFORNIA ENVIRONMENTAL QUALITY AC…\n\n• AN ORDINANCE OF THE CI
- TY COUNCIL OF THE CITY OF PARAMOUNT ESTABLISHING 20 MILES PER HOUR (MPH) 
- SPEED LIMIT IN SCHOOL ZONES Recommended Action: Adopt Ordinance No. 1221.
-  Agenda Report Agenda Report 2026_10_27 Combine item's attachments into o
- ne PDF and view 15. Resolution 26:030\n\n• UPDATE TO THE NEIGHBORHOOD P
- ERMIT PARKING PROGRAM FOR THE 15100 BLOCK OF COLORADO AVENUE\n\n• Recom
- mended Action: Approve the proposed modification to the Neighborhood Perm
- it Parking Program for the 15100 block of Colorado Avenue by removing the
-  permit parking restriction on the east side between Somerset Boulevard a
- nd Adams Street\, while retaining the restriction on the west side. Agend
- a Report Resolution No.…\n\n• AUTHORIZATION AND REIMBURSEMENT AGREEME
- NT WITH UNION PACIFIC RAILROAD COMPANY FOR PUBLIC ROAD CROSSING IMPROVEME
- NTS – SURFACE\, SIGNAL\, AND SIGNAL INTERCONNECT – RELATED TO THE WES
- T SANTA ANA BRANCH (WSAB) PHASE 2 PROJECT (CITY PROJECT NO. 9932)\n\n• 
- Recommended Action: Authorize the City Manager to execute the Authorizati
- on and Reimbursement Agreement for Public Road Crossing Improvements with
-  Union Pacific Railroad\, for work related to the West Santa Ana Branch B
- ikeway Trail project\, in a form approved by the City Attorney. Agenda Re
- port\n\n• CONSIDERATION OF AN ORDINANCE APPROVING ZONING ORDINANCE TEXT
-  AMENDMENT NO. 43\, A REQUEST BY TODD SHORT C/O WALMART REAL ESTATE BUSIN
- ESS TRUST FOR AN ORDINANCE TO ALLOW COMMERCIAL DRONE DELIVERY AS A USE PE
- RMITTED SUBJECT TO CONDITIONAL USE PERMIT IN THE C-3 (GENERAL COMMERCIAL)
-  ZONE\; AND MAKING A FINDING OF EXEMPTION…\n\n• AGREEMENT WITH SOUTHE
- RN CALIFORNIA PRECISION CONCRETE INC. DBA PRECISION CONCRETE CUTTING FOR 
- CITYWIDE SIDEWALK INSPECTION AND REPAIRS\n\nAgenda: https://paramountcity
- .primegov.com/Portal/Meeting?meetingTemplateId=953\nMore: https://peoples
- visionzero.org/urbanist-watch
-LOCATION:16400 Colorado Avenue Paramount\, CA 90723 / https://us06web.zoom
- .us/j/89366891403%20\\o%20https://us06web.zoom.us/j/89366891403
-URL:https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=95
- 3
-END:VEVENT
-BEGIN:VEVENT
-UID:lamirada-clip_id786@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T184500
-DTEND;TZID=America/Los_Angeles:20261110T204500
-SUMMARY:La Mirada: CITY COUNCIL MEETING
-DESCRIPTION:Join on Zoom: https://zoom.us/j/89781210338 · Meeting ID 897 
- 8121 0338 · Call in (669) 444-9171\n\nTopics: Housing & transit-oriented
-  development\n\n• 9.2 SECOND READING AND ADOPTION OF ORDINANCE NO. 751 
- APPROVING ZONING ORDINANCE AMENDMENT NO. 59 AND ORDINANCE NO. 752 APPROVI
- NG THE SPECIFIC PLAN AMENDMENT NO. 2026-01 – ESTABLISHING DISCOUNT SALE
- S (DISCOUNT STORE) REGULATIONS AND RENUMBERING THE LOW-BARRIER NAVIGATION
-  CENTERS PROVISIONS – It is recommended the City C…\n\nAgenda: https:
- //cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id=786\nMor
- e: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://zoom.us/j/89781210338
-URL:https://cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id
- =786
-END:VEVENT
-BEGIN:VEVENT
 UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261111T100000
 DTEND;TZID=America/Los_Angeles:20261111T120000
 SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
@@ -140,7 +41,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
 END:VEVENT
 BEGIN:VEVENT
 UID:commerce-4660@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261116T180000
 DTEND;TZID=America/Los_Angeles:20261116T200000
 SUMMARY:Commerce: City Council
@@ -168,7 +69,7 @@ URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4660&GID=213&G=
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1327@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -189,7 +90,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-427@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Lynwood: City Council Special Meeting Agendas(PDF)
@@ -210,7 +111,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11172026-427
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -225,7 +126,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -244,7 +145,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -263,7 +164,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-428@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T180000
 DTEND;TZID=America/Los_Angeles:20261201T200000
 SUMMARY:Lynwood: City Council
@@ -287,7 +188,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428
 END:VEVENT
 BEGIN:VEVENT
 UID:montebello-2029@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261202T180000
 DTEND;TZID=America/Los_Angeles:20261202T200000
 SUMMARY:Montebello: City Council - Special
@@ -306,7 +207,7 @@ URL:https://montebelloca.portal.civicclerk.com/event/2029/files
 END:VEVENT
 BEGIN:VEVENT
 UID:commerce-4663@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
 SUMMARY:Commerce: City Council
@@ -333,30 +234,31 @@ URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4663&GID=213&G=
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council - Revised
 DESCRIPTION:Join on Zoom: https://longbeach-gov.zoom.us/j/92878731826 · M
  eeting ID 928 7873 1826 · Call in (213) 338-8477\n\nTopics: Housing & tr
- ansit-oriented development\, Street safety & redesign\n\n• Authorize Ci
- ty Manager\, or designee\, to accept the dedication of two easement deeds
-  from Long Beach SS Investors LLC\, owner of the property located at 1700
-  Santa Fe Avenue\, for sidewalk dedication purposes\; and\n\n• …Code 
- (Zoning Regulations) to implement the Housing Omnibus update which includ
- es (1) adopting a number of Housing Element Implementation actions\, (2) 
- implementing provisions from the City’s 2023 Emergency Declaration of H
- ousing and Homelessness\, (3) satisfying new State Housing Law requiremen
- ts\, and (4) changing techni…\n\nAgenda: https://longbeach.primegov.com
- /Portal/Meeting?meetingTemplateId=37755\nMore: https://peoplesvisionzero.
- org/urbanist-watch
+ ansit-oriented development\, Street safety & redesign\n\n• …sement de
+ eds from Long Beach SS Investors LLC\, owner of the property located at 1
+ 700 Santa Fe Avenue\, for sidewalk dedication purposes\; and Authorize Ci
+ ty Manager\, or designee\, to accept an easement deed from Long Beach SS 
+ Investors LLC\, owner of the property located at 1700 Santa Fe Avenue\, f
+ or public utility installa…\n\n• …Code (Zoning Regulations) to impl
+ ement the Housing Omnibus update which includes (1) adopting a number of 
+ Housing Element Implementation actions\, (2) implementing provisions from
+  the City’s 2023 Emergency Declaration of Housing and Homelessness\, (3
+ ) satisfying new State Housing Law requirements\, and (4) changing techni
+ …\n\nAgenda: https://longbeach.primegov.com/Portal/Meeting?meetingTempl
+ ateId=37755\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/92878731
  826
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
 END:VEVENT
 BEGIN:VEVENT
 UID:cerritos-event_id2637@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T172700
 DTEND;TZID=America/Los_Angeles:20261208T192700
 SUMMARY:Cerritos: City Council Meeting
@@ -377,7 +279,7 @@ URL:https://cerritos.granicus.com/AgendaViewer.php?view_id=8&event_id=2637
 END:VEVENT
 BEGIN:VEVENT
 UID:avalon-197@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T170000
 DTEND;TZID=America/Los_Angeles:20261209T190000
 SUMMARY:Avalon: Planning Commission December 9\, 2026
@@ -421,7 +323,7 @@ URL:https://cityofavalon.com/AgendaCenter/ViewFile/Agenda/_12092026-197
 END:VEVENT
 BEGIN:VEVENT
 UID:hawaiiangardens-1013@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Hawaiian Gardens: City Council Meeting
@@ -442,7 +344,7 @@ URL:https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4776
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1329@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Norwalk: Special Planning Commission Meeting
@@ -472,7 +374,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7901
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7055@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261210T160000
 DTEND;TZID=America/Los_Angeles:20261210T180000
 SUMMARY:City of Long Beach: Climate Resilient and Sustainable City Commiss
@@ -481,10 +383,78 @@ DESCRIPTION:Topics: Transit & bus lanes\n\n• Recommendation to receive a
  nd file a presentation from City staff\, Long Beach Transit\, and the Bui
  lding Decarbonization Coalition on the Climate Action Plan mitigation sec
  tors Building and Energy\, Transportation\, and Waste. Suggested Action: 
- Approve recommendation. 12102026-crscc-item 2-PowerPoint View Item Detail
- s 3.…\n\nAgenda: https://longbeach.primegov.com/Portal/Meeting?meetingT
- emplateId=37835\nMore: https://peoplesvisionzero.org/urbanist-watch
+ Approve recommendation. 12102026-crscc-item 2-PowerPoint 12102026-crscc-i
+ tem 2…\n\nAgenda: https://longbeach.primegov.com/Portal/Meeting?meeting
+ TemplateId=37835\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:411 W. Ocean Boulevard
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37835
+END:VEVENT
+BEGIN:VEVENT
+UID:vernon-543@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261215T090000
+DTEND;TZID=America/Los_Angeles:20261215T110000
+SUMMARY:Vernon: Regular City Council Meeting
+DESCRIPTION:Topics: Parking\, Street safety & redesign\n\n• Receive and 
+ file the report on the contract for emergency parking structure repairs w
+ ith Jon Kertes Construction\, Inc.\, for a total amount of $42\,040 as ap
+ proved by the City Administrator pursuant to Vernon Municipal Code Sectio
+ n 3.32.250. Agenda Report Combine item's attachments into one PDF and vie
+ w 9.\n\n• …tem's attachments into one PDF and view NEW BUSINESS Combi
+ ne item's attachments into one PDF and view 19. Vision Zero Action Plan R
+ ecommendation:\n\n• Adopt the proposed City of Vernon Vision Zero Actio
+ n Plan\, which establishes a framework and strategies to improve roadway 
+ safety and work toward eliminating traffic-related fatalities and serious
+  injuries. Agenda Report 1. Presentation - Vision Zero Action Plan 2. Cit
+ y of Vernon Vision Zero Action Plan Combine item's…\n\nAgenda: https://
+ cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=2976\nMore: ht
+ tps://peoplesvisionzero.org/urbanist-watch
+LOCATION:4305 S. Santa Fe Avenue\, Vernon\, California
+URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=297
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:southgate-d09f1879-066@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261216T103000
+DTEND;TZID=America/Los_Angeles:20261216T123000
+SUMMARY:South Gate: Public Planning
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• The Effe
+ ct of the rezoning is to permit a 750 square metres dry industrial shop w
+ ith 500 square metres storage in a 4\,000 square metre operating area on 
+ the subject lot. 2.2.2 Application and Notice of Public Meeting 1. C15-26
+  Application_Redacted.pdf 2. C15-26 Floor Plan - Updated (Oct. 8\, 2026)_
+ Redacted.pdf 3. C15-26…\n\n• The Purpose of the proposed Zoning By-la
+ w Amendment is to rezone the lands from Agricultural 2 (A2) and parts of 
+ the site in an Environmental Protection (EP) Zone to a site specific resi
+ dential zone. The rezoning would allow low rise residential development o
+ n the southwest part of the site. Other zoning rules will be…\n\n• Th
+ e Effect of application is to rezone the southwest part of the site to al
+ low low rise residential development and to establish zoning categories a
+ nd regulations for the rest of the site. The lands are subject to officia
+ l plan amendment OPA3-25. 2.3.2 Application and Notice of Public Meeting\
+ n\nAgenda: https://pub-southgate.escribemeetings.com/MeetingsCalendarView
+ .aspx/Meeting?Id=d09f1879-0668-43a9-adfd-b98d69098f1c\nMore: https://peop
+ lesvisionzero.org/urbanist-watch
+LOCATION:Electronic Participation
+URL:https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Me
+ eting?Id=d09f1879-0668-43a9-adfd-b98d69098f1c
+END:VEVENT
+BEGIN:VEVENT
+UID:southgate-44c3920c-46c@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261216T120000
+DTEND;TZID=America/Los_Angeles:20261216T140000
+SUMMARY:South Gate: Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• That Cou
+ ncil consider approval of By-law 2026-095 to rezone parcels in the severa
+ nce File B9-26 to recognize the minimum retained lot area of ±20.6-hecta
+ res with existing farm cluster with ±200 metres frontage along Southgate
+  Road 08 and depth of ±1\,010\; and\n\nAgenda: https://pub-southgate.esc
+ ribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=44c3920c-46c5-4d9e-
+ a9fd-a96178e167cc\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Holstein Council Chambers
+URL:https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Me
+ eting?Id=44c3920c-46c5-4d9e-a9fd-a96178e167cc
 END:VEVENT
 END:VCALENDAR

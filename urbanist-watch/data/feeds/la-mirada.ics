@@ -23,23 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:lamirada-clip_id786@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T184500
-DTEND;TZID=America/Los_Angeles:20261110T204500
-SUMMARY:La Mirada: CITY COUNCIL MEETING
-DESCRIPTION:Join on Zoom: https://zoom.us/j/89781210338 · Meeting ID 897 
- 8121 0338 · Call in (669) 444-9171\n\nTopics: Housing & transit-oriented
-  development\n\n• 9.2 SECOND READING AND ADOPTION OF ORDINANCE NO. 751 
- APPROVING ZONING ORDINANCE AMENDMENT NO. 59 AND ORDINANCE NO. 752 APPROVI
- NG THE SPECIFIC PLAN AMENDMENT NO. 2026-01 – ESTABLISHING DISCOUNT SALE
- S (DISCOUNT STORE) REGULATIONS AND RENUMBERING THE LOW-BARRIER NAVIGATION
-  CENTERS PROVISIONS – It is recommended the City C…\n\nAgenda: https:
- //cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id=786\nMor
- e: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://zoom.us/j/89781210338
-URL:https://cityoflamirada.granicus.com/AgendaViewer.php?view_id=1&clip_id
- =786
-END:VEVENT
 END:VCALENDAR

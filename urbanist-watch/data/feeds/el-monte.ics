@@ -24,51 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:elmonte-1434@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T210000
-SUMMARY:El Monte: Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
- • …language to demonstrate compliance with the implementation of Prog
- ram No. 1 of the 2021-2029 General Plan Housing Element Update. Additiona
- lly\, AMEND No. 4-2026 includes language to simplify and clarify informat
- ion to improve readability. CEQA Recommendation: Categorical Exemption 
- – The Amendment is exempt from the Cal…\n\n• …background on this 
- amendment. On February 1st 2022\, the city council approved the 2021-2029
-  general plan housing element update. In May of 2023\, city council adopt
- ed ordinance no. 3023 to implement program no. 5 of the housing element. 
- In May 2025\, city council adopted ordinance no. 3053 to implement Progra
- m no. 1. Pr…\n\n• …uage that was previously adopted in the ordinanc
- e be further refined\; the language used must specify that mixed use site
- s must permit 100% residential development and must require that a minimu
- m of 50% of the total square footage be dedicated to residential uses. Re
- fined language must also include that the site must pe…\n\n• …ses h
- ave at least 1 sign to facilitate the location of the business. The slide
-  for Division 10 highlights affordable housing. Wording was added that es
- tablished owner-occupied and rental multi-family uses are allowed by righ
- t. Division 11 addresses the added standards consistent with the tobacco 
- ordinance. Subsection 1…\n\n• …-Family Residential associated with 
- apartment Dwelling) building West: R-3 (Medium-Density Medium-Density Apa
- rtment building Multiple-Family Residential Dwelling) ZONING & AERIAL PHO
- TO: DR NO. 19-2025 & DA NO. 4-2025 | 11204 Asher Street | 2\n\n• …gh 
- revitalization efforts\, increasing business value\, improving sales and 
- generating new revenues\; • Goal ED-1: Policy ED-1.5 – Funding. Explo
- re\, develop and use alternative funding sources to pay for and provide i
- ncentives for economic development activities for which the City lacks su
- fficient resources\; and • Goal ED…\n\n• …caping required by the 
- Zoning Code\; Finding of Fact: The base of the billboard will impact two 
- (2) onsite parking spaces\, which are considered surplus parking spaces. 
- No landscape areas will be impacted on the Subject Property. SECTION 4 
- – CONDITIONS OF APPROVAL. The Planning Commission does hereby recommend
-  that the C…\n\nAgenda: https://elmonteca.gov/AgendaCenter/ViewFile/Age
- nda/_11102026-1434\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:
-URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11102026-1434
-END:VEVENT
-BEGIN:VEVENT
 UID:elmonte-1438@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261118T180000
 DTEND;TZID=America/Los_Angeles:20261118T200000
 SUMMARY:El Monte: City Council Regular Meeting for November 18\, 2026
@@ -108,7 +65,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1443@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:El Monte: Zoning Review Committee
@@ -154,7 +111,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1442@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:El Monte: Planning Commission
@@ -176,7 +133,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1442
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1445@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261210T041505Z
+DTSTAMP:20261211T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:El Monte: City Council Regular Meeting for December 9\, 2026

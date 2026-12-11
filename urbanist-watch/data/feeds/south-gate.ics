@@ -23,4 +23,48 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:southgate-d09f1879-066@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261216T103000
+DTEND;TZID=America/Los_Angeles:20261216T123000
+SUMMARY:South Gate: Public Planning
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• The Effe
+ ct of the rezoning is to permit a 750 square metres dry industrial shop w
+ ith 500 square metres storage in a 4\,000 square metre operating area on 
+ the subject lot. 2.2.2 Application and Notice of Public Meeting 1. C15-26
+  Application_Redacted.pdf 2. C15-26 Floor Plan - Updated (Oct. 8\, 2026)_
+ Redacted.pdf 3. C15-26…\n\n• The Purpose of the proposed Zoning By-la
+ w Amendment is to rezone the lands from Agricultural 2 (A2) and parts of 
+ the site in an Environmental Protection (EP) Zone to a site specific resi
+ dential zone. The rezoning would allow low rise residential development o
+ n the southwest part of the site. Other zoning rules will be…\n\n• Th
+ e Effect of application is to rezone the southwest part of the site to al
+ low low rise residential development and to establish zoning categories a
+ nd regulations for the rest of the site. The lands are subject to officia
+ l plan amendment OPA3-25. 2.3.2 Application and Notice of Public Meeting\
+ n\nAgenda: https://pub-southgate.escribemeetings.com/MeetingsCalendarView
+ .aspx/Meeting?Id=d09f1879-0668-43a9-adfd-b98d69098f1c\nMore: https://peop
+ lesvisionzero.org/urbanist-watch
+LOCATION:Electronic Participation
+URL:https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Me
+ eting?Id=d09f1879-0668-43a9-adfd-b98d69098f1c
+END:VEVENT
+BEGIN:VEVENT
+UID:southgate-44c3920c-46c@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261211T063818Z
+DTSTART;TZID=America/Los_Angeles:20261216T120000
+DTEND;TZID=America/Los_Angeles:20261216T140000
+SUMMARY:South Gate: Council Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• That Cou
+ ncil consider approval of By-law 2026-095 to rezone parcels in the severa
+ nce File B9-26 to recognize the minimum retained lot area of ±20.6-hecta
+ res with existing farm cluster with ±200 metres frontage along Southgate
+  Road 08 and depth of ±1\,010\; and\n\nAgenda: https://pub-southgate.esc
+ ribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=44c3920c-46c5-4d9e-
+ a9fd-a96178e167cc\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Holstein Council Chambers
+URL:https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Me
+ eting?Id=44c3920c-46c5-4d9e-a9fd-a96178e167cc
+END:VEVENT
 END:VCALENDAR
