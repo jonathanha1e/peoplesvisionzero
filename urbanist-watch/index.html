@@ -136,9 +136,11 @@
   .card h3 { margin: 2px 0 6px; font-size: 19px; line-height: 1.3; }
   .card h3 small { font-weight: 400; color: var(--muted); }
   .tag { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 3px; padding: 1px 6px; color: #fff; background: var(--c, #777); }
-  .cardtop { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+  .card h3.who { margin: 0 0 2px; font-size: 24px; line-height: 1.2; }
+  .card .sub { font-size: 16px; color: var(--muted); margin: 0 0 4px; }
+  .cardtop { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 6px 0 6px; }
   .cardtop .time { font-size: 16px; }
-  .place { display: inline-block; background: var(--accent); color: var(--ink); border: 2px solid var(--ink); padding: 3px 12px; font-size: 17px; font-weight: 700; line-height: 1.3; }
+  .place { display: inline-block; background: var(--soft); color: var(--ink); border: 1.5px solid var(--ink); padding: 1px 8px; font-size: 14px; font-weight: 700; line-height: 1.35; }
   .new { background: var(--accent); color: var(--ink); border: 1.5px solid var(--ink); padding: 0 6px; }
   .items { list-style: none; padding: 0; margin: 10px 0 8px; display: grid; gap: 8px; }
   .items li { padding: 2px 0; font-size: 15px; color: var(--text); }
@@ -823,17 +825,45 @@ function whereHtml(m) {
   return out.join("");
 }
 
+/* Card headline = the specific council/board ("Bel Air-Beverly Crest NC", "Culver City Planning Commission").
+   Generic meeting titles ("Agenda", "NOTICE AND AGENDA") are dropped; ALL-CAPS titles are tidied. */
+function tidyTitle(t) {
+  const MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December";
+  t = (t || "").replace(/_/g, " ")
+    .replace(new RegExp(`\\b(for|on)?\\s*(${MONTHS})\\s+\\d{1,2},?\\s+\\d{4}`, "gi"), " ")
+    .replace(/\b(-\s*)?amended\s+\d{1,2}\/\d{1,2}\/\d{2,4}/gi, " ").replace(/\b\d{1,2}[\/-]\d{1,2}[\/-]\d{2,4}\b/g, " ")
+    .replace(/\(\s*pdf\s*\)|\b(meeting\s+)?agendas?\b|\bpdf\b|\bregular\b/gi, " ").replace(/\(\s*\)/g, " ")
+    .replace(/\s+/g, " ").replace(/^[\s\-–:·,]+|[\s\-–:·,]+$/g, "").replace(/\s+meeting$/i, "").replace(/\s*[-–]\s*board$/i, "").replace(/[\s\-–:·,]+$/g, "");
+  if (t && t === t.toUpperCase() && /[A-Z]/.test(t)) {  // ALL CAPS: title-case, but keep short acronyms (LUPC, PLUM)
+    const small = /^(and|of|the|for|on|in|to|a|at|with|by|or)$/i, keep = /^(city|board|joint|area|land|use|park|parks|open)$/i;
+    t = t.split(" ").map((w, i) => small.test(w) && i ? w.toLowerCase()
+      : w.length <= 4 && /^[A-Z&.]+$/.test(w) && !keep.test(w) ? w
+      : w.charAt(0) + w.slice(1).toLowerCase()).join(" ");
+  }
+  return t;
+}
+const GENERIC_TITLE = /^(?:(?:notice|and|&|of|the|virtual|special|board|general|meeting|draft|minutes)\s*)*$/i;
+function who(m) {
+  const body = tidyTitle(m.body), isNC = m.region === LA_CITY && m.agency !== "City of Los Angeles";
+  if (isNC) return { head: m.agency, sub: GENERIC_TITLE.test(body) || /posted until|official document|minutes/i.test(body) ? "" : body };
+  if (m.agency === "City of Los Angeles") return { head: body || m.body, sub: "City of LA" };
+  const place = m.agency.replace(/^City of /, "");
+  if (!body || GENERIC_TITLE.test(body)) return { head: place, sub: "" };
+  return { head: body.toLowerCase().includes(place.toLowerCase()) ? body : `${place} ${body}`, sub: "" };
+}
+
 function card(m) {
   const d = parseStart(m.start);
   const time = hasTime(m) ? d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : "Time TBA";
-  const items = m.items.filter(itemVisible);
+  const items = m.items.filter(itemVisible), w = who(m);
   const shown = 3;
   const li = (it, i) => `<li style="--c:${TOPIC_COLORS[it.topics[0]]}" ${i >= shown ? 'hidden data-extra' : ""}>
       <span class="itags">${it.topics.map((t) => `<span class="tag" style="--c:${TOPIC_COLORS[t]}">${esc(SHORT[t] || t)}</span>`).join("")}</span>${highlight(it.snippet, it.terms)}
       ${it.url && it.url !== m.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">details ↗</a>` : ""}</li>`;
   return `<article class="card">
-    <div class="cardtop"><span class="place">📍 ${esc(m.subregion === "by council" ? m.agency : m.subregion === "Citywide" && m.region === LA_CITY ? "City of LA (citywide)" : m.subregion)}</span><span class="time">${esc(time)}</span></div>
-    <h3>${esc(m.body)} <small>· ${esc(m.agency)}</small></h3>
+    <h3 class="who">${esc(w.head)}</h3>
+    ${w.sub ? `<div class="sub">${esc(w.sub)}</div>` : ""}
+    <div class="cardtop"><span class="time">${esc(time)}</span><span class="place">📍 ${esc(m.subregion === "by council" ? m.agency : m.subregion === "Citywide" && m.region === LA_CITY ? "City of LA (citywide)" : m.subregion)}</span></div>
     <div class="meta">${whereHtml(m)}</div>
     ${m.note && !items.length ? `<p class="pending">📄 ${esc(m.note)}</p>` : m.pending ? `<p class="pending">🕒 Agenda not posted yet — agencies usually post 3–10 days before. We'll flag it here if it covers street safety, transit, parking or housing.</p>` : `<ul class="items">${items.map(li).join("")}</ul>`}
     ${items.length > shown ? `<button class="more" data-more>Show ${items.length - shown} more item${items.length - shown > 1 ? "s" : ""}</button>` : ""}
@@ -863,8 +893,7 @@ function renderList(list) {
 }
 
 function calLabel(m) {
-  const who = m.agency.replace(/ Neighborhood Councils?$| NC$/, " NC").replace(/^City of /, "");
-  return `${who}: ${m.body}`;
+  return who(m).head.replace(/ Neighborhood Councils?$/, " NC");
 }
 function renderCal(list) {
   const today = new Date();
