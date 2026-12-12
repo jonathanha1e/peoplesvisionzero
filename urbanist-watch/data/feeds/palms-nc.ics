@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-1468059@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Palms NC: Transportation & Infrastructure Committee Meeting Agenda

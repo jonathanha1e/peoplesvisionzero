@@ -23,4 +23,21 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-censncmidcitywestnc805202013_12152026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261215T183000
+DTEND;TZID=America/Los_Angeles:20261215T203000
+SUMMARY:Mid City West NC: BOARD OF DIRECTORS 200 N. Spring Street
+DESCRIPTION:Topics: Street safety & redesign\n\n• …he Vision on Wilshi
+ re high-rise. He points to the regular and continuous accidents involving
+  vehicles and pedestrians along Crescent Heights between 3rd Street and W
+ ilshire. He recommends 2 actions in a draft RFA\, see here\n\nAgenda: htt
+ p://ens.lacity.org/ensnc/midcitywestnc/ensncmidcitywestnc805202013_121520
+ 26.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:200 N. Spring Street
+URL:http://ens.lacity.org/ensnc/midcitywestnc/ensncmidcitywestnc805202013_
+ 12152026.pdf
+END:VEVENT
 END:VCALENDAR

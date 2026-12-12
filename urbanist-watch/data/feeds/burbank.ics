@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261116T170000
 DTEND;TZID=America/Los_Angeles:20261116T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
@@ -75,7 +75,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Burbank: City Council Meeting
@@ -94,7 +94,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -111,7 +111,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11493@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:Burbank: City Council Meeting - Joint with the Housing Authority -
@@ -135,7 +135,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11493
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-event_id9489@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261210T143300
 DTEND;TZID=America/Los_Angeles:20261210T163300
 SUMMARY:Burbank: Transportation Commission Special Meeting
@@ -151,5 +151,36 @@ DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/85127327766?pwd=aG4s
 LOCATION:150 North Third Street / https://burbankca.zoom.us/j/85127327766?
  pwd=aG4sOm1bOlUt2QEMnhbj1m9a4X2xxd.1
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=11&event_id=9489
+END:VEVENT
+BEGIN:VEVENT
+UID:burbank-event_id6678@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261211T132400
+DTEND;TZID=America/Los_Angeles:20261211T152400
+SUMMARY:Burbank: Sustainable Burbank Commission
+DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\, Par
+ klets\, outdoor dining & public space\n\n• 3. Transportation Electrific
+ ation Plan Update Presentation VI. AFFORDABLE HOUSING ELECTRIFICATION PRO
+ GRAM UPDATE Rodney Hupalo\, Marketing Associate\, BWP will present on the
+  acceptance of grant funds from the Multifamily Low-Income Weatherization
+  Program in furtherance of the City’s Affordable Housing Electrificatio
+ n Pr…\n\n• …OF ADDITIONAL AGENDA ITEMS XII. FUTURE AGENDA ITEMS •
+  SB868 Plug and Play Solar Act Presentation – TBD • Urban Forest Mast
+ er Plan Presentation by Parks & Recreation – TBD • Third Community Ga
+ rden Update by Parks & Recreation – TBD • McCambridge Pool Renovation
+  Project Update by Parks & Recreation – TBD XIII. ADJOURNME…\n\n• 
+ …to EV charger deployments\, such as panel capacity\, the number of EV 
+ chargers that can be installed\, ideal parking spaces to convert to EV sp
+ aces\, and estimated costs. As of June 30\, 2026\, seven commercial custo
+ mers have participated in this program. 3.5 Fleet Electrification BWP has
+  taken the opportunity to electrify i…\n\n• …their existing home me
+ ter. When parking is unassigned\, building managers may be reluctant to d
+ edicate any parking spaces to EV drivers\, especially if EV adoption is c
+ urrently nonexistent at their site. MUDs that deploy charging infrastruct
+ ure often do so as part of their sustainability efforts. Without an under
+ standing…\n\nAgenda: https://burbank.granicus.com/AgendaViewer.php?view
+ _id=2&event_id=6678\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:104 150 N. Third St.\, Burbank\, California 91502
+URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&event_id=6678
 END:VEVENT
 END:VCALENDAR

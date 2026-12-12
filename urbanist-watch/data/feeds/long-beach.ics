@@ -24,24 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:longbeach-7022@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
-DTSTART;TZID=America/Los_Angeles:20261111T100000
-DTEND;TZID=America/Los_Angeles:20261111T120000
-SUMMARY:City of Long Beach: Advisory Commission on Aging - Special Meeting
-DESCRIPTION:Topics: Transit & bus lanes\n\n• 5. 26-56709 Recommendation 
- to review\, discuss\, and if appropriate\, approve the transmittal of a l
- etter from the Fares for Seniors on LB Transit Ad Hoc Committee to City C
- ouncil outlining free Long Beach transit fare for all ages over 50. Sugge
- sted Action: Approve recommendation. Page 1 of 2\n\nAgenda: https://longb
- each.primegov.com/Portal/Meeting?meetingTemplateId=37612\nMore: https://p
- eoplesvisionzero.org/urbanist-watch
-LOCATION:2800 N. Studebaker Road
-URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37612
-END:VEVENT
-BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -56,7 +40,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -75,7 +59,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -99,7 +83,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7055@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261210T160000
 DTEND;TZID=America/Los_Angeles:20261210T180000
 SUMMARY:City of Long Beach: Climate Resilient and Sustainable City Commiss

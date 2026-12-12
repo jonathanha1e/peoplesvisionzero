@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201886_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Greater Wilshire NC: Patricia Carroll General Board Meeting Agenda
@@ -86,9 +86,27 @@ URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201886_1209202
  6.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-hireensncgwilshire1024201983_12142026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261214T160000
+DTEND;TZID=America/Los_Angeles:20261214T180000
+SUMMARY:Greater Wilshire NC: Area 12 - Western-Wilton: MJ Anderson Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83810355856 · Call in
+  (669) 900-6833\n\nTopics: Transit & bus lanes\n\n• C. Possible Motion 
+ to recommend the approval of up to $300 for bus bench/bus stop advertisin
+ g expenses including design and printing.\n\nAgenda: http://ens.lacity.or
+ g/ensnc/gwilshire/ensncgwilshire1024201983_12142026.pdf\nMore: https://pe
+ oplesvisionzero.org/urbanist-watch
+LOCATION:325 N. Larchmont Blvd.\, #196\, Los Angeles\, CA 90004 / https://
+ us02web.zoom.us/j/83810355856
+URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201983_1214202
+ 6.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201956_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261215T173000
 DTEND;TZID=America/Los_Angeles:20261215T193000
 SUMMARY:Greater Wilshire NC: Area 12 - Western-Wilton: MJ Anderson Meeting

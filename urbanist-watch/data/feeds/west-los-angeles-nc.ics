@@ -23,4 +23,42 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ensncwestlosangeles847202015_12162026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261216T190000
+DTEND;TZID=America/Los_Angeles:20261216T210000
+SUMMARY:West Los Angeles NC: BOARD OF DIRECTORS MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/87441918273 · Meeting
+  ID 874 4191 8273 · Call in (669) 900-6833\n\nTopics: Bike lanes & cycli
+ ng\, Housing & transit-oriented development\, Parking\, Street safety & r
+ edesign\n\n• …Vote: Motion passed (JH\,DS): 6-1-0. Key Points of Disc
+ ussion: 18.1.1.1. Need for more housing\, especially affordable housing. 
+ 18.1.1.2. Good varied materials.\n\n• …effect). 18.1.3. Project info:
+  Demolition of 1-story commercial building of 3\,300 sf. New construction
+  of mixed-use with 1\,058 sf of commercial and 36 units (6 affordable-4 v
+ ery low\, 2 moderate income) with 29\,073 sf building area. Zone C2-1VL. 
+ Lot size 8\,133 sf. Height 78 ft\, 7 stories. FAR 3.58. Open space 3\,634
+  sf (…\n\n• …l R2 parcels in Sawtelle with severely substandard and
+  non-conforming development standards have received ministerial approval\
+ , 18.2.5. The City is not receiving state credit towards the RHNA mandate
+  of the 6th Housing Element under the CHIP Ordinance and so does not requ
+ ire HCD review\, 18.2.6. Several other marginaliz…\n\n• …Board of P
+ ublic Works to immediately comply with LAMC § 85.12 by agendizing and he
+ aring all timely filed Measure HLA appeals\, and cease allowing LADOT to 
+ act as a gatekeeper over appeals filed against its own departmental deter
+ minations.” 20.2 “The WLASNC a member of the Westside Regional Allian
+ ce of Councils (WRAC)\,…\n\n• …ppeal process codified under LAMC §
+  85.12 was enacted specifically to facilitate the prompt resolution of Me
+ asure HLA disputes before civil litigation is filed\; WHEREAS\, the Board
+  of Public Works (BPW) has improperly delegated authority to the Los Ange
+ les Department of Transportation (LADOT) to unilaterally screen\, den…\
+ n\nAgenda: http://ens.lacity.org/ensnc/westlosangeles/ensncwestlosangeles
+ 847202015_12162026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watc
+ h
+LOCATION:https://us02web.zoom.us/j/87441918273
+URL:http://ens.lacity.org/ensnc/westlosangeles/ensncwestlosangeles84720201
+ 5_12162026.pdf
+END:VEVENT
 END:VCALENDAR

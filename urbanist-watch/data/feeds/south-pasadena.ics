@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:southpasadena-event_id392@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261210T212600
 DTEND;TZID=America/Los_Angeles:20261210T232600
 SUMMARY:South Pasadena: Regular City Council Meeting
@@ -54,5 +54,24 @@ LOCATION:1424 Mission Street\, South Pasadena\, CA 91030 / https://us06web
  .zoom.us/j/82599992830
 URL:https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id
  =392
+END:VEVENT
+BEGIN:VEVENT
+UID:southpasadena-event_id401@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261211T153100
+DTEND;TZID=America/Los_Angeles:20261211T173100
+SUMMARY:South Pasadena: City Council and the Public Works Infrastructure C
+ ommission
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/82599992830 · Meeting
+  ID 825 9999 2830 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• 1. DISCUSSION AND FEEDBACK REGARDING HUNTINGTON DRIVE CORRI
+ DOR IMPROVEMENTS\, WITH A BRIEF FREMONT AVENUE STATUS UPDATE Recommendati
+ on It is recommended that the City Council:\n\nAgenda: https://southpasad
+ ena.granicus.com/AgendaViewer.php?view_id=1&event_id=401\nMore: https://p
+ eoplesvisionzero.org/urbanist-watch
+LOCATION:1424 Mission Street\, South Pasadena\, CA 91030 / https://us06web
+ .zoom.us/j/82599992830
+URL:https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id
+ =401
 END:VEVENT
 END:VCALENDAR

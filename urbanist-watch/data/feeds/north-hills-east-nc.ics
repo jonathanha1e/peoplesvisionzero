@@ -23,4 +23,43 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-sncn_hills_east_nc3325201997_12142026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261214T181500
+DTEND;TZID=America/Los_Angeles:20261214T201500
+SUMMARY:North Hills East NC: Special Joint Meeting of the Executive Commit
+ tee and General Board Agenda
+DESCRIPTION:Topics: Parking\n\n• …the designated school parking lot du
+ ring approved meeting times. Vehicles should be parked only in marked par
+ king spaces Fire lanes\, gates\, driveways\, and emergency access areas m
+ ust remain clear at all times. Overnight parking is not permitted. Respec
+ tful Use of Campus Valor Academy Elementary School is first and fore…\n
+ \nAgenda: http://ens.lacity.org/ensnc/n_hills_east_nc/ensncn_hills_east_n
+ c3325201997_12142026.pdf\nMore: https://peoplesvisionzero.org/urbanist-wa
+ tch
+LOCATION:15526 Plummer Street North Hills\, CA 91343
+URL:http://ens.lacity.org/ensnc/n_hills_east_nc/ensncn_hills_east_nc332520
+ 1997_12142026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-sncn_hills_east_nc3325201998_12142026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261214T183000
+DTEND;TZID=America/Los_Angeles:20261214T203000
+SUMMARY:North Hills East NC: Board regular meeting agenda
+DESCRIPTION:Topics: Parking\n\n• …the designated school parking lot du
+ ring approved meeting times. Vehicles should be parked only in marked par
+ king spaces Fire lanes\, gates\, driveways\, and emergency access areas m
+ ust remain clear at all times. Overnight parking is not permitted. Respec
+ tful Use of Campus Valor Academy Elementary School is first and fore…\n
+ \nAgenda: http://ens.lacity.org/ensnc/n_hills_east_nc/ensncn_hills_east_n
+ c3325201998_12142026.pdf\nMore: https://peoplesvisionzero.org/urbanist-wa
+ tch
+LOCATION:15526 Plummer Street North Hills\, CA 91343
+URL:http://ens.lacity.org/ensnc/n_hills_east_nc/ensncn_hills_east_nc332520
+ 1998_12142026.pdf
+END:VEVENT
 END:VCALENDAR

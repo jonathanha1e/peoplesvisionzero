@@ -23,4 +23,29 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-grapagendarapagenda311202008_12172026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261217T093000
+DTEND;TZID=America/Los_Angeles:20261217T113000
+SUMMARY:Chatsworth NC: MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82336582704 · Meeting
+  ID 823 3658 2704 · Call in (669) 900-6833\n\nTopics: Bike lanes & cycli
+ ng\, Street safety & redesign\n\n• …erior Partitions\, Plumbing\, and
+  Electrical Conveyances]\, Section 15301(c) [Existing Highways and Street
+ s\, Sidewalks\, Gutters\, Bicycle and Pedestrian Trails\, and Similar Fac
+ ilities]\, Section 15302 [Replacement or Reconstruction of Existing Struc
+ tures and Facilities where the New Structure will be Located on the Same 
+ 2\n\n• …Environmental Quality Act (CEQA) Pursuant to Article 19\, Sec
+ tion 15301(c) [Existing Highways and Streets\, Sidewalks\, Gutters\, Bicy
+ cle and Pedestrian Trails\, and Similar Facilities]\, Section 15302 [Repl
+ acement or Reconstruction of Existing Structures and Facilities where the
+  New Structure will be Located on the Same Sit…\n\nAgenda: http://ens.l
+ acity.org/rap/agenda/rapagenda311202008_12172026.pdf\nMore: https://peopl
+ esvisionzero.org/urbanist-watch
+LOCATION:10500 Mason Avenue Chatsworth\, CA 91311 / https://us02web.zoom.u
+ s/j/82336582704
+URL:http://ens.lacity.org/rap/agenda/rapagenda311202008_12172026.pdf
+END:VEVENT
 END:VCALENDAR

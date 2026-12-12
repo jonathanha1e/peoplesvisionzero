@@ -23,4 +23,22 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-censnclathirtytwonc800201988_12162026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261216T180000
+DTEND;TZID=America/Los_Angeles:20261216T200000
+SUMMARY:LA-32 NC: Executive Committee Meeting
+DESCRIPTION:Topics: Transit & bus lanes\n\n• 9. Discussion and possible 
+ motion for approval and transmission of a completed request for services\
+ , or similar document\, requesting from appropriate agencies the installa
+ tion and maintenance of trash bins at every bus stop in El Sereno\, start
+ ing with six bus stops along Huntington Drive.\n\nAgenda: http://ens.laci
+ ty.org/ensnc/lathirtytwonc/ensnclathirtytwonc800201988_12162026.pdf\nMore
+ : https://peoplesvisionzero.org/urbanist-watch
+LOCATION:5226 Huntington Dr.
+URL:http://ens.lacity.org/ensnc/lathirtytwonc/ensnclathirtytwonc800201988_
+ 12162026.pdf
+END:VEVENT
 END:VCALENDAR

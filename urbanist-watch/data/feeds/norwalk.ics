@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:norwalk-1327@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261117T170000
 DTEND;TZID=America/Los_Angeles:20261117T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -46,7 +46,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -65,7 +65,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1329@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Norwalk: Special Planning Commission Meeting
@@ -92,5 +92,31 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …opted
  onzero.org/urbanist-watch
 LOCATION:11600 Alondra Boulevard
 URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7901
+END:VEVENT
+BEGIN:VEVENT
+UID:norwalk-1337@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261215T170000
+DTEND;TZID=America/Los_Angeles:20261215T190000
+SUMMARY:Norwalk: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/84988537476\n\nTopics:
+  Bike lanes & cycling\, Housing & transit-oriented development\, Parking\
+ n\n• …RD IN MEASURE A-FUNDED PRODUCTION\, PRESERVATION\, AND OWNERSHI
+ P FLEXIBLE FUNDS FROM THE LOS ANGELES COUNTY AFFORDABLE HOUSING SOLUTIONS
+  AGENCY ADMINISTERED THROUGH THE GATEWAY CITIES COUNCIL OF GOVERNMENTS FO
+ R RESIDENTIAL REHABILITATION PROGRAM Staff recommend City Council:\n\n•
+  ORDINANCE NO. 26-1772 - SPECIFIC PLAN AMENDMENT NO. 2026-01 AMENDING THE
+  NORWALK TRANSIT VILLAGE SPECIFIC PLAN (SPECIFIC PLAN AREA NO. 17) TO MOD
+ IFY DEVELOPMENT STANDARDS\, FRONTAGE STANDARDS\, BICYCLE PARKING REQUIREM
+ ENTS\, AND PERMITTED USES WITHIN PLANNING AREAS 1 AND 7\n\n• …IT VILL
+ AGE SPECIFIC PLAN (SPECIFIC PLAN AREA NO. 17) TO MODIFY DEVELOPMENT STAND
+ ARDS\, FRONTAGE STANDARDS\, BICYCLE PARKING REQUIREMENTS\, AND PERMITTED 
+ USES WITHIN PLANNING AREAS 1 AND 7. Staff Report Background Doc Attachmen
+ t 1 - Ordinance No. 26-1772 with Exhibit A View Item Details 13. CONFIRM 
+ EMERGENCY WATER DISTRIBU…\n\nAgenda: https://norwalk.primegov.com/Porta
+ l/Meeting?meetingTemplateId=7960\nMore: https://peoplesvisionzero.org/urb
+ anist-watch
+LOCATION:https://us06web.zoom.us/j/84988537476
+URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7960
 END:VEVENT
 END:VCALENDAR

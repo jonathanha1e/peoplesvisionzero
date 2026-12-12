@@ -23,4 +23,36 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:paramount-202@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261215T180000
+DTEND;TZID=America/Los_Angeles:20261215T200000
+SUMMARY:Paramount: City Council Meeting
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/89366891403%20\\o%20ht
+ tps://us06web.zoom.us/j/89366891403 · Meeting ID 893 6689 1403 · Call i
+ n (669) 444-9171\n\nTopics: Bike lanes & cycling\, Transit & bus lanes\n\
+ n• INSTALLATION OF SIX (6) NEW BUS SHELTERS (CITY PROJECT NO. 9672) –
+  APPROVAL OF PLANS AND SPECIFICATIONS\, AWARD OF CONTRACT\, AND FINDING T
+ HE PROJECT EXEMPT FROM THE CALIFORNIA ENVIRONMENTAL QUALITY ACT PURSUANT 
+ TO THE CLASS 1 CATEGORICAL EXEMPTION\n\n• …eria\; 2) Find the project
+  exempt from CEQA\; and 3) Award the contract for the installation of six
+  (6) new bus shelters to West Valley Investment Group\, Tarzana\, CA\, in
+  the amount of $893\,000\, and authorize the Mayor\, or her designee\, to
+  execute the agreement. Agenda Report Bid Opening Results - 9672 Agreemen
+ t (West Val…\n\n• AMENDMENT NO. 4 TO THE AGREEMENT WITH PSOMAS FOR PR
+ OFESSIONAL ENVIRONMENTAL AND ENGINEERING DESIGN SERVICES FOR THE WEST SAN
+ TA ANA BRANCH BIKEWAY (WSAB) TRAIL – PHASE II PROJECT (CITY PROJECT NO.
+  9932)\n\n• …h PSOMAS in the amount of $37\,540\, for professional en
+ vironmental and engineering design services for the West Santa Ana Branch
+  Bikeway Trail - Phase II project (City Project No. 9932) and authorize t
+ he Mayor\, or her designee\, to execute the amendment. Agenda Report Amen
+ dment No. 4 (Psomas) Combine item's attachments i…\n\nAgenda: https://p
+ aramountcity.primegov.com/Portal/Meeting?meetingTemplateId=973\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:16400 Colorado Avenue Paramount\, CA 90723 / https://us06web.zoom
+ .us/j/89366891403%20\\o%20https://us06web.zoom.us/j/89366891403
+URL:https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=97
+ 3
+END:VEVENT
 END:VCALENDAR

@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201800_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261207T100000
 DTEND;TZID=America/Los_Angeles:20261207T120000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-httpslmslacitygovmeetings20261208council@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261208T100000
 DTEND;TZID=America/Los_Angeles:20261208T120000
 SUMMARY:City of Los Angeles: City Council
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lmslacitygovmeetings20261208publicworks2@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261208T130000
 DTEND;TZID=America/Los_Angeles:20261208T150000
 SUMMARY:City of Los Angeles: Public Works Committee
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ings20261208planningandlandusemanagement@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:City of Los Angeles: Planning and Land Use Management Committee
@@ -145,7 +145,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201839_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261209T100000
 DTEND;TZID=America/Los_Angeles:20261209T120000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-httpslmslacitygovmeetings20261209council@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261209T100000
 DTEND;TZID=America/Los_Angeles:20261209T120000
 SUMMARY:City of Los Angeles: City Council
@@ -220,7 +220,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ttpslmslacitygovmeetings20261209council2@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261209T104500
 DTEND;TZID=America/Los_Angeles:20261209T124500
 SUMMARY:City of Los Angeles: City Council
@@ -243,7 +243,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-pw_cfacbpwbpw_cfac3530201913_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261209T140000
 DTEND;TZID=America/Los_Angeles:20261209T160000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplneastlaagenda288201822_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261209T163000
 DTEND;TZID=America/Los_Angeles:20261209T183000
 SUMMARY:City of Los Angeles: East Los Angeles Area Planning Commission
@@ -281,7 +281,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ndaplncityplnagenda285201776_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:City of Los Angeles: City Planning Commission
@@ -333,7 +333,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-endaplnsouthvagenda300201785_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261210T163000
 DTEND;TZID=America/Los_Angeles:20261210T183000
 SUMMARY:City of Los Angeles: South Valley Area Planning Commission
@@ -354,7 +354,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-httpslmslacitygovmeetings20261211council@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261211T100000
 DTEND;TZID=America/Los_Angeles:20261211T120000
 SUMMARY:City of Los Angeles: City Council
@@ -388,7 +388,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-bpwagendasbpwagendas86201952_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261211T063818Z
+DTSTAMP:20261212T063900Z
 DTSTART;TZID=America/Los_Angeles:20261214T100000
 DTEND;TZID=America/Los_Angeles:20261214T120000
 SUMMARY:City of Los Angeles: Board of Public Works Commissioners
@@ -404,5 +404,69 @@ DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1616371032 · Call in
 LOCATION:200 North Spring Street Los Angeles\, California 90012 / https://
  www.zoomgov.com/j/1616371032
 URL:http://ens.lacity.org/bpw/agendas/bpwagendas86201952_12142026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-httpslmslacitygovmeetings20261215council@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261215T100000
+DTEND;TZID=America/Los_Angeles:20261215T120000
+SUMMARY:City of Los Angeles: City Council
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\, Street safety & redesign\, Transit & bus lanes\n\n•
+  …OTO-MARTINEZ) relative to reverting funds to the General City Purpose
+ s Fund as part of the Melrose Avenue Pedestrian Improvements Project (Cou
+ ncil file No. 22-1066). Recommendations for Council action\, SUBJECT TO T
+ HE APPROVAL OF THE MAYOR:\n\n• …) for tree maintenance and climate su
+ stainability efforts on Melrose Avenue as part of the Melrose Avenue Pede
+ strian Improvements project\, coordinated by the Office of Community Beau
+ tification.\n\n• …District 10. Item 23 · CF 14-1411-S5 Citywide MOTI
+ ON (JURADO - LEE) relative to funding the Plaza del Sol Crosswalk Project
+  in Council District Fourteen (CD 14). Recommendations for Council action
+ \, SUBJECT TO THE APPROVAL OF THE MAYOR:\n\n• 1. APPROVE the transfer/a
+ ppropriation of $980\,000 from Department No. 14\, Fund No. 552\, Account
+  No. 14174C\, to the Board of Public Works\, Office of Community Beautifi
+ cation\, Department No. 74\, Fund No. 100\, Account No. 3040\, for the "P
+ laza del Sol Crosswalk" project in Council District 14 (C.F. 14-1411-S5)\
+ ;\n\n• …ertake community outreach and interagency coordination to dev
+ elop a comprehensive refresh of the Broadway Streetscape Plan\, including
+  updated design plans that include the necessary technical reviews by the
+  Los Angeles Department of Water and Power\, the Los Angeles Department o
+ f Transportation (LADOT)\, and the Los Ange…\n\n• 2. INSTRUCT LADOT\,
+  in collaboration with Metro\, to report with an analysis of bus operatio
+ ns on Broadway and Hill Street\, with recommendations to improve bus spee
+ d and reliability\, including the feasibility of implementing bus lanes a
+ nd/or an exclusive transit street on Broadway.\n\n• 3. INSTRUCT LADOT a
+ nd BOE to report with the staffing and resources required to implement an
+  updated Broadway Streetscape Master Plan Dress Rehearsal prior to the 20
+ 28 Olympic and Paralympic Games.\n\n• 4. AUTHORIZE BOE to close out the
+  Active Transportation Program (ATP) Cycle 2 grant agreement with the Cal
+ ifornia Department of Transportation (Caltrans) for the ATP 2 - Broadway 
+ Historic Theater District Pedestrian Improvements 4th-6th Street project 
+ (Federal Project No. ATPL-5006(855)) due to lack of constructability…\n
+ \nAgenda: https://lms.lacity.gov/meetings/2026-12-15-council\nMore: https
+ ://peoplesvisionzero.org/urbanist-watch
+LOCATION:John Ferraro Council Chamber\, City Hall\, 200 N. Spring St.\, Lo
+ s Angeles
+URL:https://lms.lacity.gov/meetings/2026-12-15-council
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-bpwagendasbpwagendas86201985_12162026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261216T100000
+DTEND;TZID=America/Los_Angeles:20261216T120000
+SUMMARY:City of Los Angeles: Board of Public Works Commissioners
+DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1616371032 · Call in 
+ (669) 254-5252\n\nTopics: Street safety & redesign\n\n• (1) BPW­2026­
+ 0664 Bids – 10:00 a.m. Bids will be received at 10:00 a.m. for the foll
+ owing Public Works project: Vision Zero Phase 2H\, Backlog Reduction Phas
+ e 3 & Reap 2.0 Traffic Signal Improvements W.O.: E1909558 Estimate: $17\,
+ 888\,859 CD 1\, 2\, 4\, 5\, 6\, 8\, 9\, 12\, 13 BUREAU OF STREET SERVICES
+ \n\nAgenda: http://ens.lacity.org/bpw/agendas/bpwagendas86201985_12162026
+ .pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:200 North Spring Street Los Angeles\, California 90012 / https://
+ www.zoomgov.com/j/1616371032
+URL:http://ens.lacity.org/bpw/agendas/bpwagendas86201985_12162026.pdf
 END:VEVENT
 END:VCALENDAR

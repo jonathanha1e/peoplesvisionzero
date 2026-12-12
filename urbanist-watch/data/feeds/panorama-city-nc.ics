@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-yensncpanoramacity3139202004_12142026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261212T063900Z
+DTSTART;TZID=America/Los_Angeles:20261214T190000
+DTEND;TZID=America/Los_Angeles:20261214T210000
+SUMMARY:Panorama City NC: LAND USE COMMITTEE MEETING
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\, Transit & bus lanes\n\n• …rrent efforts of the Lo
+ s Angeles City Council to adopt planning ordinances to implement the prov
+ isions of SB 79. SB 70 is state legislation that effectively permits the 
+ destruction of single-family homes West and East of Van Nuys Boulevard\, 
+ from approximately Kester Avenue on the West to Hazeltine Avenue on the E
+ ast. I…\n\n• …ent long-term planning the gradual downgrading of cit
+ y streets for automobile traffic in favor of bus and bike lanes. The webs
+ ite: http://mobilityactionplanla.org/ 0:00 10. Adjournment Notice to Paid
+  Representatives: If you are compensated to monitor\, attend\, or speak a
+ t this meeting\, City law may require you to regist…\n\nAgenda: http://
+ ens.lacity.org/ensnc/panoramacity/ensncpanoramacity3139202004_12142026.pd
+ f\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:8600 Van Nuys Boulevard\, Panorama City\, CA 91402
+URL:http://ens.lacity.org/ensnc/panoramacity/ensncpanoramacity3139202004_1
+ 2142026.pdf
+END:VEVENT
 END:VCALENDAR
