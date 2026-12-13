@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:hiddenhills-event_id264@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261211T174400
 DTEND;TZID=America/Los_Angeles:20261211T194400
 SUMMARY:Hidden Hills: Regular City Council Meeting

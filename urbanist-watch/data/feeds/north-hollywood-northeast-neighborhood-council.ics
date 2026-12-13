@@ -24,4 +24,25 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-nsncnrthhollywoodne815202036_12162026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261213T051602Z
+DTSTART;TZID=America/Los_Angeles:20261216T183000
+DTEND;TZID=America/Los_Angeles:20261216T203000
+SUMMARY:North Hollywood Northeast Neighborhood Council: COUNCILMEMBERS Cou
+ ncil Meetings every third
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85107326225 · Meeting
+  ID 851 0732 6225 · Call in (669) 900-6833\n\nTopics: Parking\n\n• …
+ s and neighbors\, and parking and traffic. Potential mitigation Futrell m
+ easures include implementation of permit parking\, and painted street par
+ king guidelines (Tabled from October 21\, 2026 Board Meeting). 12 Discuss
+  and possible Action: Approve a Community Impact Statement (CIS) in Pres.
+  support of Council Files 25-02…\n\nAgenda: http://ens.lacity.org/ensnc
+ /nrthhollywoodne/ensncnrthhollywoodne815202036_12162026.pdf\nMore: https:
+ //peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/85107326225
+URL:http://ens.lacity.org/ensnc/nrthhollywoodne/ensncnrthhollywoodne815202
+ 036_12162026.pdf
+END:VEVENT
 END:VCALENDAR

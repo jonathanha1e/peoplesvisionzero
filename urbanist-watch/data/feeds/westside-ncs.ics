@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ensncwestchesternc2415201937_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Westchester/Playa del Rey NC: Board Meeting Agenda
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -73,7 +73,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -103,7 +103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -117,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
@@ -138,7 +138,7 @@ URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1468059@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Palms NC: Transportation & Infrastructure Committee Meeting Agenda
@@ -157,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201969_12112026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261211T180000
 DTEND;TZID=America/Los_Angeles:20261211T200000
 SUMMARY:Venice NC: LUPC SPECIAL MEETING - AGENDA
@@ -180,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201965_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T190000
 SUMMARY:Bel Air-Beverly Crest NC: AGENDA
@@ -203,9 +203,55 @@ URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201965_12142026.
  pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-cveniceensncvenice3141202029_12152026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261213T051602Z
+DTSTART;TZID=America/Los_Angeles:20261215T183000
+DTEND;TZID=America/Los_Angeles:20261215T203000
+SUMMARY:Venice NC: REGULAR BOARD MEETING
+DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
+ lopment\, Parking\, Parklets\, outdoor dining & public space\, Street saf
+ ety & redesign\n\n• …n Grand Canal & Sanborn Ave) DIR-2026-2703-CDP\,
+  ENV-2026-2704-EAF\, ADM-2026-2705-CZW Project Description: Al Fresco Din
+ ing at existing parking lot & construction of new coverings for portions 
+ of the patios. LUPC Vote: 8-0-0 (1 absent) See LUPC Staff Report in suppo
+ rting documents Motion 160-26-VNC The Venice Neighborho…\n\n• 3. A mi
+ nimum of four (4) native trees with irrigation shall be planted within th
+ e Baja Cantina Al Fresco dining area and shall be maintained and replaced
+  as necessary for the duration of the Al Fresco authorization.\n\n• …
+ shall be planted\, and a standard curb shall be installed to restore the 
+ maximum feasible number of legal on-street parking spaces\, subject to ap
+ proval by the City departments.\n\n• 5. Al Fresco dining operations sha
+ ll cease no later than 10:30 p.m. Sunday through Thursday and 11:00 p.m. 
+ Friday and Saturday\, consistent with the City’s current Al Fresco oper
+ ating hour restrictions applicable to this location.\n\n• …mples incl
+ ude employee transit or mobility stipends\, customer incentives for non-a
+ utomobile trips\, secure bicycle parking\, and transportation information
+  provided through restaurant websites and reservation systems. Each opera
+ tor shall provide transportation orientation for employees. Selected miti
+ gation strategies and…\n\n• 8. All current and subsequent restaurant 
+ operators shall remain subject to any future City- established Al Fresco 
+ Dining fee or coastal access mitigation fee program applicable to the pro
+ ject\, and the issuance of a permanent Al Fresco authorization shall not 
+ establish any exemption or grandfathered status with respect…\n\n• 
+ …al shall apply to current and subsequent property owners and restauran
+ t operators for the duration of the Al Fresco authorization\, with compli
+ ance subject to City monitoring and enforcement. The VNC further recommen
+ ds that the City shall undertake an analysis of the cumulative effects of
+  Al Fresco dining development on…\n\n• 1. PARKING\, INFRASTRUCTURE AN
+ D TRANSPORTATION COMMITTEE a. Palms Boulevard Bikeway Survey PTIC Vote: 4
+ -0-0-2 See supporting document Motion 162-26-VNC The Venice Neighborhood 
+ Council approves a bikeway safety enhancement survey along Palms Boulevar
+ d\, from Abbott Kinney Boulevard to Walgrove Avenue\, a Minor Bike Route 
+ i…\n\nAgenda: http://ens.lacity.org/ensnc/venice/ensncvenice3141202029_
+ 12152026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:1010 Abbot Kinney Blvd\, Venice\, CA 90291
+URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141202029_12152026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-ensncwestlosangeles847202015_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:West Los Angeles NC: BOARD OF DIRECTORS MEETING AGENDA
@@ -239,5 +285,23 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/87441918273 · Meeting
 LOCATION:https://us02web.zoom.us/j/87441918273
 URL:http://ens.lacity.org/ensnc/westlosangeles/ensncwestlosangeles84720201
  5_12162026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-airbcensncbelairbc1020202028_12162026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261213T051602Z
+DTSTART;TZID=America/Los_Angeles:20261216T190000
+DTEND;TZID=America/Los_Angeles:20261216T210000
+SUMMARY:Bel Air-Beverly Crest NC: Monthly Board Meeting Agenda
+DESCRIPTION:Topics: Parking\n\n• …63 sq. ft. lot in the RE15-1 Zone\, 
+ and a Class 1 Conditional Use under LAMC 12.24 X.28 to reduce required of
+ f-street parking. On December 8\, 2026\, the Planning & Land Use Committe
+ e voted 6–0 not to support the project. Motion (from the Planning & Lan
+ d Use Committee): The Bel Air–Beverly Crest Neighborhood Council does
+ …\n\nAgenda: http://ens.lacity.org/ensnc/belairbc/ensncbelairbc10202020
+ 28_12162026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:12601 Mulholland Drive\, Los Angeles\, CA 90210
+URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020202028_12162026.
+ pdf
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:southpasadena-event_id392@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261210T212600
 DTEND;TZID=America/Los_Angeles:20261210T232600
 SUMMARY:South Pasadena: Regular City Council Meeting
@@ -57,7 +57,7 @@ URL:https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id
 END:VEVENT
 BEGIN:VEVENT
 UID:southpasadena-event_id401@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261211T153100
 DTEND;TZID=America/Los_Angeles:20261211T173100
 SUMMARY:South Pasadena: City Council and the Public Works Infrastructure C

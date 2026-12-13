@@ -24,24 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:beverlyhills-484@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
-DTSTART;TZID=America/Los_Angeles:20261112T090000
-DTEND;TZID=America/Los_Angeles:20261112T110000
-SUMMARY:Beverly Hills: Small Business Assistance Task Force Committee
-DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
- 91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Street saf
- ety & redesign\n\n• 7) Information Sharing & Discussion a. Small Busine
- ss Owners Updates b. Sharing Ideas on Enhancing the Business Climate and 
- Streetscape 8) Upcoming City and Civic Events\n\nAgenda: https://beverlyh
- ills.org/AgendaCenter/ViewFile/Agenda/_11122026-484\nMore: https://people
- svisionzero.org/urbanist-watch
-LOCATION:455 N. Rexford Drive / https://zoom.us/j/5161912424
-URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484
-END:VEVENT
-BEGIN:VEVENT
 UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261118T160000
 DTEND;TZID=America/Los_Angeles:20261118T180000
 SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
@@ -93,7 +77,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee

@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -76,7 +76,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201965_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T190000
 SUMMARY:Bel Air-Beverly Crest NC: AGENDA
@@ -96,6 +96,24 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84621676036 · Meeting
  sionzero.org/urbanist-watch
 LOCATION:https://us02web.zoom.us/j/84621676036
 URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201965_12142026.
+ pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-airbcensncbelairbc1020202028_12162026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261213T051602Z
+DTSTART;TZID=America/Los_Angeles:20261216T190000
+DTEND;TZID=America/Los_Angeles:20261216T210000
+SUMMARY:Bel Air-Beverly Crest NC: Monthly Board Meeting Agenda
+DESCRIPTION:Topics: Parking\n\n• …63 sq. ft. lot in the RE15-1 Zone\, 
+ and a Class 1 Conditional Use under LAMC 12.24 X.28 to reduce required of
+ f-street parking. On December 8\, 2026\, the Planning & Land Use Committe
+ e voted 6–0 not to support the project. Motion (from the Planning & Lan
+ d Use Committee): The Bel Air–Beverly Crest Neighborhood Council does
+ …\n\nAgenda: http://ens.lacity.org/ensnc/belairbc/ensncbelairbc10202020
+ 28_12162026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:12601 Mulholland Drive\, Los Angeles\, CA 90210
+URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020202028_12162026.
  pdf
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:inglewood-4671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261117T130000
 DTEND;TZID=America/Los_Angeles:20261117T150000
 SUMMARY:Inglewood: 11-17-2026 CITY COUNCIL
@@ -45,7 +45,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261124T140000
 DTEND;TZID=America/Los_Angeles:20261124T160000
 SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL
@@ -76,7 +76,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4686@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Inglewood: 12-8-2026 CITY COUNCIL
@@ -91,5 +91,28 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/84834759584 · Meeting ID 848
 LOCATION:https://zoom.us/j/84834759584
 URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12082026
  -4686
+END:VEVENT
+BEGIN:VEVENT
+UID:inglewood-4689@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261213T051602Z
+DTSTART;TZID=America/Los_Angeles:20261215T130000
+DTEND;TZID=America/Los_Angeles:20261215T150000
+SUMMARY:Inglewood: 12-15-2026 CITY COUNCIL
+DESCRIPTION:Join on Zoom: https://zoom.us/j/84834759584 · Meeting ID 848 
+ 3475 9584 · Passcode 90301 · Call in (669) 444-9171\n\nTopics: Parking\
+ n\n• …a Lease Agreement (Agreement) between the City of Inglewood and
+  City National Bank for the lease of eight parking spaces located within 
+ the Civic Center Garage at 1 W. Manchester Boulevard for an initial three
+ -year term (with two optional one-year extensions) at a cost of $225 per 
+ space per month. Recommendation:\n\n• …ment compensation from $7\,646
+ \,682 to $8\,492\,362 to add nine full-time positions dedicated to the Ci
+ tywide Permit Parking Program\, enhancing residential neighborhood parkin
+ g enforcement across all shifts on both event and non-event days. Recomme
+ ndation: 1. Approve Amendment No. 4 to Agreement No. 14-142\;\n\nAgenda: 
+ https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12152026-46
+ 89\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://zoom.us/j/84834759584
+URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12152026
+ -4689
 END:VEVENT
 END:VCALENDAR

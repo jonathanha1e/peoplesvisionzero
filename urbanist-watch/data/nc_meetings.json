@@ -3502,6 +3502,25 @@
   "items": []
  },
  {
+  "id": "nc-rkensnchighlandpark801202027_12142026pdf",
+  "agency": "Historic Highland Park NC",
+  "body": "Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-14T17:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us06web.zoom.us/j/89093586333",
+   "service": "Zoom",
+   "meeting_id": "890 9358 6333",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202027_12142026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202027_12142026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-roensnccensanperdro851201938_12142026pdf",
   "agency": "Central San Pedro NC",
   "body": "Outreach Committee Meeting",
@@ -3839,6 +3858,20 @@
   },
   "url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202011_12142026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202011_12142026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-yensncpanoramacity3139202035_12142026pdf",
+  "agency": "Panorama City NC",
+  "body": "Panorama City Neighborhood Council Elections Committee Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-14T19:30:00",
+  "location": "8610 Van Nuys Boulevard, Panorama City, CA 91402",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/panoramacity/ensncpanoramacity3139202035_12142026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/panoramacity/ensncpanoramacity3139202035_12142026.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -4206,6 +4239,46 @@
   "items": []
  },
  {
+  "id": "nc-nsncrampartvillage3140202026_12152026pdf",
+  "agency": "Rampart Village NC",
+  "body": "General Board Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-15T18:00:00",
+  "location": "155 N. Occidental Blvd., Los Angeles, CA 90026",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84399345554",
+   "service": "Zoom",
+   "passcode": "Needed",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/rampartvillage/ensncrampartvillage3140202026_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/rampartvillage/ensncrampartvillage3140202026_12152026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "safe routes to school"
+    ],
+    "snippet": "A. The Rampart Village Neighborhood Council is a Partner Organization of the Safe Routes To School Center City Schools Neighborhood Safety & Climate Resilience Project: Please find the project webpage and fact sheet linked here. Mark Fuentes told us CD 13 will be here advocating for the community, and that it is very p\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "active transportation"
+    ],
+    "snippet": "\u2026Community Impact Statements for Council Files 26-0600-S11, 13-1592-S1, and 26-1376 concerning the City's active transportation projects, including walking and biking safety, and the staffing and funding resources necessary for project implementation. IX. Administrative Matters:"
+   }
+  ]
+ },
+ {
   "id": "nc-pico_ncensncpico_nc781202002_12152026pdf",
   "agency": "P.I.C.O. NC",
   "body": "PICO NC Outreach Committee Meeting Agenda",
@@ -4250,6 +4323,243 @@
   ]
  },
  {
+  "id": "nc-nsncsouthcentralnc3370202025_12152026pdf",
+  "agency": "South Central NC",
+  "body": "SCNC General Board Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-15T18:30:00",
+  "location": "822 E 20th St",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83447334249",
+   "service": "Zoom",
+   "meeting_id": "834 4733 4249",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370202025_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370202025_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-cveniceensncvenice3141202029_12152026pdf",
+  "agency": "Venice NC",
+  "body": "REGULAR BOARD MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-15T18:30:00",
+  "location": "1010 Abbot Kinney Blvd, Venice, CA 90291",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202029_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202029_12152026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "al fresco"
+    ],
+    "snippet": "\u2026n Grand Canal & Sanborn Ave) DIR-2026-2703-CDP, ENV-2026-2704-EAF, ADM-2026-2705-CZW Project Description: Al Fresco Dining at existing parking lot & construction of new coverings for portions of the patios. LUPC Vote: 8-0-0 (1 absent) See LUPC Staff Report in supporting documents Motion 160-26-VNC The Venice Neighborho\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "al fresco"
+    ],
+    "snippet": "3. A minimum of four (4) native trees with irrigation shall be planted within the Baja Cantina Al Fresco dining area and shall be maintained and replaced as necessary for the duration of the Al Fresco authorization."
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "on-street parking"
+    ],
+    "snippet": "\u2026shall be planted, and a standard curb shall be installed to restore the maximum feasible number of legal on-street parking spaces, subject to approval by the City departments."
+   },
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "al fresco"
+    ],
+    "snippet": "5. Al Fresco dining operations shall cease no later than 10:30 p.m. Sunday through Thursday and 11:00 p.m. Friday and Saturday, consistent with the City\u2019s current Al Fresco operating hour restrictions applicable to this location."
+   },
+   {
+    "title": null,
+    "topics": [
+     "bike",
+     "publicspace"
+    ],
+    "terms": [
+     "al fresco",
+     "bicycle parking"
+    ],
+    "snippet": "\u2026mples include employee transit or mobility stipends, customer incentives for non-automobile trips, secure bicycle parking, and transportation information provided through restaurant websites and reservation systems. Each operator shall provide transportation orientation for employees. Selected mitigation strategies and\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "al fresco"
+    ],
+    "snippet": "8. All current and subsequent restaurant operators shall remain subject to any future City- established Al Fresco Dining fee or coastal access mitigation fee program applicable to the project, and the issuance of a permanent Al Fresco authorization shall not establish any exemption or grandfathered status with respect\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking",
+     "publicspace"
+    ],
+    "terms": [
+     "ab 2097",
+     "al fresco",
+     "parking requirements"
+    ],
+    "snippet": "\u2026al shall apply to current and subsequent property owners and restaurant operators for the duration of the Al Fresco authorization, with compliance subject to City monitoring and enforcement. The VNC further recommends that the City shall undertake an analysis of the cumulative effects of Al Fresco dining development on\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "bike"
+    ],
+    "terms": [
+     "bike route",
+     "bikeway"
+    ],
+    "snippet": "1. PARKING, INFRASTRUCTURE AND TRANSPORTATION COMMITTEE a. Palms Boulevard Bikeway Survey PTIC Vote: 4-0-0-2 See supporting document Motion 162-26-VNC The Venice Neighborhood Council approves a bikeway safety enhancement survey along Palms Boulevard, from Abbott Kinney Boulevard to Walgrove Avenue, a Minor Bike Route i\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "crosswalk",
+     "crosswalks",
+     "measure hla",
+     "mobility plan"
+    ],
+    "snippet": "b. Volunteer Crosswalk Repairs (CF 26-1557) PTIC Vote: 4-0-0-1 See supporting document Background: Over time, crosswalk markings deteriorate, sometimes to the point that their effectiveness is questionable. This is a concern especially near schools and transit stops. There have already been community-initiated crosswal\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing",
+     "safety"
+    ],
+    "terms": [
+     "pedestrian",
+     "sb 9"
+    ],
+    "snippet": "\u2026ision of existing lot into two lots & construction of 2-story SFDs on each new lot, using Urban Lot Split/SB 9. LUPC Vote: 7-0-1 (1 absent) See LUPC Staff Report in supporting documents Motion 172-26-VNC The Venice Neighborhood Council (VNC) supports approval of the Urban Lot Split/SB 9 project at 1026 Berkeley Drive a\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing",
+     "safety"
+    ],
+    "terms": [
+     "pedestrian",
+     "sb 9"
+    ],
+    "snippet": "Motion 174-26-VNC The Venice Neighborhood Council recommends that the Urban Lot Split/SB 9 procedures be modified to include disclosure of auto and pedestrian access for both new lots as well as whether easement(s) are required. g. 613 Rose Ave (between 6th Ave & Ruth Ave) DIR-2026-5375-CDP, ENV-2026-5376-EAF Project D\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "density bonus",
+     "mixed-use"
+    ],
+    "snippet": "\u2026-CDP-SPPC-MEL-HCA, EAR-2026-2031-DB-HCA, ENV-2026-2033-EAF Project Description: construction of a 4-story mixed-use structure with 30 dwelling units including 5 units reserved for low-income (LI) units, with 9,000 sf ground floor commercial. Note: EAR = expanded administrative review for Density Bonus entitlement. LUPC\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "residential units"
+    ],
+    "snippet": "1. As the residential units are for housing, the units may not be used for rentals of 30 days or less for the life of the project, and a change of use to hotel is prohibited for the life of the project."
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "pedestrian"
+    ],
+    "snippet": "5. In addition to the existing access to the residential levels from the parking, a clearly defined entrance for guests and residents from Sunset Ave shall be provided, to ensure a pedestrian- friendly environment."
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "apartment building"
+    ],
+    "snippet": "\u2026outhern edge of the site shall be increased to mitigate the impact of the project on the adjacent 18 unit apartment building, and a minimum 3 foot wide passage for deliveries shall be provided from the loading and unloading zone on Speedway to the rear of the commercial area."
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "pedestrian"
+    ],
+    "snippet": "9. The parking access ramp near the Sunset Ave/Speedway Alley intersection shall be modified such that it is fully contained within the parking area and does not impede deliveries, drop offs and pedestrian access."
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "parking lots"
+    ],
+    "snippet": "\u2026all City streets at all times. Furthermore, the VNC suggests that the study include identifying permanent parking lots in the City for the relocation of RVs and that the City continue to pursue long-term housing. C. PUBLIC HEALTH & SAFETY COMMITTEE (up to 15 minutes)"
+   }
+  ]
+ },
+ {
+  "id": "nc-hireensncgwilshire1024202031_12152026pdf",
+  "agency": "Greater Wilshire NC",
+  "body": "COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-15T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85936913008",
+   "service": "Zoom",
+   "meeting_id": "859 3691 3008",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024202031_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024202031_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-2187140",
   "agency": "Lake Balboa Neighborhood Council",
   "body": "7:00 PM \u2013 Meeting Starts",
@@ -4260,6 +4570,96 @@
   "online": null,
   "url": "https://lacity.gov/government/subscribe-agendas",
   "agenda_url": null,
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsncechoparkelysian791202024_12152026pdf",
+  "agency": "Echo Park",
+  "body": "Executive Committee SPECIAL MEETING OF THE CERTIFIED",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-15T19:00:00",
+  "location": "1632 Bellevue Ave",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/echoparkelysian/ensncechoparkelysian791202024_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/echoparkelysian/ensncechoparkelysian791202024_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ensncgriffithparknc803202030_12152026pdf",
+  "agency": "Los Feliz NC",
+  "body": "COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-15T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85936913008",
+   "service": "Zoom",
+   "meeting_id": "859 3691 3008",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202030_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202030_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ncensncsilverlakenc833202034_12152026pdf",
+  "agency": "Silver Lake NC",
+  "body": "Executive Committee Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-15T19:00:00",
+  "location": "200 N. Spring Street",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85273364118",
+   "service": "Zoom",
+   "meeting_id": "852 7336 4118",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202034_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202034_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ensncunitedneighbor798202032_12152026pdf",
+  "agency": "United Neighborhoods of the Historic Arlington Heights West Adams and Jefferson Park Communities",
+  "body": "Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-15T19:30:00",
+  "location": "2547 S. Bronson Ave.",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81602319570",
+   "service": "Zoom",
+   "meeting_id": "816 0231 9570",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/unitedneighbor/ensncunitedneighbor798202032_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/unitedneighbor/ensncunitedneighbor798202032_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ensncgriffithparknc803202033_12152026pdf",
+  "agency": "Los Feliz NC",
+  "body": "MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-15T19:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/97034713481",
+   "service": "Zoom",
+   "meeting_id": "970 3471 3481",
+   "phone": "(213) 973-9758"
+  },
+  "url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202033_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202033_12152026.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -4448,6 +4848,36 @@
   "items": []
  },
  {
+  "id": "nc-nsncnrthhollywoodne815202036_12162026pdf",
+  "agency": "North Hollywood Northeast Neighborhood Council",
+  "body": "COUNCILMEMBERS Council Meetings every third",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-16T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85107326225",
+   "service": "Zoom",
+   "meeting_id": "851 0732 6225",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/nrthhollywoodne/ensncnrthhollywoodne815202036_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/nrthhollywoodne/ensncnrthhollywoodne815202036_12162026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "permit parking"
+    ],
+    "snippet": "\u2026s and neighbors, and parking and traffic. Potential mitigation Futrell measures include implementation of permit parking, and painted street parking guidelines (Tabled from October 21, 2026 Board Meeting). 12 Discuss and possible Action: Approve a Community Impact Statement (CIS) in Pres. support of Council Files 25-02\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-ccensncvalleyglencc811201953_12162026pdf",
   "agency": "Greater Valley Glen Council",
   "body": "SPECIAL Joint Meeting of GVGC Board & Parks, Medians and Improvements Committee",
@@ -4571,6 +5001,31 @@
      "measure hla"
     ],
     "snippet": "\u2026ppeal process codified under LAMC \u00a7 85.12 was enacted specifically to facilitate the prompt resolution of Measure HLA disputes before civil litigation is filed; WHEREAS, the Board of Public Works (BPW) has improperly delegated authority to the Los Angeles Department of Transportation (LADOT) to unilaterally screen, den\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-airbcensncbelairbc1020202028_12162026pdf",
+  "agency": "Bel Air-Beverly Crest NC",
+  "body": "Monthly Board Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-16T19:00:00",
+  "location": "12601 Mulholland Drive, Los Angeles, CA 90210",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020202028_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020202028_12162026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "off-street parking"
+    ],
+    "snippet": "\u202663 sq. ft. lot in the RE15-1 Zone, and a Class 1 Conditional Use under LAMC 12.24 X.28 to reduce required off-street parking. On December 8, 2026, the Planning & Land Use Committee voted 6\u20130 not to support the project. Motion (from the Planning & Land Use Committee): The Bel Air\u2013Beverly Crest Neighborhood Council does\u2026"
    }
   ]
  },

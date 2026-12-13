@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:lynwood-427@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261117T180000
 DTEND;TZID=America/Los_Angeles:20261117T200000
 SUMMARY:Lynwood: City Council Special Meeting Agendas(PDF)
@@ -46,7 +46,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11172026-427
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-428@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261212T063900Z
+DTSTAMP:20261213T051602Z
 DTSTART;TZID=America/Los_Angeles:20261201T180000
 DTEND;TZID=America/Los_Angeles:20261201T200000
 SUMMARY:Lynwood: City Council
@@ -67,5 +67,51 @@ DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/86454725492 · Meeting
 LOCATION:11330 Bullis Road\, Lynwood\, CA 90262 / https://us06web.zoom.us/
  j/86454725492
 URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428
+END:VEVENT
+BEGIN:VEVENT
+UID:lynwood-432@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261213T051602Z
+DTSTART;TZID=America/Los_Angeles:20261215T170000
+DTEND;TZID=America/Los_Angeles:20261215T190000
+SUMMARY:Lynwood: City Council
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/86454725492 · Meeting
+  ID 864 5472 5492 · Call in (669) 444-9171\n\nTopics: Housing & transit-
+ oriented development\, Parklets\, outdoor dining & public space\, Street 
+ safety & redesign\n\n• …of the demands. 13.2 AWARD OF A PROFESSIONAL 
+ SERVICES AGREEMENT TO LOS ANGELES CONSERVATION CORPS FOR THE URBAN FOREST
+  MANAGEMENT PLAN AND COMMUNITY TREE PLANTING PROJECT IN AN AMOUNT NOT TO 
+ EXCEED $832\,212.50 Executive Summary: Staff recommends awarding the agre
+ ement to Los Angeles Conservation Corps (LACC)\, the highe…\n\n• 1. A
+ dopt a resolution (Attachment 1) awarding a professional services agreeme
+ nt to Los Angeles Conservation Corps for the Urban Forest Management Plan
+  and Community Tree Planting Project (Project No. 3561.68.197) in an amou
+ nt not to exceed $832\,212.50.\n\n• …to address environmental contami
+ nation at the Alameda Triangle site to prepare the properties for future 
+ affordable housing and commercial development. The California Department 
+ of Toxic Substances Control (DTSC) awarded the City $6\,252\,725 through 
+ Round 2 of the Equitable Community Revitalization Grant (ECRG) program…
+ \n\n• …or would provide a predictable cleanup and weed-abatement cycl
+ e while allowing City crews to address more sidewalk and street repairs\,
+  signs and pavement markings\, graffiti\, and urgent field work. Staff wo
+ uld review service performance after the first 90 days. Initial two-year 
+ compensation would not exceed $2\,000\,000\,…\n\n• …e PO # Descript
+ ion/Account Amount 305298 11/19/2026 000475 NATIONWIDE ENVIRONMENTAL SVCS
+ . 40027 06-010644 SIDEWALK CLEANING SERVICES 3\,341.41 40279 06-010713 GR
+ AFFITI REMOVAL SERVICES 56\,502.52 40279-1 11-002628 SUPPLEMENTAL MAINTEN
+ ANCE 6\,278.06 40341 06-010712 STREET SWE EPIN G SERVICES 57\,790.05 4034
+ 1-1 11-002628 SUP…\n\n• …Lynwood City Council AWARD OF A PROFESSION
+ AL SERVICES AGREEMENT TO LOS ANGELES CONSERVATION CORPS FOR THE URBAN FOR
+ EST MANAGEMENT PLAN AND COMMUNITY TREE PLANTING PROJECT IN AN AMOUNT NOT 
+ TO EXCEED $832\,212.50 Andrew Maximous\, Director of Public Works Recomme
+ nded Action: Staff recommends City Council:\n\n• …rps (LACC)\, the hi
+ ghest-ranked proposer and the firm that submitted the lowest fee. LACC wi
+ ll prepare the Urban Forest Management Plan (UFMP)\, complete a citywide 
+ inventory of public trees and a canopy assessment\, and lead community ou
+ treach\, tree planting and tree distribution. Background: As part of the 
+ City’s effort…\n\nAgenda: https://lynwoodca.gov/AgendaCenter/ViewFile
+ /Agenda/_12152026-432\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:11330 Bullis Road\, Lynwood\, CA 90262 / https://us06web.zoom.us/
+ j/86454725492
+URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432
 END:VEVENT
 END:VCALENDAR

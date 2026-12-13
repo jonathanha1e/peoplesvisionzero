@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T06:31:37+00:00",
+ "generated_at": "2026-12-13T05:12:06+00:00",
  "window": {
-  "start": "2026-11-12",
-  "end": "2027-04-11"
+  "start": "2026-11-13",
+  "end": "2027-04-12"
  },
  "regions": {
   "Countywide": [
@@ -143,7 +143,7 @@
    "subregion": "LA Metro",
    "how": "website",
    "ok": true,
-   "checked": 17,
+   "checked": 16,
    "flagged": 4
   },
   {
@@ -169,8 +169,8 @@
    "subregion": "Beverly Hills",
    "how": "website",
    "ok": true,
-   "checked": 7,
-   "flagged": 3
+   "checked": 5,
+   "flagged": 2
   },
   {
    "name": "Culver City",
@@ -215,7 +215,7 @@
    "how": "website",
    "ok": true,
    "checked": 14,
-   "flagged": 3
+   "flagged": 4
   },
   {
    "name": "Lomita",
@@ -223,7 +223,7 @@
    "subregion": "Lomita",
    "how": "website",
    "ok": true,
-   "checked": 13,
+   "checked": 12,
    "flagged": 0
   },
   {
@@ -241,8 +241,8 @@
    "subregion": "Palos Verdes Estates",
    "how": "website",
    "ok": true,
-   "checked": 5,
-   "flagged": 2
+   "checked": 4,
+   "flagged": 1
   },
   {
    "name": "Rancho Palos Verdes",
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 34,
+   "checked": 33,
    "flagged": 2
   },
   {
@@ -331,7 +331,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 6,
    "flagged": 0
   },
   {
@@ -358,7 +358,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 39,
+   "checked": 37,
    "flagged": 4
   },
   {
@@ -367,8 +367,8 @@
    "subregion": "Lynwood",
    "how": "website",
    "ok": true,
-   "checked": 3,
-   "flagged": 2
+   "checked": 4,
+   "flagged": 3
   },
   {
    "name": "Maywood",
@@ -376,7 +376,7 @@
    "subregion": "Maywood",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 6,
    "flagged": 0
   },
   {
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 24,
+   "checked": 23,
    "flagged": 4
   },
   {
@@ -430,7 +430,7 @@
    "subregion": "Vernon",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 6,
    "flagged": 1
   },
   {
@@ -439,7 +439,7 @@
    "subregion": "Alhambra",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 4,
    "flagged": 3
   },
   {
@@ -466,7 +466,7 @@
    "subregion": "Claremont",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 6,
    "flagged": 3
   },
   {
@@ -511,8 +511,8 @@
    "subregion": "Industry",
    "how": "website",
    "ok": true,
-   "checked": 10,
-   "flagged": 3
+   "checked": 7,
+   "flagged": 2
   },
   {
    "name": "Irwindale",
@@ -547,7 +547,7 @@
    "subregion": "Monterey Park",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 8,
    "flagged": 2
   },
   {
@@ -556,8 +556,8 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 14,
-   "flagged": 7
+   "checked": 13,
+   "flagged": 6
   },
   {
    "name": "Rosemead",
@@ -628,7 +628,7 @@
    "subregion": "Burbank",
    "how": "website",
    "ok": true,
-   "checked": 10,
+   "checked": 9,
    "flagged": 6
   },
   {
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 28,
+   "checked": 27,
    "flagged": 3
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 59,
-   "flagged": 59
+   "checked": 63,
+   "flagged": 63
   },
   {
    "name": "West Hollywood",
@@ -940,216 +940,6 @@
   }
  ],
  "meetings": [
-  {
-   "id": "beverlyhills-484",
-   "body": "Small Business Assistance Task Force Committee",
-   "start": "2026-11-12T09:00:00",
-   "location": "455 N. Rexford Drive",
-   "online": {
-    "url": "https://zoom.us/j/5161912424",
-    "service": "Zoom",
-    "meeting_id": "516 191 2424",
-    "passcode": "90210",
-    "phone": "(669) 900-9128"
-   },
-   "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484",
-   "agenda_url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "streetscape"
-     ],
-     "snippet": "7) Information Sharing & Discussion a. Small Business Owners Updates b. Sharing Ideas on Enhancing the Business Climate and Streetscape 8) Upcoming City and Civic Events",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11122026-484"
-    }
-   ],
-   "pending": false,
-   "agency": "Beverly Hills",
-   "region": "Westside",
-   "subregion": "Beverly Hills",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "industry-369",
-   "body": "Special Successor Agency to the Industry Urban Development",
-   "start": "2026-11-12T09:00:00",
-   "location": "Council Chambers, City Hall, 15651 Mayor Dave Way, Industry",
-   "online": null,
-   "url": "https://industryca.portal.civicclerk.com/event/369/files",
-   "agenda_url": "https://industryca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2107,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety",
-      "transit"
-     ],
-     "terms": [
-      "bus shelter",
-      "sidewalk"
-     ],
-     "snippet": "…rovements at Grand Avenue at La Puente Road which comprised of relocating utilities, median improvements, bus shelter relocation and reconstruction, curb, gutter and sidewalk, storm drain improvements, concrete and AC pavement reconstruction and resurfacing, trail restoration, retaining wall, traffic signal upgrades, s…",
-     "url": "https://industryca.portal.civicclerk.com/event/369/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "pedestrian"
-     ],
-     "snippet": "…y bid item. • Change Order No. 75.7 – The total cost for change order 7 is $8,540.31 for added standalone pedestrian pushbutton as a result of relocating the traffic signal pole. This cost has been paid under Contingency bid item. • Change Order No. 75.8 – The total cost for change order 8 is $8,850.00 for replacing on…",
-     "url": "https://industryca.portal.civicclerk.com/event/369/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "street improvements"
-     ],
-     "snippet": "…583,478.74) Total amount of underruns, Deductive Change Order No. 10 is ($855,413.62). Fiscal Impact: The street improvements have been reviewed and coordinated with RKA Engineering and the City of Walnut and have been satisfactorily completed. Table 1 - Summary of Costs Contract (CT&T Concrete Paving) including $4,046…",
-     "url": "https://industryca.portal.civicclerk.com/event/369/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Industry",
-   "region": "San Gabriel Valley",
-   "subregion": "Industry",
-   "topics": [
-    "safety",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "pomona-3215",
-   "body": "Board of Parking Place Commissioners (VPD)",
-   "start": "2026-11-12T18:00:00",
-   "location": "Council Chambers",
-   "online": null,
-   "url": "https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3215&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B",
-   "agenda_url": "https://pomona.legistar1.com/pomona/meetings/2026/11/3215_A_Board_of_Parking_Place_Commissioners_%28VPD%29_26-11-12_Regular_Meeting_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item 1.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking district"
-     ],
-     "snippet": "Approval of the September 10, 2026 Vehicle Parking District Board of Parking Place Commissioners Regular Meeting Minutes",
-     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13026&GUID=2B0557A3-A7D7-4F65-AC30-BC619BAFC7E6"
-    },
-    {
-     "title": "Item 2.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking district"
-     ],
-     "snippet": "Approval of the Vehicle Parking District Revenue and Expenditure Report for October 2026",
-     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13027&GUID=D926691F-BDCB-49D5-92DE-BBBCA3D1EAE4"
-    },
-    {
-     "title": "Item 4.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking district"
-     ],
-     "snippet": "Receive and File the Vehicle Parking District Board of Parking Place Commissioners Attendance Report for September 2026",
-     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13029&GUID=84E1C678-FCA1-45D9-B585-B4271F1522CC"
-    },
-    {
-     "title": "Item 7.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking district"
-     ],
-     "snippet": "Cancellation of the December 12, 2026 Vehicle Parking District (VPD) Board of Parking Place Commission Meeting",
-     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13167&GUID=0433633A-3665-4FE0-8A57-8B644E5B93B1"
-    },
-    {
-     "title": "Item 5.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lots"
-     ],
-     "snippet": "Receive and File an Update on the VPD Parking Lots ADA Project",
-     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13170&GUID=98C2FA05-CB6E-4CCF-A63F-2D7AC168396A"
-    },
-    {
-     "title": "Item 6.",
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking district"
-     ],
-     "snippet": "Appointment of the Vehicle Parking District (VPD) Board of Parking Place Commissioners Downtown Pomona Owners’ Association Board Member Representative to Complete the Term Ending February 2027",
-     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13174&GUID=474FF7B0-E46B-4D70-A1B2-A98CE5DB5C63"
-    }
-   ],
-   "pending": false,
-   "agency": "Pomona",
-   "region": "San Gabriel Valley",
-   "subregion": "Pomona",
-   "topics": [
-    "parking"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "palosverdesestates-clip_id2352",
-   "body": "Parklands Committee Meeting",
-   "start": "2026-11-12T18:45:00",
-   "location": "340 Palos Verdes Drive",
-   "online": null,
-   "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2352",
-   "agenda_url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2352",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "street trees"
-     ],
-     "snippet": "3. PC-610-26; APPLICATION PLANT TWO UNDESIGNATED STREET TREES ADJACENT TO 2416 VIA RAMON",
-     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2352"
-    }
-   ],
-   "pending": false,
-   "agency": "Palos Verdes Estates",
-   "region": "South Bay",
-   "subregion": "Palos Verdes Estates",
-   "topics": [
-    "publicspace"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
   {
    "id": "malibu-2822",
    "body": "November 16, 2026 Special Meeting",
@@ -9598,6 +9388,54 @@
    "first_seen": "2026-12-12T06:31:37+00:00"
   },
   {
+   "id": "inglewood-4689",
+   "body": "12-15-2026 CITY COUNCIL",
+   "start": "2026-12-15T13:00:00",
+   "location": "",
+   "online": {
+    "url": "https://zoom.us/j/84834759584",
+    "service": "Zoom",
+    "meeting_id": "848 3475 9584",
+    "passcode": "90301",
+    "phone": "(669) 444-9171"
+   },
+   "url": "https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12152026-4689",
+   "agenda_url": "https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12152026-4689",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking spaces"
+     ],
+     "snippet": "…a Lease Agreement (Agreement) between the City of Inglewood and City National Bank for the lease of eight parking spaces located within the Civic Center Garage at 1 W. Manchester Boulevard for an initial three-year term (with two optional one-year extensions) at a cost of $225 per space per month. Recommendation:",
+     "url": "https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12152026-4689"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "permit parking"
+     ],
+     "snippet": "…ment compensation from $7,646,682 to $8,492,362 to add nine full-time positions dedicated to the Citywide Permit Parking Program, enhancing residential neighborhood parking enforcement across all shifts on both event and non-event days. Recommendation: 1. Approve Amendment No. 4 to Agreement No. 14-142;",
+     "url": "https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12152026-4689"
+    }
+   ],
+   "pending": false,
+   "agency": "Inglewood",
+   "region": "South Bay",
+   "subregion": "Inglewood",
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-13T05:12:06+00:00"
+  },
+  {
    "id": "elsegundo-1335",
    "body": "City Council Meeting",
    "start": "2026-12-15T16:00:00",
@@ -9613,6 +9451,110 @@
    "subregion": "El Segundo",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "lynwood-432",
+   "body": "City Council",
+   "start": "2026-12-15T17:00:00",
+   "location": "11330 Bullis Road, Lynwood, CA 90262",
+   "online": {
+    "url": "https://us06web.zoom.us/j/86454725492",
+    "service": "Zoom",
+    "meeting_id": "864 5472 5492",
+    "phone": "(669) 444-9171"
+   },
+   "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432",
+   "agenda_url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "…of the demands. 13.2 AWARD OF A PROFESSIONAL SERVICES AGREEMENT TO LOS ANGELES CONSERVATION CORPS FOR THE URBAN FOREST MANAGEMENT PLAN AND COMMUNITY TREE PLANTING PROJECT IN AN AMOUNT NOT TO EXCEED $832,212.50 Executive Summary: Staff recommends awarding the agreement to Los Angeles Conservation Corps (LACC), the highe…",
+     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "1. Adopt a resolution (Attachment 1) awarding a professional services agreement to Los Angeles Conservation Corps for the Urban Forest Management Plan and Community Tree Planting Project (Project No. 3561.68.197) in an amount not to exceed $832,212.50.",
+     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing"
+     ],
+     "snippet": "…to address environmental contamination at the Alameda Triangle site to prepare the properties for future affordable housing and commercial development. The California Department of Toxic Substances Control (DTSC) awarded the City $6,252,725 through Round 2 of the Equitable Community Revitalization Grant (ECRG) program…",
+     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "…or would provide a predictable cleanup and weed-abatement cycle while allowing City crews to address more sidewalk and street repairs, signs and pavement markings, graffiti, and urgent field work. Staff would review service performance after the first 90 days. Initial two-year compensation would not exceed $2,000,000,…",
+     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "…e PO # Description/Account Amount 305298 11/19/2026 000475 NATIONWIDE ENVIRONMENTAL SVCS. 40027 06-010644 SIDEWALK CLEANING SERVICES 3,341.41 40279 06-010713 GRAFFITI REMOVAL SERVICES 56,502.52 40279-1 11-002628 SUPPLEMENTAL MAINTENANCE 6,278.06 40341 06-010712 STREET SWE EPIN G SERVICES 57,790.05 40341-1 11-002628 SUP…",
+     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "…Lynwood City Council AWARD OF A PROFESSIONAL SERVICES AGREEMENT TO LOS ANGELES CONSERVATION CORPS FOR THE URBAN FOREST MANAGEMENT PLAN AND COMMUNITY TREE PLANTING PROJECT IN AN AMOUNT NOT TO EXCEED $832,212.50 Andrew Maximous, Director of Public Works Recommended Action: Staff recommends City Council:",
+     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "…rps (LACC), the highest-ranked proposer and the firm that submitted the lowest fee. LACC will prepare the Urban Forest Management Plan (UFMP), complete a citywide inventory of public trees and a canopy assessment, and lead community outreach, tree planting and tree distribution. Background: As part of the City’s effort…",
+     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
+    }
+   ],
+   "pending": false,
+   "agency": "Lynwood",
+   "region": "Gateway Cities",
+   "subregion": "Lynwood",
+   "topics": [
+    "housing",
+    "publicspace",
+    "safety"
+   ],
+   "first_seen": "2026-12-13T05:12:06+00:00"
   },
   {
    "id": "norwalk-1337",
@@ -9966,6 +9908,50 @@
    "first_seen": "2026-12-09T00:02:26+00:00"
   },
   {
+   "id": "nc-nsncrampartvillage3140202026_12152026pdf",
+   "agency": "Rampart Village NC",
+   "body": "General Board Meeting",
+   "region": "City of Los Angeles",
+   "subregion": "East & Northeast LA",
+   "start": "2026-12-15T18:00:00",
+   "location": "155 N. Occidental Blvd., Los Angeles, CA 90026",
+   "online": {
+    "url": "https://us02web.zoom.us/j/84399345554",
+    "service": "Zoom",
+    "passcode": "Needed",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/rampartvillage/ensncrampartvillage3140202026_12152026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/rampartvillage/ensncrampartvillage3140202026_12152026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "safe routes to school"
+     ],
+     "snippet": "A. The Rampart Village Neighborhood Council is a Partner Organization of the Safe Routes To School Center City Schools Neighborhood Safety & Climate Resilience Project: Please find the project webpage and fact sheet linked here. Mark Fuentes told us CD 13 will be here advocating for the community, and that it is very p…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "active transportation"
+     ],
+     "snippet": "…Community Impact Statements for Council Files 26-0600-S11, 13-1592-S1, and 26-1376 concerning the City's active transportation projects, including walking and biking safety, and the staffing and funding resources necessary for project implementation. IX. Administrative Matters:"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-13T05:12:06+00:00"
+  },
+  {
    "id": "sangabriel-1603",
    "body": "AGENDA 12/15/2026 - Amended 12/10/2026",
    "start": "2026-12-15T18:30:00",
@@ -10040,6 +10026,213 @@
     "safety"
    ],
    "first_seen": "2026-12-12T06:31:37+00:00"
+  },
+  {
+   "id": "nc-cveniceensncvenice3141202029_12152026pdf",
+   "agency": "Venice NC",
+   "body": "REGULAR BOARD MEETING",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2026-12-15T18:30:00",
+   "location": "1010 Abbot Kinney Blvd, Venice, CA 90291",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202029_12152026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202029_12152026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "al fresco"
+     ],
+     "snippet": "…n Grand Canal & Sanborn Ave) DIR-2026-2703-CDP, ENV-2026-2704-EAF, ADM-2026-2705-CZW Project Description: Al Fresco Dining at existing parking lot & construction of new coverings for portions of the patios. LUPC Vote: 8-0-0 (1 absent) See LUPC Staff Report in supporting documents Motion 160-26-VNC The Venice Neighborho…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "al fresco"
+     ],
+     "snippet": "3. A minimum of four (4) native trees with irrigation shall be planted within the Baja Cantina Al Fresco dining area and shall be maintained and replaced as necessary for the duration of the Al Fresco authorization."
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "on-street parking"
+     ],
+     "snippet": "…shall be planted, and a standard curb shall be installed to restore the maximum feasible number of legal on-street parking spaces, subject to approval by the City departments."
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "al fresco"
+     ],
+     "snippet": "5. Al Fresco dining operations shall cease no later than 10:30 p.m. Sunday through Thursday and 11:00 p.m. Friday and Saturday, consistent with the City’s current Al Fresco operating hour restrictions applicable to this location."
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "publicspace"
+     ],
+     "terms": [
+      "al fresco",
+      "bicycle parking"
+     ],
+     "snippet": "…mples include employee transit or mobility stipends, customer incentives for non-automobile trips, secure bicycle parking, and transportation information provided through restaurant websites and reservation systems. Each operator shall provide transportation orientation for employees. Selected mitigation strategies and…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "al fresco"
+     ],
+     "snippet": "8. All current and subsequent restaurant operators shall remain subject to any future City- established Al Fresco Dining fee or coastal access mitigation fee program applicable to the project, and the issuance of a permanent Al Fresco authorization shall not establish any exemption or grandfathered status with respect…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking",
+      "publicspace"
+     ],
+     "terms": [
+      "ab 2097",
+      "al fresco",
+      "parking requirements"
+     ],
+     "snippet": "…al shall apply to current and subsequent property owners and restaurant operators for the duration of the Al Fresco authorization, with compliance subject to City monitoring and enforcement. The VNC further recommends that the City shall undertake an analysis of the cumulative effects of Al Fresco dining development on…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bike route",
+      "bikeway"
+     ],
+     "snippet": "1. PARKING, INFRASTRUCTURE AND TRANSPORTATION COMMITTEE a. Palms Boulevard Bikeway Survey PTIC Vote: 4-0-0-2 See supporting document Motion 162-26-VNC The Venice Neighborhood Council approves a bikeway safety enhancement survey along Palms Boulevard, from Abbott Kinney Boulevard to Walgrove Avenue, a Minor Bike Route i…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "crosswalk",
+      "crosswalks",
+      "measure hla",
+      "mobility plan"
+     ],
+     "snippet": "b. Volunteer Crosswalk Repairs (CF 26-1557) PTIC Vote: 4-0-0-1 See supporting document Background: Over time, crosswalk markings deteriorate, sometimes to the point that their effectiveness is questionable. This is a concern especially near schools and transit stops. There have already been community-initiated crosswal…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "safety"
+     ],
+     "terms": [
+      "pedestrian",
+      "sb 9"
+     ],
+     "snippet": "…ision of existing lot into two lots & construction of 2-story SFDs on each new lot, using Urban Lot Split/SB 9. LUPC Vote: 7-0-1 (1 absent) See LUPC Staff Report in supporting documents Motion 172-26-VNC The Venice Neighborhood Council (VNC) supports approval of the Urban Lot Split/SB 9 project at 1026 Berkeley Drive a…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "safety"
+     ],
+     "terms": [
+      "pedestrian",
+      "sb 9"
+     ],
+     "snippet": "Motion 174-26-VNC The Venice Neighborhood Council recommends that the Urban Lot Split/SB 9 procedures be modified to include disclosure of auto and pedestrian access for both new lots as well as whether easement(s) are required. g. 613 Rose Ave (between 6th Ave & Ruth Ave) DIR-2026-5375-CDP, ENV-2026-5376-EAF Project D…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "density bonus",
+      "mixed-use"
+     ],
+     "snippet": "…-CDP-SPPC-MEL-HCA, EAR-2026-2031-DB-HCA, ENV-2026-2033-EAF Project Description: construction of a 4-story mixed-use structure with 30 dwelling units including 5 units reserved for low-income (LI) units, with 9,000 sf ground floor commercial. Note: EAR = expanded administrative review for Density Bonus entitlement. LUPC…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "residential units"
+     ],
+     "snippet": "1. As the residential units are for housing, the units may not be used for rentals of 30 days or less for the life of the project, and a change of use to hotel is prohibited for the life of the project."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "5. In addition to the existing access to the residential levels from the parking, a clearly defined entrance for guests and residents from Sunset Ave shall be provided, to ensure a pedestrian- friendly environment."
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "apartment building"
+     ],
+     "snippet": "…outhern edge of the site shall be increased to mitigate the impact of the project on the adjacent 18 unit apartment building, and a minimum 3 foot wide passage for deliveries shall be provided from the loading and unloading zone on Speedway to the rear of the commercial area."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "9. The parking access ramp near the Sunset Ave/Speedway Alley intersection shall be modified such that it is fully contained within the parking area and does not impede deliveries, drop offs and pedestrian access."
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking lots"
+     ],
+     "snippet": "…all City streets at all times. Furthermore, the VNC suggests that the study include identifying permanent parking lots in the City for the relocation of RVs and that the City continue to pursue long-term housing. C. PUBLIC HEALTH & SAFETY COMMITTEE (up to 15 minutes)"
+    }
+   ],
+   "topics": [
+    "bike",
+    "housing",
+    "parking",
+    "publicspace",
+    "safety"
+   ],
+   "first_seen": "2026-12-13T05:12:06+00:00"
   },
   {
    "id": "templecity-187",
@@ -10408,6 +10601,40 @@
    "first_seen": "2026-12-12T06:31:37+00:00"
   },
   {
+   "id": "nc-nsncnrthhollywoodne815202036_12162026pdf",
+   "agency": "North Hollywood Northeast Neighborhood Council",
+   "body": "COUNCILMEMBERS Council Meetings every third",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-16T18:30:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/85107326225",
+    "service": "Zoom",
+    "meeting_id": "851 0732 6225",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/nrthhollywoodne/ensncnrthhollywoodne815202036_12162026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/nrthhollywoodne/ensncnrthhollywoodne815202036_12162026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "permit parking"
+     ],
+     "snippet": "…s and neighbors, and parking and traffic. Potential mitigation Futrell measures include implementation of permit parking, and painted street parking guidelines (Tabled from October 21, 2026 Board Meeting). 12 Discuss and possible Action: Approve a Community Impact Statement (CIS) in Pres. support of Council Files 25-02…"
+    }
+   ],
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-13T05:12:06+00:00"
+  },
+  {
    "id": "baldwinpark-1627",
    "body": "City Council Regular_FA_HA Meeting",
    "start": "2026-12-16T19:00:00",
@@ -10560,6 +10787,35 @@
     "safety"
    ],
    "first_seen": "2026-12-12T06:31:37+00:00"
+  },
+  {
+   "id": "nc-airbcensncbelairbc1020202028_12162026pdf",
+   "agency": "Bel Air-Beverly Crest NC",
+   "body": "Monthly Board Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2026-12-16T19:00:00",
+   "location": "12601 Mulholland Drive, Los Angeles, CA 90210",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020202028_12162026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020202028_12162026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "off-street parking"
+     ],
+     "snippet": "…63 sq. ft. lot in the RE15-1 Zone, and a Class 1 Conditional Use under LAMC 12.24 X.28 to reduce required off-street parking. On December 8, 2026, the Planning & Land Use Committee voted 6–0 not to support the project. Motion (from the Planning & Land Use Committee): The Bel Air–Beverly Crest Neighborhood Council does…"
+    }
+   ],
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-13T05:12:06+00:00"
   },
   {
    "id": "nc-grapagendarapagenda311202008_12172026pdf",
@@ -10783,6 +11039,23 @@
    "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
+   "id": "elsegundo-1299",
+   "body": "City Council Meeting",
+   "start": "2027-01-05T16:00:00",
+   "location": "350 MAIN ST, EL SEGUNDO",
+   "online": null,
+   "url": "https://elsegundoca.portal.civicclerk.com/event/1299/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "El Segundo",
+   "region": "South Bay",
+   "subregion": "El Segundo",
+   "topics": [],
+   "first_seen": "2026-12-13T05:12:06+00:00"
+  },
+  {
    "id": "norwalk-1361",
    "body": "City Council Regular Meeting",
    "start": "2027-01-05T18:00:00",
@@ -10917,6 +11190,23 @@
    "subregion": "La Puente",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "montebello-2016",
+   "body": "City Council",
+   "start": "2027-01-13T18:00:00",
+   "location": "1600 W. Beverly Boulevard, Montebello",
+   "online": null,
+   "url": "https://montebelloca.portal.civicclerk.com/event/2016/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Montebello",
+   "region": "Gateway Cities",
+   "subregion": "Montebello",
+   "topics": [],
+   "first_seen": "2026-12-13T05:12:06+00:00"
   },
   {
    "id": "rollinghills-859",
