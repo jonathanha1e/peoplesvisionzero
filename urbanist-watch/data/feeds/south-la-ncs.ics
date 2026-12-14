@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-stensnccongresswest786201935_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261213T051602Z
+DTSTAMP:20261214T042702Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Emp. Congress West Area NDC: PLEASE KEEP THIS OFFICIAL DOCUMENT PO
@@ -45,7 +45,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsnccongresscentral783201909_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261213T051602Z
+DTSTAMP:20261214T042702Z
 DTSTART;TZID=America/Los_Angeles:20261214T183000
 DTEND;TZID=America/Los_Angeles:20261214T203000
 SUMMARY:Emp. Congress Central Area NDC: Virtual Transportation & Public Wo
@@ -64,5 +64,44 @@ LOCATION:https://us06web.zoom.us/j/85022512435?pwd=Btw69R6fP9qbagDOWp51Sqt
  h3UwnkV.1
 URL:http://ens.lacity.org/ensnc/congresscentral/ensnccongresscentral783201
  909_12142026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ensncunitedneighbor798202042_12172026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261214T042702Z
+DTSTART;TZID=America/Los_Angeles:20261217T183000
+DTEND;TZID=America/Los_Angeles:20261217T203000
+SUMMARY:United Neighborhoods of the Historic Arlington Heights West Adams 
+ and Jefferson Park Communities: Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85980838229 · Meeting
+  ID 859 8083 8229 · Call in (669) 900-6833\n\nTopics: Parking\, Street s
+ afety & redesign\, Transit & bus lanes\n\n• 3. Updates and Announcement
+ s: a. New city administration: Mayor-elect Nithya Raman has made transpor
+ tation a central part of her platform\, including bus and rail priorities
+ \, street and sidewalk repairs\, and a role as chair of Metro's board.\n\
+ n• 4. Metro Bus Service and Bus Stop Conditions: a. A resident has rais
+ ed concerns about the frequency and reliability of Metro bus service and 
+ another one the cleanliness of bus stops in the UNNC area. b. Identifying
+  who is responsible for each concern\, since service falls to Metro and s
+ treet and sidewalk conditions may…\n\n• 5. 36th Street Neighborhood T
+ raffic Safety Outreach: DISCUSSION AND ACTION a. Door-knocking plan for 3
+ 6th Street (Crenshaw to Arlington). Neighbors will be asked about their c
+ oncerns and the requests will be logged by intersection in the "36th St T
+ raffic Safety Requests" sheet. Residents will be referred to the committ
+ …\n\n• 7. Expo/Crenshaw First/Last Mile and Jefferson Boulevard Corri
+ dor: DISCUSSION AND POSSIBLE ACTION a. Status of the Expo/Crenshaw Mobili
+ ty Hub project\, approved in 2024 with no visible implementation. b. Medi
+ a and elected-official outreach ahead of the 2028 Olympics. c. Possible a
+ ction: authorize a follow-up letter or c…\n\n• 8. Metro Transit Publi
+ c Parking Structure Closure at Expo/Crenshaw Station: DISCUSSION AND POSS
+ IBLE ACTION a. Metro’s use for public transit parking for the Expo/Cren
+ shaw Station(s) ceased on December 1\, 2026. Metro’s suggested alternat
+ ives for rail riders are La Cienega/Jefferson Station (2.2 miles west) an
+ d Fairview…\n\nAgenda: http://ens.lacity.org/ensnc/unitedneighbor/ensnc
+ unitedneighbor798202042_12172026.pdf\nMore: https://peoplesvisionzero.org
+ /urbanist-watch
+LOCATION:https://us02web.zoom.us/j/85980838229
+URL:http://ens.lacity.org/ensnc/unitedneighbor/ensncunitedneighbor79820204
+ 2_12172026.pdf
 END:VEVENT
 END:VCALENDAR

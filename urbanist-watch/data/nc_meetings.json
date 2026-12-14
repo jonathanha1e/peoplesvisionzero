@@ -3843,6 +3843,25 @@
   ]
  },
  {
+  "id": "nc-nsncnrthhollywoodne815202038_12142026pdf",
+  "agency": "North Hollywood Northeast Neighborhood Council",
+  "body": "Regular Board Meetings",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-14T19:00:00",
+  "location": "7170 Lankershim Blvd",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85614543034",
+   "service": "Zoom",
+   "meeting_id": "856 1454 3034",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/nrthhollywoodne/ensncnrthhollywoodne815202038_12142026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/nrthhollywoodne/ensncnrthhollywoodne815202038_12142026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-ensncgriffithparknc803202011_12142026pdf",
   "agency": "Los Feliz NC",
   "body": "AGENDA",
@@ -4626,6 +4645,25 @@
   "items": []
  },
  {
+  "id": "nc-ensncfoothilltrails836202041_12152026pdf",
+  "agency": "Foothill Trails District NC",
+  "body": "General Board Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-15T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://zoom.us/j/81164657939",
+   "service": "Zoom",
+   "meeting_id": "811 6465 7939",
+   "phone": "(669) 900-9128"
+  },
+  "url": "http://ens.lacity.org/ensnc/foothilltrails/ensncfoothilltrails836202041_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/foothilltrails/ensncfoothilltrails836202041_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-ensncunitedneighbor798202032_12152026pdf",
   "agency": "United Neighborhoods of the Historic Arlington Heights West Adams and Jefferson Park Communities",
   "body": "Meeting Agenda",
@@ -4898,12 +4936,22 @@
    {
     "title": null,
     "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "urban forest"
+    ],
+    "snippet": "1. Discussion and possible motion concerning the draft City Urban Forest Management Plan Urban Forest Management Plan"
+   },
+   {
+    "title": null,
+    "topics": [
      "bike"
     ],
     "terms": [
      "e-bikes"
     ],
-    "snippet": "13. Ongoing concerns re E-Bikes and E-Scooters in parks, especially on walking paths IV. NEW BUSINESS"
+    "snippet": "14. Ongoing concerns re E-Bikes and E-Scooters in parks, especially on walking paths IV. NEW BUSINESS"
    }
   ]
  },
@@ -5030,6 +5078,80 @@
   ]
  },
  {
+  "id": "nc-ensncunitedneighbor798202039_12162026pdf",
+  "agency": "United Neighborhoods of the Historic Arlington Heights West Adams and Jefferson Park Communities",
+  "body": "City Council File 23-1114, UNNC will be conducting this meeting both in-person and also virtually utilizing the Zoom",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-16T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85980838229",
+   "service": "Zoom",
+   "meeting_id": "859 8083 8229",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/unitedneighbor/ensncunitedneighbor798202039_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/unitedneighbor/ensncunitedneighbor798202039_12162026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-sncnorthridgeastnc2413202040_12162026pdf",
+  "agency": "Northridge East NC",
+  "body": "REGULAR BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-16T19:00:00",
+  "location": "9250 Reseda Blvd.#285, Northridge, CA 91324",
+  "online": {
+   "url": "https://zoom.us/j/92753645271",
+   "service": "Zoom",
+   "meeting_id": "927 5364 5271",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413202040_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413202040_12162026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "urban forest"
+    ],
+    "snippet": "\u20262026 - report (2 minutes per meeting attendee) c. NC Alliance and Coalition Reports: i. LANCC 12/5/2026 - Urban Forest Management Plan, new LMS and CIS overview - video links ii. VANC 12/10/2026 - NC election update, LAHSA leadership update - video links"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing",
+     "parking"
+    ],
+    "terms": [
+     "100% affordable",
+     "apartment building",
+     "parking stalls",
+     "sb 684",
+     "zone change"
+    ],
+    "snippet": "\u2026t to NENC including but not limited to: i. Case No. VTT-85221-SH-HCA located at 18220 Superior Street for SB 684/1123 subdivision request for a proposed 6 lot subdivision with ADUs. (Informational item - no hearing date set yet) ii. Case No. CPC-2024-8146-DB-VHCA located at 17715-17719 Kinzie Street.- Five-story, 230-u\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "community plan"
+    ],
+    "snippet": "\u2026Boulevard. Applicant: The Corral Group LLC (Informational item - no hearing date set yet) vii. Northridge Community Plan was last updated in 1995. viii. Public comment period closed for 18444 Plummer (former Rite Aid site at Reseda Blvd/Plummer intersection). l. Planning: Department liaisons email: Planning.Liaison@lac\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-grapagendarapagenda311202008_12172026pdf",
   "agency": "Chatsworth NC",
   "body": "MEETING AGENDA",
@@ -5072,6 +5194,99 @@
      "sidewalks"
     ],
     "snippet": "\u2026Environmental Quality Act (CEQA) Pursuant to Article 19, Section 15301(c) [Existing Highways and Streets, Sidewalks, Gutters, Bicycle and Pedestrian Trails, and Similar Facilities], Section 15302 [Replacement or Reconstruction of Existing Structures and Facilities where the New Structure will be Located on the Same Sit\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-rkensnchighlandpark801202037_12172026pdf",
+  "agency": "Historic Highland Park NC",
+  "body": "Special Outreach Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-17T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81796387401",
+   "service": "Zoom",
+   "meeting_id": "817 9638 7401",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202037_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202037_12172026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ensncunitedneighbor798202042_12172026pdf",
+  "agency": "United Neighborhoods of the Historic Arlington Heights West Adams and Jefferson Park Communities",
+  "body": "Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-17T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85980838229",
+   "service": "Zoom",
+   "meeting_id": "859 8083 8229",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/unitedneighbor/ensncunitedneighbor798202042_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/unitedneighbor/ensncunitedneighbor798202042_12172026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "sidewalk"
+    ],
+    "snippet": "3. Updates and Announcements: a. New city administration: Mayor-elect Nithya Raman has made transportation a central part of her platform, including bus and rail priorities, street and sidewalk repairs, and a role as chair of Metro's board."
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety",
+     "transit"
+    ],
+    "terms": [
+     "bus service",
+     "bus stop",
+     "bus stops",
+     "sidewalk"
+    ],
+    "snippet": "4. Metro Bus Service and Bus Stop Conditions: a. A resident has raised concerns about the frequency and reliability of Metro bus service and another one the cleanliness of bus stops in the UNNC area. b. Identifying who is responsible for each concern, since service falls to Metro and street and sidewalk conditions may\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "traffic safety"
+    ],
+    "snippet": "5. 36th Street Neighborhood Traffic Safety Outreach: DISCUSSION AND ACTION a. Door-knocking plan for 36th Street (Crenshaw to Arlington). Neighbors will be asked about their concerns and the requests will be logged by intersection in the \"36th St Traffic Safety Requests\" sheet. Residents will be referred to the committ\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "first/last mile"
+    ],
+    "snippet": "7. Expo/Crenshaw First/Last Mile and Jefferson Boulevard Corridor: DISCUSSION AND POSSIBLE ACTION a. Status of the Expo/Crenshaw Mobility Hub project, approved in 2024 with no visible implementation. b. Media and elected-official outreach ahead of the 2028 Olympics. c. Possible action: authorize a follow-up letter or c\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "parking structure"
+    ],
+    "snippet": "8. Metro Transit Public Parking Structure Closure at Expo/Crenshaw Station: DISCUSSION AND POSSIBLE ACTION a. Metro\u2019s use for public transit parking for the Expo/Crenshaw Station(s) ceased on December 1, 2026. Metro\u2019s suggested alternatives for rail riders are La Cienega/Jefferson Station (2.2 miles west) and Fairview\u2026"
    }
   ]
  },

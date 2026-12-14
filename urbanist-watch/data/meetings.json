@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T05:12:06+00:00",
+ "generated_at": "2026-12-14T04:23:00+00:00",
  "window": {
-  "start": "2026-11-13",
-  "end": "2027-04-12"
+  "start": "2026-11-14",
+  "end": "2027-04-13"
  },
  "regions": {
   "Countywide": [
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 33,
+   "checked": 32,
    "flagged": 2
   },
   {
@@ -358,7 +358,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 37,
+   "checked": 36,
    "flagged": 4
   },
   {
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 23,
+   "checked": 22,
    "flagged": 4
   },
   {
@@ -493,7 +493,7 @@
    "subregion": "Duarte",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 10,
    "flagged": 1
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 63,
-   "flagged": 63
+   "checked": 65,
+   "flagged": 65
   },
   {
    "name": "West Hollywood",
@@ -10689,16 +10689,27 @@
     {
      "title": null,
      "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "1. Discussion and possible motion concerning the draft City Urban Forest Management Plan Urban Forest Management Plan"
+    },
+    {
+     "title": null,
+     "topics": [
       "bike"
      ],
      "terms": [
       "e-bikes"
      ],
-     "snippet": "13. Ongoing concerns re E-Bikes and E-Scooters in parks, especially on walking paths IV. NEW BUSINESS"
+     "snippet": "14. Ongoing concerns re E-Bikes and E-Scooters in parks, especially on walking paths IV. NEW BUSINESS"
     }
    ],
    "topics": [
-    "bike"
+    "bike",
+    "publicspace"
    ],
    "first_seen": "2026-12-11T06:34:24+00:00"
   },
@@ -10818,6 +10829,67 @@
    "first_seen": "2026-12-13T05:12:06+00:00"
   },
   {
+   "id": "nc-sncnorthridgeastnc2413202040_12162026pdf",
+   "agency": "Northridge East NC",
+   "body": "REGULAR BOARD MEETING AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-16T19:00:00",
+   "location": "9250 Reseda Blvd.#285, Northridge, CA 91324",
+   "online": {
+    "url": "https://zoom.us/j/92753645271",
+    "service": "Zoom",
+    "meeting_id": "927 5364 5271",
+    "phone": "(888) 475-4499"
+   },
+   "url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413202040_12162026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413202040_12162026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "…2026 - report (2 minutes per meeting attendee) c. NC Alliance and Coalition Reports: i. LANCC 12/5/2026 - Urban Forest Management Plan, new LMS and CIS overview - video links ii. VANC 12/10/2026 - NC election update, LAHSA leadership update - video links"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "parking"
+     ],
+     "terms": [
+      "100% affordable",
+      "apartment building",
+      "parking stalls",
+      "sb 684",
+      "zone change"
+     ],
+     "snippet": "…t to NENC including but not limited to: i. Case No. VTT-85221-SH-HCA located at 18220 Superior Street for SB 684/1123 subdivision request for a proposed 6 lot subdivision with ADUs. (Informational item - no hearing date set yet) ii. Case No. CPC-2024-8146-DB-VHCA located at 17715-17719 Kinzie Street.- Five-story, 230-u…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "community plan"
+     ],
+     "snippet": "…Boulevard. Applicant: The Corral Group LLC (Informational item - no hearing date set yet) vii. Northridge Community Plan was last updated in 1995. viii. Public comment period closed for 18444 Plummer (former Rite Aid site at Reseda Blvd/Plummer intersection). l. Planning: Department liaisons email: Planning.Liaison@lac…"
+    }
+   ],
+   "topics": [
+    "housing",
+    "parking",
+    "publicspace"
+   ],
+   "first_seen": "2026-12-14T04:23:00+00:00"
+  },
+  {
    "id": "nc-grapagendarapagenda311202008_12172026pdf",
    "agency": "Chatsworth NC",
    "body": "MEETING AGENDA",
@@ -10901,6 +10973,86 @@
    "subregion": "Calabasas",
    "topics": [],
    "first_seen": "2026-12-02T22:41:52+00:00"
+  },
+  {
+   "id": "nc-ensncunitedneighbor798202042_12172026pdf",
+   "agency": "United Neighborhoods of the Historic Arlington Heights West Adams and Jefferson Park Communities",
+   "body": "Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "South LA",
+   "start": "2026-12-17T18:30:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/85980838229",
+    "service": "Zoom",
+    "meeting_id": "859 8083 8229",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/unitedneighbor/ensncunitedneighbor798202042_12172026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/unitedneighbor/ensncunitedneighbor798202042_12172026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "3. Updates and Announcements: a. New city administration: Mayor-elect Nithya Raman has made transportation a central part of her platform, including bus and rail priorities, street and sidewalk repairs, and a role as chair of Metro's board."
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "bus service",
+      "bus stop",
+      "bus stops",
+      "sidewalk"
+     ],
+     "snippet": "4. Metro Bus Service and Bus Stop Conditions: a. A resident has raised concerns about the frequency and reliability of Metro bus service and another one the cleanliness of bus stops in the UNNC area. b. Identifying who is responsible for each concern, since service falls to Metro and street and sidewalk conditions may…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic safety"
+     ],
+     "snippet": "5. 36th Street Neighborhood Traffic Safety Outreach: DISCUSSION AND ACTION a. Door-knocking plan for 36th Street (Crenshaw to Arlington). Neighbors will be asked about their concerns and the requests will be logged by intersection in the \"36th St Traffic Safety Requests\" sheet. Residents will be referred to the committ…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "first/last mile"
+     ],
+     "snippet": "7. Expo/Crenshaw First/Last Mile and Jefferson Boulevard Corridor: DISCUSSION AND POSSIBLE ACTION a. Status of the Expo/Crenshaw Mobility Hub project, approved in 2024 with no visible implementation. b. Media and elected-official outreach ahead of the 2028 Olympics. c. Possible action: authorize a follow-up letter or c…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking structure"
+     ],
+     "snippet": "8. Metro Transit Public Parking Structure Closure at Expo/Crenshaw Station: DISCUSSION AND POSSIBLE ACTION a. Metro’s use for public transit parking for the Expo/Crenshaw Station(s) ceased on December 1, 2026. Metro’s suggested alternatives for rail riders are La Cienega/Jefferson Station (2.2 miles west) and Fairview…"
+    }
+   ],
+   "topics": [
+    "parking",
+    "safety",
+    "transit"
+   ],
+   "first_seen": "2026-12-14T04:23:00+00:00"
   },
   {
    "id": "laverne-819",
@@ -11683,6 +11835,23 @@
    "subregion": "La Puente",
    "topics": [],
    "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "duarte-669",
+   "body": "Joint City Council/Financing/Housing Authorities Regular Meeting",
+   "start": "2027-04-13T19:00:00",
+   "location": "City Council Chambers, 1600 Huntington Drive, Duarte",
+   "online": null,
+   "url": "https://duarteca.portal.civicclerk.com/event/669/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Duarte",
+   "region": "San Gabriel Valley",
+   "subregion": "Duarte",
+   "topics": [],
+   "first_seen": "2026-12-14T04:23:00+00:00"
   }
  ]
 }

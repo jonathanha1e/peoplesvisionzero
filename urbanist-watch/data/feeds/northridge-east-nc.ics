@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261213T051602Z
+DTSTAMP:20261214T042702Z
 DTSTART;TZID=America/Los_Angeles:20261206T153000
 DTEND;TZID=America/Los_Angeles:20261206T173000
 SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
@@ -43,5 +43,35 @@ LOCATION:9250 Reseda Blvd. #285\, Northridge\, CA 91324 / https://zoom.us/
  j/95547788844
 URL:http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc241320
  1817_12062026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-sncnorthridgeastnc2413202040_12162026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261214T042702Z
+DTSTART;TZID=America/Los_Angeles:20261216T190000
+DTEND;TZID=America/Los_Angeles:20261216T210000
+SUMMARY:Northridge East NC: REGULAR BOARD MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://zoom.us/j/92753645271 · Meeting ID 927 
+ 5364 5271 · Call in (888) 475-4499\n\nTopics: Housing & transit-oriented
+  development\, Parking\, Parklets\, outdoor dining & public space\n\n• 
+ …2026 - report (2 minutes per meeting attendee) c. NC Alliance and Coal
+ ition Reports: i. LANCC 12/5/2026 - Urban Forest Management Plan\, new LM
+ S and CIS overview - video links ii. VANC 12/10/2026 - NC election update
+ \, LAHSA leadership update - video links\n\n• …t to NENC including bu
+ t not limited to: i. Case No. VTT-85221-SH-HCA located at 18220 Superior 
+ Street for SB 684/1123 subdivision request for a proposed 6 lot subdivisi
+ on with ADUs. (Informational item - no hearing date set yet) ii. Case No.
+  CPC-2024-8146-DB-VHCA located at 17715-17719 Kinzie Street.- Five-story\
+ , 230-u…\n\n• …Boulevard. Applicant: The Corral Group LLC (Informat
+ ional item - no hearing date set yet) vii. Northridge Community Plan was 
+ last updated in 1995. viii. Public comment period closed for 18444 Plumme
+ r (former Rite Aid site at Reseda Blvd/Plummer intersection). l. Planning
+ : Department liaisons email: Planning.Liaison@lac…\n\nAgenda: http://en
+ s.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413202040_1216202
+ 6.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:9250 Reseda Blvd.#285\, Northridge\, CA 91324 / https://zoom.us/j
+ /92753645271
+URL:http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc241320
+ 2040_12162026.pdf
 END:VEVENT
 END:VCALENDAR
