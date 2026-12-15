@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-nsncatwatervillage1021201861_12052026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261214T042702Z
+DTSTAMP:20261215T105233Z
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
 SUMMARY:Atwater Village NC: AVNC River Committee Special Meeting
@@ -44,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncrampartvillage3140201830_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261214T042702Z
+DTSTAMP:20261215T105233Z
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
 SUMMARY:Rampart Village NC: Executive Committee Meeting
@@ -68,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncrampartvillage3140202026_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261214T042702Z
+DTSTAMP:20261215T105233Z
 DTSTART;TZID=America/Los_Angeles:20261215T180000
 DTEND;TZID=America/Los_Angeles:20261215T200000
 SUMMARY:Rampart Village NC: General Board Meeting
@@ -91,9 +91,35 @@ URL:http://ens.lacity.org/ensnc/rampartvillage/ensncrampartvillage31402020
  26_12152026.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-rkensnchighlandpark801202057_12152026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/Los_Angeles:20261215T183000
+DTEND;TZID=America/Los_Angeles:20261215T203000
+SUMMARY:Historic Highland Park NC: SpecialLand Use Committee Meeting Agend
+ a
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83553508604 · Meeting
+  ID 835 5350 8604 · Call in (253) 215-8782\n\nTopics: Housing & transit-
+ oriented development\, Parking\n\n• …and recommendations from the Dep
+ artment of City Planning regarding the implementation of Senate Bill 79 (
+ SB 79)\, assess potential impacts on Highland Park and Garvanza\, and det
+ ermine whether additional action\, including a Community Impact Statement
+  or other recommendations to the full HHPNC Board\, is warranted.\n\n• 
+ …ay in LADOT’s processing of a residential disabled parking zone (blu
+ e curb) application and the denial of red-curb clearance markings to addr
+ ess recurring driveway obstructions. Discuss the accessibility and safety
+  impacts on residents with disabilities and determine whether HHPNC inter
+ vention\, including a letter or Re…\n\nAgenda: http://ens.lacity.org/en
+ snc/highlandpark/ensnchighlandpark801202057_12152026.pdf\nMore: https://p
+ eoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/83553508604
+URL:http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202057_12
+ 152026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-censnclathirtytwonc800201988_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261214T042702Z
+DTSTAMP:20261215T105233Z
 DTSTART;TZID=America/Los_Angeles:20261216T180000
 DTEND;TZID=America/Los_Angeles:20261216T200000
 SUMMARY:LA-32 NC: Executive Committee Meeting
@@ -107,5 +133,80 @@ DESCRIPTION:Topics: Transit & bus lanes\n\n• 9. Discussion and possible
 LOCATION:5226 Huntington Dr.
 URL:http://ens.lacity.org/ensnc/lathirtytwonc/ensnclathirtytwonc800201988_
  12162026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-nsncatwatervillage1021202046_12172026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/Los_Angeles:20261217T190000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:Atwater Village NC: AVNC TRANSPORTATION COMMITTEE MEETING
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83014695039 · Meeting
+  ID 830 1469 5039 · Call in (669) 444-9171\n\nTopics: Street safety & re
+ design\n\n• 3. Discussion & Possible Action: a. Letter to CD 13 regardi
+ ng speed cameras on Los Feliz Blvd & Glendale Blvd (Hutch) b. Letter to C
+ D 13 regarding Costco traffic & disruptions (Hutch) c. Metro updates (Mon
+ ica) d. Discussion and possible action on rogue speedbump on Glenfeliz e.
+  Committee updates to board of governors\n\nAgenda: http://ens.lacity.org
+ /ensnc/atwatervillage/ensncatwatervillage1021202046_12172026.pdf\nMore: h
+ ttps://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/83014695039
+URL:http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage10212020
+ 46_12172026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ncensncsilverlakenc833202054_12172026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/Los_Angeles:20261217T190000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:Silver Lake NC: Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85074004599 · Call in
+  (253) 215-8782\n\nTopics: Bike lanes & cycling\, Street safety & redesig
+ n\, Transit & bus lanes\n\n• 2. Silver Lake Reservoir to LA River Path 
+ Safety a. Silver Lake Blvd at Dog Park Bike Lane Safety b. Silver Lake Me
+ adows to LA River Bike Path i. Related intersections with Library\, Glend
+ ale\, Fletcher\, Riverside ii. New apartment with Bike Parking at 2413-24
+ 99 North Silver Lake Blvd c. Review city-wide Killed or Seriou…\n\n• 
+ 4. Parkman / Occidental crosswalk a. Review new citizen crosswalk paintin
+ g program\n\n• 6. New DASH route recommendations a. Silver Lake Neighbo
+ rhood Loop - Route 1 b. Connecting the Parks - Route 2 c. Review LADOT's 
+ Comprehensive Operations Analysis\, also known as the RIDER Study - https
+ ://www.ladottransit.com/riderstudy/\n\n• 8. Deferred a. What else can b
+ e removed from active agenda? VII. NEW BUSINESS 1. Sidewalks - Marathon a
+ t Micheltorina\n\n• 9. Silver Lake Blvd at Dog Park Bike Lane Safety a.
+  311 index maps exist but do not have enough info\n\n• …his area of t
+ he city. iii. Sunset and Hoover / Fountain slip lane expected to be elimi
+ nated 1. Safety for Pedestrians / School Children / Bikes\n\n• 12. Park
+ man / Occidental crosswalk a. Actually Vendome and Silver Lake - Mike con
+ firm with Eric\n\n• 14. Silver Lake Meadows to LA River Bike Path a. Re
+ lated intersections with Library\, Glendale\, Fletcher\, Riverside i. Lib
+ rary cross Silver Lake Blvd b. New apartment with Bike Parking at 2413-24
+ 99 North Silver Lake Blvd i. Silver Lake Garden Apts\n\nAgenda: http://en
+ s.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202054_12172026.pdf\n
+ More: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:2499 North Silver Lake Blvd / https://us02web.zoom.us/j/850740045
+ 99
+URL:http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202054_12
+ 172026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ensncgriffithparknc803202045_12172026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/Los_Angeles:20261217T200000
+DTEND;TZID=America/Los_Angeles:20261217T220000
+SUMMARY:Los Feliz NC: COMMITTEE MEETING
+DESCRIPTION:Topics: Street safety & redesign\n\n• …os Feliz Business I
+ mprovement District (BID)\, the Business Committee connects local busines
+ ses\; maintains sidewalks\, public parking areas\, and signage\; and advi
+ ses the council and City Hall on matters pertaining to business in Los Fe
+ liz. Priority is placed on preserving the existing character\, scale\, ae
+ sthetics and his…\n\nAgenda: http://ens.lacity.org/ensnc/griffithparknc
+ /ensncgriffithparknc803202045_12172026.pdf\nMore: https://peoplesvisionze
+ ro.org/urbanist-watch
+LOCATION:1700 Hillhurst Ave
+URL:http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc80320204
+ 5_12172026.pdf
 END:VEVENT
 END:VCALENDAR

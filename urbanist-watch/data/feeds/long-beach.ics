@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261214T042702Z
+DTSTAMP:20261215T105233Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -40,7 +40,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261214T042702Z
+DTSTAMP:20261215T105233Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -59,7 +59,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261214T042702Z
+DTSTAMP:20261215T105233Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -83,7 +83,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7055@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261214T042702Z
+DTSTAMP:20261215T105233Z
 DTSTART;TZID=America/Los_Angeles:20261210T160000
 DTEND;TZID=America/Los_Angeles:20261210T180000
 SUMMARY:City of Long Beach: Climate Resilient and Sustainable City Commiss
@@ -97,5 +97,21 @@ DESCRIPTION:Topics: Transit & bus lanes\n\n• Recommendation to receive a
  TemplateId=37835\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:411 W. Ocean Boulevard
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37835
+END:VEVENT
+BEGIN:VEVENT
+UID:longbeach-7068@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/Los_Angeles:20261217T090000
+DTEND;TZID=America/Los_Angeles:20261217T110000
+SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
+  Area Advisory Commission
+DESCRIPTION:Topics: Transit & bus lanes\n\n• Recommendation to receive a
+ nd file the Long Beach Transit Employee Bus Pass Program Status for Novem
+ ber 2026. Suggested Action: Approve recommendation. 12172026-bspbiaac-ite
+ m 3 View Item Details 4. 26-56975\n\nAgenda: https://longbeach.primegov.c
+ om/Portal/Meeting?meetingTemplateId=37920\nMore: https://peoplesvisionzer
+ o.org/urbanist-watch
+LOCATION:5365 2ND STREET
+URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37920
 END:VEVENT
 END:VCALENDAR

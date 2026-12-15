@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-nsncwoodlandhillsnc776201832_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261214T042702Z
+DTSTAMP:20261215T105233Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Woodland Hills-Warner Center Neighborhood Council: Meeting Agenda
@@ -46,5 +46,37 @@ DESCRIPTION:Topics: Street safety & redesign\n\n• 2. Request for a cross
 LOCATION:6600 Topanga Canyon Blvd.
 URL:http://ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776201
  832_12072026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-nsncwoodlandhillsnc776202050_12172026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/Los_Angeles:20261217T183000
+DTEND;TZID=America/Los_Angeles:20261217T203000
+SUMMARY:Woodland Hills-Warner Center Neighborhood Council: Two-Minute Publ
+ ic comment on other matters not appearing on the agenda: that are within 
+ the
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• 3. 11/18
+ /2026 – AA-2026-6098-PMUL-HCA – 5923 Corbin – SB 9 Urban Lot Split 
+ Case Leader - Joyce Fletcher\n\n• …ded a presentation on September 17
+ \, 2026 EAR-2026-2313-AH-SPPC-WC-VHCA-RED The construction of a 4-phase\,
+  100% affordable assisted living project\, spanning four buildings. City 
+ Planning\, Shelia Tony Applicant: George Kutnerian [Company: 6400 Canoga 
+ LP] Representative: Brad Rosenheim and Sarah Wolfson Golden [Company: R
+ …\n\n• 2. 12/20/2023 - ADM-2023-8376-DB-SPP-VHCA-ED1 - 5328 N TOPANGA
+  CANYON BLVD (this is an old case. But\, has the project changed in 2026 
+ without NC or stakeholder input? 100% affordable housing residential deve
+ lopment utilizing AB 2334 and ED1 DB-DENSITY BONUS EXECUTIVE DIRECTIVE 1 
+ SPP-SPECIFIC PLAN PROJECT PERMIT COMPLIA…\n\n• 4. 9/18/2025 – FAR-2
+ 925-5258-AN-SPPC-WC-VHCA-RED1 – 21010 Vanowen Street. 395 Unit 100% Aff
+ ordable Senior Living Project – Affordable Housing Incentive program 
+ – WC Specific Plan Project Permit Compliance – Warner Center Vesting 
+ Housing Crisis Act Redi-Revised Executive Directive 1. Sarah Golden\, 818
+ -716-2778 VIII. New…\n\nAgenda: http://ens.lacity.org/ensnc/woodlandhil
+ lsnc/ensncwoodlandhillsnc776202050_12172026.pdf\nMore: https://peoplesvis
+ ionzero.org/urbanist-watch
+LOCATION:84 21050 Burbank Blvd. Woodland Hills CA 91367
+URL:http://ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776202
+ 050_12172026.pdf
 END:VEVENT
 END:VCALENDAR

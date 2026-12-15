@@ -3563,6 +3563,25 @@
   "items": []
  },
  {
+  "id": "nc-2687839",
+  "agency": "Palms NC",
+  "body": "Ad Hoc Bylaws Committee Special Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-14T18:00:00",
+  "location": "10008 National Blvd. #210",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82319545137",
+   "service": "Zoom",
+   "meeting_id": "823 1954 5137",
+   "phone": "(669) 900-6833"
+  },
+  "url": "https://lacity.gov/government/subscribe-agendas",
+  "agenda_url": null,
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-sncn_hills_east_nc3325201997_12142026pdf",
   "agency": "North Hills East NC",
   "body": "Special Joint Meeting of the Executive Committee and General Board Agenda",
@@ -4298,6 +4317,25 @@
   ]
  },
  {
+  "id": "nc-37ensncvoices900373142202063_12152026pdf",
+  "agency": "Voices of 90037 NC",
+  "body": "Special Board Meeting (Retreat)",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-15T18:00:00",
+  "location": "4254 S Vermont Ave, Los Angeles, CA 90037",
+  "online": {
+   "url": "https://zoom.us/j/87850447064",
+   "service": "Zoom",
+   "meeting_id": "878 5044 7064",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/voices90037/ensncvoices900373142202063_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/voices90037/ensncvoices900373142202063_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-pico_ncensncpico_nc781202002_12152026pdf",
   "agency": "P.I.C.O. NC",
   "body": "PICO NC Outreach Committee Meeting Agenda",
@@ -4562,19 +4600,96 @@
  {
   "id": "nc-hireensncgwilshire1024202031_12152026pdf",
   "agency": "Greater Wilshire NC",
-  "body": "COMMITTEE MEETING",
+  "body": "Outreach Committee Regular Meeting",
   "region": "City of Los Angeles",
   "subregion": "Central LA & Hollywood",
   "start": "2026-12-15T18:30:00",
-  "location": "",
+  "location": "325 N. Larchmont Blvd., #196, Los Angeles, CA 90004",
   "online": {
-   "url": "https://us02web.zoom.us/j/85936913008",
+   "url": "https://us02web.zoom.us/j/98276791581",
    "service": "Zoom",
-   "meeting_id": "859 3691 3008",
-   "phone": "(669) 900-6833"
+   "phone": "(877) 853-5257"
   },
   "url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024202031_12152026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024202031_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsncparkmesaheights787202048_12152026pdf",
+  "agency": "Park Mesa Heights CC",
+  "body": "SPECIAL GENERAL MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-15T18:30:00",
+  "location": "200 N. Spring Street Los Angeles, CA 90012",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82840123344",
+   "service": "Zoom",
+   "meeting_id": "828 4012 3344",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/parkmesaheights/ensncparkmesaheights787202048_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/parkmesaheights/ensncparkmesaheights787202048_12152026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-rkensnchighlandpark801202057_12152026pdf",
+  "agency": "Historic Highland Park NC",
+  "body": "SpecialLand Use Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-15T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83553508604",
+   "service": "Zoom",
+   "meeting_id": "835 5350 8604",
+   "phone": "(253) 215-8782"
+  },
+  "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202057_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202057_12152026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "sb 79"
+    ],
+    "snippet": "\u2026and recommendations from the Department of City Planning regarding the implementation of Senate Bill 79 (SB 79), assess potential impacts on Highland Park and Garvanza, and determine whether additional action, including a Community Impact Statement or other recommendations to the full HHPNC Board, is warranted."
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "red-curb"
+    ],
+    "snippet": "\u2026ay in LADOT\u2019s processing of a residential disabled parking zone (blue curb) application and the denial of red-curb clearance markings to address recurring driveway obstructions. Discuss the accessibility and safety impacts on residents with disabilities and determine whether HHPNC intervention, including a letter or Re\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-yensncmidtownnholly816202072_12152026pdf",
+  "agency": "NoHo Neighborhood Council",
+  "body": "NoHo NC Housing and Services Committee Special Virtual Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-15T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83725463313",
+   "service": "Zoom",
+   "meeting_id": "837 2546 3313",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/midtownnholly/ensncmidtownnholly816202072_12152026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/midtownnholly/ensncmidtownnholly816202072_12152026.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -4914,6 +5029,25 @@
     "snippet": "\u2026s and neighbors, and parking and traffic. Potential mitigation Futrell measures include implementation of permit parking, and painted street parking guidelines (Tabled from October 21, 2026 Board Meeting). 12 Discuss and possible Action: Approve a Community Impact Statement (CIS) in Pres. support of Council Files 25-02\u2026"
    }
   ]
+ },
+ {
+  "id": "nc-ensncelysianvalleyr807202052_12162026pdf",
+  "agency": "Elysian Valley Riverside NC",
+  "body": "SPECIAL Outreach Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-16T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81425618596",
+   "service": "Zoom",
+   "meeting_id": "814 2561 8596",
+   "phone": "(877) 853-5257"
+  },
+  "url": "http://ens.lacity.org/ensnc/elysianvalleyr/ensncelysianvalleyr807202052_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/elysianvalleyr/ensncelysianvalleyr807202052_12162026.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-ccensncvalleyglencc811201953_12162026pdf",
@@ -5291,6 +5425,118 @@
   ]
  },
  {
+  "id": "nc-ensncsouthrobertson809202047_12172026pdf",
+  "agency": "South Robertson NC",
+  "body": "General Board Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-17T18:30:00",
+  "location": "1762 S. La Cienega Blvd, Los Angeles, CA 90035",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202047_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202047_12172026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsncwoodlandhillsnc776202050_12172026pdf",
+  "agency": "Woodland Hills-Warner Center Neighborhood Council",
+  "body": "Two-Minute Public comment on other matters not appearing on the agenda: that are within the",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-17T18:30:00",
+  "location": "84 21050 Burbank Blvd. Woodland Hills CA 91367",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776202050_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/woodlandhillsnc/ensncwoodlandhillsnc776202050_12172026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "sb 9"
+    ],
+    "snippet": "3. 11/18/2026 \u2013 AA-2026-6098-PMUL-HCA \u2013 5923 Corbin \u2013 SB 9 Urban Lot Split Case Leader - Joyce Fletcher"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "100% affordable"
+    ],
+    "snippet": "\u2026ded a presentation on September 17, 2026 EAR-2026-2313-AH-SPPC-WC-VHCA-RED The construction of a 4-phase, 100% affordable assisted living project, spanning four buildings. City Planning, Shelia Tony Applicant: George Kutnerian [Company: 6400 Canoga LP] Representative: Brad Rosenheim and Sarah Wolfson Golden [Company: R\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "100% affordable",
+     "density bonus",
+     "ed1",
+     "executive directive 1"
+    ],
+    "snippet": "2. 12/20/2023 - ADM-2023-8376-DB-SPP-VHCA-ED1 - 5328 N TOPANGA CANYON BLVD (this is an old case. But, has the project changed in 2026 without NC or stakeholder input? 100% affordable housing residential development utilizing AB 2334 and ED1 DB-DENSITY BONUS EXECUTIVE DIRECTIVE 1 SPP-SPECIFIC PLAN PROJECT PERMIT COMPLIA\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "100% affordable",
+     "affordable housing",
+     "executive directive 1"
+    ],
+    "snippet": "4. 9/18/2025 \u2013 FAR-2925-5258-AN-SPPC-WC-VHCA-RED1 \u2013 21010 Vanowen Street. 395 Unit 100% Affordable Senior Living Project \u2013 Affordable Housing Incentive program \u2013 WC Specific Plan Project Permit Compliance \u2013 Warner Center Vesting Housing Crisis Act Redi-Revised Executive Directive 1. Sarah Golden, 818-716-2778 VIII. New\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-ncensncnwsanpedronc773202055_12172026pdf",
+  "agency": "Northwest San Pedro Neighborhood Councils",
+  "body": "Environment and Sustainability Virtual Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2026-12-17T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82956617630",
+   "service": "Zoom",
+   "meeting_id": "829 5661 7630",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773202055_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/nwsanpedronc/ensncnwsanpedronc773202055_12172026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-yensncpanoramacity3139202056_12172026pdf",
+  "agency": "Panorama City NC",
+  "body": "GENERAL BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-17T18:30:00",
+  "location": "9300 Laurel Canyon Blvd, Arleta, CA 91331",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81484091453",
+   "service": "Zoom",
+   "meeting_id": "814 8409 1453",
+   "phone": "(213) 978-1551"
+  },
+  "url": "http://ens.lacity.org/ensnc/panoramacity/ensncpanoramacity3139202056_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/panoramacity/ensncpanoramacity3139202056_12172026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-ensncfoothilltrails836201981_12172026pdf",
   "agency": "Foothill Trails District NC",
   "body": "Budget and Finance Meeting Agenda",
@@ -5324,6 +5570,206 @@
   "items": []
  },
  {
+  "id": "nc-nsncatwatervillage1021202046_12172026pdf",
+  "agency": "Atwater Village NC",
+  "body": "AVNC TRANSPORTATION COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-17T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83014695039",
+   "service": "Zoom",
+   "meeting_id": "830 1469 5039",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021202046_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/atwatervillage/ensncatwatervillage1021202046_12172026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "speed cameras"
+    ],
+    "snippet": "3. Discussion & Possible Action: a. Letter to CD 13 regarding speed cameras on Los Feliz Blvd & Glendale Blvd (Hutch) b. Letter to CD 13 regarding Costco traffic & disruptions (Hutch) c. Metro updates (Monica) d. Discussion and possible action on rogue speedbump on Glenfeliz e. Committee updates to board of governors"
+   }
+  ]
+ },
+ {
+  "id": "nc-ncensncsilverlakenc833202054_12172026pdf",
+  "agency": "Silver Lake NC",
+  "body": "Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-17T19:00:00",
+  "location": "2499 North Silver Lake Blvd",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85074004599",
+   "service": "Zoom",
+   "phone": "(253) 215-8782"
+  },
+  "url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202054_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202054_12172026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "bike"
+    ],
+    "terms": [
+     "bike lane",
+     "bike parking",
+     "bike path"
+    ],
+    "snippet": "2. Silver Lake Reservoir to LA River Path Safety a. Silver Lake Blvd at Dog Park Bike Lane Safety b. Silver Lake Meadows to LA River Bike Path i. Related intersections with Library, Glendale, Fletcher, Riverside ii. New apartment with Bike Parking at 2413-2499 North Silver Lake Blvd c. Review city-wide Killed or Seriou\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "crosswalk"
+    ],
+    "snippet": "4. Parkman / Occidental crosswalk a. Review new citizen crosswalk painting program"
+   },
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "dash route"
+    ],
+    "snippet": "6. New DASH route recommendations a. Silver Lake Neighborhood Loop - Route 1 b. Connecting the Parks - Route 2 c. Review LADOT's Comprehensive Operations Analysis, also known as the RIDER Study - https://www.ladottransit.com/riderstudy/"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "sidewalks"
+    ],
+    "snippet": "8. Deferred a. What else can be removed from active agenda? VII. NEW BUSINESS 1. Sidewalks - Marathon at Micheltorina"
+   },
+   {
+    "title": null,
+    "topics": [
+     "bike"
+    ],
+    "terms": [
+     "bike lane"
+    ],
+    "snippet": "9. Silver Lake Blvd at Dog Park Bike Lane Safety a. 311 index maps exist but do not have enough info"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "pedestrians"
+    ],
+    "snippet": "\u2026his area of the city. iii. Sunset and Hoover / Fountain slip lane expected to be eliminated 1. Safety for Pedestrians / School Children / Bikes"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "crosswalk"
+    ],
+    "snippet": "12. Parkman / Occidental crosswalk a. Actually Vendome and Silver Lake - Mike confirm with Eric"
+   },
+   {
+    "title": null,
+    "topics": [
+     "bike"
+    ],
+    "terms": [
+     "bike parking",
+     "bike path"
+    ],
+    "snippet": "14. Silver Lake Meadows to LA River Bike Path a. Related intersections with Library, Glendale, Fletcher, Riverside i. Library cross Silver Lake Blvd b. New apartment with Bike Parking at 2413-2499 North Silver Lake Blvd i. Silver Lake Garden Apts"
+   },
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "dash route"
+    ],
+    "snippet": "15. New DASH route recommendations a. Silver Lake Neighborhood Loop - Route 1 b. Connecting the Parks - Route 2 i. Potential contact at LADOT - Joe Tam - joe.tam@lacity.org"
+   }
+  ]
+ },
+ {
+  "id": "nc-yensncmidtownnholly816202073_12172026pdf",
+  "agency": "NoHo Neighborhood Council",
+  "body": "Public Safety and Emergency Preparedness Committee Special Meeting Agenda (Virtual)",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-17T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81758872832",
+   "service": "Zoom",
+   "meeting_id": "817 5887 2832",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/midtownnholly/ensncmidtownnholly816202073_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/midtownnholly/ensncmidtownnholly816202073_12172026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "bike",
+     "safety"
+    ],
+    "terms": [
+     "bicycle",
+     "pedestrian",
+     "traffic safety"
+    ],
+    "snippet": "\u2026iolation / Ordinance \u25cf https://lms.lacity.gov/files/26-1505 \u25cf CF 26-1495 Child Passenger Safety Program / Pedestrian and Bicycle Safety Program / State of California / Office of Traffic Safety (OTS) / 2026-27 Grant Awards \u25cf https://lms.lacity.gov/files/26-1495 7 Discussion and Possible Action: Move this PSEP Committee\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-ensncgriffithparknc803202045_12172026pdf",
+  "agency": "Los Feliz NC",
+  "body": "COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-17T20:00:00",
+  "location": "1700 Hillhurst Ave",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202045_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202045_12172026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "sidewalks"
+    ],
+    "snippet": "\u2026os Feliz Business Improvement District (BID), the Business Committee connects local businesses; maintains sidewalks, public parking areas, and signage; and advises the council and City Hall on matters pertaining to business in Los Feliz. Priority is placed on preserving the existing character, scale, aesthetics and his\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-httpslmslacitygovmeetings20261218council",
   "agency": "City of Los Angeles",
   "body": "City Council",
@@ -5334,6 +5780,20 @@
   "online": null,
   "url": "https://lms.lacity.gov/meetings/2026-12-18-council",
   "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-18-council-v1.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsncgranadahillsnor812202071_12202026pdf",
+  "agency": "Granada Hills North NC",
+  "body": "Outreach Committee Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-20T10:00:00",
+  "location": "16911 SF Mission Blvd",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/granadahillsnor/ensncgranadahillsnor812202071_12202026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/granadahillsnor/ensncgranadahillsnor812202071_12202026.pdf",
   "has_agenda": true,
   "items": []
  },

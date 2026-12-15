@@ -23,4 +23,23 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ensncgriffithparknc803202045_12172026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/Los_Angeles:20261217T200000
+DTEND;TZID=America/Los_Angeles:20261217T220000
+SUMMARY:Los Feliz NC: COMMITTEE MEETING
+DESCRIPTION:Topics: Street safety & redesign\n\n• …os Feliz Business I
+ mprovement District (BID)\, the Business Committee connects local busines
+ ses\; maintains sidewalks\, public parking areas\, and signage\; and advi
+ ses the council and City Hall on matters pertaining to business in Los Fe
+ liz. Priority is placed on preserving the existing character\, scale\, ae
+ sthetics and his…\n\nAgenda: http://ens.lacity.org/ensnc/griffithparknc
+ /ensncgriffithparknc803202045_12172026.pdf\nMore: https://peoplesvisionze
+ ro.org/urbanist-watch
+LOCATION:1700 Hillhurst Ave
+URL:http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc80320204
+ 5_12172026.pdf
+END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,26 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-yensncmidtownnholly816202073_12172026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/Los_Angeles:20261217T190000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:NoHo Neighborhood Council: Public Safety and Emergency Preparednes
+ s Committee Special Meeting Agenda (Virtual)
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81758872832 · Meeting
+  ID 817 5887 2832 · Call in (669) 444-9171\n\nTopics: Bike lanes & cycli
+ ng\, Street safety & redesign\n\n• …iolation / Ordinance ● https://
+ lms.lacity.gov/files/26-1505 ● CF 26-1495 Child Passenger Safety Progra
+ m / Pedestrian and Bicycle Safety Program / State of California / Office 
+ of Traffic Safety (OTS) / 2026-27 Grant Awards ● https://lms.lacity.gov
+ /files/26-1495 7 Discussion and Possible Action: Move this PSEP Committee
+ …\n\nAgenda: http://ens.lacity.org/ensnc/midtownnholly/ensncmidtownnhol
+ ly816202073_12172026.pdf\nMore: https://peoplesvisionzero.org/urbanist-wa
+ tch
+LOCATION:https://us02web.zoom.us/j/81758872832
+URL:http://ens.lacity.org/ensnc/midtownnholly/ensncmidtownnholly816202073_
+ 12172026.pdf
+END:VEVENT
 END:VCALENDAR

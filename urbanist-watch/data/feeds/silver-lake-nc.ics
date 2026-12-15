@@ -23,4 +23,40 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ncensncsilverlakenc833202054_12172026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/Los_Angeles:20261217T190000
+DTEND;TZID=America/Los_Angeles:20261217T210000
+SUMMARY:Silver Lake NC: Meeting Agenda
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/85074004599 · Call in
+  (253) 215-8782\n\nTopics: Bike lanes & cycling\, Street safety & redesig
+ n\, Transit & bus lanes\n\n• 2. Silver Lake Reservoir to LA River Path 
+ Safety a. Silver Lake Blvd at Dog Park Bike Lane Safety b. Silver Lake Me
+ adows to LA River Bike Path i. Related intersections with Library\, Glend
+ ale\, Fletcher\, Riverside ii. New apartment with Bike Parking at 2413-24
+ 99 North Silver Lake Blvd c. Review city-wide Killed or Seriou…\n\n• 
+ 4. Parkman / Occidental crosswalk a. Review new citizen crosswalk paintin
+ g program\n\n• 6. New DASH route recommendations a. Silver Lake Neighbo
+ rhood Loop - Route 1 b. Connecting the Parks - Route 2 c. Review LADOT's 
+ Comprehensive Operations Analysis\, also known as the RIDER Study - https
+ ://www.ladottransit.com/riderstudy/\n\n• 8. Deferred a. What else can b
+ e removed from active agenda? VII. NEW BUSINESS 1. Sidewalks - Marathon a
+ t Micheltorina\n\n• 9. Silver Lake Blvd at Dog Park Bike Lane Safety a.
+  311 index maps exist but do not have enough info\n\n• …his area of t
+ he city. iii. Sunset and Hoover / Fountain slip lane expected to be elimi
+ nated 1. Safety for Pedestrians / School Children / Bikes\n\n• 12. Park
+ man / Occidental crosswalk a. Actually Vendome and Silver Lake - Mike con
+ firm with Eric\n\n• 14. Silver Lake Meadows to LA River Bike Path a. Re
+ lated intersections with Library\, Glendale\, Fletcher\, Riverside i. Lib
+ rary cross Silver Lake Blvd b. New apartment with Bike Parking at 2413-24
+ 99 North Silver Lake Blvd i. Silver Lake Garden Apts\n\nAgenda: http://en
+ s.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202054_12172026.pdf\n
+ More: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:2499 North Silver Lake Blvd / https://us02web.zoom.us/j/850740045
+ 99
+URL:http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202054_12
+ 172026.pdf
+END:VEVENT
 END:VCALENDAR
