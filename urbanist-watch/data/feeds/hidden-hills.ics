@@ -23,4 +23,25 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:hiddenhills-clip_id431@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261216T063438Z
+DTSTART;TZID=America/Los_Angeles:20261214T173000
+DTEND;TZID=America/Los_Angeles:20261214T193000
+SUMMARY:Hidden Hills: Regular City Council Meeting - December 14\, 2026 (z
+ oom)
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/89496039858 · Meeting
+  ID 894 9603 9858 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\n\n• …he Hidden Hills Municipal Code\, by title 
+ only and waive full reading and adopt. Item 4.H - Staff Report - ADU Ordi
+ nance.pdf Item 4.H - Attachment 1 - Ord 414.pdf 4.I Adoption of Ordinance
+  No. 412 of the City Council of the City of Hidden Hills Amending the Hid
+ den Hills Municipal Code to Prohibit the Sale and Use of Glu…\n\nAgenda
+ : https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id
+ =431\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:6165 Spring Valley Road\, Hidden Hills\, CA 91302 / https://us06w
+ eb.zoom.us/j/89496039858
+URL:https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_i
+ d=431
+END:VEVENT
 END:VCALENDAR

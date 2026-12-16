@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -41,7 +41,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Culver City: Standing Mobility Subcommittee
@@ -68,7 +68,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6198&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-5981@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: PLANNING COMMISSION
@@ -77,9 +77,28 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …Appro
  \, a housing project with 40 residential units on a site located at 4076-
  4080 Lafayette Place\; and (2) Consideration of a Statutory Exemption fro
  m CEQA pursuant to Public Resources Code Section 21080.66\, and Site Plan
-  Review\, for Project P2026…\n\nAgenda: https://culver-city.legistar.co
- m/MeetingDetail.aspx?LEGID=5981&GID=535&G=3B694AEB-5377-435E-A801-C8AA214
- B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
+  Review\, for Project P2026…\n\n• …Approve Density and Other Bonus 
+ Incentives Request for Project P2026-0156-DOBI\, a housing project with 4
+ 0 residential units on a site located at 4076-4080 Lafayette Place\; and 
+ (2) Consideration of a Statutory Exemption from CEQA pursuant to Public R
+ esources Code Section 21080.66\, and Site Plan Review\, for Project P2026
+ …\n\n• …Approve Density and Other Bonus Incentives Request for Proj
+ ect P2026-0156-DOBI\, a housing project with 40 residential units on a si
+ te located at 4076-4080 Lafayette Place\; and (2) Consideration of a Stat
+ utory Exemption from CEQA pursuant to Public Resources Code Section 21080
+ .66\, and Site Plan Review\, for Project P2026…\n\n• …Approve Densi
+ ty and Other Bonus Incentives Request for Project P2026-0156-DOBI\, a hou
+ sing project with 40 residential units on a site located at 4076-4080 Laf
+ ayette Place\; and (2) Consideration of a Statutory Exemption from CEQA p
+ ursuant to Public Resources Code Section 21080.66\, and Site Plan Review\
+ , for Project P2026…\n\n• …Approve Density and Other Bonus Incentiv
+ es Request for Project P2026-0156-DOBI\, a housing project with 40 reside
+ ntial units on a site located at 4076-4080 Lafayette Place\; and (2) Cons
+ ideration of a Statutory Exemption from CEQA pursuant to Public Resources
+  Code Section 21080.66\, and Site Plan Review\, for Project P2026…\n\nA
+ genda: https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=5981&GID
+ =535&G=3B694AEB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisionz
+ ero.org/urbanist-watch
 LOCATION:Mike Balkman Council Chambers – 9770 Culver Blvd
 URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=5981&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575

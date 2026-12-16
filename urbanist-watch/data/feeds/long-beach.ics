@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:longbeach-7035@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261119T090000
 DTEND;TZID=America/Los_Angeles:20261119T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -40,7 +40,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -59,7 +59,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -83,24 +83,24 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7055@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261210T160000
 DTEND;TZID=America/Los_Angeles:20261210T180000
 SUMMARY:City of Long Beach: Climate Resilient and Sustainable City Commiss
  ion - Special Meeting
-DESCRIPTION:Topics: Transit & bus lanes\n\n• Recommendation to receive a
- nd file a presentation from City staff\, Long Beach Transit\, and the Bui
- lding Decarbonization Coalition on the Climate Action Plan mitigation sec
- tors Building and Energy\, Transportation\, and Waste. Suggested Action: 
- Approve recommendation. 12102026-crscc-item 2-PowerPoint 12102026-crscc-i
- tem 2…\n\nAgenda: https://longbeach.primegov.com/Portal/Meeting?meeting
- TemplateId=37835\nMore: https://peoplesvisionzero.org/urbanist-watch
+DESCRIPTION:Topics: Transit & bus lanes\n\n• 2. 26-56910 Recommendation 
+ to receive and file a presentation from City staff\, Long Beach Transit\,
+  and the Building Decarbonization Coalition on the Climate Action Plan mi
+ tigation sectors Building and Energy\, Transportation\, and Waste. Sugges
+ ted Action: Approve recommendation.\n\nAgenda: https://longbeach.primegov
+ .com/Portal/Meeting?meetingTemplateId=37835\nMore: https://peoplesvisionz
+ ero.org/urbanist-watch
 LOCATION:411 W. Ocean Boulevard
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37835
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261217T090000
 DTEND;TZID=America/Los_Angeles:20261217T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement

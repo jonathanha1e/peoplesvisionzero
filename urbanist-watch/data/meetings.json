@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T10:47:11+00:00",
+ "generated_at": "2026-12-16T06:31:11+00:00",
  "window": {
-  "start": "2026-11-15",
-  "end": "2027-04-14"
+  "start": "2026-11-16",
+  "end": "2027-04-15"
  },
  "regions": {
   "Countywide": [
@@ -143,7 +143,7 @@
    "subregion": "LA Metro",
    "how": "website",
    "ok": true,
-   "checked": 16,
+   "checked": 17,
    "flagged": 4
   },
   {
@@ -169,7 +169,7 @@
    "subregion": "Beverly Hills",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 6,
    "flagged": 2
   },
   {
@@ -223,8 +223,8 @@
    "subregion": "Lomita",
    "how": "website",
    "ok": true,
-   "checked": 12,
-   "flagged": 0
+   "checked": 13,
+   "flagged": 1
   },
   {
    "name": "Manhattan Beach",
@@ -250,8 +250,8 @@
    "subregion": "Rancho Palos Verdes",
    "how": "website",
    "ok": true,
-   "checked": 9,
-   "flagged": 2
+   "checked": 8,
+   "flagged": 1
   },
   {
    "name": "Redondo Beach",
@@ -277,7 +277,7 @@
    "subregion": "Rolling Hills Estates",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 8,
    "flagged": 0
   },
   {
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 33,
+   "checked": 32,
    "flagged": 2
   },
   {
@@ -331,7 +331,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 5,
    "flagged": 0
   },
   {
@@ -349,7 +349,7 @@
    "subregion": "Lakewood",
    "how": "website",
    "ok": true,
-   "checked": 0,
+   "checked": 1,
    "flagged": 0
   },
   {
@@ -502,7 +502,7 @@
    "subregion": "El Monte",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 10,
    "flagged": 5
   },
   {
@@ -556,7 +556,7 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 13,
+   "checked": 14,
    "flagged": 6
   },
   {
@@ -683,7 +683,7 @@
    "how": "website",
    "ok": true,
    "checked": 1,
-   "flagged": 0
+   "flagged": 1
   },
   {
    "name": "Malibu",
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 71,
-   "flagged": 71
+   "checked": 72,
+   "flagged": 72
   },
   {
    "name": "West Hollywood",
@@ -1231,7 +1231,7 @@
   },
   {
    "id": "pomona-3132",
-   "body": "City Council and Housing Authority",
+   "body": "City Council and Housing Authority and Successor Agency to the Redevelopment Agency",
    "start": "2026-11-16T19:00:00",
    "location": "Council Chambers and Online",
    "online": {
@@ -4718,7 +4718,7 @@
   },
   {
    "id": "pomona-3133",
-   "body": "City Council and Housing Authority",
+   "body": "City Council and Housing Authority and Successor Agency to the Redevelopment Agency",
    "start": "2026-12-07T19:00:00",
    "location": "Council Chambers and Online",
    "online": {
@@ -7457,6 +7457,50 @@
      ],
      "snippet": "…Approve Density and Other Bonus Incentives Request for Project P2026-0156-DOBI, a housing project with 40 residential units on a site located at 4076-4080 Lafayette Place; and (2) Consideration of a Statutory Exemption from CEQA pursuant to Public Resources Code Section 21080.66, and Site Plan Review, for Project P2026…",
      "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35614&GUID=FC82D150-2D16-41DE-8B95-90C288DB8358"
+    },
+    {
+     "title": "Item PH-1.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "residential units"
+     ],
+     "snippet": "…Approve Density and Other Bonus Incentives Request for Project P2026-0156-DOBI, a housing project with 40 residential units on a site located at 4076-4080 Lafayette Place; and (2) Consideration of a Statutory Exemption from CEQA pursuant to Public Resources Code Section 21080.66, and Site Plan Review, for Project P2026…",
+     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35614&GUID=FC82D150-2D16-41DE-8B95-90C288DB8358"
+    },
+    {
+     "title": "Item PH-1.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "residential units"
+     ],
+     "snippet": "…Approve Density and Other Bonus Incentives Request for Project P2026-0156-DOBI, a housing project with 40 residential units on a site located at 4076-4080 Lafayette Place; and (2) Consideration of a Statutory Exemption from CEQA pursuant to Public Resources Code Section 21080.66, and Site Plan Review, for Project P2026…",
+     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35614&GUID=FC82D150-2D16-41DE-8B95-90C288DB8358"
+    },
+    {
+     "title": "Item PH-1.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "residential units"
+     ],
+     "snippet": "…Approve Density and Other Bonus Incentives Request for Project P2026-0156-DOBI, a housing project with 40 residential units on a site located at 4076-4080 Lafayette Place; and (2) Consideration of a Statutory Exemption from CEQA pursuant to Public Resources Code Section 21080.66, and Site Plan Review, for Project P2026…",
+     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35614&GUID=FC82D150-2D16-41DE-8B95-90C288DB8358"
+    },
+    {
+     "title": "Item PH-1.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "residential units"
+     ],
+     "snippet": "…Approve Density and Other Bonus Incentives Request for Project P2026-0156-DOBI, a housing project with 40 residential units on a site located at 4076-4080 Lafayette Place; and (2) Consideration of a Statutory Exemption from CEQA pursuant to Public Resources Code Section 21080.66, and Site Plan Review, for Project P2026…",
+     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35614&GUID=FC82D150-2D16-41DE-8B95-90C288DB8358"
     }
    ],
    "pending": false,
@@ -7874,7 +7918,7 @@
      "terms": [
       "long beach transit"
      ],
-     "snippet": "Recommendation to receive and file a presentation from City staff, Long Beach Transit, and the Building Decarbonization Coalition on the Climate Action Plan mitigation sectors Building and Energy, Transportation, and Waste. Suggested Action: Approve recommendation. 12102026-crscc-item 2-PowerPoint 12102026-crscc-item 2…",
+     "snippet": "2. 26-56910 Recommendation to receive and file a presentation from City staff, Long Beach Transit, and the Building Decarbonization Coalition on the Climate Action Plan mitigation sectors Building and Energy, Transportation, and Waste. Suggested Action: Approve recommendation.",
      "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37835"
     }
    ],
@@ -8315,42 +8359,6 @@
    "first_seen": "2026-12-09T00:02:26+00:00"
   },
   {
-   "id": "southpasadena-event_id401",
-   "body": "City Council and the Public Works Infrastructure Commission",
-   "start": "2026-12-11T15:31:00",
-   "location": "1424 Mission Street, South Pasadena, CA 91030",
-   "online": {
-    "url": "https://us06web.zoom.us/j/82599992830",
-    "service": "Zoom",
-    "meeting_id": "825 9999 2830",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=401",
-   "agenda_url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=401",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "corridor improvements"
-     ],
-     "snippet": "1. DISCUSSION AND FEEDBACK REGARDING HUNTINGTON DRIVE CORRIDOR IMPROVEMENTS, WITH A BRIEF FREMONT AVENUE STATUS UPDATE Recommendation It is recommended that the City Council:",
-     "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=401"
-    }
-   ],
-   "pending": false,
-   "agency": "South Pasadena",
-   "region": "San Gabriel Valley",
-   "subregion": "South Pasadena",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-12T06:31:37+00:00"
-  },
-  {
    "id": "nc-cveniceensncvenice3141201969_12112026pdf",
    "agency": "Venice NC",
    "body": "LUPC SPECIAL MEETING - AGENDA",
@@ -8591,51 +8599,6 @@
    "first_seen": "2026-12-12T06:31:37+00:00"
   },
   {
-   "id": "ranchopalosverdes-event_id3247",
-   "body": "City Council Meeting",
-   "start": "2026-12-14T16:34:00",
-   "location": "",
-   "online": {
-    "url": "https://rpvca.zoom.us/j/81973489719",
-    "service": "Zoom"
-   },
-   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
-   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic calming"
-     ],
-     "snippet": "L. Consider awarding a Public Works Agreement for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project. (Ascencio)",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic calming"
-     ],
-     "snippet": "Recommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp Company (Chrisp), in the amount of $259,134, with a contingency of 10% or $25,913, for a total amount…",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&event_id=3247"
-    }
-   ],
-   "pending": false,
-   "agency": "Rancho Palos Verdes",
-   "region": "South Bay",
-   "subregion": "Rancho Palos Verdes",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-09T12:42:38+00:00"
-  },
-  {
    "id": "hermosabeach-f4702299-649",
    "body": "City Council Special Meeting",
    "start": "2026-12-14T17:00:00",
@@ -8782,6 +8745,42 @@
     "publicspace"
    ],
    "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "hiddenhills-clip_id431",
+   "body": "Regular City Council Meeting - December 14, 2026 (zoom)",
+   "start": "2026-12-14T17:30:00",
+   "location": "6165 Spring Valley Road, Hidden Hills, CA 91302",
+   "online": {
+    "url": "https://us06web.zoom.us/j/89496039858",
+    "service": "Zoom",
+    "meeting_id": "894 9603 9858",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=431",
+   "agenda_url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=431",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "adu ordinance"
+     ],
+     "snippet": "…he Hidden Hills Municipal Code, by title only and waive full reading and adopt. Item 4.H - Staff Report - ADU Ordinance.pdf Item 4.H - Attachment 1 - Ord 414.pdf 4.I Adoption of Ordinance No. 412 of the City Council of the City of Hidden Hills Amending the Hidden Hills Municipal Code to Prohibit the Sale and Use of Glu…",
+     "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=431"
+    }
+   ],
+   "pending": false,
+   "agency": "Hidden Hills",
+   "region": "Malibu & Las Virgenes",
+   "subregion": "Hidden Hills",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-16T06:31:11+00:00"
   },
   {
    "id": "nc-sncn_hills_east_nc3325201997_12142026pdf",
@@ -9372,21 +9371,40 @@
    "first_seen": "2026-12-13T05:12:06+00:00"
   },
   {
-   "id": "elsegundo-1335",
-   "body": "City Council Meeting",
-   "start": "2026-12-15T16:00:00",
-   "location": "350 MAIN ST, EL SEGUNDO",
-   "online": null,
-   "url": "https://elsegundoca.portal.civicclerk.com/event/1335/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "El Segundo",
-   "region": "South Bay",
-   "subregion": "El Segundo",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
+   "id": "southpasadena-event_id401",
+   "body": "City Council and the Public Works Infrastructure Commission",
+   "start": "2026-12-15T14:24:00",
+   "location": "1424 Mission Street, South Pasadena, CA 91030",
+   "online": {
+    "url": "https://us06web.zoom.us/j/82599992830",
+    "service": "Zoom",
+    "meeting_id": "825 9999 2830",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=401",
+   "agenda_url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=401",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "corridor improvements"
+     ],
+     "snippet": "1. DISCUSSION AND FEEDBACK REGARDING HUNTINGTON DRIVE CORRIDOR IMPROVEMENTS, WITH A BRIEF FREMONT AVENUE STATUS UPDATE Recommendation It is recommended that the City Council:",
+     "url": "https://southpasadena.granicus.com/AgendaViewer.php?view_id=1&event_id=401"
+    }
+   ],
+   "pending": false,
+   "agency": "South Pasadena",
+   "region": "San Gabriel Valley",
+   "subregion": "South Pasadena",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-12T06:31:37+00:00"
   },
   {
    "id": "lynwood-432",
@@ -9588,7 +9606,7 @@
      "terms": [
       "affordable housing"
      ],
-     "snippet": "6. Westside Cities Affordable Housing Trust (WSCAHT): One (1) Voting City of Santa Monica Generated: 12/10/2026 9:00 PM Page 19",
+     "snippet": "6. Westside Cities Affordable Housing Trust (WSCAHT): One (1) Voting City of Santa Monica Generated: 12/15/2026 2:40 PM Page 19",
      "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1508"
     },
     {
@@ -9599,7 +9617,7 @@
      "terms": [
       "parking structure"
      ],
-     "snippet": "…EXPO Line serve City Hall. Parking is available on Main Street, on Olympic Drive, and in the Civic Center Parking Structure (validation free). City of Santa Monica Generated: 12/10/2026 9:00 PM Page 20",
+     "snippet": "…EXPO Line serve City Hall. Parking is available on Main Street, on Olympic Drive, and in the Civic Center Parking Structure (validation free). City of Santa Monica Generated: 12/15/2026 2:40 PM Page 20",
      "url": "https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1508"
     }
    ],
@@ -9666,23 +9684,6 @@
     "housing"
    ],
    "first_seen": "2026-12-11T06:34:24+00:00"
-  },
-  {
-   "id": "elsegundo-1347",
-   "body": "City Council Meeting",
-   "start": "2026-12-15T18:00:00",
-   "location": "350 MAIN ST, EL SEGUNDO",
-   "online": null,
-   "url": "https://elsegundoca.portal.civicclerk.com/event/1347/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "El Segundo",
-   "region": "South Bay",
-   "subregion": "El Segundo",
-   "topics": [],
-   "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
    "id": "paramount-202",
@@ -9763,7 +9764,11 @@
    "body": "City Council",
    "start": "2026-12-15T18:00:00",
    "location": "",
-   "online": null,
+   "online": {
+    "url": "https://glendaleca.zoomgov.com/j/1659278910",
+    "service": "Zoom",
+    "meeting_id": "165 927 8910"
+   },
    "url": "https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=40858",
    "agenda_url": "https://glendaleca.primegov.com/Public/CompiledDocument?meetingTemplateId=40858&compileOutputType=1",
    "has_agenda": true,
@@ -10984,6 +10989,38 @@
    "first_seen": "2026-12-12T06:31:37+00:00"
   },
   {
+   "id": "lomita-1671",
+   "body": "Lomita Planning Commission Special Meeting",
+   "start": "2026-12-17T18:00:00",
+   "location": "24300 Narbonne Avenue Steve",
+   "online": null,
+   "url": "https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4411",
+   "agenda_url": "https://lomitacity.primegov.com/Public/CompiledDocument?meetingTemplateId=4411&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing",
+      "density bonus"
+     ],
+     "snippet": "…t (CEQA). b. DISCUSSION AND CONSIDERATION OF ZONING TEXT AMENDMENT NO. 2026-08 – A CODE UPDATE RELATED TO AFFORDABLE HOUSING DENSITY BONUS Presented by Ben Johnson, Assistant Planner RECOMMENDED ACTION: Adopt a resolution recommending the City Council approve Zoning Text Amendment (ZTA) No. 2026-08 to amend Article 52…",
+     "url": "https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4411"
+    }
+   ],
+   "pending": false,
+   "agency": "Lomita",
+   "region": "South Bay",
+   "subregion": "Lomita",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-16T06:31:11+00:00"
+  },
+  {
    "id": "sandimas-1063",
    "body": "Planning Commission Meeting",
    "start": "2026-12-17T18:00:00",
@@ -11413,6 +11450,39 @@
    "subregion": "La Verne",
    "topics": [],
    "first_seen": "2026-12-12T06:31:37+00:00"
+  },
+  {
+   "id": "nc-sncensncwesthillsnc770202076_12212026pdf",
+   "agency": "West Hills Neighborhood Councils",
+   "body": "COMMITTEE MEETING AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2026-12-21T18:30:00",
+   "location": "23241 W. Cohasset Street, West Hills, CA 91304",
+   "online": {
+    "url": "https://us02web.zoom.us/j/84321090352",
+    "service": "Zoom",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202076_12212026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202076_12212026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "subway"
+     ],
+     "snippet": "…ft cards but would prefer to keep this for the Valentine’s Day event. For the Halloween event she got six Subway coupons and will get coupons from Dule Donuts. Nick will help Chris prepare maps for the judges. Penny will prepare a sponsor sheet. Certificates will be made for judges, sponsors and Halloween House winners…"
+    }
+   ],
+   "topics": [
+    "transit"
+   ],
+   "first_seen": "2026-12-16T06:31:11+00:00"
   },
   {
    "id": "glendale-10877",

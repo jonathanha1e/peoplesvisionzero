@@ -23,4 +23,21 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:lomita-1671@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261216T063438Z
+DTSTART;TZID=America/Los_Angeles:20261217T180000
+DTEND;TZID=America/Los_Angeles:20261217T200000
+SUMMARY:Lomita: Lomita Planning Commission Special Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …t (CE
+ QA). b. DISCUSSION AND CONSIDERATION OF ZONING TEXT AMENDMENT NO. 2026-08
+  – A CODE UPDATE RELATED TO AFFORDABLE HOUSING DENSITY BONUS Presented 
+ by Ben Johnson\, Assistant Planner RECOMMENDED ACTION: Adopt a resolution
+  recommending the City Council approve Zoning Text Amendment (ZTA) No. 20
+ 26-08 to amend Article 52…\n\nAgenda: https://lomitacity.primegov.com/P
+ ortal/Meeting?meetingTemplateId=4411\nMore: https://peoplesvisionzero.org
+ /urbanist-watch
+LOCATION:24300 Narbonne Avenue Steve
+URL:https://lomitacity.primegov.com/Portal/Meeting?meetingTemplateId=4411
+END:VEVENT
 END:VCALENDAR

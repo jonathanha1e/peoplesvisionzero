@@ -5050,6 +5050,20 @@
   "items": []
  },
  {
+  "id": "nc-ensncboyleheightsnc799202079_12162026pdf",
+  "agency": "Boyle Heights NC",
+  "body": "Special General Board Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-16T18:30:00",
+  "location": "200 N. Spring Street Sylvia Delgado Los Angeles, CA 90012",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/boyleheightsnc/ensncboyleheightsnc799202079_12162026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/boyleheightsnc/ensncboyleheightsnc799202079_12162026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-ccensncvalleyglencc811201953_12162026pdf",
   "agency": "Greater Valley Glen Council",
   "body": "SPECIAL Joint Meeting of GVGC Board & Parks, Medians and Improvements Committee",
@@ -5784,6 +5798,24 @@
   "items": []
  },
  {
+  "id": "nc-bpwagendasbpwagendas86202074_12182026pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-18T10:00:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": {
+   "url": "https://www.zoomgov.com/j/1616371032",
+   "service": "Zoom",
+   "phone": "(669) 254-5252"
+  },
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202074_12182026.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202074_12182026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-nsncgranadahillsnor812202071_12202026pdf",
   "agency": "Granada Hills North NC",
   "body": "Outreach Committee Meeting",
@@ -5798,6 +5830,20 @@
   "items": []
  },
  {
+  "id": "nc-bpwagendasbpwagendas86202075_12212026pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-21T10:00:00",
+  "location": "",
+  "online": null,
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202075_12212026.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202075_12212026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-tensnccongressswest784201996_12212026pdf",
   "agency": "Emp. Congress Southwest Area NDC",
   "body": "General Board Meeting Agenda",
@@ -5808,6 +5854,54 @@
   "online": null,
   "url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784201996_12212026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784201996_12212026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-sncensncwesthillsnc770202076_12212026pdf",
+  "agency": "West Hills Neighborhood Councils",
+  "body": "COMMITTEE MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-21T18:30:00",
+  "location": "23241 W. Cohasset Street, West Hills, CA 91304",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84321090352",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202076_12212026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202076_12212026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "subway"
+    ],
+    "snippet": "\u2026ft cards but would prefer to keep this for the Valentine\u2019s Day event. For the Halloween event she got six Subway coupons and will get coupons from Dule Donuts. Nick will help Chris prepare maps for the judges. Penny will prepare a sponsor sheet. Certificates will be made for judges, sponsors and Halloween House winners\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-ensncsunlandtujunga840202081_12212026pdf",
+  "agency": "Sunland-Tujunga NC",
+  "body": "least 72 hours before the meeting.",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-21T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83267679957",
+   "service": "Zoom",
+   "meeting_id": "832 6767 9957",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/sunlandtujunga/ensncsunlandtujunga840202081_12212026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/sunlandtujunga/ensncsunlandtujunga840202081_12212026.pdf",
   "has_agenda": true,
   "items": []
  }

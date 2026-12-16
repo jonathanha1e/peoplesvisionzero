@@ -23,4 +23,25 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-sncensncwesthillsnc770202076_12212026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261216T063438Z
+DTSTART;TZID=America/Los_Angeles:20261221T183000
+DTEND;TZID=America/Los_Angeles:20261221T203000
+SUMMARY:West Hills Neighborhood Councils: COMMITTEE MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/84321090352 · Call in
+  (669) 900-6833\n\nTopics: Transit & bus lanes\n\n• …ft cards but wou
+ ld prefer to keep this for the Valentine’s Day event. For the Halloween
+  event she got six Subway coupons and will get coupons from Dule Donuts. 
+ Nick will help Chris prepare maps for the judges. Penny will prepare a sp
+ onsor sheet. Certificates will be made for judges\, sponsors and Hallowee
+ n House winners…\n\nAgenda: http://ens.lacity.org/ensnc/westhillsnc/ens
+ ncwesthillsnc770202076_12212026.pdf\nMore: https://peoplesvisionzero.org/
+ urbanist-watch
+LOCATION:23241 W. Cohasset Street\, West Hills\, CA 91304 / https://us02we
+ b.zoom.us/j/84321090352
+URL:http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202076_1221
+ 2026.pdf
+END:VEVENT
 END:VCALENDAR

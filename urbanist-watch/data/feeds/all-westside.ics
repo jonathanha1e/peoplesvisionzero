@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:santamonica-1496@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261117T173000
 DTEND;TZID=America/Los_Angeles:20261117T193000
 SUMMARY:Santa Monica: City Council
@@ -56,7 +56,7 @@ URL:https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=149
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261118T160000
 DTEND;TZID=America/Los_Angeles:20261118T180000
 SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
@@ -108,7 +108,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -124,7 +124,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
@@ -160,7 +160,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1507@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261208T173000
 DTEND;TZID=America/Los_Angeles:20261208T193000
 SUMMARY:Santa Monica: City Council
@@ -178,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ensncwestchesternc2415201937_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Westchester/Playa del Rey NC: Board Meeting Agenda
@@ -204,7 +204,7 @@ URL:http://ens.lacity.org/ensnc/westchesternc/ensncwestchesternc2415201937
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Culver City: Standing Mobility Subcommittee
@@ -232,7 +232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -252,7 +252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -282,7 +282,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -295,7 +295,7 @@ URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-5981@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: PLANNING COMMISSION
@@ -304,9 +304,28 @@ DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …Appro
  \, a housing project with 40 residential units on a site located at 4076-
  4080 Lafayette Place\; and (2) Consideration of a Statutory Exemption fro
  m CEQA pursuant to Public Resources Code Section 21080.66\, and Site Plan
-  Review\, for Project P2026…\n\nAgenda: https://culver-city.legistar.co
- m/MeetingDetail.aspx?LEGID=5981&GID=535&G=3B694AEB-5377-435E-A801-C8AA214
- B3575\nMore: https://peoplesvisionzero.org/urbanist-watch
+  Review\, for Project P2026…\n\n• …Approve Density and Other Bonus 
+ Incentives Request for Project P2026-0156-DOBI\, a housing project with 4
+ 0 residential units on a site located at 4076-4080 Lafayette Place\; and 
+ (2) Consideration of a Statutory Exemption from CEQA pursuant to Public R
+ esources Code Section 21080.66\, and Site Plan Review\, for Project P2026
+ …\n\n• …Approve Density and Other Bonus Incentives Request for Proj
+ ect P2026-0156-DOBI\, a housing project with 40 residential units on a si
+ te located at 4076-4080 Lafayette Place\; and (2) Consideration of a Stat
+ utory Exemption from CEQA pursuant to Public Resources Code Section 21080
+ .66\, and Site Plan Review\, for Project P2026…\n\n• …Approve Densi
+ ty and Other Bonus Incentives Request for Project P2026-0156-DOBI\, a hou
+ sing project with 40 residential units on a site located at 4076-4080 Laf
+ ayette Place\; and (2) Consideration of a Statutory Exemption from CEQA p
+ ursuant to Public Resources Code Section 21080.66\, and Site Plan Review\
+ , for Project P2026…\n\n• …Approve Density and Other Bonus Incentiv
+ es Request for Project P2026-0156-DOBI\, a housing project with 40 reside
+ ntial units on a site located at 4076-4080 Lafayette Place\; and (2) Cons
+ ideration of a Statutory Exemption from CEQA pursuant to Public Resources
+  Code Section 21080.66\, and Site Plan Review\, for Project P2026…\n\nA
+ genda: https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=5981&GID
+ =535&G=3B694AEB-5377-435E-A801-C8AA214B3575\nMore: https://peoplesvisionz
+ ero.org/urbanist-watch
 LOCATION:Mike Balkman Council Chambers – 9770 Culver Blvd
 URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=5981&GID=535
  &G=3B694AEB-5377-435E-A801-C8AA214B3575
@@ -314,7 +333,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
@@ -335,7 +354,7 @@ URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1468059@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Palms NC: Transportation & Infrastructure Committee Meeting Agenda
@@ -354,7 +373,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201969_12112026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261211T180000
 DTEND;TZID=America/Los_Angeles:20261211T200000
 SUMMARY:Venice NC: LUPC SPECIAL MEETING - AGENDA
@@ -377,7 +396,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201965_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T190000
 SUMMARY:Bel Air-Beverly Crest NC: AGENDA
@@ -401,7 +420,7 @@ URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201965_12142026.
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1508@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261215T173000
 DTEND;TZID=America/Los_Angeles:20261215T193000
 SUMMARY:Santa Monica: City Council
@@ -413,10 +432,10 @@ DESCRIPTION:Join on Zoom: https://zoom.us/j/97882903006 · Meeting ID 978
  sing Production Program - New Item Received. 12/10/2026 16.F. Appointment
  s of City Council Voting and Alternate Delegates to Regional…\n\n• 6.
   Westside Cities Affordable Housing Trust (WSCAHT): One (1) Voting City o
- f Santa Monica Generated: 12/10/2026 9:00 PM Page 19\n\n• …EXPO Line 
+ f Santa Monica Generated: 12/15/2026 2:40 PM Page 19\n\n• …EXPO Line 
  serve City Hall. Parking is available on Main Street\, on Olympic Drive\,
   and in the Civic Center Parking Structure (validation free). City of San
- ta Monica Generated: 12/10/2026 9:00 PM Page 20\n\nAgenda: https://santam
+ ta Monica Generated: 12/15/2026 2:40 PM Page 20\n\nAgenda: https://santam
  onicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1508\nMore: https://
  peoplesvisionzero.org/urbanist-watch
 LOCATION:https://zoom.us/j/97882903006
@@ -426,7 +445,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141202029_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261215T183000
 DTEND;TZID=America/Los_Angeles:20261215T203000
 SUMMARY:Venice NC: REGULAR BOARD MEETING
@@ -472,7 +491,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ensncwestlosangeles847202015_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:West Los Angeles NC: BOARD OF DIRECTORS MEETING AGENDA
@@ -510,7 +529,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020202028_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261215T105233Z
+DTSTAMP:20261216T063438Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Bel Air-Beverly Crest NC: Monthly Board Meeting Agenda
