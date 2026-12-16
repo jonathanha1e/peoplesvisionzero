@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:31:11+00:00",
+ "generated_at": "2026-12-16T21:41:17+00:00",
  "window": {
   "start": "2026-11-16",
   "end": "2027-04-15"
@@ -152,7 +152,7 @@
    "subregion": "LA County",
    "how": "website",
    "ok": true,
-   "checked": 3,
+   "checked": 2,
    "flagged": 0
   },
   {
@@ -205,7 +205,7 @@
    "subregion": "Hermosa Beach",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 17,
    "flagged": 2
   },
   {
@@ -223,7 +223,7 @@
    "subregion": "Lomita",
    "how": "website",
    "ok": true,
-   "checked": 13,
+   "checked": 14,
    "flagged": 1
   },
   {
@@ -250,8 +250,8 @@
    "subregion": "Rancho Palos Verdes",
    "how": "website",
    "ok": true,
-   "checked": 8,
-   "flagged": 1
+   "checked": 9,
+   "flagged": 2
   },
   {
    "name": "Redondo Beach",
@@ -521,7 +521,7 @@
    "how": "website",
    "ok": true,
    "checked": 10,
-   "flagged": 1
+   "flagged": 2
   },
   {
    "name": "La Puente",
@@ -574,7 +574,7 @@
    "subregion": "San Dimas",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 9,
    "flagged": 1
   },
   {
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 27,
+   "checked": 29,
    "flagged": 3
   },
   {
@@ -10557,6 +10557,87 @@
    "first_seen": "2026-12-12T06:31:37+00:00"
   },
   {
+   "id": "irwindale-1290",
+   "body": "Planning Commission Meeting",
+   "start": "2026-12-16T18:00:00",
+   "location": "City Council Chambers, 5050 N. Irwindale Avenue, Irwindale",
+   "online": {
+    "url": "https://us02web.zoom.us/j/81317638249",
+    "service": "Zoom",
+    "meeting_id": "813 1763 8249",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://irwindaleca.portal.civicclerk.com/event/1290/files",
+   "agenda_url": "https://irwindaleca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2447,plainText=false)",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "mixed-use"
+     ],
+     "snippet": "…tual benefit of the other businesses or commercial properties within the development. What I know is that mixed-use projects that include residential development within the CID are subject to the Davis Sterling Act. And so, the differences include mainly the association itself and how it's run. So, board elections are…",
+     "url": "https://irwindaleca.portal.civicclerk.com/event/1290/files"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalks"
+     ],
+     "snippet": "…at that. Staff wise, we look at it too because you want to say like Public Services, they maintain public sidewalks, public areas, so they want to see, you know, what's the responsibility. Where does it begin and end for that. Engineering would look at it, you know, as well if there's anything that… The idea is the ass…",
+     "url": "https://irwindaleca.portal.civicclerk.com/event/1290/files"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "…look at that and it is very important to SIMPSON look at the CC&Rs because we assume, you know… We see a sidewalk for example, the Irwindale Business Center South, across the street. A public sidewalk, we would think it's public or the trees, you know, for tree trimming but no in this case it's their responsibility to…",
+     "url": "https://irwindaleca.portal.civicclerk.com/event/1290/files"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "housing element"
+     ],
+     "snippet": "…ckground and Analysis: The City’s Safety Element was adopted on August 27, 2025, along with the 2021-2029 Housing Element and new Environmental Justice Element. The Safety Element is a State- mandated component of a General Plan and State law requires that it be updated when a local hazard mitigation plan is updated pe…",
+     "url": "https://irwindaleca.portal.civicclerk.com/event/1290/files"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "housing element"
+     ],
+     "snippet": "(iv) On August 27, 2025, the City Council adopted the Safety Element, along with the 2021-2029 Housing Element and new Environmental Justice Element; and",
+     "url": "https://irwindaleca.portal.civicclerk.com/event/1290/files"
+    }
+   ],
+   "pending": false,
+   "agency": "Irwindale",
+   "region": "San Gabriel Valley",
+   "subregion": "Irwindale",
+   "topics": [
+    "housing",
+    "safety"
+   ],
+   "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
    "id": "nc-censnclathirtytwonc800201988_12162026pdf",
    "agency": "LA-32 NC",
    "body": "Executive Committee Meeting",
@@ -10874,6 +10955,51 @@
     "publicspace"
    ],
    "first_seen": "2026-12-14T04:23:00+00:00"
+  },
+  {
+   "id": "ranchopalosverdes-clip_id5109",
+   "body": "City Council Meeting",
+   "start": "2026-12-16T19:15:00",
+   "location": "",
+   "online": {
+    "url": "https://rpvca.zoom.us/j/81973489719",
+    "service": "Zoom"
+   },
+   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109",
+   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "L. Consider awarding a Public Works Agreement for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project. (Ascencio)",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "Recommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp Company (Chrisp), in the amount of $259,134, with a contingency of 10% or $25,913, for a total amount…",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109"
+    }
+   ],
+   "pending": false,
+   "agency": "Rancho Palos Verdes",
+   "region": "South Bay",
+   "subregion": "Rancho Palos Verdes",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-16T21:41:17+00:00"
   },
   {
    "id": "longbeach-7068",
@@ -11485,6 +11611,23 @@
    "first_seen": "2026-12-16T06:31:11+00:00"
   },
   {
+   "id": "glendale-11169",
+   "body": "City Council",
+   "start": "2026-12-22T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://glendaleca.primegov.com/public/portal",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Glendale",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Glendale",
+   "topics": [],
+   "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
    "id": "glendale-10877",
    "body": "Planning Hearing Officer",
    "start": "2026-12-23T09:30:00",
@@ -11570,6 +11713,23 @@
    "first_seen": "2026-12-01T17:43:51+00:00"
   },
   {
+   "id": "glendale-11170",
+   "body": "City Council",
+   "start": "2026-12-29T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://glendaleca.primegov.com/public/portal",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Glendale",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Glendale",
+   "topics": [],
+   "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
    "id": "elsegundo-1289",
    "body": "City Council Meeting",
    "start": "2027-01-05T16:00:00",
@@ -11602,6 +11762,23 @@
    "subregion": "El Segundo",
    "topics": [],
    "first_seen": "2026-12-13T05:12:06+00:00"
+  },
+  {
+   "id": "lomita-1674",
+   "body": "Lomita Housing Authority Regular Meeting",
+   "start": "2027-01-05T17:45:00",
+   "location": "",
+   "online": null,
+   "url": "https://lomitacity.primegov.com/public/portal",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Lomita",
+   "region": "South Bay",
+   "subregion": "Lomita",
+   "topics": [],
+   "first_seen": "2026-12-16T21:41:17+00:00"
   },
   {
    "id": "norwalk-1361",
@@ -11687,6 +11864,23 @@
    "subregion": "Rolling Hills",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "hermosabeach-c4df7b0b-8e0",
+   "body": "City Council",
+   "start": "2027-01-12T17:00:00",
+   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Hermosa Beach",
+   "region": "South Bay",
+   "subregion": "Hermosa Beach",
+   "topics": [],
+   "first_seen": "2026-12-16T21:41:17+00:00"
   },
   {
    "id": "santaclarita-7dd5aa2d-c6d",
@@ -11876,6 +12070,23 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
+   "id": "hermosabeach-a1143e85-f9b",
+   "body": "City Council",
+   "start": "2027-01-26T17:00:00",
+   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Hermosa Beach",
+   "region": "South Bay",
+   "subregion": "Hermosa Beach",
+   "topics": [],
+   "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
    "id": "duarte-683",
    "body": "Joint City Council/Financing/Housing Authorities Regular Meeting",
    "start": "2027-01-26T19:00:00",
@@ -11995,6 +12206,23 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
+   "id": "hermosabeach-cb0844c4-208",
+   "body": "City Council",
+   "start": "2027-02-09T17:00:00",
+   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Hermosa Beach",
+   "region": "South Bay",
+   "subregion": "Hermosa Beach",
+   "topics": [],
+   "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
    "id": "duarte-667",
    "body": "Joint City Council/Financing/Housing Authorities Regular Meeting",
    "start": "2027-02-09T19:00:00",
@@ -12080,6 +12308,23 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
+   "id": "hermosabeach-55107f80-c83",
+   "body": "City Council",
+   "start": "2027-02-23T17:00:00",
+   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Hermosa Beach",
+   "region": "South Bay",
+   "subregion": "Hermosa Beach",
+   "topics": [],
+   "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
    "id": "duarte-684",
    "body": "Joint City Council/Financing/Housing Authorities Regular Meeting",
    "start": "2027-02-23T19:00:00",
@@ -12148,6 +12393,23 @@
    "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
+   "id": "hermosabeach-cd3a9691-6b5",
+   "body": "City Council",
+   "start": "2027-03-09T17:00:00",
+   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Hermosa Beach",
+   "region": "South Bay",
+   "subregion": "Hermosa Beach",
+   "topics": [],
+   "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
    "id": "duarte-668",
    "body": "Joint City Council/Financing/Housing Authorities Regular Meeting",
    "start": "2027-03-09T19:00:00",
@@ -12182,6 +12444,23 @@
    "first_seen": "2026-12-12T06:31:37+00:00"
   },
   {
+   "id": "hermosabeach-5cd49844-d89",
+   "body": "City Council",
+   "start": "2027-03-23T17:00:00",
+   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Hermosa Beach",
+   "region": "South Bay",
+   "subregion": "Hermosa Beach",
+   "topics": [],
+   "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
    "id": "duarte-685",
    "body": "Joint City Council/Financing/Housing Authorities Regular Meeting",
    "start": "2027-03-23T19:00:00",
@@ -12214,23 +12493,6 @@
    "subregion": "Maywood",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "lapuente-6424",
-   "body": "Planning Commission",
-   "start": "2027-04-06T19:00:00",
-   "location": "15900 E. Main Street, La Puente",
-   "online": null,
-   "url": "https://lapuenteca.portal.civicclerk.com/event/6424/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Puente",
-   "region": "San Gabriel Valley",
-   "subregion": "La Puente",
-   "topics": [],
-   "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
    "id": "duarte-669",

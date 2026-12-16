@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:irwindale-1267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T063438Z
+DTSTAMP:20261216T214755Z
 DTSTART;TZID=America/Los_Angeles:20261123T170000
 DTEND;TZID=America/Los_Angeles:20261123T190000
 SUMMARY:Irwindale: City Council Meeting
@@ -41,5 +41,41 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/87104592389 · Meeting
 LOCATION:Irwindale City Council Chambers\, 5050 N. Irwindale Avenue\, Irwi
  ndale / https://us02web.zoom.us/j/87104592389
 URL:https://irwindaleca.portal.civicclerk.com/event/1267/files
+END:VEVENT
+BEGIN:VEVENT
+UID:irwindale-1290@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261216T214755Z
+DTSTART;TZID=America/Los_Angeles:20261216T180000
+DTEND;TZID=America/Los_Angeles:20261216T200000
+SUMMARY:Irwindale: Planning Commission Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81317638249 · Meeting
+  ID 813 1763 8249 · Call in (669) 900-6833\n\nTopics: Housing & transit-
+ oriented development\, Street safety & redesign\n\n• …tual benefit of
+  the other businesses or commercial properties within the development. Wh
+ at I know is that mixed-use projects that include residential development
+  within the CID are subject to the Davis Sterling Act. And so\, the diffe
+ rences include mainly the association itself and how it's run. So\, board
+  elections are…\n\n• …at that. Staff wise\, we look at it too becau
+ se you want to say like Public Services\, they maintain public sidewalks\
+ , public areas\, so they want to see\, you know\, what's the responsibili
+ ty. Where does it begin and end for that. Engineering would look at it\, 
+ you know\, as well if there's anything that… The idea is the ass…\n\n
+ • …look at that and it is very important to SIMPSON look at the CC&Rs
+  because we assume\, you know… We see a sidewalk for example\, the Irwi
+ ndale Business Center South\, across the street. A public sidewalk\, we w
+ ould think it's public or the trees\, you know\, for tree trimming but no
+  in this case it's their responsibility to…\n\n• …ckground and Anal
+ ysis: The City’s Safety Element was adopted on August 27\, 2025\, along
+  with the 2021-2029 Housing Element and new Environmental Justice Element
+ . The Safety Element is a State- mandated component of a General Plan and
+  State law requires that it be updated when a local hazard mitigation pla
+ n is updated pe…\n\n• (iv) On August 27\, 2025\, the City Council ado
+ pted the Safety Element\, along with the 2021-2029 Housing Element and ne
+ w Environmental Justice Element\; and\n\nAgenda: https://irwindaleca.port
+ al.civicclerk.com/event/1290/files\nMore: https://peoplesvisionzero.org/u
+ rbanist-watch
+LOCATION:City Council Chambers\, 5050 N. Irwindale Avenue\, Irwindale / ht
+ tps://us02web.zoom.us/j/81317638249
+URL:https://irwindaleca.portal.civicclerk.com/event/1290/files
 END:VEVENT
 END:VCALENDAR
