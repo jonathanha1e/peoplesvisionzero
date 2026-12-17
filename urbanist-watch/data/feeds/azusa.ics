@@ -24,30 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:azusa-clip_id1658@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
-DTSTART;TZID=America/Los_Angeles:20261116T183000
-DTEND;TZID=America/Los_Angeles:20261116T203000
-SUMMARY:Azusa: City Council Meeting
-DESCRIPTION:Join on Teams: https://teams.microsoft.com/meet/26234401256153
- 45?p=BfcBPMZ4P1DJE4VpAb · Meeting ID 887 02 7355\n\nTopics: Housing & tr
- ansit-oriented development\n\n• 3. PUBLIC HEARING - CONSIDERATION OF A 
- GENERAL PLAN AMENDMENT\, ZONE CHANGE\, TENTATIVE TRACT MAP\, DESIGN REVIE
- W\, AND VARIANCES FOR THE REDEVELOPMENT OF THE 9.77-ACRE FORMER POWELL EL
- EMENTARY SCHOOL SITE INTO A RESIDENTIAL COMMUNITY WITH 128 UNITS\, INTERN
- AL STREETS\, PARKING\, OPEN SPACE\, AND OTHER ASSOCIATED IMPROVEMENTS…\
- n\n• 3) Introduce an Ordinance to adopt Zone Change No. Z-2025-01 to re
- zone the property from Institutional/School (INS) to Neighborhood General
-  3 - Medium (NG3-MED)\, consistent with the proposed development plan and
-  Final EIR\; and\n\nAgenda: https://azusa.granicus.com/AgendaViewer.php?v
- iew_id=2&clip_id=1658\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://teams.microsoft.com/meet/2623440125615345?p=BfcBPMZ4P1DJE
- 4VpAb
-URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1658
-END:VEVENT
-BEGIN:VEVENT
 UID:azusa-clip_id1661@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Azusa: City Council Meeting

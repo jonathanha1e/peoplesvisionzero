@@ -5773,6 +5773,25 @@
   ]
  },
  {
+  "id": "nc-yensncpanoramacity3139202084_12172026pdf",
+  "agency": "Panorama City NC",
+  "body": "SPECIAL BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-17T19:30:00",
+  "location": "13606 Roscoe Blvd.",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81484091453",
+   "service": "Zoom",
+   "meeting_id": "814 8409 1453",
+   "phone": "(213) 978-1551"
+  },
+  "url": "http://ens.lacity.org/ensnc/panoramacity/ensncpanoramacity3139202084_12172026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/panoramacity/ensncpanoramacity3139202084_12172026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-ensncgriffithparknc803202045_12172026pdf",
   "agency": "Los Feliz NC",
   "body": "COMMITTEE MEETING",
@@ -5916,6 +5935,20 @@
   },
   "url": "http://ens.lacity.org/ensnc/sunlandtujunga/ensncsunlandtujunga840202081_12212026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/sunlandtujunga/ensncsunlandtujunga840202081_12212026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-httpslmslacitygovmeetings20261222council",
+  "agency": "City of Los Angeles",
+  "body": "City Council",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-22T10:00:00",
+  "location": "John Ferraro Council Chamber, City Hall, 200 N. Spring St., Los Angeles",
+  "online": null,
+  "url": "https://lms.lacity.gov/meetings/2026-12-22-council",
+  "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-22-council-v1.pdf",
   "has_agenda": true,
   "items": []
  }

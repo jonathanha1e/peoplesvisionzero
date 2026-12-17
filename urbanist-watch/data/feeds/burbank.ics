@@ -24,58 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:burbank-clip_id11468@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
-DTSTART;TZID=America/Los_Angeles:20261116T170000
-DTEND;TZID=America/Los_Angeles:20261116T190000
-SUMMARY:Burbank: Sustainable Burbank Commission
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parklets\, outdoor dining & public space\, Street safety & rede
- sign\, Transit & bus lanes\n\n• …nity Garden Presentation by Parks & 
- Recreation – TBD • SB868 Plug and Play Solar Act Presentation – TBD
-  • Urban Forest Master Plan Presentation by Parks and Recreation – TB
- D • AB 3074 Zone 0 – Mandatory 5-foot ember-resistant defensible spac
- e zone - TBD K:\\.Field Services - Recycle Center\\Sustainability\\SUSTAI
- NABLE BUR…\n\n• …construction of the old Hollywood Burbank Airport 
- Terminal and clearing for the Burbank Central Library & Public Plaza Proj
- ect - TBD XIII. ADJOURNMENT To December 14\, 2026\, at 5:00 p.m.\, at the
-  Community Services Building\, Room 104 150 N. Third St.\, Burbank CA 915
- 02. K:\\.Field Services - Recycle Center\\Sustainability\\S…\n\n• …
- tablishes a vision for an active\, transit-oriented district that accommo
- dates approximately 4\,000 net new residential units\, including affordab
- le and workforce housing\, and approximately 1.45 million square feet of 
- net new non-residential development by 2035. The Plan also prioritizes th
- e retention and strengthening of…\n\n• …l Authority - Planning Gran
- t Program • Los Angeles County Metropolitan Transportation Authority (M
- etro) - Transit Oriented Development Planning Grant Program • Californi
- a Department of Housing and Community Development (HCD) - Local Early Act
- ion Planning (LEAP) Grant Program • City General Fund (previously autho
- rized b…\n\n• 4. Public Realm Provides policies and strategies to cre
- ate a connected\, walkable\, and multimodal transportation network throug
- h improvements to streets\, sidewalks\, bicycle facilities\, transit acce
- ss\, parks\, open spaces\, and other public realm enhancements.\n\n• 
- …ity\, and transportation and circulation impacts. Because the City is 
- preparing the Golden State\, Downtown Transit Oriented Development\, and 
- Media District Specific Plans concurrently\, the studies also include cum
- ulative analysis of all three planning efforts. The analyses will help id
- entify infrastructure improvements…\n\n• …tation within the distric
- t\, landscape and open space improvements (including parks\, private gree
- n spaces\, streetscape\, and tree canopy)\, improved sidewalks and bicycl
- e infrastructure\, and infrastructure upgrades. The goal of this update i
- s to inform the Commission of the planning effort and the anticipated gro
- wth and i…\n\n• …uated on City of Burbank land to avoid those lengt
- hy delays. Existing garden sites are along the Chandler Bikeway and in Ma
- gnolia Park. To serve residents throughout the city\, the next garden sit
- e might preferably be located east of the 5 freeway. We have scouted a fe
- w possible locations\, but we also encourage the Coun…\n\nAgenda: https
- ://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468\nMore: h
- ttps://peoplesvisionzero.org/urbanist-watch
-LOCATION:104 150 N. Third St.\, Burbank\, California 91502
-URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11468
-END:VEVENT
-BEGIN:VEVENT
 UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;TZID=America/Los_Angeles:20261117T160000
 DTEND;TZID=America/Los_Angeles:20261117T180000
 SUMMARY:Burbank: City Council Meeting
@@ -94,7 +44,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -111,7 +61,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11493@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:Burbank: City Council Meeting - Joint with the Housing Authority -
@@ -134,27 +84,8 @@ LOCATION:275 East Olive Avenue / https://burbankca.zoom.us/j/82441256228?p
 URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11493
 END:VEVENT
 BEGIN:VEVENT
-UID:burbank-event_id9489@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
-DTSTART;TZID=America/Los_Angeles:20261210T143300
-DTEND;TZID=America/Los_Angeles:20261210T163300
-SUMMARY:Burbank: Transportation Commission Special Meeting
-DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/85127327766?pwd=aG4s
- Om1bOlUt2QEMnhbj1m9a4X2xxd.1 · Meeting ID 851 2732 7766 · Call in (669)
-  444-9171\n\nTopics: Street safety & redesign\n\n• 1. Citywide Complete
-  Streets Plan Projects Update Staff requests that the Transportation Comm
- ission receive an update on the City’s implementation of the 2020 Cityw
- ide Complete Streets Plan and provide input on future implementation of C
- ity’s Complete Streets Plan goals\,\n\nAgenda: https://burbank.granicus
- .com/AgendaViewer.php?view_id=11&event_id=9489\nMore: https://peoplesvisi
- onzero.org/urbanist-watch
-LOCATION:150 North Third Street / https://burbankca.zoom.us/j/85127327766?
- pwd=aG4sOm1bOlUt2QEMnhbj1m9a4X2xxd.1
-URL:https://burbank.granicus.com/AgendaViewer.php?view_id=11&event_id=9489
-END:VEVENT
-BEGIN:VEVENT
 UID:burbank-clip_id11504@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T190000
 SUMMARY:Burbank: Sustainable Burbank Commission

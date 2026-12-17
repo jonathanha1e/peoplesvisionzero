@@ -24,31 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:malibu-2822@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
-DTSTART;TZID=America/Los_Angeles:20261116T143000
-DTEND;TZID=America/Los_Angeles:20261116T163000
-SUMMARY:Malibu: November 16\, 2026 Special Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Malibu C
- ity Council Zoning Ordinance Revisions and Code Enforcement Subcommittee 
- (ZORACES) Special Meeting Agenda Monday\, November 16\, 2026 2:30 P.M. Ci
- ty Hall – Multipurpose Room 23825 Stuart Ranch Road Mayor Pro Tem Steve
-  Uhring Councilmember Marianne Riggins Call to Order Roll Call Report on 
- Posting of the Agenda –…\n\n• Zoning Ordinance Revisions and Code E
- nforcement Subcommittee November 16\, 2026 Special Meeting Page 2 of 2 3.
-  New Business\n\n• Zoning Ordinance Revisions & Code Enforcement Subcom
- mittee Meeting 11-16-26 Item 3.A. Zoning Ordinance Revisions and Code Enf
- orcement Subcommittee Agenda Report To: Councilmember Riggins and Mayor P
- ro Tem Uhring Prepared by: Tyler Eaton\, AICP\, Assistant Community Devel
- opment Director and Joseph Smith\, AICP\, Contract Pr…\n\nAgenda: https
- ://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822\nMore: http
- s://peoplesvisionzero.org/urbanist-watch
-LOCATION:23825 Stuart Ranch Road
-URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11162026-2822
-END:VEVENT
-BEGIN:VEVENT
 UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Malibu: PDF
@@ -62,7 +39,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Malibu: PDF
@@ -76,7 +53,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2838@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;TZID=America/Los_Angeles:20261208T103000
 DTEND;TZID=America/Los_Angeles:20261208T123000
 SUMMARY:Malibu: December 8\, 2026 Special Meeting
@@ -102,7 +79,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12082026-2838
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2840@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: 12/9/2026 Special Public Safety
@@ -118,7 +95,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2840
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2841@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: Special Public Safety Meeting
@@ -134,7 +111,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2841
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2837@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;TZID=America/Los_Angeles:20261210T170000
 DTEND;TZID=America/Los_Angeles:20261210T190000
 SUMMARY:Malibu: December 10\, 2026 Special Meeting
@@ -150,7 +127,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12102026-2837
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2839@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Malibu: PDF
@@ -164,7 +141,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12142026-2839
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2844@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261216T214755Z
+DTSTAMP:20261217T071651Z
 DTSTART;TZID=America/Los_Angeles:20261215T080000
 DTEND;TZID=America/Los_Angeles:20261215T100000
 SUMMARY:Malibu: December 15\, 2026 Regular Meeting
