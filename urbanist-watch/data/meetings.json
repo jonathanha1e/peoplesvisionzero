@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:13:09+00:00",
+ "generated_at": "2026-12-17T18:23:14+00:00",
  "window": {
   "start": "2026-11-17",
   "end": "2027-04-16"
@@ -223,7 +223,7 @@
    "subregion": "Lomita",
    "how": "website",
    "ok": true,
-   "checked": 13,
+   "checked": 14,
    "flagged": 1
   },
   {
@@ -277,7 +277,7 @@
    "subregion": "Rolling Hills Estates",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 8,
    "flagged": 0
   },
   {
@@ -457,7 +457,7 @@
    "subregion": "Baldwin Park",
    "how": "website",
    "ok": true,
-   "checked": 12,
+   "checked": 11,
    "flagged": 3
   },
   {
@@ -619,7 +619,7 @@
    "subregion": "Temple City",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 10,
    "flagged": 3
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 72,
-   "flagged": 72
+   "checked": 73,
+   "flagged": 73
   },
   {
    "name": "West Hollywood",
@@ -10993,6 +10993,49 @@
    "first_seen": "2026-12-15T10:47:11+00:00"
   },
   {
+   "id": "nc-bpwagendasbpwagendas86202089_12182026pdf",
+   "agency": "City of Los Angeles",
+   "body": "Board of Public Works Commissioners",
+   "region": "City of Los Angeles",
+   "subregion": "Citywide",
+   "start": "2026-12-18T10:15:00",
+   "location": "200 North Spring Street Los Angeles, California 90012",
+   "online": {
+    "url": "https://www.zoomgov.com/j/1616371032",
+    "service": "Zoom",
+    "phone": "(669) 254-5252"
+   },
+   "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202089_12182026.pdf",
+   "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202089_12182026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "1. DECLARE Tiger, first low bidder, to be the lowest responsive, responsible bidder, and AWARD Tiger a contract for the Sidewalk Repair Program Package No. 86 (LA 28) Project for $2,879,000; and"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "2. DECLARE Axiom, the apparent second low bidder, who became the first low bidder after the LBP was applied, to be the lowest responsive, responsible bidder, and AWARD Axiom the contract for the Sidewalk Repair Program Package No. 85 Project for $2,597,154.62; and"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-17T18:23:14+00:00"
+  },
+  {
    "id": "laverne-819",
    "body": "City Council Meeting (2nd Meeting)",
    "start": "2026-12-21T17:30:00",
@@ -11189,23 +11232,6 @@
    "subregion": "Norwalk",
    "topics": [],
    "first_seen": "2026-12-12T06:31:37+00:00"
-  },
-  {
-   "id": "baldwinpark-1666",
-   "body": "Planning Commission Meeting",
-   "start": "2026-12-23T19:00:00",
-   "location": "5121 Lante St, Valley County Water District, Baldwin Park",
-   "online": null,
-   "url": "https://baldwinparkca.portal.civicclerk.com/event/1666/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Baldwin Park",
-   "region": "San Gabriel Valley",
-   "subregion": "Baldwin Park",
-   "topics": [],
-   "first_seen": "2026-12-05T08:59:03+00:00"
   },
   {
    "id": "redondo-2182",

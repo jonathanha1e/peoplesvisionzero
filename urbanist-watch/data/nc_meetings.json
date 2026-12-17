@@ -5849,6 +5849,45 @@
   "items": []
  },
  {
+  "id": "nc-bpwagendasbpwagendas86202089_12182026pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2026-12-18T10:15:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": {
+   "url": "https://www.zoomgov.com/j/1616371032",
+   "service": "Zoom",
+   "phone": "(669) 254-5252"
+  },
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202089_12182026.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202089_12182026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "sidewalk"
+    ],
+    "snippet": "1. DECLARE Tiger, first low bidder, to be the lowest responsive, responsible bidder, and AWARD Tiger a contract for the Sidewalk Repair Program Package No. 86 (LA 28) Project for $2,879,000\u037e and"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "sidewalk"
+    ],
+    "snippet": "2. DECLARE Axiom, the apparent second low bidder, who became the first low bidder after the LBP was applied, to be the lowest responsive, responsible bidder, and AWARD Axiom the contract for the Sidewalk Repair Program Package No. 85 Project for $2,597,154.62\u037e and"
+   }
+  ]
+ },
+ {
   "id": "nc-nsncgranadahillsnor812202071_12202026pdf",
   "agency": "Granada Hills North NC",
   "body": "Outreach Committee Meeting",
@@ -5949,6 +5988,20 @@
   "online": null,
   "url": "https://lms.lacity.gov/meetings/2026-12-22-council",
   "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-22-council-v1.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-sncensncwesthillsnc770202085_12222026pdf",
+  "agency": "West Hills Neighborhood Councils",
+  "body": "COMMITTEE MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-22T18:30:00",
+  "location": "23241 W. Cohasset Street, West Hills, CA 91304",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202085_12222026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202085_12222026.pdf",
   "has_agenda": true,
   "items": []
  }
