@@ -24,28 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:redondo-2167@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
-DTSTART;TZID=America/Los_Angeles:20261117T180000
-DTEND;TZID=America/Los_Angeles:20261117T200000
-SUMMARY:Redondo Beach: City Council
-DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
- EUCfpV6eQya3PYFTvssxfw\n\nTopics: Housing & transit-oriented development\
- n\n• …N AGREEMENT WITH KEYSER MARSTON ASSOCIATES\, INC. FOR CONSULTIN
- G SERVICES FOR ADMINISTRATION OF THE CITY’S AFFORDABLE HOUSING PROGRAM 
- IN AN AMOUNT NOT TO EXCEED $34\,999 AND THE TERM NOVEMBER 18\, 2026 TO NO
- VEMBER 17\, 2027 CONTACT: ELIZABETH HAUSE\, WATERFRONT AND COMMUNITY SERV
- ICES DIRECTOR 2. APPROVE A FIRST AMENDMENT TO…\n\nAgenda: https://redon
- do.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0FF8EA0E-184A-4E3
- 7-8673-86207AD4398E\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://redondo.zoomgov.com/webinar/register/WN_EUCfpV6eQya3PYFTv
- ssxfw
-URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2167&GID=739&G=0
- FF8EA0E-184A-4E37-8673-86207AD4398E
-END:VEVENT
-BEGIN:VEVENT
 UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261119T183000
 DTEND;TZID=America/Los_Angeles:20261119T203000
 SUMMARY:Redondo Beach: Planning Commission
@@ -65,7 +45,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2168@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Redondo Beach: Public Works\, Safety and Sustainability Commission
@@ -85,7 +65,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2172@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:Redondo Beach: City Council
@@ -105,6 +85,25 @@ DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
 LOCATION:https://redondo.zoomgov.com/webinar/register/WN_t8jPPUm6RbCHd-6sH
  6nE3A
 URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2172&GID=739&G=0
+ FF8EA0E-184A-4E37-8673-86207AD4398E
+END:VEVENT
+BEGIN:VEVENT
+UID:redondo-2186@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261218T063818Z
+DTSTART;TZID=America/Los_Angeles:20270107T183000
+DTEND;TZID=America/Los_Angeles:20270107T203000
+SUMMARY:Redondo Beach: Youth Commission
+DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
+ k47930XeQTys_2hksF9S_g\n\nTopics: Bike lanes & cycling\n\n• …S FROM Y
+ OUTH COMMISSION REPRESENTATIVES ASSIGNED TO RESEARCH POTENTIAL PROGRAM RE
+ COMMENDATIONS TO RBUSD’S E-BIKE CERTIFICATION PROGRAM DISCUSSION AND PO
+ SSIBLE ACTION FOLLOWING VERBAL UPDATES FROM THE AD HOC HOLIDAY HIGH SCHOO
+ L EVENT SUBCOMMITTEE\n\nAgenda: https://redondo.legistar.com/MeetingDetai
+ l.aspx?LEGID=2186&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E\nMore: h
+ ttps://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://redondo.zoomgov.com/webinar/register/WN_k47930XeQTys_2hks
+ F9S_g
+URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2186&GID=739&G=0
  FF8EA0E-184A-4E37-8673-86207AD4398E
 END:VEVENT
 END:VCALENDAR

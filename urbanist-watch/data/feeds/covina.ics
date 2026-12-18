@@ -24,41 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:covina-a66e2738-b7a@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
-DTSTART;TZID=America/Los_Angeles:20261117T183000
-DTEND;TZID=America/Los_Angeles:20261117T203000
-SUMMARY:Covina: Regular City Council Joint Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81196095705 · Meeting
-  ID 811 9609 5705 · Call in (669) 900-6833\n\nTopics: Street safety & re
- design\n\n• CC 6. City-Wide Speed Hump Installation Project (Elspeth Wa
- y\, Armel Drive\, Calvados Avenue\, and Fenimore Avenue) – Final Accept
- ance and Filing Notice of Completion 1. City-Wide Speed Hump Installation
-  Project - NOC.pdf 2. Attachment A - Notice of Completion.pdf Staff Recom
- mendation:\n\n• Authorize the City Clerk to file a Notice of Completion
-  for the City-Wide Speed Hump Installation Project (Elspeth Way\, Armel D
- rive\, Calvados Avenue\, and Fenimore Avenue).\n\n• NB 1. Covina Town C
- enter Pedestrian Bridge Feasibility Report & General Project Update\n\n
- • 1. 2026 1117 - CTC Pedestrian Bridge Feasibility Report Recieve and F
- ile and General Project Update.pdf\n\n• 2. Attachment A - CTC Pedestria
- n Bridge Feasibility Report.pdf Staff Recommendation:\n\n• 2. Attachmen
- t A - City of Covina Investment Report for the Month Ended October 31\, 2
- 026.pdf 1. City-Wide Speed Hump Installation Project - NOC.pdf 2. Attachm
- ent A - Notice of Completion.pdf 1. Agenda Report - Covina FY2026 Prop A 
- Incentive.pdf 2. Attachment A - Prop A Incentive Voluntary.pdf\n\n• 2. 
- Attachment A - CTC Pedestrian Bridge Feasibility Report.pdf 1. Covina Met
- rolink Access Connectivity Project - Award.pdf\n\nAgenda: https://pub-cov
- inaca.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a66e2738-b
- 7a7-4cef-89bc-2b869bf9336c\nMore: https://peoplesvisionzero.org/urbanist-
- watch
-LOCATION:125 E. College Street\, Covina\, California \, Council Chamber of
-  City Hall / https://us02web.zoom.us/j/81196095705
-URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
- ting?Id=a66e2738-b7a7-4cef-89bc-2b869bf9336c
-END:VEVENT
-BEGIN:VEVENT
 UID:covina-19d8d7b5-437@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261215T193000
 DTEND;TZID=America/Los_Angeles:20261215T213000
 SUMMARY:Covina: Regular City Council Joint Meeting

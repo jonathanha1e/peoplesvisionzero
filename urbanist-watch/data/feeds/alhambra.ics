@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:alhambra-1664@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261124T190000
 DTEND;TZID=America/Los_Angeles:20261124T210000
 SUMMARY:Alhambra: Design Review Board
@@ -53,7 +53,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1667@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Alhambra: Design Review Board
@@ -84,7 +84,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12082026-1667
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Alhambra: City Council Adjourned
@@ -125,5 +125,43 @@ DESCRIPTION:Join on Zoom: https://cityofalhambra-org.zoom.us/j/89728524160
 LOCATION:111 South First Street / https://cityofalhambra-org.zoom.us/j/897
  28524160?pwd=FywrmCCa1W2HJlly0sTXiDyUvAtwyf.1
 URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671
+END:VEVENT
+BEGIN:VEVENT
+UID:alhambra-1673@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261218T063818Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Alhambra: Planning Commission
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82735405361 · Meeting
+  ID 827 3540 5361 · Call in (877) 853-5257\n\nTopics: Housing & transit-
+ oriented development\, Parking\, Parklets\, outdoor dining & public space
+ \, Transit & bus lanes\n\n• …king areas\, warehouse/storage/maintenan
+ ce buildings\, and a vacant office building with 516 new\, for-sale\, res
+ idential dwelling units in five- story stacked flat and townhome configur
+ ations\; 545 new rental apartments in five-story stacked flat configurati
+ ons\; and 4\,347 total parking spaces to accommodate all new uses. I…\n
+ \n• …original project approval\, CSC converted the area into a café 
+ space with an approximately 621-square-foot outdoor dining area. The caf
+ é was intended to provide food and beverage services to patients\, visit
+ ors\, and employees of the health center\, as well as members of the gene
+ ral public. CSC\, which is a non-profit organ…\n\n• …e Zoning Code 
+ in effect at that time required a Conditional Use Permit for the daycare 
+ use and the café’s outdoor dining area\, and required a Planned Develo
+ pment Permit for the use of land\, buildings\, and structures on any prop
+ erty within the EMC zone. The proposed revision would maintain the existi
+ ng daycare use and t…\n\n• …s modification on November 10\, 2026 an
+ d approved the minor design changes with no conditions. Parking The parki
+ ng requirements outlined in AMC Section 23.20.040 [Required Parking Space
+ s] are based on uses and floor area. Pursuant to this section\, a total o
+ f 168 spaces are required for the existing and proposed uses (1…\n\n•
+  …P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT Drawing Scale: F.H. PT
+ . F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUILDING "A" - CSC HEALTH
+  CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY/ PATIOS F.H.W.S. P.T.
+ D./R. GROUP U: STORAGE FIN. BUILDING "B" - CSC PACE ADULT DAYCARE FIX. PT
+ N. GROUP I-4: ADULT DAY HEALTH…\n\nAgenda: https://cityofalhambra.org/A
+ gendaCenter/ViewFile/Agenda/_12212026-1673\nMore: https://peoplesvisionze
+ ro.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82735405361
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12212026-1673
 END:VEVENT
 END:VCALENDAR

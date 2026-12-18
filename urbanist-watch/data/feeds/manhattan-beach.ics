@@ -23,22 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:manhattanbeach-2211@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
-DTSTART;TZID=America/Los_Angeles:20261117T180000
-DTEND;TZID=America/Los_Angeles:20261117T200000
-SUMMARY:Manhattan Beach: City Council Regular Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• Midyear 
- Update on Sixth Cycle Housing Element Progress (No Budget Impact) (Commun
- ity Development Director Alkire) (Estimated Time: 10 Min.) RECEIVE AND FI
- LE\n\nAgenda: https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGI
- D=2211&GID=220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1\nMore: https://peop
- lesvisionzero.org/urbanist-watch
-LOCATION:City Council Chambers and Zoom Teleconference by Councilmember Ta
- rnay (per Government Code Section 54953 (b)) Avenida del Batlle Pere Mola
- s\, 3\, 43840\, Salou\, Tarragona\, Spain
-URL:https://manhattanbeach.legistar.com/MeetingDetail.aspx?LEGID=2211&GID=
- 220&G=4737B63A-EDCA-43AB-9027-7F6B835262A1
-END:VEVENT
 END:VCALENDAR

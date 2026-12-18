@@ -24,29 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:norwalk-1327@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
-DTSTART;TZID=America/Los_Angeles:20261117T170000
-DTEND;TZID=America/Los_Angeles:20261117T190000
-SUMMARY:Norwalk: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/84988537476\n\nTopics:
-  Housing & transit-oriented development\n\n• …ARTICLE V - OBJECTIVE D
- ESIGN STANDARDS TO TITLE 17 (“ZONING”) OF THE NORWALK MUNICIPAL CODE 
- TO IMPLEMENT HOUSING ELEMENT PROGRAM 3.3 BY ESTABLISHING OBJECTIVE DESIGN
-  STANDARDS FOR ATTACHED MULTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENT
- S\n\n• …17.03.400 THROUGH 17.03.470 TO TITLE 17 (“ZONING”) OF THE
-  NORWALK MUNICIPAL CODE RELATED TO IMPLEMENTING HOUSING ELEMENT PROGRAM 3
- .3 AND ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR QUALIFYING ATTACHED MU
- LTI-FAMILY AND TOWNHOME RESIDENTIAL DEVELOPMENT. Staff Report Background 
- Doc Ordinance No. 26-1771 View Item Details…\n\nAgenda: https://norwalk
- .primegov.com/Portal/Meeting?meetingTemplateId=7885\nMore: https://people
- svisionzero.org/urbanist-watch
-LOCATION:https://us06web.zoom.us/j/84988537476
-URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7885
-END:VEVENT
-BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -65,7 +44,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1329@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Norwalk: Special Planning Commission Meeting
@@ -95,7 +74,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7901
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1337@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261215T170000
 DTEND;TZID=America/Los_Angeles:20261215T190000
 SUMMARY:Norwalk: City Council Regular Meeting

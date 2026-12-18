@@ -24,29 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:lynwood-427@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
-DTSTART;TZID=America/Los_Angeles:20261117T180000
-DTEND;TZID=America/Los_Angeles:20261117T200000
-SUMMARY:Lynwood: City Council Special Meeting Agendas(PDF)
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/86454725492 · Meeting
-  ID 864 5472 5492 · Call in (669) 444-9171\n\nTopics: Transit & bus lane
- s\n\n• …2401). 11.4 APPROVAL OF PLANS AND SPECIFICATIONS AND AUTHORIZ
- ATION TO ADVERTISE THE LYNWOOD COMMUNITY AND TRANSIT CENTER REMODELING PR
- OJECT\, FY 2026–27 (CIP PROJECT NO. 4011.68.012)\, FOR CONSTRUCTION BID
- S Executive Summary: The Lynwood Community and Transit Center Remodeling 
- Project will modernize the existing facility…\n\n• 1. Adopt a resolut
- ion (Attachment 1) approving the plans and specifications for the Lynwood
-  Community and Transit Center Remodeling Project.\n\nAgenda: https://lynw
- oodca.gov/AgendaCenter/ViewFile/Agenda/_11172026-427\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:11330 Bullis Road\, Lynwood\, CA 90262 / https://us06web.zoom.us/
- j/86454725492
-URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_11172026-427
-END:VEVENT
-BEGIN:VEVENT
 UID:lynwood-428@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T180000
 DTEND;TZID=America/Los_Angeles:20261201T200000
 SUMMARY:Lynwood: City Council
@@ -70,7 +49,7 @@ URL:https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428
 END:VEVENT
 BEGIN:VEVENT
 UID:lynwood-432@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261215T170000
 DTEND;TZID=America/Los_Angeles:20261215T190000
 SUMMARY:Lynwood: City Council

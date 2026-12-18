@@ -24,28 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:inglewood-4671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
-DTSTART;TZID=America/Los_Angeles:20261117T130000
-DTEND;TZID=America/Los_Angeles:20261117T150000
-SUMMARY:Inglewood: 11-17-2026 CITY COUNCIL
-DESCRIPTION:Join on Zoom: https://zoom.us/j/84834759584 · Meeting ID 848 
- 3475 9584 · Passcode 90301 · Call in (669) 444-9171\n\nTopics: Street s
- afety & redesign\n\n• 8. Alvaro Hernandez for alleged personal injury\;
-  fell due to uneven sidewalk on February 1\, 2026.\n\n• 13. Andres Mart
- inez for alleged personal injury\; fall on uneven sidewalk (location outs
- ide of City’s jurisdiction) on August 29\, 2025.\n\n• 17. Bernadette 
- Nunez for alleged personal injury\; trip and fall caused by tree/brush br
- anch extending into sidewalk on September 9\, 2025.\n\nAgenda: https://ww
- w.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026-4671\nMore: 
- https://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://zoom.us/j/84834759584
-URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11172026
- -4671
-END:VEVENT
-BEGIN:VEVENT
 UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261124T140000
 DTEND;TZID=America/Los_Angeles:20261124T160000
 SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL
@@ -76,7 +56,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4686@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Inglewood: 12-8-2026 CITY COUNCIL
@@ -94,7 +74,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12082026
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4689@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261215T130000
 DTEND;TZID=America/Los_Angeles:20261215T150000
 SUMMARY:Inglewood: 12-15-2026 CITY COUNCIL

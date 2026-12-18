@@ -24,29 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:templecity-176@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
-DTSTART;TZID=America/Los_Angeles:20261117T190000
-DTEND;TZID=America/Los_Angeles:20261117T210000
-SUMMARY:Temple City: City Council
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
-  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Housing & transit-
- oriented development\, Street safety & redesign\n\n• …ESOLUTION NO. 2
- 6-5905 ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR QUALIFYING HIGH-DENSIT
- Y RESIDENTIAL AND MIXED-USE DEVELOPMENTS The City Council is requested to
-  implement non-discretionary review procedures and establish Objective De
- sign Standards for qualifying high-density residential and mixed-use deve
- lopments. Rec…\n\n• F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (
- Mayor Pro Tem Chen and Councilmember Yu) – Formed 5/16/23\n\nAgenda: ht
- tps://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176\nMore: htt
- ps://peoplesvisionzero.org/urbanist-watch
-LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
- b.zoom.us/j/82314933364
-URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_11172026-176
-END:VEVENT
-BEGIN:VEVENT
 UID:templecity-181@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261201T190000
 DTEND;TZID=America/Los_Angeles:20261201T210000
 SUMMARY:Temple City: City Council Regular Meeting
@@ -62,7 +41,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-187@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261215T190000
 DTEND;TZID=America/Los_Angeles:20261215T210000
 SUMMARY:Temple City: City Council Regular Meeting

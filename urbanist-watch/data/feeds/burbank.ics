@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:burbank-clip_id11469@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
-DTSTART;TZID=America/Los_Angeles:20261117T160000
-DTEND;TZID=America/Los_Angeles:20261117T180000
-SUMMARY:Burbank: City Council Meeting
-DESCRIPTION:Join on Zoom: https://burbankca.zoom.us/j/82441256228?pwd=RejE
- bgQ60wHTDwFPbPq4UYXaaVPRTI.1 · Meeting ID 824 4125 6228\n\nTopics: Housi
- ng & transit-oriented development\n\n• …ents : SR - Development Strea
- mlining and Incentives Program Att1 - General Plan Goals and Policies Att
- 2 - Housing Element Policies and Programs Att3 - Housing Element Opportun
- ity Sites Att4 - Downtown TOD Redevelopment Sites Att5 - Tiered Menu of C
- ommunity Benefits Att6 - Proposed On-Menu Incentives PowerPoint Presenta
- …\n\nAgenda: https://burbank.granicus.com/AgendaViewer.php?view_id=2&cl
- ip_id=11469\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:275 East Olive Avenue / https://burbankca.zoom.us/j/82441256228?p
- wd=RejEbgQ60wHTDwFPbPq4UYXaaVPRTI.1
-URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11469
-END:VEVENT
-BEGIN:VEVENT
 UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261124T060000
 DTEND;TZID=America/Los_Angeles:20261124T080000
 SUMMARY:Burbank: Police Commission Meeting
@@ -61,7 +42,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11493@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:Burbank: City Council Meeting - Joint with the Housing Authority -
@@ -85,7 +66,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11493
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11504@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261217T182743Z
+DTSTAMP:20261218T063818Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T190000
 SUMMARY:Burbank: Sustainable Burbank Commission
