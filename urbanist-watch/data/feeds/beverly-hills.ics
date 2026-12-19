@@ -24,60 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
-DTSTART;TZID=America/Los_Angeles:20261118T160000
-DTEND;TZID=America/Los_Angeles:20261118T180000
-SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
-DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
- 91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Bike lanes
-  & cycling\, Housing & transit-oriented development\, Street safety & red
- esign\n\n• …iction or developer.  Support legislation where the st
- ate provides funding to jurisdictions to construct affordable housing esp
- ecially when the state passes new legislation increasing density regardle
- ss of local zoning codes.  Support legislation that increases the tran
- sparency of public utility franchises\, such as S…\n\n• …o they can
-  better voice their concerns.  Support legislation that protects areas
-  developed with existing multi-family housing subject to a rent stabiliza
- tion ordinance (rent control) as the City recognizes and wants to protect
-  existing affordable housing.  Support legislation which would allow C
- ity Attorneys to prose…\n\n• …nds (e.g. unfunded state mandates). 
-  Support legislation\, which authorizes tax incremental financing for 
- affordable housing projects.  Support legislation that provides fundin
- g to local government for declared natural disasters/emergencies\, includ
- ing infrastructure projects related to the declared disaster. Electoral
- …\n\n• …elated to violent crime\, property crimes\, cyber-crime\, d
- rugs\, gang violence\, mental illness\, and improved pedestrian safety an
- d protection of vulnerable road users.  Support evidence-based studies
-  that seek to improve law enforcement tactics and non-lethal force option
- s that ensure both the safety of the public and pe…\n\n• …opulation
- s and prevent homelessness. Transportation  Support legislation that a
- llows setting appropriate speed limits based on safety for all road users
-  while maintaining local control.  Support legislation which would all
- ow local jurisdictions to install speed enforcement cameras.  Support 
- legislation which would a…\n\n• …nclude an increasingly multi-modal
-  perspective focusing on transit\, alternative fuel vehicles and fleets\,
-  pedestrian ways\, bikeways\, multi-use trails and parking.  Support m
- easures which provide the City’s fair share of funding from the state
- ’s cap and trade funding sources.  Support legislation to provide mo
- re tools…\n\n• …efforts to provide infrastructure that enhances the
-  health and safety of vulnerable populations\, such as streetscape enhanc
- ements.  Monitor opportunities to expand the City’s ordinances to re
- gulate smoking to other communities or through state legislation.  Sup
- port legislative efforts to regulate the smoking of any…\n\n• …lifo
- rnians for physical activity\, proper nutrition and healthy lifestyle opt
- ions through the promotion of active transportation\, complete street imp
- lementation\, healthy foods\, youth programming and maximizing the usage 
- of green space.  Support legislation that encourages policies and prog
- ramming that promote healthy l…\n\nAgenda: https://beverlyhills.org/Age
- ndaCenter/ViewFile/Agenda/_11182026-487\nMore: https://peoplesvisionzero.
- org/urbanist-watch
-LOCATION:455 N. Rexford Drive / https://zoom.us/j/5161912424
-URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
-END:VEVENT
-BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee

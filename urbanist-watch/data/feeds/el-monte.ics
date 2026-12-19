@@ -24,48 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:elmonte-1438@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
-DTSTART;TZID=America/Los_Angeles:20261118T180000
-DTEND;TZID=America/Los_Angeles:20261118T200000
-SUMMARY:El Monte: City Council Regular Meeting for November 18\, 2026
-DESCRIPTION:Join on Zoom: https://zoom.us/j/89596408208 · Meeting ID 895 
- 9640 8208 · Passcode 902762 · Call in (669) 444-9171\n\nTopics: Bike la
- nes & cycling\, Street safety & redesign\n\n• …Approval of the Grant 
- Agreement By and Between the City of El Monte and the State of California
-  Office of Traffic Safety for Federal Fiscal Year 2027 (Grant Agreement P
- T27050). RECOMMENDATION OF BUSINESS ITEM UNDER CONSIDERATION: It is recom
- mended that the City Council:\n\n• 1. Consider and approve the Selectiv
- e Traffic Enforcement Program Grant Agreement (PT27050) with the State of
-  California\, Office of Traffic Safety\;\n\n• …City Manager\, or Chie
- f of Police\, to execute the Grant Agreement with the State of California
- \, Office of Traffic Safety\, and all amendments thereof. Total Cost: N/A
-  Account No: N/A Is the cost of this item budgeted? N/A 12.9 Consideratio
- n and Approval of the Grant Agreement By and Between the City of El Monte
-  and the…\n\n• 1. Consider and approve the Pedestrian and Bicycle Saf
- ety Program Grant Agreement (PT27014) with the State of California\, Offi
- ce of Traffic Safety\;\n\n• 2. Instruct the Finance Department to appro
- priate the total amount of the awarded grant funds of $44\,000 for the Fi
- scal Year 2026-2027 Municipal Budget to designated expenditure account nu
- mbers and authorize the use of OTS Pedestrian and Bicycle Safety Program 
- grant monies for this budget amendment\; and\n\n• …e City Manager\, o
- r Chief of Police\, to execute the Grant Agreement with the State of Cali
- fornia Office of Traffic Safety\, and all amendments thereof. Total Cost:
-  N/A Account No: N/A Is the cost of this item budgeted? N/A El Monte City
-  Council ♦ El Monte Housing Authority ♦ El Monte Financing Authority 
- ♦ El Monte Parkin…\n\n• …ide free used bicyles to residents in Pa
- sadena\, Pomona and El Monte. If you are interested in receiving a bicycl
- e please complete the form at bit.ly/DOadoptabike. Bikes will be distribu
- ted on a first-come\, first-served basis. Priorty will be given to low-in
- come individuals and families. For more information about the M…\n\nAge
- nda: https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438\nM
- ore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:2026 11333 Valley Boulevard / https://zoom.us/j/89596408208
-URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_11182026-1438
-END:VEVENT
-BEGIN:VEVENT
 UID:elmonte-1443@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:El Monte: Zoning Review Committee
@@ -111,7 +71,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1442@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:El Monte: Planning Commission
@@ -133,7 +93,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1442
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1445@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:El Monte: City Council Regular Meeting for December 9\, 2026
@@ -161,7 +121,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12092026-1445
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1447@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261217T090000
 DTEND;TZID=America/Los_Angeles:20261217T110000
 SUMMARY:El Monte: December 17\, 2026 Permit Committee

@@ -24,35 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:montereypark-3093@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
-DTSTART;TZID=America/Los_Angeles:20261118T183000
-DTEND;TZID=America/Los_Angeles:20261118T203000
-SUMMARY:Monterey Park: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/83333642600 · Meeting
-  ID 833 3364 2600 · Call in (669) 444-9171\n\nTopics: Housing & transit-
- oriented development\, Street safety & redesign\n\n• 2. Taking such add
- itional\, related\, action that may be desirable. 10.B. Resolution adopti
- ng the City of Monterey Park Vision Zero Action Plan It is recommended th
- at the City Council consider\n\n• 1. Adopting a Resolution approving th
- e Vision Zero Action Plan\; and\n\n• …to projects which have the pote
- ntial for causing a significant effect on the environment. Adoption of th
- e Vision Zero Action Plan does not have the potential for causing a signi
- ficant effect on the environment because the Action Plan provides policy 
- guidance and does not approve or authorize any specific construction p…
- \n\n• 11. Public Hearing 11.A. Public Hearing and First Reading for the
-  Deerfield Mixed-Use Development at 740-780\n\n• …Attachment 1\; and 
- (2) adopting a resolution approving Tentative Map No. 24-03 (County Map N
- o. 84680) and Density Bonus No. 26-01\, as conditioned and attached as At
- tachment 2\; and\n\nAgenda: https://montereyparkca.portal.civicclerk.com/
- event/3093/files\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
- ark / https://us06web.zoom.us/j/83333642600
-URL:https://montereyparkca.portal.civicclerk.com/event/3093/files
-END:VEVENT
-BEGIN:VEVENT
 UID:montereypark-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Monterey Park: City Council Regular Meeting - Amended

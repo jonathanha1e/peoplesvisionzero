@@ -24,60 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:beverlyhills-487@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
-DTSTART;TZID=America/Los_Angeles:20261118T160000
-DTEND;TZID=America/Los_Angeles:20261118T180000
-SUMMARY:Beverly Hills: Legislative/Lobby Committee Liaison
-DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
- 91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Bike lanes
-  & cycling\, Housing & transit-oriented development\, Street safety & red
- esign\n\n• …iction or developer.  Support legislation where the st
- ate provides funding to jurisdictions to construct affordable housing esp
- ecially when the state passes new legislation increasing density regardle
- ss of local zoning codes.  Support legislation that increases the tran
- sparency of public utility franchises\, such as S…\n\n• …o they can
-  better voice their concerns.  Support legislation that protects areas
-  developed with existing multi-family housing subject to a rent stabiliza
- tion ordinance (rent control) as the City recognizes and wants to protect
-  existing affordable housing.  Support legislation which would allow C
- ity Attorneys to prose…\n\n• …nds (e.g. unfunded state mandates). 
-  Support legislation\, which authorizes tax incremental financing for 
- affordable housing projects.  Support legislation that provides fundin
- g to local government for declared natural disasters/emergencies\, includ
- ing infrastructure projects related to the declared disaster. Electoral
- …\n\n• …elated to violent crime\, property crimes\, cyber-crime\, d
- rugs\, gang violence\, mental illness\, and improved pedestrian safety an
- d protection of vulnerable road users.  Support evidence-based studies
-  that seek to improve law enforcement tactics and non-lethal force option
- s that ensure both the safety of the public and pe…\n\n• …opulation
- s and prevent homelessness. Transportation  Support legislation that a
- llows setting appropriate speed limits based on safety for all road users
-  while maintaining local control.  Support legislation which would all
- ow local jurisdictions to install speed enforcement cameras.  Support 
- legislation which would a…\n\n• …nclude an increasingly multi-modal
-  perspective focusing on transit\, alternative fuel vehicles and fleets\,
-  pedestrian ways\, bikeways\, multi-use trails and parking.  Support m
- easures which provide the City’s fair share of funding from the state
- ’s cap and trade funding sources.  Support legislation to provide mo
- re tools…\n\n• …efforts to provide infrastructure that enhances the
-  health and safety of vulnerable populations\, such as streetscape enhanc
- ements.  Monitor opportunities to expand the City’s ordinances to re
- gulate smoking to other communities or through state legislation.  Sup
- port legislative efforts to regulate the smoking of any…\n\n• …lifo
- rnians for physical activity\, proper nutrition and healthy lifestyle opt
- ions through the promotion of active transportation\, complete street imp
- lementation\, healthy foods\, youth programming and maximizing the usage 
- of green space.  Support legislation that encourages policies and prog
- ramming that promote healthy l…\n\nAgenda: https://beverlyhills.org/Age
- ndaCenter/ViewFile/Agenda/_11182026-487\nMore: https://peoplesvisionzero.
- org/urbanist-watch
-LOCATION:455 N. Rexford Drive / https://zoom.us/j/5161912424
-URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11182026-487
-END:VEVENT
-BEGIN:VEVENT
 UID:culvercity-6136@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261119T180000
 DTEND;TZID=America/Los_Angeles:20261119T200000
 SUMMARY:Culver City: Bicycle & Pedestrian Advisory Committee
@@ -93,7 +41,7 @@ URL:https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535
 END:VEVENT
 BEGIN:VEVENT
 UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261120T153000
 DTEND;TZID=America/Los_Angeles:20261120T173000
 SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
@@ -129,7 +77,7 @@ URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1507@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261208T173000
 DTEND;TZID=America/Los_Angeles:20261208T193000
 SUMMARY:Santa Monica: City Council
@@ -147,7 +95,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ensncwestchesternc2415201937_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Westchester/Playa del Rey NC: Board Meeting Agenda
@@ -173,7 +121,7 @@ URL:http://ens.lacity.org/ensnc/westchesternc/ensncwestchesternc2415201937
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Culver City: Standing Mobility Subcommittee
@@ -201,7 +149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -221,7 +169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -251,7 +199,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -264,7 +212,7 @@ URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-5981@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: PLANNING COMMISSION
@@ -302,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
@@ -323,7 +271,7 @@ URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1468059@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Palms NC: Transportation & Infrastructure Committee Meeting Agenda
@@ -342,7 +290,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201969_12112026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261211T180000
 DTEND;TZID=America/Los_Angeles:20261211T200000
 SUMMARY:Venice NC: LUPC SPECIAL MEETING - AGENDA
@@ -365,7 +313,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201965_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T190000
 SUMMARY:Bel Air-Beverly Crest NC: AGENDA
@@ -389,7 +337,7 @@ URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201965_12142026.
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1508@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261215T173000
 DTEND;TZID=America/Los_Angeles:20261215T193000
 SUMMARY:Santa Monica: City Council
@@ -414,7 +362,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141202029_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261215T183000
 DTEND;TZID=America/Los_Angeles:20261215T203000
 SUMMARY:Venice NC: REGULAR BOARD MEETING
@@ -460,7 +408,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ensncwestlosangeles847202015_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:West Los Angeles NC: BOARD OF DIRECTORS MEETING AGENDA
@@ -498,7 +446,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020202028_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Bel Air-Beverly Crest NC: Monthly Board Meeting Agenda

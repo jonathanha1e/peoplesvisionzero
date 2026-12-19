@@ -24,39 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:baldwinpark-569@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
-DTSTART;TZID=America/Los_Angeles:20261118T190000
-DTEND;TZID=America/Los_Angeles:20261118T210000
-SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting
-DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
- \nTopics: Housing & transit-oriented development\n\n• …m purposes\, a
-  General Plan Amendment (GPA 26-01) to change the land use from Single-Fa
- mily Residential to Multi-Family Residential\, a Zone Change (Z 26-01) to
-  change the zoning classification for the subject property from Single- F
- amily Residential (R-1) to High Density Multi-Family Residential (R-3)\, 
- and architectural…\n\n• …he criteria defined in Section 15183 of th
- e CEQA Guidelines\, wherein projects which are consistent with a Communit
- y Plan\, General Plan\, or Zoning for which an environmental impact repor
- t (EIR) has been certified shall not require additional environmental rev
- iew\, except as might be necessary to examine whether there are…\n\n•
-  …DMENT TO CHANGE THE LAND USE DESIGNATION FROM SINGLE FAMILY RESIDENTI
- AL TO MULTIPLE FAMILY RESIDENTIAL\, A ZONE CHANGE TO CHANGE THE ZONING FR
- OM SINGLE-FAMILY RESIDENTIAL (R-1) TO HIGH-DENSITY RESIDENTIAL (R-3)\, A 
- TENTATIVE TRACT MAP APPLICATION\, AND A DESIGN REVIEW APPLICATION\n\n• 
- 4. Adopt Resolution No. 2026-034 AMENDING THE LAND USE DESIGNATION IN THE
-  GENERAL PLAN FROM SINGLE FAMILY RESIDENTIAL TO MULTI-FAMILY RESIDENTIAL 
- FOR THE PROPERTY LOCATED AT 12769-12779 TORCH STREET\, ASSESSOR PARCEL NO
- S. 8550-020-079\, 8550-020-088\, 8550-020-089\, 8550-020-080\, AND 8550-0
- 20-081.\n\nAgenda: https://baldwinparkca.portal.civicclerk.com/event/569/
- files\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:5121 Lante Street\, Valley County Water District\, Baldwin Park /
-  https://baldwinparkca.zoomgov.com/j/1654054143
-URL:https://baldwinparkca.portal.civicclerk.com/event/569/files
-END:VEVENT
-BEGIN:VEVENT
 UID:baldwinpark-545@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261202T190000
 DTEND;TZID=America/Los_Angeles:20261202T210000
 SUMMARY:Baldwin Park: City Council Regular Meeting
@@ -79,7 +48,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/545/files
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-1627@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting

@@ -24,46 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pomona-3304@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
-DTSTART;TZID=America/Los_Angeles:20261118T150000
-DTEND;TZID=America/Los_Angeles:20261118T170000
-SUMMARY:Pomona: Zoning Administrator
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\n\n• …Assistant Planner Council District: CC Distri
- ct No. 2 A request of a Development Plan Review (DPR) for a Mixed-Use Dev
- elopment Project consisting of a 5-story mixed-used commercial and apartm
- ent complex with 64 rental units and 2 commercial rental units on a 0.66-
- acre lot. The project includes on-site and off-site imp…\n\nAgenda: htt
- ps://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7C284AA
- -7536-4467-80FE-E5FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanis
- t-watch
-LOCATION:Council Chambers
-URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3304&GID=660&G=A7
- C284AA-7536-4467-80FE-E5FB5B4AA15B
-END:VEVENT
-BEGIN:VEVENT
-UID:pomona-3306@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
-DTSTART;TZID=America/Los_Angeles:20261118T190000
-DTEND;TZID=America/Los_Angeles:20261118T210000
-SUMMARY:Pomona: Planning Commission
-DESCRIPTION:Topics: Housing & transit-oriented development\, Parking\n\n
- • …and architectural features up to 80-feet in height. The proposed a
- ddition is 38\,573 square feet with 199 parking spaces on a 9.36-acre sit
- e in the Phillips Ranch Specific Plan\, Multiple Family Residential Distr
- ict. Pursuant to the Guidelines for Implementation of the California Envi
- ronmental Quality Act (CEQA)\, the pr…\n\nAgenda: https://pomona.legist
- ar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7C284AA-7536-4467-80FE-E5
- FB5B4AA15B\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:Council Chambers & Commissioner Philip Chu will be teleconferenci
- ng from 5 Quail Summit Circle\, Pomona\, CA 91766
-URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3306&GID=660&G=A7
- C284AA-7536-4467-80FE-E5FB5B4AA15B
-END:VEVENT
-BEGIN:VEVENT
 UID:pomona-3133@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Pomona: City Council and Housing Authority and Successor Agency to
@@ -84,7 +46,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Pomona: Planning Commission
@@ -103,7 +65,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3082&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3322@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261216T150000
 DTEND;TZID=America/Los_Angeles:20261216T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -121,7 +83,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3322&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3134@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261218T180945Z
+DTSTAMP:20261219T061209Z
 DTSTART;TZID=America/Los_Angeles:20261221T190000
 DTEND;TZID=America/Los_Angeles:20261221T210000
 SUMMARY:Pomona: City Council and Housing Authority and Successor Agency to
