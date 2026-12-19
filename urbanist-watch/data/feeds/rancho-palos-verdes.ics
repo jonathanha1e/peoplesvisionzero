@@ -23,42 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:ranchopalosverdes-clip_id5102@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261219T061209Z
-DTSTART;TZID=America/Los_Angeles:20261202T184500
-DTEND;TZID=America/Los_Angeles:20261202T204500
-SUMMARY:Rancho Palos Verdes: City Council Meeting
-DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: B
- ike lanes & cycling\, Street safety & redesign\n\n• …ntribution)\, $9
- 15 (CDBG)\, $1\,044\,999 (Capital Infrastructure Program)\, $467\,501 (Fe
- deral Grants)\, $3\,117 (Bicycle/Pedestrian Access)\, and $38\,703 (Measu
- re W)\; and b. Increasing FY 2026-27 Revised Budget for the same amounts 
- listed in 2(a). 3) Approve Continuing Appropriations for previously appro
- ved projects (started b…\n\nAgenda: https://rpv.granicus.com/AgendaView
- er.php?view_id=1&clip_id=5102\nMore: https://peoplesvisionzero.org/urbani
- st-watch
-LOCATION:https://rpvca.zoom.us/j/81973489719
-URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102
-END:VEVENT
-BEGIN:VEVENT
-UID:ranchopalosverdes-clip_id5109@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261219T061209Z
-DTSTART;TZID=America/Los_Angeles:20261216T191500
-DTEND;TZID=America/Los_Angeles:20261216T211500
-SUMMARY:Rancho Palos Verdes: City Council Meeting
-DESCRIPTION:Join on Zoom: https://rpvca.zoom.us/j/81973489719\n\nTopics: S
- treet safety & redesign\n\n• L. Consider awarding a Public Works Agreem
- ent for the Miraleste Traffic Calming Measures Segment of the Roadway Mai
- ntenance Program – Palos Verdes Drive East Project. (Ascencio)\n\n• R
- ecommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste 
- Traffic Calming Measures Segment of the Roadway Maintenance Program – P
- alos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp
-  Company (Chrisp)\, in the amount of $259\,134\, with a contingency of 10
- % or $25\,913\, for a total amount…\n\nAgenda: https://rpv.granicus.com
- /AgendaViewer.php?view_id=1&clip_id=5109\nMore: https://peoplesvisionzero
- .org/urbanist-watch
-LOCATION:https://rpvca.zoom.us/j/81973489719
-URL:https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109
-END:VEVENT
 END:VCALENDAR

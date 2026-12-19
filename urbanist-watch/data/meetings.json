@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:08:43+00:00",
+ "generated_at": "2026-12-19T17:35:55+00:00",
  "window": {
   "start": "2026-11-19",
   "end": "2027-04-18"
@@ -242,7 +242,7 @@
    "how": "website",
    "ok": true,
    "checked": 3,
-   "flagged": 1
+   "flagged": 0
   },
   {
    "name": "Rancho Palos Verdes",
@@ -251,7 +251,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 2
+   "flagged": 0
   },
   {
    "name": "Redondo Beach",
@@ -448,8 +448,8 @@
    "subregion": "Azusa",
    "how": "website",
    "ok": true,
-   "checked": 3,
-   "flagged": 1
+   "checked": 0,
+   "flagged": 0
   },
   {
    "name": "Baldwin Park",
@@ -682,8 +682,8 @@
    "subregion": "Hidden Hills",
    "how": "website",
    "ok": true,
-   "checked": 1,
-   "flagged": 1
+   "checked": 0,
+   "flagged": 0
   },
   {
    "name": "Malibu",
@@ -791,7 +791,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 1
+   "flagged": 0
   },
   {
    "name": "Compton",
@@ -2211,43 +2211,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "ranchopalosverdes-clip_id5102",
-   "body": "City Council Meeting",
-   "start": "2026-12-02T18:45:00",
-   "location": "",
-   "online": {
-    "url": "https://rpvca.zoom.us/j/81973489719",
-    "service": "Zoom"
-   },
-   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102",
-   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "bike",
-      "safety"
-     ],
-     "terms": [
-      "bicycle",
-      "pedestrian"
-     ],
-     "snippet": "…ntribution), $915 (CDBG), $1,044,999 (Capital Infrastructure Program), $467,501 (Federal Grants), $3,117 (Bicycle/Pedestrian Access), and $38,703 (Measure W); and b. Increasing FY 2026-27 Revised Budget for the same amounts listed in 2(a). 3) Approve Continuing Appropriations for previously approved projects (started b…",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102"
-    }
-   ],
-   "pending": false,
-   "agency": "Rancho Palos Verdes",
-   "region": "South Bay",
-   "subregion": "Rancho Palos Verdes",
-   "topics": [
-    "bike",
-    "safety"
-   ],
-   "first_seen": "2026-12-02T22:41:52+00:00"
-  },
-  {
    "id": "baldwinpark-545",
    "body": "City Council Regular Meeting",
    "start": "2026-12-02T19:00:00",
@@ -2715,66 +2678,6 @@
     "safety"
    ],
    "first_seen": "2026-12-04T21:28:08+00:00"
-  },
-  {
-   "id": "azusa-clip_id1661",
-   "body": "City Council Meeting",
-   "start": "2026-12-07T18:30:00",
-   "location": "729 N. Azusa Ave",
-   "online": {
-    "url": "https://teams.microsoft.com/meet/236336485184577?p=HfDIQGfOJ8K7WqrNcB",
-    "service": "Teams",
-    "meeting_id": "254 51 2646"
-   },
-   "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661",
-   "agenda_url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezone",
-      "zone change"
-     ],
-     "snippet": "5. CONSIDERATION OF SECOND READING AND ADOPTION OF AN ORDINANCE ADOPTING ZONE CHANGE NO. Z-2025-01 TO REZONE THE PROPERTY AT 1035 EAST MAUNA LOA AVENUE (APN 8628-004-900) FROM INSTITUTIONAL/SCHOOL TO NEIGHBORHOOD GENERAL 3 – MEDIUM DENSITY (NG3-MED)",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezone",
-      "zone change"
-     ],
-     "snippet": "RECOMMENDED ACTION: Conduct the second reading by title only and adopt Ordinance No. 2026 –08 a Zone Change No. Z-2025-01 to rezone the respective area from Institutional/School (INS) to Neighborhood General 3-Medium Density (NG3-Med) Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661"
-    },
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "street closure"
-     ],
-     "snippet": "RECOMMENDED ACTION: Authorize and adopt Resolution No. 2026 – C78 to allow for the temporary street closure and use of the public right-of way on Azusa Avenue between 5th Street and Foothill Boulevard for the Azusa Night Market series. Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A E.6 - St…",
-     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661"
-    }
-   ],
-   "pending": false,
-   "agency": "Azusa",
-   "region": "San Gabriel Valley",
-   "subregion": "Azusa",
-   "topics": [
-    "housing",
-    "publicspace"
-   ],
-   "first_seen": "2026-12-09T00:02:26+00:00"
   },
   {
    "id": "sangabriel-1601",
@@ -4253,45 +4156,6 @@
     "safety"
    ],
    "first_seen": "2026-12-09T00:02:26+00:00"
-  },
-  {
-   "id": "palosverdesestates-clip_id2355",
-   "body": "Regular City Council Meeting",
-   "start": "2026-12-08T18:45:00",
-   "location": "340 Palos Verdes Drive",
-   "online": {
-    "url": "https://us02web.zoom.us/j/85242394151",
-    "service": "Zoom",
-    "meeting_id": "852 4239 4151",
-    "phone": "(669) 900-9128"
-   },
-   "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355",
-   "agenda_url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace",
-      "safety"
-     ],
-     "terms": [
-      "sidewalks",
-      "street trees"
-     ],
-     "snippet": "…CITY OF PALOS VERDES ESTATES, CALIFORNIA, AMENDING SECTION 12.16.030 (PERMIT ISSUANCE) OF CHAPTER 12.16 (STREET TREES) OF TITLE 12 (STREETS, SIDEWALKS, AND PUBLIC PLACES) OF THE PALOS VERDES MUNICIPAL CODE AND FINDING THE SAME EXEMPT FROM THE CALIFORNIA ENVIRONMENTAL QUALITY ACT (CEQA)",
-     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355"
-    }
-   ],
-   "pending": false,
-   "agency": "Palos Verdes Estates",
-   "region": "South Bay",
-   "subregion": "Palos Verdes Estates",
-   "topics": [
-    "publicspace",
-    "safety"
-   ],
-   "first_seen": "2026-12-10T04:05:32+00:00"
   },
   {
    "id": "culvercity-6198",
@@ -6907,42 +6771,6 @@
    "first_seen": "2026-12-11T06:34:24+00:00"
   },
   {
-   "id": "hiddenhills-clip_id431",
-   "body": "Regular City Council Meeting - December 14, 2026 (zoom)",
-   "start": "2026-12-14T17:30:00",
-   "location": "6165 Spring Valley Road, Hidden Hills, CA 91302",
-   "online": {
-    "url": "https://us06web.zoom.us/j/89496039858",
-    "service": "Zoom",
-    "meeting_id": "894 9603 9858",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=431",
-   "agenda_url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=431",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "adu ordinance"
-     ],
-     "snippet": "…he Hidden Hills Municipal Code, by title only and waive full reading and adopt. Item 4.H - Staff Report - ADU Ordinance.pdf Item 4.H - Attachment 1 - Ord 414.pdf 4.I Adoption of Ordinance No. 412 of the City Council of the City of Hidden Hills Amending the Hidden Hills Municipal Code to Prohibit the Sale and Use of Glu…",
-     "url": "https://hiddenhillscity.granicus.com/AgendaViewer.php?view_id=1&clip_id=431"
-    }
-   ],
-   "pending": false,
-   "agency": "Hidden Hills",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Hidden Hills",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-16T06:31:11+00:00"
-  },
-  {
    "id": "nc-sncn_hills_east_nc3325201997_12142026pdf",
    "agency": "North Hills East NC",
    "body": "Special Joint Meeting of the Executive Committee and General Board Agenda",
@@ -7158,53 +6986,6 @@
     "transit"
    ],
    "first_seen": "2026-12-12T06:31:37+00:00"
-  },
-  {
-   "id": "cerritos-clip_id6044",
-   "body": "City Council Meeting",
-   "start": "2026-12-14T19:00:00",
-   "location": "18125 Bloomfield Avenue",
-   "online": {
-    "url": "https://us02web.zoom.us/j/89786911692",
-    "service": "Zoom",
-    "meeting_id": "897 8691 1692",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6044",
-   "agenda_url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6044",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "7C. Award of contract for CDBG-funded curb ramp and sidewalk repairs at Cerritos Towne Center Phase IV (CDBG Project No. 602800-26), Project No. 24302, Bid No. 1576-26* (COUNCIL). *Pursuant to Section 15301 of the California Environmental Quality Act (CEQA) Guidelines, this project is categorically exempt from CEQA Rev…",
-     "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6044"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalks"
-     ],
-     "snippet": "…MENTS AT THE CERRITOS SENIOR CENTER, INCLUDING IMPROVEMENTS TO ACCESSIBLE PARKING AREAS, RAMPS AND CURBS, SIDEWALKS, AND LIGHTING (COUNCIL). Agenda Report 9. New and Old Business",
-     "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6044"
-    }
-   ],
-   "pending": false,
-   "agency": "Cerritos",
-   "region": "Gateway Cities",
-   "subregion": "Cerritos",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-18T06:31:15+00:00"
   },
   {
    "id": "malibu-2844",
@@ -9092,51 +8873,6 @@
     "publicspace"
    ],
    "first_seen": "2026-12-14T04:23:00+00:00"
-  },
-  {
-   "id": "ranchopalosverdes-clip_id5109",
-   "body": "City Council Meeting",
-   "start": "2026-12-16T19:15:00",
-   "location": "",
-   "online": {
-    "url": "https://rpvca.zoom.us/j/81973489719",
-    "service": "Zoom"
-   },
-   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109",
-   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic calming"
-     ],
-     "snippet": "L. Consider awarding a Public Works Agreement for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project. (Ascencio)",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic calming"
-     ],
-     "snippet": "Recommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp Company (Chrisp), in the amount of $259,134, with a contingency of 10% or $25,913, for a total amount…",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109"
-    }
-   ],
-   "pending": false,
-   "agency": "Rancho Palos Verdes",
-   "region": "South Bay",
-   "subregion": "Rancho Palos Verdes",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-16T21:41:17+00:00"
   },
   {
    "id": "longbeach-7068",
