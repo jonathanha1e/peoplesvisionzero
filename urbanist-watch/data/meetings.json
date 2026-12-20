@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T17:35:55+00:00",
+ "generated_at": "2026-12-20T06:14:06+00:00",
  "window": {
-  "start": "2026-11-19",
-  "end": "2027-04-18"
+  "start": "2026-11-20",
+  "end": "2027-04-19"
  },
  "regions": {
   "Countywide": [
@@ -143,8 +143,8 @@
    "subregion": "LA Metro",
    "how": "website",
    "ok": true,
-   "checked": 15,
-   "flagged": 3
+   "checked": 12,
+   "flagged": 1
   },
   {
    "name": "LA County",
@@ -178,8 +178,8 @@
    "subregion": "Culver City",
    "how": "website",
    "ok": true,
-   "checked": 11,
-   "flagged": 3
+   "checked": 10,
+   "flagged": 2
   },
   {
    "name": "Santa Monica",
@@ -214,7 +214,7 @@
    "subregion": "Inglewood",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 8,
    "flagged": 3
   },
   {
@@ -223,7 +223,7 @@
    "subregion": "Lomita",
    "how": "website",
    "ok": true,
-   "checked": 12,
+   "checked": 11,
    "flagged": 1
   },
   {
@@ -242,7 +242,7 @@
    "how": "website",
    "ok": true,
    "checked": 3,
-   "flagged": 0
+   "flagged": 1
   },
   {
    "name": "Rancho Palos Verdes",
@@ -251,7 +251,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 0
+   "flagged": 2
   },
   {
    "name": "Redondo Beach",
@@ -259,8 +259,8 @@
    "subregion": "Redondo Beach",
    "how": "website",
    "ok": true,
-   "checked": 13,
-   "flagged": 4
+   "checked": 12,
+   "flagged": 3
   },
   {
    "name": "Rolling Hills",
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 27,
+   "checked": 26,
    "flagged": 1
   },
   {
@@ -331,7 +331,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 6,
    "flagged": 0
   },
   {
@@ -358,8 +358,8 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 32,
-   "flagged": 5
+   "checked": 27,
+   "flagged": 4
   },
   {
    "name": "Lynwood",
@@ -385,7 +385,7 @@
    "subregion": "Montebello",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 8,
    "flagged": 1
   },
   {
@@ -448,8 +448,8 @@
    "subregion": "Azusa",
    "how": "website",
    "ok": true,
-   "checked": 0,
-   "flagged": 0
+   "checked": 3,
+   "flagged": 1
   },
   {
    "name": "Baldwin Park",
@@ -466,8 +466,8 @@
    "subregion": "Claremont",
    "how": "website",
    "ok": true,
-   "checked": 5,
-   "flagged": 3
+   "checked": 4,
+   "flagged": 2
   },
   {
    "name": "Covina",
@@ -502,7 +502,7 @@
    "subregion": "El Monte",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 8,
    "flagged": 4
   },
   {
@@ -556,7 +556,7 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 10,
    "flagged": 4
   },
   {
@@ -574,7 +574,7 @@
    "subregion": "San Dimas",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 5,
    "flagged": 0
   },
   {
@@ -673,7 +673,7 @@
    "subregion": "Calabasas",
    "how": "website",
    "ok": true,
-   "checked": 17,
+   "checked": 16,
    "flagged": 2
   },
   {
@@ -691,7 +691,7 @@
    "subregion": "Malibu",
    "how": "website",
    "ok": true,
-   "checked": 15,
+   "checked": 14,
    "flagged": 8
   },
   {
@@ -700,8 +700,8 @@
    "subregion": "Westlake Village",
    "how": "website",
    "ok": true,
-   "checked": 5,
-   "flagged": 4
+   "checked": 4,
+   "flagged": 3
   },
   {
    "name": "LA Neighborhood Councils & City commissions",
@@ -790,8 +790,8 @@
    "subregion": "Cerritos",
    "how": "website",
    "ok": true,
-   "checked": 6,
-   "flagged": 0
+   "checked": 5,
+   "flagged": 1
   },
   {
    "name": "Compton",
@@ -940,257 +940,6 @@
   }
  ],
  "meetings": [
-  {
-   "id": "longbeach-7035",
-   "body": "Belmont Shore Parking and Business Improvement Area Advisory Commission",
-   "start": "2026-11-19T09:00:00",
-   "location": "5365 2nd Street",
-   "online": null,
-   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692",
-   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37692&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "long beach transit"
-     ],
-     "snippet": "3. 26-56766 Recommendation to receive and file the Long Beach Transit Employee Bus Pass Program Status for October 2026. Suggested Action: Approve recommendation.",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37692"
-    }
-   ],
-   "pending": false,
-   "agency": "City of Long Beach",
-   "region": "Gateway Cities",
-   "subregion": "Long Beach",
-   "topics": [
-    "transit"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "metro-3553",
-   "body": "Executive Management Committee",
-   "start": "2026-11-19T11:00:00",
-   "location": "One Gateway Plaza, Los Angeles, CA 90012, 3rd Floor, Metro Board Room",
-   "online": null,
-   "url": "https://metro.legistar.com/MeetingDetail.aspx?LEGID=3553&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F765FA94",
-   "agenda_url": "https://metro.legistar1.com/metro/meetings/2026/11/3553_A_Executive_Management_Committee_26-11-19_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item 19.",
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "sepulveda transit corridor"
-     ],
-     "snippet": "AUTHORIZE the Chief Executive Officer to: A. EXECUTE Modification No. 14 to Contract No. PS66773HRT with Sepulveda Transit Corridor Partners, LLC (STCP) to provide additional technical services in the amount of $29,645,334.25 for design and project development to advance the approved Sepulveda Transit Corridor Locally…",
-     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12867&GUID=BF788451-A845-462C-A4DD-C6CFA7085EB4"
-    },
-    {
-     "title": "Item 5.",
-     "topics": [
-      "bike"
-     ],
-     "terms": [
-      "bike lanes"
-     ],
-     "snippet": "…th and IOS-south, to prioritize planned Class IV cycle tracks, in combination with the existing on-street bike lanes, which can serve as an interim connection until funding for the off-street river channel paths between Broadway/Spring Street and Sixth Street is secured.",
-     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12751&GUID=0408B125-20C7-4D4D-BD60-97A91AD4CE7C"
-    }
-   ],
-   "pending": false,
-   "agency": "LA Metro",
-   "region": "Countywide",
-   "subregion": "LA Metro",
-   "topics": [
-    "bike",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "metro-3554",
-   "body": "Operations, Safety, and Customer Experience Committee",
-   "start": "2026-11-19T13:00:00",
-   "location": "One Gateway Plaza, Los Angeles, CA 90012, 3rd Floor, Metro Board Room",
-   "online": null,
-   "url": "https://metro.legistar.com/MeetingDetail.aspx?LEGID=3554&GID=557&G=A5FAA737-A54D-4A6C-B1E8-FF70F765FA94",
-   "agenda_url": "https://metro.legistar1.com/metro/meetings/2026/11/3554_A_Operations%2C_Safety%2C_and_Customer_Experience_Committee_26-11-19_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item 27.",
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "light rail"
-     ],
-     "snippet": "…eed (NTE) amount of $962,985.60 for the purchase of 870 traction motor hardware kits to support the P3010 Light Rail Vehicle (LRV) fleet component overhaul, subject to the resolution of any properly submitted protest(s), if any. .",
-     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12826&GUID=E8FB089B-3C04-4AC9-981E-43711350F2E8"
-    },
-    {
-     "title": "Item 24.",
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "k line"
-     ],
-     "snippet": "…5000 to Balfour Beatty Infrastructure, Inc., the lowest responsive and responsible bidder for the Metro C/K Line Mainline Fastener Replacement Project in the amount of $13,683,652, subject to the resolution of any properly submitted protest(s), if any; and B. INCREASE the Life of Project Budget (LOP) for Project 205695…",
-     "url": "https://metro.legistar.com/LegislationDetail.aspx?ID=12815&GUID=90C043B2-F767-4673-A1F8-7F14D21F804B"
-    }
-   ],
-   "pending": false,
-   "agency": "LA Metro",
-   "region": "Countywide",
-   "subregion": "LA Metro",
-   "topics": [
-    "transit"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "westlakevillage-497",
-   "body": "Public Safety Committee",
-   "start": "2026-11-19T15:30:00",
-   "location": "31200 Oak Crest Drive",
-   "online": null,
-   "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497",
-   "agenda_url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "complete street"
-     ],
-     "snippet": "4. Lindero Canyon Complete Street Project – Staff to provide a project update and seek design direction.",
-     "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_11192026-497"
-    }
-   ],
-   "pending": false,
-   "agency": "Westlake Village",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Westlake Village",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "culvercity-6136",
-   "body": "Bicycle & Pedestrian Advisory Committee",
-   "start": "2026-11-19T18:00:00",
-   "location": "Dan Patacchia Meeting Room, City Hall, 1st Floor",
-   "online": null,
-   "url": "https://culver-city.legistar.com/MeetingDetail.aspx?LEGID=6136&GID=535&G=3B694AEB-5377-435E-A801-C8AA214B3575",
-   "agenda_url": "https://culver-city.legistar1.com/culver-city/meetings/2026/11/6136_A_Bicycle___Pedestrian_Advisory_Committee_26-11-19_Meeting_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item C-1.",
-     "topics": [
-      "bike",
-      "safety"
-     ],
-     "terms": [
-      "bicycle",
-      "pedestrian"
-     ],
-     "snippet": "BPAC - CONSENT ITEM - Approval of Minutes of the Bicycle and Pedestrian Advisory Committee Regular Meeting September 17, 2026. Approval of BPAC mtg minutes for 09/17/26 meeting",
-     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?ID=35603&GUID=9C9AF23D-EEC9-42E3-98CE-21F9513AAB0A"
-    }
-   ],
-   "pending": false,
-   "agency": "Culver City",
-   "region": "Westside",
-   "subregion": "Culver City",
-   "topics": [
-    "bike",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "redondo-2170",
-   "body": "Planning Commission",
-   "start": "2026-11-19T18:30:00",
-   "location": "",
-   "online": {
-    "url": "https://redondo.zoomgov.com/webinar/register/WN_GikHDB7kQBKhf_sQY4PWag",
-    "service": "Zoom"
-   },
-   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
-   "agenda_url": "https://redondo.legistar1.com/redondo/meetings/2026/11/2170_A_Planning_Commission_26-11-19_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item J.1.",
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "mixed-use"
-     ],
-     "snippet": "…FOR THE OPERATION OF A NEW FITNESS CENTER WITHIN AN EXISTING COMMERCIAL BUILDING ON PROPERTY LOCATED IN A MIXED-USE HOUSING (MU-H) ZONE AT 1770 S PACIFIC COAST HIGHWAY. RECOMMENDATION: 1. Open public hearing, receive and file all documents and correspondence on the proposed project; 2. Accept all testimony from staff,…",
-     "url": "https://redondo.legistar.com/LegislationDetail.aspx?ID=14183&GUID=992D6D4F-D043-493C-B907-7287F3A341E2"
-    }
-   ],
-   "pending": false,
-   "agency": "Redondo Beach",
-   "region": "South Bay",
-   "subregion": "Redondo Beach",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "claremont-2267",
-   "body": "Traffic and Transportation Commission",
-   "start": "2026-11-19T19:00:00",
-   "location": "City Council Chamber 225 Second Street Claremont, CA 91711",
-   "online": {
-    "url": "https://zoom.us/j/97473747561",
-    "service": "Zoom",
-    "meeting_id": "974 7374 7561",
-    "phone": "(213) 338-8477"
-   },
-   "url": "https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2267&GID=453&G=FC08F05C-69D9-462D-A515-E7142BC634E7",
-   "agenda_url": "https://claremontca.legistar1.com/claremontca/meetings/2026/11/2267_A_Traffic_and_Transportation_Commission_26-11-19_Meeting_Agenda.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": "Item 2.",
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "active transportation"
-     ],
-     "snippet": "EAST SAN GABRIEL VALLEY SUSTAINABLE MULTIMODAL IMPROVEMENTS PROJECT - ARROW HIGHWAY (INDIAN HILL BOULEVARD TO CAMBRIDGE AVENUE) AND CAMBRIDGE AVENUE (ARROW HIGHWAY TO BONITA AVENUE) ACTIVE TRANSPORTATION PROJECT SIXTY PERCENT PLAN UPDATE",
-     "url": "https://claremontca.legistar.com/LegislationDetail.aspx?ID=6239&GUID=253141F2-445A-4E62-85C0-0B07CB3659AA"
-    }
-   ],
-   "pending": false,
-   "agency": "Claremont",
-   "region": "San Gabriel Valley",
-   "subregion": "Claremont",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
   {
    "id": "beverlyhills-488",
    "body": "Public Works Commission Liaison Committee",
@@ -2211,6 +1960,43 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
+   "id": "ranchopalosverdes-clip_id5102",
+   "body": "City Council Meeting",
+   "start": "2026-12-02T18:45:00",
+   "location": "",
+   "online": {
+    "url": "https://rpvca.zoom.us/j/81973489719",
+    "service": "Zoom"
+   },
+   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102",
+   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "pedestrian"
+     ],
+     "snippet": "…ntribution), $915 (CDBG), $1,044,999 (Capital Infrastructure Program), $467,501 (Federal Grants), $3,117 (Bicycle/Pedestrian Access), and $38,703 (Measure W); and b. Increasing FY 2026-27 Revised Budget for the same amounts listed in 2(a). 3) Approve Continuing Appropriations for previously approved projects (started b…",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102"
+    }
+   ],
+   "pending": false,
+   "agency": "Rancho Palos Verdes",
+   "region": "South Bay",
+   "subregion": "Rancho Palos Verdes",
+   "topics": [
+    "bike",
+    "safety"
+   ],
+   "first_seen": "2026-12-20T06:14:06+00:00"
+  },
+  {
    "id": "baldwinpark-545",
    "body": "City Council Regular Meeting",
    "start": "2026-12-02T19:00:00",
@@ -2678,6 +2464,66 @@
     "safety"
    ],
    "first_seen": "2026-12-04T21:28:08+00:00"
+  },
+  {
+   "id": "azusa-clip_id1661",
+   "body": "City Council Meeting",
+   "start": "2026-12-07T18:30:00",
+   "location": "729 N. Azusa Ave",
+   "online": {
+    "url": "https://teams.microsoft.com/meet/236336485184577?p=HfDIQGfOJ8K7WqrNcB",
+    "service": "Teams",
+    "meeting_id": "254 51 2646"
+   },
+   "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661",
+   "agenda_url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezone",
+      "zone change"
+     ],
+     "snippet": "5. CONSIDERATION OF SECOND READING AND ADOPTION OF AN ORDINANCE ADOPTING ZONE CHANGE NO. Z-2025-01 TO REZONE THE PROPERTY AT 1035 EAST MAUNA LOA AVENUE (APN 8628-004-900) FROM INSTITUTIONAL/SCHOOL TO NEIGHBORHOOD GENERAL 3 – MEDIUM DENSITY (NG3-MED)",
+     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezone",
+      "zone change"
+     ],
+     "snippet": "RECOMMENDED ACTION: Conduct the second reading by title only and adopt Ordinance No. 2026 –08 a Zone Change No. Z-2025-01 to rezone the respective area from Institutional/School (INS) to Neighborhood General 3-Medium Density (NG3-Med) Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A",
+     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "street closure"
+     ],
+     "snippet": "RECOMMENDED ACTION: Authorize and adopt Resolution No. 2026 – C78 to allow for the temporary street closure and use of the public right-of way on Azusa Avenue between 5th Street and Foothill Boulevard for the Azusa Night Market series. Total Cost: N/A Is the cost of this item budgeted? N/A Fund/Account No: N/A E.6 - St…",
+     "url": "https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661"
+    }
+   ],
+   "pending": false,
+   "agency": "Azusa",
+   "region": "San Gabriel Valley",
+   "subregion": "Azusa",
+   "topics": [
+    "housing",
+    "publicspace"
+   ],
+   "first_seen": "2026-12-20T06:14:06+00:00"
   },
   {
    "id": "sangabriel-1601",
@@ -4156,6 +4002,45 @@
     "safety"
    ],
    "first_seen": "2026-12-09T00:02:26+00:00"
+  },
+  {
+   "id": "palosverdesestates-clip_id2355",
+   "body": "Regular City Council Meeting",
+   "start": "2026-12-08T18:45:00",
+   "location": "340 Palos Verdes Drive",
+   "online": {
+    "url": "https://us02web.zoom.us/j/85242394151",
+    "service": "Zoom",
+    "meeting_id": "852 4239 4151",
+    "phone": "(669) 900-9128"
+   },
+   "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355",
+   "agenda_url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace",
+      "safety"
+     ],
+     "terms": [
+      "sidewalks",
+      "street trees"
+     ],
+     "snippet": "…CITY OF PALOS VERDES ESTATES, CALIFORNIA, AMENDING SECTION 12.16.030 (PERMIT ISSUANCE) OF CHAPTER 12.16 (STREET TREES) OF TITLE 12 (STREETS, SIDEWALKS, AND PUBLIC PLACES) OF THE PALOS VERDES MUNICIPAL CODE AND FINDING THE SAME EXEMPT FROM THE CALIFORNIA ENVIRONMENTAL QUALITY ACT (CEQA)",
+     "url": "https://pvestates.granicus.com/AgendaViewer.php?view_id=1&clip_id=2355"
+    }
+   ],
+   "pending": false,
+   "agency": "Palos Verdes Estates",
+   "region": "South Bay",
+   "subregion": "Palos Verdes Estates",
+   "topics": [
+    "publicspace",
+    "safety"
+   ],
+   "first_seen": "2026-12-20T06:14:06+00:00"
   },
   {
    "id": "culvercity-6198",
@@ -6988,6 +6873,53 @@
    "first_seen": "2026-12-12T06:31:37+00:00"
   },
   {
+   "id": "cerritos-clip_id6044",
+   "body": "City Council Meeting",
+   "start": "2026-12-14T19:00:00",
+   "location": "18125 Bloomfield Avenue",
+   "online": {
+    "url": "https://us02web.zoom.us/j/89786911692",
+    "service": "Zoom",
+    "meeting_id": "897 8691 1692",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6044",
+   "agenda_url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6044",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "7C. Award of contract for CDBG-funded curb ramp and sidewalk repairs at Cerritos Towne Center Phase IV (CDBG Project No. 602800-26), Project No. 24302, Bid No. 1576-26* (COUNCIL). *Pursuant to Section 15301 of the California Environmental Quality Act (CEQA) Guidelines, this project is categorically exempt from CEQA Rev…",
+     "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6044"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalks"
+     ],
+     "snippet": "…MENTS AT THE CERRITOS SENIOR CENTER, INCLUDING IMPROVEMENTS TO ACCESSIBLE PARKING AREAS, RAMPS AND CURBS, SIDEWALKS, AND LIGHTING (COUNCIL). Agenda Report 9. New and Old Business",
+     "url": "https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6044"
+    }
+   ],
+   "pending": false,
+   "agency": "Cerritos",
+   "region": "Gateway Cities",
+   "subregion": "Cerritos",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-20T06:14:06+00:00"
+  },
+  {
    "id": "malibu-2844",
    "body": "December 15, 2026 Regular Meeting",
    "start": "2026-12-15T08:00:00",
@@ -8873,6 +8805,51 @@
     "publicspace"
    ],
    "first_seen": "2026-12-14T04:23:00+00:00"
+  },
+  {
+   "id": "ranchopalosverdes-clip_id5109",
+   "body": "City Council Meeting",
+   "start": "2026-12-16T19:15:00",
+   "location": "",
+   "online": {
+    "url": "https://rpvca.zoom.us/j/81973489719",
+    "service": "Zoom"
+   },
+   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109",
+   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "L. Consider awarding a Public Works Agreement for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project. (Ascencio)",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming"
+     ],
+     "snippet": "Recommendation: 1) Award a Public Works Agreement (PWA) for the Miraleste Traffic Calming Measures Segment of the Roadway Maintenance Program – Palos Verdes Drive East Project (Project) (CIP Project No. 8858) to Chrisp Company (Chrisp), in the amount of $259,134, with a contingency of 10% or $25,913, for a total amount…",
+     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5109"
+    }
+   ],
+   "pending": false,
+   "agency": "Rancho Palos Verdes",
+   "region": "South Bay",
+   "subregion": "Rancho Palos Verdes",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-20T06:14:06+00:00"
   },
   {
    "id": "longbeach-7068",
@@ -10820,6 +10797,23 @@
    "subregion": "La Puente",
    "topics": [],
    "first_seen": "2026-12-18T06:31:15+00:00"
+  },
+  {
+   "id": "lapuente-8469",
+   "body": "Planning Commission",
+   "start": "2027-04-06T19:00:00",
+   "location": "15900 E. Main Street, La Puente",
+   "online": null,
+   "url": "https://lapuenteca.portal.civicclerk.com/event/8469/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "La Puente",
+   "region": "San Gabriel Valley",
+   "subregion": "La Puente",
+   "topics": [],
+   "first_seen": "2026-12-20T06:14:06+00:00"
   },
   {
    "id": "duarte-669",

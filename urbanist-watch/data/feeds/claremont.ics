@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:claremont-2267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261219T174855Z
-DTSTART;TZID=America/Los_Angeles:20261119T190000
-DTEND;TZID=America/Los_Angeles:20261119T210000
-SUMMARY:Claremont: Traffic and Transportation Commission
-DESCRIPTION:Join on Zoom: https://zoom.us/j/97473747561 · Meeting ID 974 
- 7374 7561 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\n
- \n• EAST SAN GABRIEL VALLEY SUSTAINABLE MULTIMODAL IMPROVEMENTS PROJECT
-  - ARROW HIGHWAY (INDIAN HILL BOULEVARD TO CAMBRIDGE AVENUE) AND CAMBRIDG
- E AVENUE (ARROW HIGHWAY TO BONITA AVENUE) ACTIVE TRANSPORTATION PROJECT S
- IXTY PERCENT PLAN UPDATE\n\nAgenda: https://claremontca.legistar.com/Meet
- ingDetail.aspx?LEGID=2267&GID=453&G=FC08F05C-69D9-462D-A515-E7142BC634E7\
- nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
- ps://zoom.us/j/97473747561
-URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2267&GID=453
- &G=FC08F05C-69D9-462D-A515-E7142BC634E7
-END:VEVENT
-BEGIN:VEVENT
 UID:claremont-2255@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261219T174855Z
+DTSTAMP:20261220T061954Z
 DTSTART;TZID=America/Los_Angeles:20261124T183000
 DTEND;TZID=America/Los_Angeles:20261124T203000
 SUMMARY:Claremont: City Council
@@ -63,7 +44,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2273@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261219T174855Z
+DTSTAMP:20261220T061954Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Claremont: City Council\, Financing Authority\, and Successor Agen

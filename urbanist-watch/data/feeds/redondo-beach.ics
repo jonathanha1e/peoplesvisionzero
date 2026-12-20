@@ -24,28 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:redondo-2170@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261219T174855Z
-DTSTART;TZID=America/Los_Angeles:20261119T183000
-DTEND;TZID=America/Los_Angeles:20261119T203000
-SUMMARY:Redondo Beach: Planning Commission
-DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
- GikHDB7kQBKhf_sQY4PWag\n\nTopics: Housing & transit-oriented development\
- n\n• …FOR THE OPERATION OF A NEW FITNESS CENTER WITHIN AN EXISTING CO
- MMERCIAL BUILDING ON PROPERTY LOCATED IN A MIXED-USE HOUSING (MU-H) ZONE 
- AT 1770 S PACIFIC COAST HIGHWAY. RECOMMENDATION: 1. Open public hearing\,
-  receive and file all documents and correspondence on the proposed projec
- t\; 2. Accept all testimony from staff\,…\n\nAgenda: https://redondo.le
- gistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0FF8EA0E-184A-4E37-867
- 3-86207AD4398E\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://redondo.zoomgov.com/webinar/register/WN_GikHDB7kQBKhf_sQY
- 4PWag
-URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2170&GID=739&G=0
- FF8EA0E-184A-4E37-8673-86207AD4398E
-END:VEVENT
-BEGIN:VEVENT
 UID:redondo-2168@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261219T174855Z
+DTSTAMP:20261220T061954Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Redondo Beach: Public Works\, Safety and Sustainability Commission
@@ -65,7 +45,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2172@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261219T174855Z
+DTSTAMP:20261220T061954Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:Redondo Beach: City Council
@@ -89,7 +69,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2172&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2186@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261219T174855Z
+DTSTAMP:20261220T061954Z
 DTSTART;TZID=America/Los_Angeles:20270107T183000
 DTEND;TZID=America/Los_Angeles:20270107T203000
 SUMMARY:Redondo Beach: Youth Commission

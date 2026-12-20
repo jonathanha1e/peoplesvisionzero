@@ -6016,6 +6016,20 @@
   "items": []
  },
  {
+  "id": "nc-ensncsouthrobertson809202123_12212026pdf",
+  "agency": "South Robertson NC",
+  "body": "Outreach Committee Special Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-21T19:00:00",
+  "location": "The Coffee Bean and Tea Leaf, 1845 S. La Cienega Blvd., Los Angeles 90035",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202123_12212026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202123_12212026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-sncensncwesthillsnc770202111_12212026pdf",
   "agency": "West Hills Neighborhood Councils",
   "body": "COMMITTEE MEETING AGENDA",
@@ -6062,6 +6076,24 @@
   "items": []
  },
  {
+  "id": "nc-nsnccentralhollywoo790202121_12222026pdf",
+  "agency": "Central Hollywood NC",
+  "body": "Nicholas Benko To join meeting online:",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-22T18:00:00",
+  "location": "6501 Fountain Avenue Los Angeles CA 90028",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81301075493",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790202121_12222026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790202121_12222026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-sncensncwesthillsnc770202085_12222026pdf",
   "agency": "West Hills Neighborhood Councils",
   "body": "COMMITTEE MEETING AGENDA",
@@ -6086,6 +6118,63 @@
   "online": null,
   "url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793202106_12222026.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/downtownla/ensncdowntownla793202106_12222026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-3168637",
+  "agency": "Palms NC",
+  "body": "Green Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-22T18:30:00",
+  "location": "10008 National Blvd. #210",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84392218349",
+   "service": "Zoom",
+   "meeting_id": "843 9221 8349",
+   "phone": "(213) 978-1551"
+  },
+  "url": "https://lacity.gov/government/subscribe-agendas",
+  "agenda_url": null,
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsnccentralhollywoo790202122_12222026pdf",
+  "agency": "Central Hollywood NC",
+  "body": "Click to join this meeting online:",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-22T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81301075493",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790202122_12222026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790202122_12222026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ensncfoothilltrails836202124_12222026pdf",
+  "agency": "Foothill Trails District NC",
+  "body": "General Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2026-12-22T19:00:00",
+  "location": "100000 Foothill Blvd, Lake View Terrace, CA 91342",
+  "online": {
+   "url": "https://zoom.us/j/83385382818",
+   "service": "Zoom",
+   "meeting_id": "833 8538 2818",
+   "passcode": "General",
+   "phone": "(669) 900-9128"
+  },
+  "url": "http://ens.lacity.org/ensnc/foothilltrails/ensncfoothilltrails836202124_12222026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/foothilltrails/ensncfoothilltrails836202124_12222026.pdf",
   "has_agenda": true,
   "items": []
  },
