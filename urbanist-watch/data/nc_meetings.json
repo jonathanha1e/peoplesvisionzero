@@ -6048,6 +6048,25 @@
   "items": []
  },
  {
+  "id": "nc-rkensnchighlandpark801202125_12212026pdf",
+  "agency": "Historic Highland Park NC",
+  "body": "Special Rules Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-21T19:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/86984995422",
+   "service": "Zoom",
+   "meeting_id": "869 8499 5422",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202125_12212026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202125_12212026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-httpslmslacitygovmeetings20261222council",
   "agency": "City of Los Angeles",
   "body": "City Council",

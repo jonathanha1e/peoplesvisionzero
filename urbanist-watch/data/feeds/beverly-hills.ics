@@ -23,40 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
-DTSTART;TZID=America/Los_Angeles:20261120T153000
-DTEND;TZID=America/Los_Angeles:20261120T173000
-SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
-DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
- 91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Housing & 
- transit-oriented development\, Parking\n\n• ….01624 $ 0 .01691 [3\,4]
-  Duplex Duplex $ 145.38 $ 155.26 $ 165.82 $ 177.10 $ 189.14 $ 202.00 $ 21
- 5.74 [1] Multi-Family Residential with Curbside Container Collection Squa
- re foot of lot area and $ 0 .01660 $ 0 .01728 $ 0 .01799 $ 0 .01873 $ 0 .
- 01950 $ 0 .02030 $ 0 .02113 [4] Multi-Family Residential with Alley Conta
- iner…\n\n• ….26 $11.21 $422.60 $16.60 $845.20 $33.20 Overall Bimont
- hly Increase $29.45 $61.16 $90.60 $181.20 Table 2: Multi-Family Residenti
- al Customer Bimonthly Rate Impacts Residential Multi-Family Residential M
- ulti-Family Residential Alley Residential Multi-Family Residential Multi-
- Family for Curbside for 12\,500 sq. ft. per Dup…\n\n• …review proce
- ss during the coming year. DISCUSSION Approximately 48% of single family 
- residential\, 10% of multifamily residential\, and 17% of commercial wate
- r use in Beverly Hills occurs outdoors. Collectively\, this outdoor use i
- s consistent with the state-wide average of 40-50% of all water consumpti
- on for outdoor lan…\n\n• …of implementation in January 2028 for com
- mercial\, institutional\, and industrial properties and applicable multif
- amily residential properties with common areas managed by homeowner’s a
- ssociations or similar entities. Outreach To support implementation of th
- e Nonfunctional Turf Ordinance\, staff will conduct a coordinated…\n\n
- • …urf means any Turf that is not Functional Turf\, and includes Turf
-  located within street rights-of-way and parking lots. Potable Water mean
- s water that is suitable for human consumption. -2- B0785-0001\\3296885v2
- .doc\n\nAgenda: https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11
- 202026-488\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:455 N. Rexford Drive Room 280A Beverly Hills\, CA 90210 / https:/
- /zoom.us/j/5161912424
-URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
-END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:malibu-2823@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Malibu: PDF
@@ -39,7 +39,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2831@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Malibu: PDF
@@ -53,7 +53,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2838@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261208T103000
 DTEND;TZID=America/Los_Angeles:20261208T123000
 SUMMARY:Malibu: December 8\, 2026 Special Meeting
@@ -79,7 +79,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12082026-2838
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2840@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: 12/9/2026 Special Public Safety
@@ -95,7 +95,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2840
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2841@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: Special Public Safety Meeting
@@ -111,7 +111,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2841
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2837@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261210T170000
 DTEND;TZID=America/Los_Angeles:20261210T190000
 SUMMARY:Malibu: December 10\, 2026 Special Meeting
@@ -127,7 +127,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12102026-2837
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2839@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Malibu: PDF
@@ -141,7 +141,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12142026-2839
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2844@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261215T080000
 DTEND;TZID=America/Los_Angeles:20261215T100000
 SUMMARY:Malibu: December 15\, 2026 Regular Meeting

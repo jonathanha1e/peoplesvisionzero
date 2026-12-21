@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:beverlyhills-488@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
-DTSTART;TZID=America/Los_Angeles:20261120T153000
-DTEND;TZID=America/Los_Angeles:20261120T173000
-SUMMARY:Beverly Hills: Public Works Commission Liaison Committee
-DESCRIPTION:Join on Zoom: https://zoom.us/j/5161912424 · Meeting ID 516 1
- 91 2424 · Passcode 90210 · Call in (669) 900-9128\n\nTopics: Housing & 
- transit-oriented development\, Parking\n\n• ….01624 $ 0 .01691 [3\,4]
-  Duplex Duplex $ 145.38 $ 155.26 $ 165.82 $ 177.10 $ 189.14 $ 202.00 $ 21
- 5.74 [1] Multi-Family Residential with Curbside Container Collection Squa
- re foot of lot area and $ 0 .01660 $ 0 .01728 $ 0 .01799 $ 0 .01873 $ 0 .
- 01950 $ 0 .02030 $ 0 .02113 [4] Multi-Family Residential with Alley Conta
- iner…\n\n• ….26 $11.21 $422.60 $16.60 $845.20 $33.20 Overall Bimont
- hly Increase $29.45 $61.16 $90.60 $181.20 Table 2: Multi-Family Residenti
- al Customer Bimonthly Rate Impacts Residential Multi-Family Residential M
- ulti-Family Residential Alley Residential Multi-Family Residential Multi-
- Family for Curbside for 12\,500 sq. ft. per Dup…\n\n• …review proce
- ss during the coming year. DISCUSSION Approximately 48% of single family 
- residential\, 10% of multifamily residential\, and 17% of commercial wate
- r use in Beverly Hills occurs outdoors. Collectively\, this outdoor use i
- s consistent with the state-wide average of 40-50% of all water consumpti
- on for outdoor lan…\n\n• …of implementation in January 2028 for com
- mercial\, institutional\, and industrial properties and applicable multif
- amily residential properties with common areas managed by homeowner’s a
- ssociations or similar entities. Outreach To support implementation of th
- e Nonfunctional Turf Ordinance\, staff will conduct a coordinated…\n\n
- • …urf means any Turf that is not Functional Turf\, and includes Turf
-  located within street rights-of-way and parking lots. Potable Water mean
- s water that is suitable for human consumption. -2- B0785-0001\\3296885v2
- .doc\n\nAgenda: https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11
- 202026-488\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:455 N. Rexford Drive Room 280A Beverly Hills\, CA 90210 / https:/
- /zoom.us/j/5161912424
-URL:https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488
-END:VEVENT
-BEGIN:VEVENT
 UID:santamonica-1507@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261208T173000
 DTEND;TZID=America/Los_Angeles:20261208T193000
 SUMMARY:Santa Monica: City Council
@@ -79,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ensncwestchesternc2415201937_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Westchester/Playa del Rey NC: Board Meeting Agenda
@@ -105,7 +69,7 @@ URL:http://ens.lacity.org/ensnc/westchesternc/ensncwestchesternc2415201937
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-6198@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Culver City: Standing Mobility Subcommittee
@@ -133,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -153,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -183,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -196,7 +160,7 @@ URL:http://ens.lacity.org/ensnc/venice/ensncvenice3141201865_12092026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:culvercity-5981@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Culver City: PLANNING COMMISSION
@@ -234,7 +198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
@@ -255,7 +219,7 @@ URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1468059@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Palms NC: Transportation & Infrastructure Committee Meeting Agenda
@@ -274,7 +238,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201969_12112026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261211T180000
 DTEND;TZID=America/Los_Angeles:20261211T200000
 SUMMARY:Venice NC: LUPC SPECIAL MEETING - AGENDA
@@ -297,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201965_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T190000
 SUMMARY:Bel Air-Beverly Crest NC: AGENDA
@@ -321,7 +285,7 @@ URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020201965_12142026.
 END:VEVENT
 BEGIN:VEVENT
 UID:santamonica-1508@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261215T173000
 DTEND;TZID=America/Los_Angeles:20261215T193000
 SUMMARY:Santa Monica: City Council
@@ -346,7 +310,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141202029_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261215T183000
 DTEND;TZID=America/Los_Angeles:20261215T203000
 SUMMARY:Venice NC: REGULAR BOARD MEETING
@@ -392,7 +356,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ensncwestlosangeles847202015_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:West Los Angeles NC: BOARD OF DIRECTORS MEETING AGENDA
@@ -430,7 +394,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020202028_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261220T174822Z
+DTSTAMP:20261221T071704Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Bel Air-Beverly Crest NC: Monthly Board Meeting Agenda

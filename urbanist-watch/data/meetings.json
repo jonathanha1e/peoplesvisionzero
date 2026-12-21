@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T17:43:48+00:00",
+ "generated_at": "2026-12-21T07:12:57+00:00",
  "window": {
-  "start": "2026-11-20",
-  "end": "2027-04-19"
+  "start": "2026-11-21",
+  "end": "2027-04-20"
  },
  "regions": {
   "Countywide": [
@@ -169,8 +169,8 @@
    "subregion": "Beverly Hills",
    "how": "website",
    "ok": true,
-   "checked": 6,
-   "flagged": 1
+   "checked": 4,
+   "flagged": 0
   },
   {
    "name": "Culver City",
@@ -403,7 +403,7 @@
    "subregion": "Paramount",
    "how": "website",
    "ok": true,
-   "checked": 2,
+   "checked": 1,
    "flagged": 1
   },
   {
@@ -940,88 +940,6 @@
   }
  ],
  "meetings": [
-  {
-   "id": "beverlyhills-488",
-   "body": "Public Works Commission Liaison Committee",
-   "start": "2026-11-20T15:30:00",
-   "location": "455 N. Rexford Drive Room 280A Beverly Hills, CA 90210",
-   "online": {
-    "url": "https://zoom.us/j/5161912424",
-    "service": "Zoom",
-    "meeting_id": "516 191 2424",
-    "passcode": "90210",
-    "phone": "(669) 900-9128"
-   },
-   "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488",
-   "agenda_url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multi-family residential"
-     ],
-     "snippet": "….01624 $ 0 .01691 [3,4] Duplex Duplex $ 145.38 $ 155.26 $ 165.82 $ 177.10 $ 189.14 $ 202.00 $ 215.74 [1] Multi-Family Residential with Curbside Container Collection Square foot of lot area and $ 0 .01660 $ 0 .01728 $ 0 .01799 $ 0 .01873 $ 0 .01950 $ 0 .02030 $ 0 .02113 [4] Multi-Family Residential with Alley Container…",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multi-family residential"
-     ],
-     "snippet": "….26 $11.21 $422.60 $16.60 $845.20 $33.20 Overall Bimonthly Increase $29.45 $61.16 $90.60 $181.20 Table 2: Multi-Family Residential Customer Bimonthly Rate Impacts Residential Multi-Family Residential Multi-Family Residential Alley Residential Multi-Family Residential Multi-Family for Curbside for 12,500 sq. ft. per Dup…",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multifamily residential"
-     ],
-     "snippet": "…review process during the coming year. DISCUSSION Approximately 48% of single family residential, 10% of multifamily residential, and 17% of commercial water use in Beverly Hills occurs outdoors. Collectively, this outdoor use is consistent with the state-wide average of 40-50% of all water consumption for outdoor lan…",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multifamily residential"
-     ],
-     "snippet": "…of implementation in January 2028 for commercial, institutional, and industrial properties and applicable multifamily residential properties with common areas managed by homeowner’s associations or similar entities. Outreach To support implementation of the Nonfunctional Turf Ordinance, staff will conduct a coordinated…",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking lots"
-     ],
-     "snippet": "…urf means any Turf that is not Functional Turf, and includes Turf located within street rights-of-way and parking lots. Potable Water means water that is suitable for human consumption. -2- B0785-0001\\3296885v2.doc",
-     "url": "https://beverlyhills.org/AgendaCenter/ViewFile/Agenda/_11202026-488"
-    }
-   ],
-   "pending": false,
-   "agency": "Beverly Hills",
-   "region": "Westside",
-   "subregion": "Beverly Hills",
-   "topics": [
-    "housing",
-    "parking"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
   {
    "id": "malibu-2823",
    "body": "PDF",
