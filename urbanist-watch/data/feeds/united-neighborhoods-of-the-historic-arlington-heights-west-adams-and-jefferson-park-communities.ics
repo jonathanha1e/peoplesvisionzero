@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ensncunitedneighbor798202042_12172026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261221T071704Z
+DTSTAMP:20261221T214239Z
 DTSTART;TZID=America/Los_Angeles:20261217T183000
 DTEND;TZID=America/Los_Angeles:20261217T203000
 SUMMARY:United Neighborhoods of the Historic Arlington Heights West Adams 

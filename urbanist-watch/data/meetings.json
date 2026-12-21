@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:12:57+00:00",
+ "generated_at": "2026-12-21T21:39:09+00:00",
  "window": {
   "start": "2026-11-21",
   "end": "2027-04-20"
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 26,
+   "checked": 29,
    "flagged": 1
   },
   {
@@ -331,7 +331,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 8,
    "flagged": 0
   },
   {
@@ -421,7 +421,7 @@
    "subregion": "South Gate",
    "how": "website",
    "ok": true,
-   "checked": 13,
+   "checked": 16,
    "flagged": 2
   },
   {
@@ -556,7 +556,7 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 10,
+   "checked": 9,
    "flagged": 4
   },
   {
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 23,
+   "checked": 24,
    "flagged": 2
   },
   {
@@ -2295,17 +2295,6 @@
    "agenda_url": "https://legistar.granicus.com/Commerce/meetings/2026/12/4663_A_City_Council_26-12-07_Meeting_Agenda.pdf",
    "has_agenda": true,
    "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezoning"
-     ],
-     "snippet": "AN ORDINANCE REPEALING AND REENACTING THE CITY OF COMMERCE CITY OFFICIAL ZONING MAP AND REZONING PROPERTIES THEREBY",
-     "url": "https://commerce.legistar.com/LegislationDetail.aspx?ID=13215&GUID=A3B10DF1-737D-40F4-83D3-8D048DF78B5E"
-    },
     {
      "title": null,
      "topics": [
@@ -8787,7 +8776,7 @@
      "terms": [
       "long beach transit"
      ],
-     "snippet": "Recommendation to receive and file the Long Beach Transit Employee Bus Pass Program Status for November 2026. Suggested Action: Approve recommendation. 12172026-bspbiaac-item 3 View Item Details 4. 26-56975",
+     "snippet": "3. 26-56974 Recommendation to receive and file the Long Beach Transit Employee Bus Pass Program Status for November 2026. Suggested Action: Approve recommendation.",
      "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37920"
     }
    ],
@@ -10647,6 +10636,23 @@
    "subregion": "Rolling Hills",
    "topics": [],
    "first_seen": "2026-12-18T06:31:15+00:00"
+  },
+  {
+   "id": "southgate-aadc4c81-d29",
+   "body": "Public Planning",
+   "start": "2027-03-17T10:30:00",
+   "location": "Holstein Council Chambers",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "South Gate",
+   "region": "Gateway Cities",
+   "subregion": "South Gate",
+   "topics": [],
+   "first_seen": "2026-12-21T21:39:09+00:00"
   },
   {
    "id": "hermosabeach-5cd49844-d89",
