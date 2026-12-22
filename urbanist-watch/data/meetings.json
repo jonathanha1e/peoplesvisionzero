@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T21:39:09+00:00",
+ "generated_at": "2026-12-22T07:30:07+00:00",
  "window": {
-  "start": "2026-11-21",
-  "end": "2027-04-20"
+  "start": "2026-11-22",
+  "end": "2027-04-21"
  },
  "regions": {
   "Countywide": [
@@ -385,7 +385,7 @@
    "subregion": "Montebello",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 7,
    "flagged": 1
   },
   {
@@ -9403,57 +9403,6 @@
    "first_seen": "2026-12-18T06:31:15+00:00"
   },
   {
-   "id": "laverne-819",
-   "body": "City Council Meeting (2nd Meeting)",
-   "start": "2026-12-21T17:30:00",
-   "location": "3660 D St, City Council Chambers, La Verne",
-   "online": null,
-   "url": "https://laverneca.portal.civicclerk.com/event/819/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Verne",
-   "region": "San Gabriel Valley",
-   "subregion": "La Verne",
-   "topics": [],
-   "first_seen": "2026-12-12T06:31:37+00:00"
-  },
-  {
-   "id": "laverne-831",
-   "body": "City Council Meeting (2nd Meeting)",
-   "start": "2026-12-21T17:30:00",
-   "location": "3660 D St, City Council Chambers, La Verne",
-   "online": null,
-   "url": "https://laverneca.portal.civicclerk.com/event/831/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Verne",
-   "region": "San Gabriel Valley",
-   "subregion": "La Verne",
-   "topics": [],
-   "first_seen": "2026-12-12T06:31:37+00:00"
-  },
-  {
-   "id": "laverne-843",
-   "body": "City Council Meeting (2nd Meeting)",
-   "start": "2026-12-21T17:30:00",
-   "location": "3660 D St, City Council Chambers, La Verne",
-   "online": null,
-   "url": "https://laverneca.portal.civicclerk.com/event/843/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Verne",
-   "region": "San Gabriel Valley",
-   "subregion": "La Verne",
-   "topics": [],
-   "first_seen": "2026-12-17T07:13:09+00:00"
-  },
-  {
    "id": "nc-sncensncwesthillsnc770202076_12212026pdf",
    "agency": "West Hills Neighborhood Councils",
    "body": "COMMITTEE MEETING AGENDA",
@@ -9565,23 +9514,6 @@
    "subregion": "Glendale",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "montebello-1991",
-   "body": "City Council",
-   "start": "2026-12-23T18:00:00",
-   "location": "1600 W. Beverly Boulevard, Montebello",
-   "online": null,
-   "url": "https://montebelloca.portal.civicclerk.com/event/1991/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Montebello",
-   "region": "Gateway Cities",
-   "subregion": "Montebello",
-   "topics": [],
-   "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
    "id": "glendale-11171",
@@ -10007,6 +9939,23 @@
    "subregion": "Montebello",
    "topics": [],
    "first_seen": "2026-12-13T05:12:06+00:00"
+  },
+  {
+   "id": "montebello-2032",
+   "body": "City Council and Successor Agency",
+   "start": "2027-01-13T18:00:00",
+   "location": "1600 W. Beverly Blvd., Montebello",
+   "online": null,
+   "url": "https://montebelloca.portal.civicclerk.com/event/2032/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Montebello",
+   "region": "Gateway Cities",
+   "subregion": "Montebello",
+   "topics": [],
+   "first_seen": "2026-12-22T07:30:07+00:00"
   },
   {
    "id": "irwindale-1218",
