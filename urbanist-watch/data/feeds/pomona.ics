@@ -25,11 +25,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pomona-3133@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
-SUMMARY:Pomona: City Council and Housing Authority and Successor Agency to
-  the Redevelopment Agency
+SUMMARY:Pomona: City Council and Housing Authority
 DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1652050327?pwd=7d0H2gU
  bJjFkeuAuPKLaVWmO6tuGTU.1\n\nTopics: Parking\n\n• …proval of Appointm
  ent to Fill the District 6 Vacancy on the Board of Parking Place Commissi
@@ -46,7 +45,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Pomona: Planning Commission
@@ -65,7 +64,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3082&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3322@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261216T150000
 DTEND;TZID=America/Los_Angeles:20261216T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -83,11 +82,10 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3322&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3134@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261221T190000
 DTEND;TZID=America/Los_Angeles:20261221T210000
-SUMMARY:Pomona: City Council and Housing Authority and Successor Agency to
-  the Redevelopment Agency
+SUMMARY:Pomona: City Council and Housing Authority
 DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1652050327?pwd=7d0H2gU
  bJjFkeuAuPKLaVWmO6tuGTU.1\n\nTopics: Housing & transit-oriented developme
  nt\, Parking\n\n• …of Appointment to Fill the Mayoral Appointee Vacan
@@ -105,6 +103,24 @@ DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1652050327?pwd=7d0H2gU
 LOCATION:Council Chambers and Online / https://www.zoomgov.com/j/165205032
  7?pwd=7d0H2gUbJjFkeuAuPKLaVWmO6tuGTU.1
 URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3134&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-3337@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261222T195750Z
+DTSTART;TZID=America/Los_Angeles:20270114T180000
+DTEND;TZID=America/Los_Angeles:20270114T200000
+SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
+DESCRIPTION:Topics: Parking\n\n• Approval of the November 12\, 2026 Vehi
+ cle Parking District Board of Parking Place Commissioners Regular Meeting
+  Minutes\n\n• Receive and File the Vehicle Parking District Board of Pa
+ rking Place Commissioners Attendance Report for November and December 202
+ 6\n\n• Approval of the Vehicle Parking District Revenue and Expenditure
+  Reports for December 2026\n\nAgenda: https://pomona.legistar.com/Meeting
+ Detail.aspx?LEGID=3337&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B\nMo
+ re: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3337&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 END:VCALENDAR

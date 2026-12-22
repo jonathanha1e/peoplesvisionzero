@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:30:07+00:00",
+ "generated_at": "2026-12-22T19:54:00+00:00",
  "window": {
   "start": "2026-11-22",
   "end": "2027-04-21"
@@ -439,7 +439,7 @@
    "subregion": "Alhambra",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 7,
    "flagged": 4
   },
   {
@@ -556,8 +556,8 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 9,
-   "flagged": 4
+   "checked": 10,
+   "flagged": 5
   },
   {
    "name": "Rosemead",
@@ -673,7 +673,7 @@
    "subregion": "Calabasas",
    "how": "website",
    "ok": true,
-   "checked": 16,
+   "checked": 17,
    "flagged": 2
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 73,
-   "flagged": 73
+   "checked": 74,
+   "flagged": 74
   },
   {
    "name": "West Hollywood",
@@ -2651,7 +2651,7 @@
   },
   {
    "id": "pomona-3133",
-   "body": "City Council and Housing Authority and Successor Agency to the Redevelopment Agency",
+   "body": "City Council and Housing Authority",
    "start": "2026-12-07T19:00:00",
    "location": "Council Chambers and Online",
    "online": {
@@ -9437,7 +9437,7 @@
   },
   {
    "id": "pomona-3134",
-   "body": "City Council and Housing Authority and Successor Agency to the Redevelopment Agency",
+   "body": "City Council and Housing Authority",
    "start": "2026-12-21T19:00:00",
    "location": "Council Chambers and Online",
    "online": {
@@ -9514,6 +9514,40 @@
    "subregion": "Glendale",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "nc-ensncelysianvalleyr807202138_12232026pdf",
+   "agency": "Elysian Valley Riverside NC",
+   "body": "SPECIAL ENVIRONMENT AND LAND USE COMMITTEE MEETING AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "East & Northeast LA",
+   "start": "2026-12-23T18:30:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/82011358631",
+    "service": "Zoom",
+    "meeting_id": "820 1135 8631",
+    "phone": "(877) 853-5257"
+   },
+   "url": "http://ens.lacity.org/ensnc/elysianvalleyr/ensncelysianvalleyr807202138_12232026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/elysianvalleyr/ensncelysianvalleyr807202138_12232026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "sidewalk"
+     ],
+     "snippet": "5. DISCUSSION re: El Nino and its potential impacts in the area 6. DISCUSSION AND POSSIBLE ACTION re: Sidewalk obstructions 7. BOARD MEMBER COMMENTS"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-22T19:54:00+00:00"
   },
   {
    "id": "glendale-11171",
@@ -9990,6 +10024,59 @@
    "subregion": "La Verne",
    "topics": [],
    "first_seen": "2026-12-19T06:08:43+00:00"
+  },
+  {
+   "id": "pomona-3337",
+   "body": "Board of Parking Place Commissioners (VPD)",
+   "start": "2027-01-14T18:00:00",
+   "location": "Council Chambers",
+   "online": null,
+   "url": "https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3337&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B",
+   "agenda_url": "https://pomona.legistar1.com/pomona/meetings/2027/1/3337_A_Board_of_Parking_Place_Commissioners_%28VPD%29_27-01-14_Regular_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "Approval of the November 12, 2026 Vehicle Parking District Board of Parking Place Commissioners Regular Meeting Minutes",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13268&GUID=FA3439E6-7599-4AEC-8332-FF80EC1B6834"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "Receive and File the Vehicle Parking District Board of Parking Place Commissioners Attendance Report for November and December 2026",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13267&GUID=49C36C29-6C90-473C-8C97-C23118760411"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "Approval of the Vehicle Parking District Revenue and Expenditure Reports for December 2026",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13270&GUID=3151BA13-9A1D-4D18-89BB-29C681129394"
+    }
+   ],
+   "pending": false,
+   "agency": "Pomona",
+   "region": "San Gabriel Valley",
+   "subregion": "Pomona",
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-22T19:54:00+00:00"
   },
   {
    "id": "laverne-820",

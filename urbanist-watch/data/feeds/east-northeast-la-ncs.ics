@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-nsncatwatervillage1021201861_12052026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
 SUMMARY:Atwater Village NC: AVNC River Committee Special Meeting
@@ -44,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncrampartvillage3140201830_12072026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
 SUMMARY:Rampart Village NC: Executive Committee Meeting
@@ -68,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncrampartvillage3140202026_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261215T180000
 DTEND;TZID=America/Los_Angeles:20261215T200000
 SUMMARY:Rampart Village NC: General Board Meeting
@@ -93,7 +93,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-rkensnchighlandpark801202057_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261215T183000
 DTEND;TZID=America/Los_Angeles:20261215T203000
 SUMMARY:Historic Highland Park NC: SpecialLand Use Committee Meeting Agend
@@ -119,7 +119,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-censnclathirtytwonc800201988_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261216T180000
 DTEND;TZID=America/Los_Angeles:20261216T200000
 SUMMARY:LA-32 NC: Executive Committee Meeting
@@ -137,7 +137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-nsncatwatervillage1021202046_12172026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261217T190000
 DTEND;TZID=America/Los_Angeles:20261217T210000
 SUMMARY:Atwater Village NC: AVNC TRANSPORTATION COMMITTEE MEETING
@@ -157,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncsilverlakenc833202054_12172026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261217T190000
 DTEND;TZID=America/Los_Angeles:20261217T210000
 SUMMARY:Silver Lake NC: Meeting Agenda
@@ -193,7 +193,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ensncgriffithparknc803202045_12172026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261222T073443Z
+DTSTAMP:20261222T195750Z
 DTSTART;TZID=America/Los_Angeles:20261217T200000
 DTEND;TZID=America/Los_Angeles:20261217T220000
 SUMMARY:Los Feliz NC: COMMITTEE MEETING
@@ -208,5 +208,24 @@ DESCRIPTION:Topics: Street safety & redesign\n\n• …os Feliz Business I
 LOCATION:1700 Hillhurst Ave
 URL:http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc80320204
  5_12172026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ensncelysianvalleyr807202138_12232026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261222T195750Z
+DTSTART;TZID=America/Los_Angeles:20261223T183000
+DTEND;TZID=America/Los_Angeles:20261223T203000
+SUMMARY:Elysian Valley Riverside NC: SPECIAL ENVIRONMENT AND LAND USE COMM
+ ITTEE MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82011358631 · Meeting
+  ID 820 1135 8631 · Call in (877) 853-5257\n\nTopics: Street safety & re
+ design\n\n• 5. DISCUSSION re: El Nino and its potential impacts in the 
+ area 6. DISCUSSION AND POSSIBLE ACTION re: Sidewalk obstructions 7. BOARD
+  MEMBER COMMENTS\n\nAgenda: http://ens.lacity.org/ensnc/elysianvalleyr/en
+ sncelysianvalleyr807202138_12232026.pdf\nMore: https://peoplesvisionzero.
+ org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82011358631
+URL:http://ens.lacity.org/ensnc/elysianvalleyr/ensncelysianvalleyr80720213
+ 8_12232026.pdf
 END:VEVENT
 END:VCALENDAR

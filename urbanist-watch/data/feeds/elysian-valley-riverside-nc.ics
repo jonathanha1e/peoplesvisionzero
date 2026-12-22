@@ -23,4 +23,23 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ensncelysianvalleyr807202138_12232026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261222T195750Z
+DTSTART;TZID=America/Los_Angeles:20261223T183000
+DTEND;TZID=America/Los_Angeles:20261223T203000
+SUMMARY:Elysian Valley Riverside NC: SPECIAL ENVIRONMENT AND LAND USE COMM
+ ITTEE MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82011358631 · Meeting
+  ID 820 1135 8631 · Call in (877) 853-5257\n\nTopics: Street safety & re
+ design\n\n• 5. DISCUSSION re: El Nino and its potential impacts in the 
+ area 6. DISCUSSION AND POSSIBLE ACTION re: Sidewalk obstructions 7. BOARD
+  MEMBER COMMENTS\n\nAgenda: http://ens.lacity.org/ensnc/elysianvalleyr/en
+ sncelysianvalleyr807202138_12232026.pdf\nMore: https://peoplesvisionzero.
+ org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/82011358631
+URL:http://ens.lacity.org/ensnc/elysianvalleyr/ensncelysianvalleyr80720213
+ 8_12232026.pdf
+END:VEVENT
 END:VCALENDAR
