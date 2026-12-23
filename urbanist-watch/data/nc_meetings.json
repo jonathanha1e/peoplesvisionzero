@@ -6407,6 +6407,57 @@
   "items": []
  },
  {
+  "id": "nc-pw_cfacbpwbpw_cfac3530202166_01072027pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2027-01-07T13:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/89536583370",
+   "service": "Zoom",
+   "meeting_id": "895 3658 3370",
+   "passcode": "required",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/bpw/bpw_cfac/bpwbpw_cfac3530202166_01072027.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/bpw_cfac/bpwbpw_cfac3530202166_01072027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "urban forest"
+    ],
+    "snippet": "7. DISCUSSION and possible ACTION: Ad hoc committee's proposed recommendation and findings on the draft Urban Forest Management Plans Urban Forest Management Plan (UFMP) Marianne King, Ad hoc UFMP Link to Letter (60 minutes) 8. NEW BUSINESS- DISCUSSION AND POSSIBLE MOTION"
+   },
+   {
+    "title": null,
+    "topics": [
+     "publicspace"
+    ],
+    "terms": [
+     "street tree"
+    ],
+    "snippet": "\u2026forts to work with UFD to create a best practices tree wells project as a part of the CFAC Native Species Street Tree Pilot Project, potentially targeting multiple sites with the first selection intended to be the south side of Kittridge Street between Kester and Cedros, bordering the north side of Van Nuys High School\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "missing middle"
+    ],
+    "snippet": "B. Update and possible motion. Missing Middle Effect on Trees - Marianne King Council File 26-1817. (5 Minutes) 10. CFAC REPRESENTATIVES\u2019 UPDATES - (10 minutes)"
+   }
+  ]
+ },
+ {
   "id": "nc-httpslmslacitygovmeetings20270108council",
   "agency": "City of Los Angeles",
   "body": "City Council",

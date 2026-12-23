@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:11:23+00:00",
+ "generated_at": "2026-12-23T19:34:45+00:00",
  "window": {
   "start": "2026-11-23",
   "end": "2027-04-22"
@@ -655,7 +655,7 @@
    "subregion": "Palmdale",
    "how": "website",
    "ok": true,
-   "checked": 2,
+   "checked": 3,
    "flagged": 0
   },
   {
@@ -691,8 +691,8 @@
    "subregion": "Malibu",
    "how": "website",
    "ok": true,
-   "checked": 14,
-   "flagged": 8
+   "checked": 12,
+   "flagged": 7
   },
   {
    "name": "Westlake Village",
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 75,
-   "flagged": 75
+   "checked": 76,
+   "flagged": 76
   },
   {
    "name": "West Hollywood",
@@ -2185,37 +2185,6 @@
     "transit"
    ],
    "first_seen": "2026-12-04T01:58:23+00:00"
-  },
-  {
-   "id": "malibu-2831",
-   "body": "PDF",
-   "start": "2026-12-07",
-   "location": "3822 Cross Creek Road",
-   "online": null,
-   "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831",
-   "agenda_url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "housing element"
-     ],
-     "snippet": "8. Item 5A Local Coastal Program Amendment No. 25-003 / Housing Element Implementation Code Amendments Documents: PC261207_ITEM 5A.PDF",
-     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12072026-2831"
-    }
-   ],
-   "pending": false,
-   "agency": "Malibu",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Malibu",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
    "id": "rollinghills-847",
@@ -9852,6 +9821,62 @@
    "subregion": "Baldwin Park",
    "topics": [],
    "first_seen": "2026-12-19T06:08:43+00:00"
+  },
+  {
+   "id": "nc-pw_cfacbpwbpw_cfac3530202166_01072027pdf",
+   "agency": "City of Los Angeles",
+   "body": "Board of Public Works Commissioners",
+   "region": "City of Los Angeles",
+   "subregion": "Citywide",
+   "start": "2027-01-07T13:00:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/89536583370",
+    "service": "Zoom",
+    "meeting_id": "895 3658 3370",
+    "passcode": "required",
+    "phone": "(669) 444-9171"
+   },
+   "url": "http://ens.lacity.org/bpw/bpw_cfac/bpwbpw_cfac3530202166_01072027.pdf",
+   "agenda_url": "http://ens.lacity.org/bpw/bpw_cfac/bpwbpw_cfac3530202166_01072027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "urban forest"
+     ],
+     "snippet": "7. DISCUSSION and possible ACTION: Ad hoc committee's proposed recommendation and findings on the draft Urban Forest Management Plans Urban Forest Management Plan (UFMP) Marianne King, Ad hoc UFMP Link to Letter (60 minutes) 8. NEW BUSINESS- DISCUSSION AND POSSIBLE MOTION"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "street tree"
+     ],
+     "snippet": "…forts to work with UFD to create a best practices tree wells project as a part of the CFAC Native Species Street Tree Pilot Project, potentially targeting multiple sites with the first selection intended to be the south side of Kittridge Street between Kester and Cedros, bordering the north side of Van Nuys High School…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "missing middle"
+     ],
+     "snippet": "B. Update and possible motion. Missing Middle Effect on Trees - Marianne King Council File 26-1817. (5 Minutes) 10. CFAC REPRESENTATIVES’ UPDATES - (10 minutes)"
+    }
+   ],
+   "topics": [
+    "housing",
+    "publicspace"
+   ],
+   "first_seen": "2026-12-23T19:34:45+00:00"
   },
   {
    "id": "baldwinpark-1653",

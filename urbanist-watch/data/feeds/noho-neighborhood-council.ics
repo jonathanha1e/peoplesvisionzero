@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-yensncmidtownnholly816202073_12172026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261223T071425Z
+DTSTAMP:20261223T193808Z
 DTSTART;TZID=America/Los_Angeles:20261217T190000
 DTEND;TZID=America/Los_Angeles:20261217T210000
 SUMMARY:NoHo Neighborhood Council: Public Safety and Emergency Preparednes
