@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:redondo-2168@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T195750Z
+DTSTAMP:20261223T071425Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Redondo Beach: Public Works\, Safety and Sustainability Commission
@@ -45,7 +45,7 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2168&GID=739&G=0
 END:VEVENT
 BEGIN:VEVENT
 UID:redondo-2172@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T195750Z
+DTSTAMP:20261223T071425Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:Redondo Beach: City Council
@@ -68,8 +68,27 @@ URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2172&GID=739&G=0
  FF8EA0E-184A-4E37-8673-86207AD4398E
 END:VEVENT
 BEGIN:VEVENT
+UID:redondo-2183@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261223T071425Z
+DTSTART;TZID=America/Los_Angeles:20270105T180000
+DTEND;TZID=America/Los_Angeles:20270105T200000
+SUMMARY:Redondo Beach: City Council
+DESCRIPTION:Join on Zoom: https://redondo.zoomgov.com/webinar/register/WN_
+ vE6vlFDlQLul4RH0z0U9rA\n\nTopics: Housing & transit-oriented development\
+ n\n• APPROVE AND EXECUTE THE ESCROW INSTRUCTIONS LETTER AND THE AGREEME
+ NT CONTAINING COVENANTS\, RESTRICTIONS\, AND OPTION TO PURCHASE FOR THE S
+ ALE OF AN AFFORDABLE HOUSING UNIT AT 2750 ARTESIA BOULEVARD (UNIT #116)\,
+  REDONDO BEACH\, CALIFORNIA 90278\n\nAgenda: https://redondo.legistar.com
+ /MeetingDetail.aspx?LEGID=2183&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4
+ 398E\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:https://redondo.zoomgov.com/webinar/register/WN_vE6vlFDlQLul4RH0z
+ 0U9rA
+URL:https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2183&GID=739&G=0
+ FF8EA0E-184A-4E37-8673-86207AD4398E
+END:VEVENT
+BEGIN:VEVENT
 UID:redondo-2186@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T195750Z
+DTSTAMP:20261223T071425Z
 DTSTART;TZID=America/Los_Angeles:20270107T183000
 DTEND;TZID=America/Los_Angeles:20270107T203000
 SUMMARY:Redondo Beach: Youth Commission

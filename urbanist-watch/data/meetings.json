@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T19:54:00+00:00",
+ "generated_at": "2026-12-23T07:11:23+00:00",
  "window": {
-  "start": "2026-11-22",
-  "end": "2027-04-21"
+  "start": "2026-11-23",
+  "end": "2027-04-22"
  },
  "regions": {
   "Countywide": [
@@ -260,7 +260,7 @@
    "how": "website",
    "ok": true,
    "checked": 12,
-   "flagged": 3
+   "flagged": 4
   },
   {
    "name": "Rolling Hills",
@@ -331,7 +331,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 6,
    "flagged": 0
   },
   {
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 19,
+   "checked": 21,
    "flagged": 3
   },
   {
@@ -421,7 +421,7 @@
    "subregion": "South Gate",
    "how": "website",
    "ok": true,
-   "checked": 16,
+   "checked": 19,
    "flagged": 2
   },
   {
@@ -556,8 +556,8 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 10,
-   "flagged": 5
+   "checked": 12,
+   "flagged": 6
   },
   {
    "name": "Rosemead",
@@ -583,8 +583,8 @@
    "subregion": "San Gabriel",
    "how": "website",
    "ok": true,
-   "checked": 7,
-   "flagged": 3
+   "checked": 4,
+   "flagged": 2
   },
   {
    "name": "San Marino",
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 74,
-   "flagged": 74
+   "checked": 75,
+   "flagged": 75
   },
   {
    "name": "West Hollywood",
@@ -7684,53 +7684,6 @@
    "first_seen": "2026-12-13T05:12:06+00:00"
   },
   {
-   "id": "sangabriel-1603",
-   "body": "AGENDA 12/15/2026 - Amended 12/10/2026",
-   "start": "2026-12-15T18:30:00",
-   "location": "425 South Mission Drive, San Gabriel, California 91776",
-   "online": {
-    "url": "https://zoom.us/j/98165191661",
-    "service": "Zoom",
-    "meeting_id": "981 6519 1661",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12152026-1603",
-   "agenda_url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12152026-1603",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "pedestrian"
-     ],
-     "snippet": "…Program and Budget Plan proposes to allocate the funding to the following programs: Code Enforcement, the Pedestrian Ramp Improvement Program, and a Graffiti Control Program. California Environmental Quality Act (CEQA) Determination: Not a Project as defined in Section 15378 of the State CEQA Guidelines, as grant accep…",
-     "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12152026-1603"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "pedestrian"
-     ],
-     "snippet": "3. Allocate, in proportioned amounts, any FY 2027-28 CDBG funds in excess of estimated funds to the Code Enforcement Program, Pedestrian Ramp Improvement Program, and/or Graffiti Control Program.",
-     "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12152026-1603"
-    }
-   ],
-   "pending": false,
-   "agency": "San Gabriel",
-   "region": "San Gabriel Valley",
-   "subregion": "San Gabriel",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-10T04:05:32+00:00"
-  },
-  {
    "id": "nc-censncmidcitywestnc805202013_12152026pdf",
    "agency": "Mid City West NC",
    "body": "BOARD OF DIRECTORS 200 N. Spring Street",
@@ -9482,23 +9435,6 @@
    "first_seen": "2026-12-17T07:13:09+00:00"
   },
   {
-   "id": "glendale-11169",
-   "body": "City Council",
-   "start": "2026-12-22T18:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://glendaleca.primegov.com/public/portal",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Glendale",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Glendale",
-   "topics": [],
-   "first_seen": "2026-12-16T21:41:17+00:00"
-  },
-  {
    "id": "glendale-10877",
    "body": "Planning Hearing Officer",
    "start": "2026-12-23T09:30:00",
@@ -9514,6 +9450,51 @@
    "subregion": "Glendale",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "nc-rkensnchighlandpark801202141_12232026pdf",
+   "agency": "Historic Highland Park NC",
+   "body": "Special Land Use Committee Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "East & Northeast LA",
+   "start": "2026-12-23T17:30:00",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/89434828605",
+    "service": "Zoom",
+    "meeting_id": "894 3482 8605",
+    "phone": "(253) 215-8782"
+   },
+   "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202141_12232026.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202141_12232026.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "sb 79"
+     ],
+     "snippet": "…and recommendations from the Department of City Planning regarding the implementation of Senate Bill 79 (SB 79), assess potential impacts on Highland Park and Garvanza, and determine whether additional action, including a Community Impact Statement or other recommendations to the full HHPNC Board, is warranted."
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "red-curb"
+     ],
+     "snippet": "…ay in LADOT’s processing of a residential disabled parking zone (blue curb) application and the denial of red-curb clearance markings to address recurring driveway obstructions. Discuss the accessibility and safety impacts on residents with disabilities and determine whether HHPNC intervention, including a letter or Re…"
+    }
+   ],
+   "topics": [
+    "housing",
+    "parking"
+   ],
+   "first_seen": "2026-12-23T07:11:23+00:00"
   },
   {
    "id": "nc-ensncelysianvalleyr807202138_12232026pdf",
@@ -9635,6 +9616,40 @@
    "first_seen": "2026-12-17T07:13:09+00:00"
   },
   {
+   "id": "pomona-3331",
+   "body": "City Council and Housing Authority",
+   "start": "2027-01-04T19:00:00",
+   "location": "Council Chambers and Online",
+   "online": {
+    "url": "https://www.zoomgov.com/j/1652050327?pwd=7d0H2gUbJjFkeuAuPKLaVWmO6tuGTU.1",
+    "service": "Zoom"
+   },
+   "url": "https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3331&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B",
+   "agenda_url": "https://pomona.legistar1.com/pomona/meetings/2027/1/3331_A_City_Council_and_Housing_Authority_27-01-04_Regular_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item 5.",
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking district"
+     ],
+     "snippet": "…proval of Appointment to Fill the District 2 Vacancy on the Board of Parking Place Commissioners (Vehicle Parking District) It is recommended that the City Council review the attached application and approve the appointment of Lisa Alexander to serve as the District 2 Commissioner on the Board of Parking Place Commissi…",
+     "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13299&GUID=1E894AB5-9DF3-42FF-83D1-927FE42D1416"
+    }
+   ],
+   "pending": false,
+   "agency": "Pomona",
+   "region": "San Gabriel Valley",
+   "subregion": "Pomona",
+   "topics": [
+    "parking"
+   ],
+   "first_seen": "2026-12-23T07:11:23+00:00"
+  },
+  {
    "id": "elsegundo-1289",
    "body": "City Council Meeting",
    "start": "2027-01-05T16:00:00",
@@ -9718,6 +9733,40 @@
    "subregion": "Lomita",
    "topics": [],
    "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
+   "id": "redondo-2183",
+   "body": "City Council",
+   "start": "2027-01-05T18:00:00",
+   "location": "",
+   "online": {
+    "url": "https://redondo.zoomgov.com/webinar/register/WN_vE6vlFDlQLul4RH0z0U9rA",
+    "service": "Zoom"
+   },
+   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2183&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
+   "agenda_url": "https://redondo.legistar1.com/redondo/meetings/2027/1/2183_A_City_Council_27-01-05_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": "Item H.6.",
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "affordable housing"
+     ],
+     "snippet": "APPROVE AND EXECUTE THE ESCROW INSTRUCTIONS LETTER AND THE AGREEMENT CONTAINING COVENANTS, RESTRICTIONS, AND OPTION TO PURCHASE FOR THE SALE OF AN AFFORDABLE HOUSING UNIT AT 2750 ARTESIA BOULEVARD (UNIT #116), REDONDO BEACH, CALIFORNIA 90278",
+     "url": "https://redondo.legistar.com/LegislationDetail.aspx?ID=14212&GUID=4188082F-0063-49CE-ACD6-4DB7D9370482"
+    }
+   ],
+   "pending": false,
+   "agency": "Redondo Beach",
+   "region": "South Bay",
+   "subregion": "Redondo Beach",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-23T07:11:23+00:00"
   },
   {
    "id": "norwalk-1361",
@@ -9992,6 +10041,23 @@
    "first_seen": "2026-12-22T07:30:07+00:00"
   },
   {
+   "id": "norwalk-1365",
+   "body": "Special Planning Commission Meeting",
+   "start": "2027-01-13T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://norwalk.primegov.com/public/portal",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Norwalk",
+   "region": "Gateway Cities",
+   "subregion": "Norwalk",
+   "topics": [],
+   "first_seen": "2026-12-23T07:11:23+00:00"
+  },
+  {
    "id": "irwindale-1218",
    "body": "City Council Meeting",
    "start": "2027-01-13T18:00:00",
@@ -10036,7 +10102,7 @@
    "has_agenda": true,
    "items": [
     {
-     "title": null,
+     "title": "Item 1.",
      "topics": [
       "parking"
      ],
@@ -10047,7 +10113,7 @@
      "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13268&GUID=FA3439E6-7599-4AEC-8332-FF80EC1B6834"
     },
     {
-     "title": null,
+     "title": "Item 4.",
      "topics": [
       "parking"
      ],
@@ -10058,7 +10124,7 @@
      "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13267&GUID=49C36C29-6C90-473C-8C97-C23118760411"
     },
     {
-     "title": null,
+     "title": "Item 2.",
      "topics": [
       "parking"
      ],
@@ -10315,6 +10381,23 @@
    "subregion": "Maywood",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "norwalk-1366",
+   "body": "Special Planning Commission Meeting",
+   "start": "2027-01-27T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://norwalk.primegov.com/public/portal",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Norwalk",
+   "region": "Gateway Cities",
+   "subregion": "Norwalk",
+   "topics": [],
+   "first_seen": "2026-12-23T07:11:23+00:00"
   },
   {
    "id": "irwindale-1230",
@@ -10791,6 +10874,23 @@
    "subregion": "Duarte",
    "topics": [],
    "first_seen": "2026-12-14T04:23:00+00:00"
+  },
+  {
+   "id": "southgate-128d54ac-ad0",
+   "body": "Public Planning",
+   "start": "2027-04-21T10:30:00",
+   "location": "Holstein Council Chambers",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "South Gate",
+   "region": "Gateway Cities",
+   "subregion": "South Gate",
+   "topics": [],
+   "first_seen": "2026-12-23T07:11:23+00:00"
   }
  ]
 }

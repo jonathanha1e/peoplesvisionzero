@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-rkensnchighlandpark801202057_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261222T195750Z
+DTSTAMP:20261223T071425Z
 DTSTART;TZID=America/Los_Angeles:20261215T183000
 DTEND;TZID=America/Los_Angeles:20261215T203000
 SUMMARY:Historic Highland Park NC: SpecialLand Use Committee Meeting Agend
@@ -48,5 +48,31 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/83553508604 · Meeting
 LOCATION:https://us02web.zoom.us/j/83553508604
 URL:http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202057_12
  152026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-rkensnchighlandpark801202141_12232026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261223T071425Z
+DTSTART;TZID=America/Los_Angeles:20261223T173000
+DTEND;TZID=America/Los_Angeles:20261223T193000
+SUMMARY:Historic Highland Park NC: Special Land Use Committee Meeting Agen
+ da
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/89434828605 · Meeting
+  ID 894 3482 8605 · Call in (253) 215-8782\n\nTopics: Housing & transit-
+ oriented development\, Parking\n\n• …and recommendations from the Dep
+ artment of City Planning regarding the implementation of Senate Bill 79 (
+ SB 79)\, assess potential impacts on Highland Park and Garvanza\, and det
+ ermine whether additional action\, including a Community Impact Statement
+  or other recommendations to the full HHPNC Board\, is warranted.\n\n• 
+ …ay in LADOT’s processing of a residential disabled parking zone (blu
+ e curb) application and the denial of red-curb clearance markings to addr
+ ess recurring driveway obstructions. Discuss the accessibility and safety
+  impacts on residents with disabilities and determine whether HHPNC inter
+ vention\, including a letter or Re…\n\nAgenda: http://ens.lacity.org/en
+ snc/highlandpark/ensnchighlandpark801202141_12232026.pdf\nMore: https://p
+ eoplesvisionzero.org/urbanist-watch
+LOCATION:https://us02web.zoom.us/j/89434828605
+URL:http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202141_12
+ 232026.pdf
 END:VEVENT
 END:VCALENDAR

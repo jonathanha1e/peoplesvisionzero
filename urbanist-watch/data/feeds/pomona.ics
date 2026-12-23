@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pomona-3133@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T195750Z
+DTSTAMP:20261223T071425Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -45,7 +45,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T195750Z
+DTSTAMP:20261223T071425Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Pomona: Planning Commission
@@ -64,7 +64,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3082&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3322@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T195750Z
+DTSTAMP:20261223T071425Z
 DTSTART;TZID=America/Los_Angeles:20261216T150000
 DTEND;TZID=America/Los_Angeles:20261216T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -82,7 +82,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3322&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3134@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T195750Z
+DTSTAMP:20261223T071425Z
 DTSTART;TZID=America/Los_Angeles:20261221T190000
 DTEND;TZID=America/Los_Angeles:20261221T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -106,8 +106,28 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3134&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 BEGIN:VEVENT
+UID:pomona-3331@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261223T071425Z
+DTSTART;TZID=America/Los_Angeles:20270104T190000
+DTEND;TZID=America/Los_Angeles:20270104T210000
+SUMMARY:Pomona: City Council and Housing Authority
+DESCRIPTION:Join on Zoom: https://www.zoomgov.com/j/1652050327?pwd=7d0H2gU
+ bJjFkeuAuPKLaVWmO6tuGTU.1\n\nTopics: Parking\n\n• …proval of Appointm
+ ent to Fill the District 2 Vacancy on the Board of Parking Place Commissi
+ oners (Vehicle Parking District) It is recommended that the City Council 
+ review the attached application and approve the appointment of Lisa Alexa
+ nder to serve as the District 2 Commissioner on the Board of Parking Plac
+ e Commissi…\n\nAgenda: https://pomona.legistar.com/MeetingDetail.aspx?L
+ EGID=3331&GID=660&G=A7C284AA-7536-4467-80FE-E5FB5B4AA15B\nMore: https://p
+ eoplesvisionzero.org/urbanist-watch
+LOCATION:Council Chambers and Online / https://www.zoomgov.com/j/165205032
+ 7?pwd=7d0H2gUbJjFkeuAuPKLaVWmO6tuGTU.1
+URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3331&GID=660&G=A7
+ C284AA-7536-4467-80FE-E5FB5B4AA15B
+END:VEVENT
+BEGIN:VEVENT
 UID:pomona-3337@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261222T195750Z
+DTSTAMP:20261223T071425Z
 DTSTART;TZID=America/Los_Angeles:20270114T180000
 DTEND;TZID=America/Los_Angeles:20270114T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)

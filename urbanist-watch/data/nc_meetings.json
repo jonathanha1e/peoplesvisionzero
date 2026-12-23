@@ -6231,6 +6231,46 @@
   "items": []
  },
  {
+  "id": "nc-rkensnchighlandpark801202141_12232026pdf",
+  "agency": "Historic Highland Park NC",
+  "body": "Special Land Use Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-23T17:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/89434828605",
+   "service": "Zoom",
+   "meeting_id": "894 3482 8605",
+   "phone": "(253) 215-8782"
+  },
+  "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202141_12232026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202141_12232026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "sb 79"
+    ],
+    "snippet": "\u2026and recommendations from the Department of City Planning regarding the implementation of Senate Bill 79 (SB 79), assess potential impacts on Highland Park and Garvanza, and determine whether additional action, including a Community Impact Statement or other recommendations to the full HHPNC Board, is warranted."
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "red-curb"
+    ],
+    "snippet": "\u2026ay in LADOT\u2019s processing of a residential disabled parking zone (blue curb) application and the denial of red-curb clearance markings to address recurring driveway obstructions. Discuss the accessibility and safety impacts on residents with disabilities and determine whether HHPNC intervention, including a letter or Re\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-wnlaensncdowntownla793202137_12232026pdf",
   "agency": "Downtown Los Angeles NC",
   "body": "VIRTUAL SPECIAL MEETING AGENDA",
