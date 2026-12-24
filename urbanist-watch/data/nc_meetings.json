@@ -6332,6 +6332,42 @@
   ]
  },
  {
+  "id": "nc-ensncnthwestwoodnc3565202170_12242026pdf",
+  "agency": "North Westwood Neighborhood Council",
+  "body": "Special Community Health & Homelessness Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-24T16:30:00",
+  "location": "200 N. Spring Street",
+  "online": {
+   "url": "https://us02web.zoom.us/j/87093598905",
+   "service": "Zoom",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/nthwestwoodnc/ensncnthwestwoodnc3565202170_12242026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/nthwestwoodnc/ensncnthwestwoodnc3565202170_12242026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsnccentralhollywoo790202169_12282026pdf",
+  "agency": "Central Hollywood NC",
+  "body": "Randy Fletcher To join meeting online:",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2026-12-28T18:00:00",
+  "location": "6501 Fountain Ave Los Angeles, CA 90028",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81301075493",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790202169_12282026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/centralhollywoo/ensnccentralhollywoo790202169_12282026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-kncensnceaglerocknc789202139_12282026pdf",
   "agency": "Eagle Rock NC",
   "body": "Executive Committee Meeting Agenda",

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T19:34:45+00:00",
+ "generated_at": "2026-12-24T07:22:19+00:00",
  "window": {
-  "start": "2026-11-23",
-  "end": "2027-04-22"
+  "start": "2026-11-24",
+  "end": "2027-04-23"
  },
  "regions": {
   "Countywide": [
@@ -205,7 +205,7 @@
    "subregion": "Hermosa Beach",
    "how": "website",
    "ok": true,
-   "checked": 14,
+   "checked": 15,
    "flagged": 2
   },
   {
@@ -259,7 +259,7 @@
    "subregion": "Redondo Beach",
    "how": "website",
    "ok": true,
-   "checked": 12,
+   "checked": 11,
    "flagged": 4
   },
   {
@@ -277,7 +277,7 @@
    "subregion": "Rolling Hills Estates",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 6,
    "flagged": 0
   },
   {
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 29,
+   "checked": 28,
    "flagged": 1
   },
   {
@@ -331,7 +331,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 5,
    "flagged": 0
   },
   {
@@ -521,7 +521,7 @@
    "how": "website",
    "ok": true,
    "checked": 11,
-   "flagged": 2
+   "flagged": 1
   },
   {
    "name": "La Puente",
@@ -664,7 +664,7 @@
    "subregion": "Santa Clarita",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 14,
    "flagged": 3
   },
   {
@@ -691,8 +691,8 @@
    "subregion": "Malibu",
    "how": "website",
    "ok": true,
-   "checked": 12,
-   "flagged": 7
+   "checked": 11,
+   "flagged": 4
   },
   {
    "name": "Westlake Village",
@@ -940,73 +940,6 @@
   }
  ],
  "meetings": [
-  {
-   "id": "malibu-2823",
-   "body": "PDF",
-   "start": "2026-11-23",
-   "location": "",
-   "online": null,
-   "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823",
-   "agenda_url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "pedestrian crossing"
-     ],
-     "snippet": "4. Item 1B4 Cooperative Agreement with the State of California for the Pedestrian Crossing at Malibu Seafood Project Documents: CC261123_ITEM 1B4.PDF",
-     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_11232026-2823"
-    }
-   ],
-   "pending": false,
-   "agency": "Malibu",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Malibu",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "irwindale-1267",
-   "body": "City Council Meeting",
-   "start": "2026-11-23T17:00:00",
-   "location": "Irwindale City Council Chambers, 5050 N. Irwindale Avenue, Irwindale",
-   "online": {
-    "url": "https://us02web.zoom.us/j/87104592389",
-    "service": "Zoom",
-    "meeting_id": "871 0459 2389",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://irwindaleca.portal.civicclerk.com/event/1267/files",
-   "agenda_url": "https://irwindaleca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2426,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic safety"
-     ],
-     "snippet": "J. Acceptance of California Office of Traffic Safety (OTS) Federal Grant Funds in the amount of $135,000 for Traffic Records Improvement Project. (TRIP) Department: Police Recommendation: That the City Council adopt Resolution No. 2026-94-3904 entitled: “A RESOLUTION OF THE CITY COUNCIL OF THE CITY OF IRWINDALE APPROVI…",
-     "url": "https://irwindaleca.portal.civicclerk.com/event/1267/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Irwindale",
-   "region": "San Gabriel Valley",
-   "subregion": "Irwindale",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
   {
    "id": "burbank-clip_id11475",
    "body": "Police Commission Meeting",
@@ -5833,37 +5766,6 @@
    "first_seen": "2026-12-02T01:53:18+00:00"
   },
   {
-   "id": "malibu-2837",
-   "body": "December 10, 2026 Special Meeting",
-   "start": "2026-12-10T17:00:00",
-   "location": "23825 Stuart Ranch Road",
-   "online": null,
-   "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12102026-2837",
-   "agenda_url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12102026-2837",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "speed camera"
-     ],
-     "snippet": "3. Transportation and Roadway Safety – Implement safety measures on PCH and other roadways through improved coordination with Caltrans and other partners. a. Speed Camera Pilot Program b. Caltrans Capital Preventive Maintenance (CAPM) Phase 1 c. Las Flores/Rambla Pacifico Intersection Redesign",
-     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12102026-2837"
-    }
-   ],
-   "pending": false,
-   "agency": "Malibu",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Malibu",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-05T08:59:03+00:00"
-  },
-  {
    "id": "nc-cinoccensncencinocc818201905_12102026pdf",
    "agency": "Encino Neighborhood Council",
    "body": "NOTICE AND AGENDA",
@@ -6282,37 +6184,6 @@
     "parking",
     "safety",
     "transit"
-   ],
-   "first_seen": "2026-12-11T06:34:24+00:00"
-  },
-  {
-   "id": "malibu-2839",
-   "body": "PDF",
-   "start": "2026-12-14",
-   "location": "",
-   "online": null,
-   "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12142026-2839",
-   "agenda_url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12142026-2839",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "speed safety camera"
-     ],
-     "snippet": "11. Item 1B11 Addition of One FTE Office Assistant Position for the PCH Speed Safety Camera Program Documents: CC261214_ITEM 1B11.PDF 1. Agenda Documents: CC261214_AGENDA_AMENDED.PDF",
-     "url": "https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12142026-2839"
-    }
-   ],
-   "pending": false,
-   "agency": "Malibu",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Malibu",
-   "topics": [
-    "safety"
    ],
    "first_seen": "2026-12-11T06:34:24+00:00"
   },
@@ -9404,23 +9275,6 @@
    "first_seen": "2026-12-17T07:13:09+00:00"
   },
   {
-   "id": "glendale-10877",
-   "body": "Planning Hearing Officer",
-   "start": "2026-12-23T09:30:00",
-   "location": "613 E. Broadway, 2nd Floor",
-   "online": null,
-   "url": "https://glendaleca.primegov.com/public/portal",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Glendale",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Glendale",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "nc-rkensnchighlandpark801202141_12232026pdf",
    "agency": "Historic Highland Park NC",
    "body": "Special Land Use Committee Meeting Agenda",
@@ -10306,6 +10160,23 @@
    "first_seen": "2026-12-18T06:31:15+00:00"
   },
   {
+   "id": "hermosabeach-caa991b9-b6f",
+   "body": "Public Works Commission",
+   "start": "2027-01-20T18:00:00",
+   "location": "Council Chambers, 1315 Valley Drive, Hermosa Beach, CA 90254",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Hermosa Beach",
+   "region": "South Bay",
+   "subregion": "Hermosa Beach",
+   "topics": [],
+   "first_seen": "2026-12-24T07:22:19+00:00"
+  },
+  {
    "id": "rollinghills-838",
    "body": "City Council Meeting",
    "start": "2027-01-25T19:00:00",
@@ -10780,6 +10651,23 @@
    "subregion": "Rolling Hills",
    "topics": [],
    "first_seen": "2026-12-18T06:31:15+00:00"
+  },
+  {
+   "id": "rollinghills-815",
+   "body": "Planning Commission Meeting",
+   "start": "2027-03-16T18:30:00",
+   "location": "2 Portuguese Bend Road, Rolling Hills",
+   "online": null,
+   "url": "https://rollinghillsca.portal.civicclerk.com/event/815/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Rolling Hills",
+   "region": "South Bay",
+   "subregion": "Rolling Hills",
+   "topics": [],
+   "first_seen": "2026-12-24T07:22:19+00:00"
   },
   {
    "id": "southgate-aadc4c81-d29",

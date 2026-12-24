@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:irwindale-1267@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261223T193808Z
-DTSTART;TZID=America/Los_Angeles:20261123T170000
-DTEND;TZID=America/Los_Angeles:20261123T190000
-SUMMARY:Irwindale: City Council Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/87104592389 · Meeting
-  ID 871 0459 2389 · Call in (669) 900-6833\n\nTopics: Street safety & re
- design\n\n• J. Acceptance of California Office of Traffic Safety (OTS) 
- Federal Grant Funds in the amount of $135\,000 for Traffic Records Improv
- ement Project. (TRIP) Department: Police Recommendation: That the City Co
- uncil adopt Resolution No. 2026-94-3904 entitled: “A RESOLUTION OF THE 
- CITY COUNCIL OF THE CITY OF IRWINDALE APPROVI…\n\nAgenda: https://irwin
- daleca.portal.civicclerk.com/event/1267/files\nMore: https://peoplesvisio
- nzero.org/urbanist-watch
-LOCATION:Irwindale City Council Chambers\, 5050 N. Irwindale Avenue\, Irwi
- ndale / https://us02web.zoom.us/j/87104592389
-URL:https://irwindaleca.portal.civicclerk.com/event/1267/files
-END:VEVENT
-BEGIN:VEVENT
 UID:irwindale-1290@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261223T193808Z
+DTSTAMP:20261224T072855Z
 DTSTART;TZID=America/Los_Angeles:20261216T180000
 DTEND;TZID=America/Los_Angeles:20261216T200000
 SUMMARY:Irwindale: Planning Commission Meeting
