@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:glendale-10874@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T072855Z
+DTSTAMP:20261224T193310Z
 DTSTART;TZID=America/Los_Angeles:20261209T093000
 DTEND;TZID=America/Los_Angeles:20261209T113000
 SUMMARY:Glendale: Planning Hearing Officer
@@ -46,7 +46,7 @@ URL:https://glendaleca.primegov.com/Portal/Meeting?meetingTemplateId=41175
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-10798@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T072855Z
+DTSTAMP:20261224T193310Z
 DTSTART;TZID=America/Los_Angeles:20261215T180000
 DTEND;TZID=America/Los_Angeles:20261215T200000
 SUMMARY:Glendale: City Council

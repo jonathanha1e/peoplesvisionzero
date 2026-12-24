@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:22:19+00:00",
+ "generated_at": "2026-12-24T19:29:47+00:00",
  "window": {
   "start": "2026-11-24",
   "end": "2027-04-23"
@@ -223,7 +223,7 @@
    "subregion": "Lomita",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 14,
    "flagged": 1
   },
   {
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 28,
+   "checked": 29,
    "flagged": 1
   },
   {
@@ -9556,6 +9556,23 @@
    "subregion": "Lomita",
    "topics": [],
    "first_seen": "2026-12-16T21:41:17+00:00"
+  },
+  {
+   "id": "lomita-1672",
+   "body": "Lomita Regular City Council Meeting",
+   "start": "2027-01-05T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://lomitacity.primegov.com/public/portal",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Lomita",
+   "region": "South Bay",
+   "subregion": "Lomita",
+   "topics": [],
+   "first_seen": "2026-12-24T19:29:47+00:00"
   },
   {
    "id": "redondo-2183",
