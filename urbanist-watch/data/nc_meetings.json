@@ -6368,6 +6368,25 @@
   "items": []
  },
  {
+  "id": "nc-cveniceensncvenice3141202173_12282026pdf",
+  "agency": "Venice NC",
+  "body": "Homelessness Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-28T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84470013788",
+   "service": "Zoom",
+   "meeting_id": "844 7001 3788",
+   "phone": "(646) 931-3860"
+  },
+  "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202173_12282026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202173_12282026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-kncensnceaglerocknc789202139_12282026pdf",
   "agency": "Eagle Rock NC",
   "body": "Executive Committee Meeting Agenda",

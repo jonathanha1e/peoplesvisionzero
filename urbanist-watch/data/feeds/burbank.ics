@@ -24,25 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:burbank-clip_id11475@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
-DTSTART;TZID=America/Los_Angeles:20261124T060000
-DTEND;TZID=America/Los_Angeles:20261124T080000
-SUMMARY:Burbank: Police Commission Meeting
-DESCRIPTION:Topics: Bike lanes & cycling\n\n• …ce Reserve Program. •
-  Status update report regarding the implementation and enforcement of mun
- icipal code e-bike regulations and potential buyback programs (scheduled 
- for City Council review in 2027). • Presentation regarding the Communit
- y Service Officer (CSO) Program\, including operational status\, program 
- development…\n\nAgenda: https://burbank.granicus.com/AgendaViewer.php?v
- iew_id=2&clip_id=11475\nMore: https://peoplesvisionzero.org/urbanist-watc
- h
-LOCATION:200 North Third Street.
-URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11475
-END:VEVENT
-BEGIN:VEVENT
 UID:burbank-clip_id11493@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
+DTSTAMP:20261225T074409Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:Burbank: City Council Meeting - Joint with the Housing Authority -
@@ -66,7 +49,7 @@ URL:https://burbank.granicus.com/AgendaViewer.php?view_id=2&clip_id=11493
 END:VEVENT
 BEGIN:VEVENT
 UID:burbank-clip_id11504@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
+DTSTAMP:20261225T074409Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T190000
 SUMMARY:Burbank: Sustainable Burbank Commission

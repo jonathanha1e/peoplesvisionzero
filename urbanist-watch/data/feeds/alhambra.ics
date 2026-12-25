@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:alhambra-1664@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
-DTSTART;TZID=America/Los_Angeles:20261124T190000
-DTEND;TZID=America/Los_Angeles:20261124T210000
-SUMMARY:Alhambra: Design Review Board
-DESCRIPTION:Topics: Bike lanes & cycling\, Housing & transit-oriented deve
- lopment\, Parking\, Street safety & redesign\n\n• 5. Project Type: Expa
- nsion of Existing Parking Lot and Fuel Facility 6. Zoning: CMU - Commerci
- al Mixed Use\n\n• …d by the business known as “Costco Wholesale.”
-  The proposed parking lot expansion will provide additional parking stall
- s within the area formerly occupied by the JoAnn retail building. Associa
- ted site improvements will include the installation of electric vehicle (
- EV) charging stations\, parking lot light poles\, landsca…\n\n• …RO
- ANP GNIKROANP GNIKROANP GNIKROANP NAV PNAORKING GNIKROANP VAN VAN C DAP .
- F.S 124\,5 LOADING DOCK STRIPED CROSSWALK RECEIVING FIRE RISERS STORAGE F
- OOD SERVICE E C N A R NT E TIRE CENTER EUNEVA SSERPYC EUNEVA MLAP 23 19 1
- 6 10 COMPACTOR STORAGE FREEZER ELECTRICAL ROOM ( ELECTRICAL SERVICE PANEL
- ) MACHINE ROOM 26 5 GAS MET…\n\n• …Y GNIOKNRAP PARNKOING GNIOKNRAP 
- PARNKOING GNIOKNRAP NOITUAC CAUTION C DAP .F.S 124\,5 LOADING DOCK STRIPE
- D CROSSWALK RECEIVING FIRE RISERS STORAGE FOOD SERVICE E C N A R NT E TIR
- E CENTER EUNEVA SSERPYC EUNEVA MLAP COMPACTOR STORAGE FREEZER ELECTRICAL 
- ROOM ( ELECTRICAL SERVICE PANEL) MACHINE ROOM GAS METER PRODUCE COOLER…
- \n\nAgenda: https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_1124
- 2026-1664\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:111 South First Street
-URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_11242026-1664
-END:VEVENT
-BEGIN:VEVENT
 UID:alhambra-1667@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
+DTSTAMP:20261225T074409Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Alhambra: Design Review Board
@@ -84,7 +56,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12082026-1667
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
+DTSTAMP:20261225T074409Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Alhambra: City Council Adjourned
@@ -128,7 +100,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1673@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
+DTSTAMP:20261225T074409Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Alhambra: Planning Commission

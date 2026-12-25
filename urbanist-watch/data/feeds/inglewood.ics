@@ -24,39 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:inglewood-4678@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
-DTSTART;TZID=America/Los_Angeles:20261124T140000
-DTEND;TZID=America/Los_Angeles:20261124T160000
-SUMMARY:Inglewood: 11-24-2026 CITY COUNCIL
-DESCRIPTION:Join on Zoom: https://zoom.us/j/84834759584 · Meeting ID 848 
- 3475 9584 · Passcode 90301 · Call in (669) 444-9171\n\nTopics: Housing 
- & transit-oriented development\, Street safety & redesign\, Transit & bus
-  lanes\n\n• 1. Bernadette Nunez for alleged personal injury\; trip and 
- fall caused by tree/brush branch extending into sidewalk on September 19\
- , 2025.\n\n• …EPARTMENT Staff report recommending the Mayor and Counc
- il Members approve Amendment No. 3 to the Crenshaw Light Rail Transit Pro
- ject Measure R Local Match Financial Contribution Agreement to extend the
-  deadline to expend funds to December 31\, 2027. Recommendation: 1. Appro
- ve Amendment No. 3. Documents: 6.PDF\n\n• …00 for proposed acquisitio
- n of the Property. (General Fund) Documents: DR-1.PDF DR-2\, H-2. HUD PRO
- GRAMS & AFFORDABLE HOUSING DEPARTMENT Staff report recommending the Mayor
- /Chairman and Council/Housing Authority Members authorize and approve tra
- nsactions and agreements for the transfer of ownership and the assumption
-  of…\n\n• 1. Receive and file. Documents: 1\, CSA-1\, H-1.PDF H-2\, D
- R-2. HUD PROGRAMS & AFFORDABLE HOUSING DEPARTMENT Staff report recommendi
- ng the Mayor/Chairman and Council/Housing Authority Members authorize and
-  approve transactions and agreements for the transfer of ownership and th
- e assumption of the HOME loan\, for the proper…\n\nAgenda: https://www.
- cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026-4678\nMore: ht
- tps://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://zoom.us/j/84834759584
-URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_11242026
- -4678
-END:VEVENT
-BEGIN:VEVENT
 UID:inglewood-4686@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
+DTSTAMP:20261225T074409Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Inglewood: 12-8-2026 CITY COUNCIL
@@ -74,7 +43,7 @@ URL:https://www.cityofinglewood.org/AgendaCenter/ViewFile/Agenda/_12082026
 END:VEVENT
 BEGIN:VEVENT
 UID:inglewood-4689@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
+DTSTAMP:20261225T074409Z
 DTSTART;TZID=America/Los_Angeles:20261215T130000
 DTEND;TZID=America/Los_Angeles:20261215T150000
 SUMMARY:Inglewood: 12-15-2026 CITY COUNCIL

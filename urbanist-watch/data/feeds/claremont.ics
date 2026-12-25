@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:claremont-2255@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
-DTSTART;TZID=America/Los_Angeles:20261124T183000
-DTEND;TZID=America/Los_Angeles:20261124T203000
-SUMMARY:Claremont: City Council
-DESCRIPTION:Join on Zoom: https://zoom.us/j/256208090 · Meeting ID 256 20
-  8090 · Call in (213) 338-8477\n\nTopics: Street safety & redesign\n\n
- • AWARD OF CONTRACT TO LCR EARTHWORK AND ENGINEERING CORPORATION AND AG
- REEMENT WITH EGIS GROUP FOR THE CLAREMONT BOULEVARD COMPLETE STREETS IMPR
- OVEMENT PROJECT (FUNDING SOURCE: STATE GAS TAX)\n\nAgenda: https://clarem
- ontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453&G=FC08F05C-69D9-
- 462D-A515-E7142BC634E7\nMore: https://peoplesvisionzero.org/urbanist-watc
- h
-LOCATION:City Council Chamber 225 Second Street Claremont\, CA 91711 / htt
- ps://zoom.us/j/256208090
-URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2255&GID=453
- &G=FC08F05C-69D9-462D-A515-E7142BC634E7
-END:VEVENT
-BEGIN:VEVENT
 UID:claremont-2273@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261224T193310Z
+DTSTAMP:20261225T074409Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Claremont: City Council\, Financing Authority\, and Successor Agen
