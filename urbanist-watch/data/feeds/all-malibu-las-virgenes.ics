@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261225T192042Z
+DTSTAMP:20261226T071618Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Calabasas: City Council Special Meeting
@@ -44,7 +44,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261225T192042Z
+DTSTAMP:20261226T071618Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
@@ -68,7 +68,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261225T192042Z
+DTSTAMP:20261226T071618Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Westlake Village: City Council (Special Meeting)
@@ -91,7 +91,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2838@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261225T192042Z
+DTSTAMP:20261226T071618Z
 DTSTART;TZID=America/Los_Angeles:20261208T103000
 DTEND;TZID=America/Los_Angeles:20261208T123000
 SUMMARY:Malibu: December 8\, 2026 Special Meeting
@@ -117,7 +117,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12082026-2838
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-390@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261225T192042Z
+DTSTAMP:20261226T071618Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Calabasas: Development Review Committee Special Meeting
@@ -134,7 +134,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=2023
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2840@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261225T192042Z
+DTSTAMP:20261226T071618Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: 12/9/2026 Special Public Safety
@@ -150,7 +150,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2840
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2841@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261225T192042Z
+DTSTAMP:20261226T071618Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: Special Public Safety Meeting
@@ -166,7 +166,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2841
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-503@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261225T192042Z
+DTSTAMP:20261226T071618Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Westlake Village: City Council Annual Reorganization
@@ -185,7 +185,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12092026-503
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2844@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261225T192042Z
+DTSTAMP:20261226T071618Z
 DTSTART;TZID=America/Los_Angeles:20261215T080000
 DTEND;TZID=America/Los_Angeles:20261215T100000
 SUMMARY:Malibu: December 15\, 2026 Regular Meeting

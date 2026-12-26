@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T19:17:47+00:00",
+ "generated_at": "2026-12-26T07:13:33+00:00",
  "window": {
-  "start": "2026-11-25",
-  "end": "2027-04-24"
+  "start": "2026-11-26",
+  "end": "2027-04-25"
  },
  "regions": {
   "Countywide": [
@@ -214,7 +214,7 @@
    "subregion": "Inglewood",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 6,
    "flagged": 2
   },
   {
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 29,
+   "checked": 28,
    "flagged": 1
   },
   {
@@ -385,7 +385,7 @@
    "subregion": "Montebello",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 9,
    "flagged": 1
   },
   {
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 22,
+   "checked": 23,
    "flagged": 3
   },
   {
@@ -457,7 +457,7 @@
    "subregion": "Baldwin Park",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 12,
    "flagged": 2
   },
   {
@@ -529,7 +529,7 @@
    "subregion": "La Puente",
    "how": "website",
    "ok": true,
-   "checked": 15,
+   "checked": 14,
    "flagged": 1
   },
   {
@@ -556,7 +556,7 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 12,
+   "checked": 11,
    "flagged": 6
   },
   {
@@ -601,7 +601,7 @@
    "subregion": "South El Monte",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 10,
    "flagged": 0
   },
   {
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 23,
+   "checked": 22,
    "flagged": 2
   },
   {
@@ -9662,6 +9662,23 @@
    "first_seen": "2026-12-19T06:08:43+00:00"
   },
   {
+   "id": "baldwinpark-1684",
+   "body": "Planning Commission Meeting",
+   "start": "2027-01-13T19:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://baldwinparkca.portal.civicclerk.com/event/1684/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Baldwin Park",
+   "region": "San Gabriel Valley",
+   "subregion": "Baldwin Park",
+   "topics": [],
+   "first_seen": "2026-12-26T07:13:33+00:00"
+  },
+  {
    "id": "pomona-3337",
    "body": "Board of Parking Place Commissioners (VPD)",
    "start": "2027-01-14T18:00:00",
@@ -9868,6 +9885,23 @@
    "first_seen": "2026-12-24T07:22:19+00:00"
   },
   {
+   "id": "montebello-2006",
+   "body": "Traffic and Safety Commission",
+   "start": "2027-01-25T18:00:00",
+   "location": "1600 Beverly Blvd., Montebello",
+   "online": null,
+   "url": "https://montebelloca.portal.civicclerk.com/event/2006/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Montebello",
+   "region": "Gateway Cities",
+   "subregion": "Montebello",
+   "topics": [],
+   "first_seen": "2026-12-26T07:13:33+00:00"
+  },
+  {
    "id": "rollinghills-838",
    "body": "City Council Meeting",
    "start": "2027-01-25T19:00:00",
@@ -10036,6 +10070,23 @@
    "subregion": "Diamond Bar",
    "topics": [],
    "first_seen": "2026-12-25T07:38:22+00:00"
+  },
+  {
+   "id": "southelmonte-558",
+   "body": "City Council Meeting",
+   "start": "2027-02-02T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://southelmonteca.portal.civicclerk.com/event/558/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "South El Monte",
+   "region": "San Gabriel Valley",
+   "subregion": "South El Monte",
+   "topics": [],
+   "first_seen": "2026-12-26T07:13:33+00:00"
   },
   {
    "id": "lapuente-5404",
