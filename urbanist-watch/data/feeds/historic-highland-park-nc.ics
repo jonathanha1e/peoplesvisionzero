@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-rkensnchighlandpark801202057_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T071618Z
+DTSTAMP:20261226T180656Z
 DTSTART;TZID=America/Los_Angeles:20261215T183000
 DTEND;TZID=America/Los_Angeles:20261215T203000
 SUMMARY:Historic Highland Park NC: SpecialLand Use Committee Meeting Agend
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-rkensnchighlandpark801202141_12232026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T071618Z
+DTSTAMP:20261226T180656Z
 DTSTART;TZID=America/Los_Angeles:20261223T173000
 DTEND;TZID=America/Los_Angeles:20261223T193000
 SUMMARY:Historic Highland Park NC: Special Land Use Committee Meeting Agen
