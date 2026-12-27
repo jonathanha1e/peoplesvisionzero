@@ -6420,6 +6420,46 @@
   "items": []
  },
  {
+  "id": "nc-ensncsouthrobertson809202174_12292026pdf",
+  "agency": "South Robertson NC",
+  "body": "Transportation Committee Special Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-29T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81561072782",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202174_12292026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202174_12292026.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "bike"
+    ],
+    "terms": [
+     "bike lanes"
+    ],
+    "snippet": "\u2026and possible action on CF 26-1424: Install Toronto Style Barriers Modular Concrete Barrier / Protect City Bike Lanes / Department South Robertson Neighborhoods Council | Transportation Committee Meeting Agenda Page 2 of 4 of Transportation"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "sidewalks",
+     "speed camera"
+    ],
+    "snippet": "\u2026usiness a. Discussion and possible action regarding micromobility companies storing scooters and bikes on sidewalks. b. Discussion on information to add to the SORO Transportation Committee webpage. c. Discussion and possible action regarding the new speed camera system in SORO. d. Discussion and possible action regard\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-httpslmslacitygovmeetings20261230council",
   "agency": "City of Los Angeles",
   "body": "City Council",

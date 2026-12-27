@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ensncwestchesternc2415201937_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Westchester/Playa del Rey NC: Board Meeting Agenda
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201867_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: Agenda
@@ -73,7 +73,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201868_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Bel Air-Beverly Crest NC: DRAFT MINUTES OF VIRTUAL MEETING
@@ -103,7 +103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201865_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Venice NC: Agenda
@@ -117,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-lreyncensncdelreync849201891_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Del Rey NC: Board of Directors General Meeting Agenda
@@ -138,7 +138,7 @@ URL:http://ens.lacity.org/ensnc/delreync/ensncdelreync849201891_12102026.p
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-1468059@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Palms NC: Transportation & Infrastructure Committee Meeting Agenda
@@ -157,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141201969_12112026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261211T180000
 DTEND;TZID=America/Los_Angeles:20261211T200000
 SUMMARY:Venice NC: LUPC SPECIAL MEETING - AGENDA
@@ -180,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020201965_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261214T170000
 DTEND;TZID=America/Los_Angeles:20261214T190000
 SUMMARY:Bel Air-Beverly Crest NC: AGENDA
@@ -205,7 +205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-cveniceensncvenice3141202029_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261215T183000
 DTEND;TZID=America/Los_Angeles:20261215T203000
 SUMMARY:Venice NC: REGULAR BOARD MEETING
@@ -251,7 +251,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ensncwestlosangeles847202015_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:West Los Angeles NC: BOARD OF DIRECTORS MEETING AGENDA
@@ -289,7 +289,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-airbcensncbelairbc1020202028_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261226T180656Z
+DTSTAMP:20261227T071021Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Bel Air-Beverly Crest NC: Monthly Board Meeting Agenda
@@ -303,5 +303,29 @@ DESCRIPTION:Topics: Parking\n\n• …63 sq. ft. lot in the RE15-1 Zone\,
 LOCATION:12601 Mulholland Drive\, Los Angeles\, CA 90210
 URL:http://ens.lacity.org/ensnc/belairbc/ensncbelairbc1020202028_12162026.
  pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ensncsouthrobertson809202174_12292026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261227T071021Z
+DTSTART;TZID=America/Los_Angeles:20261229T190000
+DTEND;TZID=America/Los_Angeles:20261229T210000
+SUMMARY:South Robertson NC: Transportation Committee Special Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81561072782 · Call in
+  (669) 900-6833\n\nTopics: Bike lanes & cycling\, Street safety & redesig
+ n\n\n• …and possible action on CF 26-1424: Install Toronto Style Barr
+ iers Modular Concrete Barrier / Protect City Bike Lanes / Department Sout
+ h Robertson Neighborhoods Council | Transportation Committee Meeting Agen
+ da Page 2 of 4 of Transportation\n\n• …usiness a. Discussion and poss
+ ible action regarding micromobility companies storing scooters and bikes 
+ on sidewalks. b. Discussion on information to add to the SORO Transportat
+ ion Committee webpage. c. Discussion and possible action regarding the ne
+ w speed camera system in SORO. d. Discussion and possible action regard
+ …\n\nAgenda: http://ens.lacity.org/ensnc/southrobertson/ensncsouthrober
+ tson809202174_12292026.pdf\nMore: https://peoplesvisionzero.org/urbanist-
+ watch
+LOCATION:https://us02web.zoom.us/j/81561072782
+URL:http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson80920217
+ 4_12292026.pdf
 END:VEVENT
 END:VCALENDAR

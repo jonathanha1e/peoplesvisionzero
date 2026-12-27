@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-ensncsouthrobertson809202174_12292026pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261227T071022Z
+DTSTART;TZID=America/Los_Angeles:20261229T190000
+DTEND;TZID=America/Los_Angeles:20261229T210000
+SUMMARY:South Robertson NC: Transportation Committee Special Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81561072782 · Call in
+  (669) 900-6833\n\nTopics: Bike lanes & cycling\, Street safety & redesig
+ n\n\n• …and possible action on CF 26-1424: Install Toronto Style Barr
+ iers Modular Concrete Barrier / Protect City Bike Lanes / Department Sout
+ h Robertson Neighborhoods Council | Transportation Committee Meeting Agen
+ da Page 2 of 4 of Transportation\n\n• …usiness a. Discussion and poss
+ ible action regarding micromobility companies storing scooters and bikes 
+ on sidewalks. b. Discussion on information to add to the SORO Transportat
+ ion Committee webpage. c. Discussion and possible action regarding the ne
+ w speed camera system in SORO. d. Discussion and possible action regard
+ …\n\nAgenda: http://ens.lacity.org/ensnc/southrobertson/ensncsouthrober
+ tson809202174_12292026.pdf\nMore: https://peoplesvisionzero.org/urbanist-
+ watch
+LOCATION:https://us02web.zoom.us/j/81561072782
+URL:http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson80920217
+ 4_12292026.pdf
+END:VEVENT
 END:VCALENDAR
