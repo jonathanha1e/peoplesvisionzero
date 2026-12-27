@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:06:58+00:00",
+ "generated_at": "2026-12-27T18:27:45+00:00",
  "window": {
   "start": "2026-11-27",
   "end": "2027-04-26"
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 21,
+   "checked": 23,
    "flagged": 3
   },
   {
