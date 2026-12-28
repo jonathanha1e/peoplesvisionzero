@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:00:31+00:00",
+ "generated_at": "2026-12-28T23:20:24+00:00",
  "window": {
   "start": "2026-11-28",
   "end": "2027-04-27"
@@ -277,7 +277,7 @@
    "subregion": "Rolling Hills Estates",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 6,
    "flagged": 0
   },
   {
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 28,
+   "checked": 29,
    "flagged": 1
   },
   {
@@ -358,8 +358,8 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 28,
-   "flagged": 4
+   "checked": 29,
+   "flagged": 5
   },
   {
    "name": "Lynwood",
@@ -385,7 +385,7 @@
    "subregion": "Montebello",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 8,
    "flagged": 1
   },
   {
@@ -457,7 +457,7 @@
    "subregion": "Baldwin Park",
    "how": "website",
    "ok": true,
-   "checked": 12,
+   "checked": 11,
    "flagged": 2
   },
   {
@@ -484,7 +484,7 @@
    "subregion": "Diamond Bar",
    "how": "website",
    "ok": true,
-   "checked": 15,
+   "checked": 14,
    "flagged": 1
   },
   {
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 22,
+   "checked": 26,
    "flagged": 2
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 77,
-   "flagged": 77
+   "checked": 78,
+   "flagged": 78
   },
   {
    "name": "West Hollywood",
@@ -9260,6 +9260,42 @@
    "first_seen": "2026-12-18T06:31:15+00:00"
   },
   {
+   "id": "longbeach-7076",
+   "body": "City Council",
+   "start": "2027-01-05T17:00:00",
+   "location": "411 W. Ocean Boulevard",
+   "online": {
+    "url": "https://longbeach-gov.zoom.us/j/92878731826",
+    "service": "Zoom",
+    "meeting_id": "928 7873 1826",
+    "phone": "(213) 338-8477"
+   },
+   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37968",
+   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37968&compileOutputType=1",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bike path"
+     ],
+     "snippet": "Recommendation to request Police Department to explore new enforcement strategies along the Shoreline Bike Path, including the deployment of Tidelands-funded patrol units and/or the reassignment of bike officers, quality of life officers, and additional patrol units to reduce crime and quality of life disturbances, and…",
+     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37968"
+    }
+   ],
+   "pending": false,
+   "agency": "City of Long Beach",
+   "region": "Gateway Cities",
+   "subregion": "Long Beach",
+   "topics": [
+    "bike"
+   ],
+   "first_seen": "2026-12-28T23:20:24+00:00"
+  },
+  {
    "id": "lomita-1674",
    "body": "Lomita Housing Authority Regular Meeting",
    "start": "2027-01-05T17:45:00",
@@ -9345,38 +9381,34 @@
    "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
-   "id": "montebello-1962",
-   "body": "Planning Commission",
+   "id": "nc-nsncgranadahillsnor812202178_01052027pdf",
+   "agency": "Granada Hills North NC",
+   "body": "General Board Meeting",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
    "start": "2027-01-05T18:30:00",
-   "location": "1600 W. Beverly Boulevard, Montebello",
+   "location": "16911 SF Mission Blvd",
    "online": null,
-   "url": "https://montebelloca.portal.civicclerk.com/event/1962/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Montebello",
-   "region": "Gateway Cities",
-   "subregion": "Montebello",
-   "topics": [],
-   "first_seen": "2026-12-12T06:31:37+00:00"
-  },
-  {
-   "id": "diamondbar-1356",
-   "body": "City Council Meeting",
-   "start": "2027-01-05T18:30:00",
-   "location": "South Coast Air Quality Management District, 21865 Copley Dr., Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/1356/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [],
-   "first_seen": "2026-12-11T06:34:24+00:00"
+   "url": "http://ens.lacity.org/ensnc/granadahillsnor/ensncgranadahillsnor812202178_01052027.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/granadahillsnor/ensncgranadahillsnor812202178_01052027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic calming",
+      "traffic safety"
+     ],
+     "snippet": "8. Discussion and possible Motion regarding Balboa Blvd Traffic Safety, including speeding and traffic calming measures between Whitely Ave and Foothill Blvd"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-28T23:20:24+00:00"
   },
   {
    "id": "lapuente-8466",
@@ -9467,23 +9499,6 @@
     "publicspace"
    ],
    "first_seen": "2026-12-23T19:34:45+00:00"
-  },
-  {
-   "id": "baldwinpark-1653",
-   "body": "Housing Commission Meeting",
-   "start": "2027-01-07T16:00:00",
-   "location": "5121 Lante St, Valley County Water District, Baldwin Park",
-   "online": null,
-   "url": "https://baldwinparkca.portal.civicclerk.com/event/1653/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Baldwin Park",
-   "region": "San Gabriel Valley",
-   "subregion": "Baldwin Park",
-   "topics": [],
-   "first_seen": "2026-12-19T06:08:43+00:00"
   },
   {
    "id": "calabasas-407",

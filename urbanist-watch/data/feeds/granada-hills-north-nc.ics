@@ -23,4 +23,20 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-nsncgranadahillsnor812202178_01052027pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261228T232259Z
+DTSTART;TZID=America/Los_Angeles:20270105T183000
+DTEND;TZID=America/Los_Angeles:20270105T203000
+SUMMARY:Granada Hills North NC: General Board Meeting
+DESCRIPTION:Topics: Street safety & redesign\n\n• 8. Discussion and poss
+ ible Motion regarding Balboa Blvd Traffic Safety\, including speeding and
+  traffic calming measures between Whitely Ave and Foothill Blvd\n\nAgenda
+ : http://ens.lacity.org/ensnc/granadahillsnor/ensncgranadahillsnor8122021
+ 78_01052027.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:16911 SF Mission Blvd
+URL:http://ens.lacity.org/ensnc/granadahillsnor/ensncgranadahillsnor812202
+ 178_01052027.pdf
+END:VEVENT
 END:VCALENDAR
