@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T18:27:45+00:00",
+ "generated_at": "2026-12-28T08:00:31+00:00",
  "window": {
-  "start": "2026-11-27",
-  "end": "2027-04-26"
+  "start": "2026-11-28",
+  "end": "2027-04-27"
  },
  "regions": {
   "Countywide": [
@@ -493,7 +493,7 @@
    "subregion": "Duarte",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 10,
    "flagged": 1
   },
   {
@@ -10625,6 +10625,23 @@
    "subregion": "South Gate",
    "topics": [],
    "first_seen": "2026-12-23T07:11:23+00:00"
+  },
+  {
+   "id": "duarte-686",
+   "body": "Joint City Council/Financing/Housing Authorities Regular Meeting",
+   "start": "2027-04-27T19:00:00",
+   "location": "City Council Chambers, 1600 Huntington Drive, Duarte",
+   "online": null,
+   "url": "https://duarteca.portal.civicclerk.com/event/686/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Duarte",
+   "region": "San Gabriel Valley",
+   "subregion": "Duarte",
+   "topics": [],
+   "first_seen": "2026-12-28T08:00:31+00:00"
   }
  ]
 }
