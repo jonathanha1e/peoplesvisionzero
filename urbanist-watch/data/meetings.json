@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T23:20:24+00:00",
+ "generated_at": "2026-12-29T08:16:27+00:00",
  "window": {
-  "start": "2026-11-28",
-  "end": "2027-04-27"
+  "start": "2026-11-29",
+  "end": "2027-04-28"
  },
  "regions": {
   "Countywide": [
@@ -376,7 +376,7 @@
    "subregion": "Maywood",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 6,
    "flagged": 0
   },
   {
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 23,
+   "checked": 24,
    "flagged": 3
   },
   {
@@ -457,7 +457,7 @@
    "subregion": "Baldwin Park",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 9,
    "flagged": 2
   },
   {
@@ -664,7 +664,7 @@
    "subregion": "Santa Clarita",
    "how": "website",
    "ok": true,
-   "checked": 12,
+   "checked": 13,
    "flagged": 2
   },
   {
@@ -9028,40 +9028,6 @@
    "first_seen": "2026-12-22T19:54:00+00:00"
   },
   {
-   "id": "glendale-11171",
-   "body": "Transportation and Parking Commission",
-   "start": "2026-12-28T18:00:00",
-   "location": "613 E. Broadway, 2nd Floor",
-   "online": null,
-   "url": "https://glendaleca.primegov.com/public/portal",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Glendale",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Glendale",
-   "topics": [],
-   "first_seen": "2026-12-18T06:31:15+00:00"
-  },
-  {
-   "id": "redondo-2182",
-   "body": "Public Works, Safety and Sustainability Commission",
-   "start": "2026-12-28T19:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://redondo.legistar.com/MeetingDetail.aspx?LEGID=2182&GID=739&G=0FF8EA0E-184A-4E37-8673-86207AD4398E",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Redondo Beach",
-   "region": "South Bay",
-   "subregion": "Redondo Beach",
-   "topics": [],
-   "first_seen": "2026-12-01T17:43:51+00:00"
-  },
-  {
    "id": "glendale-11170",
    "body": "City Council",
    "start": "2026-12-29T18:00:00",
@@ -9428,23 +9394,6 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
-   "id": "baldwinpark-1613",
-   "body": "City Council Regular Meeting",
-   "start": "2027-01-06T19:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://baldwinparkca.portal.civicclerk.com/event/1613/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Baldwin Park",
-   "region": "San Gabriel Valley",
-   "subregion": "Baldwin Park",
-   "topics": [],
-   "first_seen": "2026-12-19T06:08:43+00:00"
-  },
-  {
    "id": "nc-pw_cfacbpwbpw_cfac3530202166_01072027pdf",
    "agency": "City of Los Angeles",
    "body": "Board of Public Works Commissioners",
@@ -9720,23 +9669,6 @@
    "subregion": "La Verne",
    "topics": [],
    "first_seen": "2026-12-19T06:08:43+00:00"
-  },
-  {
-   "id": "baldwinpark-1684",
-   "body": "Planning Commission Meeting",
-   "start": "2027-01-13T19:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://baldwinparkca.portal.civicclerk.com/event/1684/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Baldwin Park",
-   "region": "San Gabriel Valley",
-   "subregion": "Baldwin Park",
-   "topics": [],
-   "first_seen": "2026-12-26T07:13:33+00:00"
   },
   {
    "id": "pomona-3337",
@@ -10657,6 +10589,23 @@
    "subregion": "Duarte",
    "topics": [],
    "first_seen": "2026-12-28T08:00:31+00:00"
+  },
+  {
+   "id": "maywood-705",
+   "body": "City Council Meeting",
+   "start": "2027-04-28T18:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://maywoodca.portal.civicclerk.com/event/705/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Maywood",
+   "region": "Gateway Cities",
+   "subregion": "Maywood",
+   "topics": [],
+   "first_seen": "2026-12-29T08:16:27+00:00"
   }
  ]
 }
