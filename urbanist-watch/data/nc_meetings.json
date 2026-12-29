@@ -6493,6 +6493,25 @@
   "items": []
  },
  {
+  "id": "nc-ingensnczapataking3371202181_12302026pdf",
+  "agency": "Zapata King NC",
+  "body": "Special General Board Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2026-12-30T18:00:00",
+  "location": "4301 S. Central Ave Los Angeles CA 90011",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82227236559",
+   "service": "Zoom",
+   "meeting_id": "822 2723 6559",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/zapataking/ensnczapataking3371202181_12302026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/zapataking/ensnczapataking3371202181_12302026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-cveniceensncvenice3141202175_01042027pdf",
   "agency": "Venice NC",
   "body": "AGENDA",
@@ -6503,6 +6522,63 @@
   "online": null,
   "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202175_01042027.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202175_01042027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-rkensncolympicpark1023202179_01042027pdf",
+  "agency": "Olympic Park NC",
+  "body": "REGULAR BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2027-01-04T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/8386991801",
+   "service": "Zoom",
+   "meeting_id": "838 699 1801",
+   "phone": "(646) 931-3860"
+  },
+  "url": "http://ens.lacity.org/ensnc/olympicpark/ensncolympicpark1023202179_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/olympicpark/ensncolympicpark1023202179_01042027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-ncensncstudiocitync824202180_01042027pdf",
+  "agency": "Studio City NC",
+  "body": "Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-04T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/82129007655",
+   "service": "Zoom",
+   "meeting_id": "821 2900 7655",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202180_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202180_01042027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-rkensncolympicpark1023202183_01042027pdf",
+  "agency": "Olympic Park NC",
+  "body": "REGULAR BOARD MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2027-01-04T19:00:00",
+  "location": "4861 Venice Blvd, Los Angeles CA 90019",
+  "online": {
+   "url": "https://us02web.zoom.us/j/8386991801",
+   "service": "Zoom",
+   "meeting_id": "838 699 1801",
+   "phone": "(646) 931-3860"
+  },
+  "url": "http://ens.lacity.org/ensnc/olympicpark/ensncolympicpark1023202183_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/olympicpark/ensncolympicpark1023202183_01042027.pdf",
   "has_agenda": true,
   "items": []
  },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:16:27+00:00",
+ "generated_at": "2026-12-29T20:45:14+00:00",
  "window": {
   "start": "2026-11-29",
   "end": "2027-04-28"
@@ -358,7 +358,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 29,
+   "checked": 30,
    "flagged": 5
   },
   {
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 24,
+   "checked": 29,
    "flagged": 3
   },
   {
@@ -1871,6 +1871,17 @@
    "agenda_url": "https://legistar.granicus.com/Commerce/meetings/2026/12/4663_A_City_Council_26-12-07_Meeting_Agenda.pdf",
    "has_agenda": true,
    "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezoning"
+     ],
+     "snippet": "AN ORDINANCE REPEALING AND REENACTING THE CITY OF COMMERCE CITY OFFICIAL ZONING MAP AND REZONING PROPERTIES THEREBY",
+     "url": "https://commerce.legistar.com/LegislationDetail.aspx?ID=13215&GUID=A3B10DF1-737D-40F4-83D3-8D048DF78B5E"
+    },
     {
      "title": null,
      "topics": [
@@ -9377,23 +9388,6 @@
    "first_seen": "2026-12-28T23:20:24+00:00"
   },
   {
-   "id": "lapuente-8466",
-   "body": "Planning Commission",
-   "start": "2027-01-05T19:00:00",
-   "location": "15900 E. Main Street, La Puente",
-   "online": null,
-   "url": "https://lapuenteca.portal.civicclerk.com/event/8466/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Puente",
-   "region": "San Gabriel Valley",
-   "subregion": "La Puente",
-   "topics": [],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
    "id": "nc-pw_cfacbpwbpw_cfac3530202166_01072027pdf",
    "agency": "City of Los Angeles",
    "body": "Board of Public Works Commissioners",
@@ -10115,6 +10109,40 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
+   "id": "lapuente-9481",
+   "body": "Planning Commission",
+   "start": "2027-02-02T19:00:00",
+   "location": "15900 E. Main Street, La Puente",
+   "online": null,
+   "url": "https://lapuenteca.portal.civicclerk.com/event/9481/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "La Puente",
+   "region": "San Gabriel Valley",
+   "subregion": "La Puente",
+   "topics": [],
+   "first_seen": "2026-12-29T20:45:14+00:00"
+  },
+  {
+   "id": "lapuente-9494",
+   "body": "Planning Commission",
+   "start": "2027-02-02T19:00:00",
+   "location": "15900 E. Main Street, La Puente",
+   "online": null,
+   "url": "https://lapuenteca.portal.civicclerk.com/event/9494/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "La Puente",
+   "region": "San Gabriel Valley",
+   "subregion": "La Puente",
+   "topics": [],
+   "first_seen": "2026-12-29T20:45:14+00:00"
+  },
+  {
    "id": "rollinghills-826",
    "body": "City Council Meeting",
    "start": "2027-02-08T19:00:00",
@@ -10336,6 +10364,23 @@
    "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
+   "id": "lapuente-9482",
+   "body": "Planning Commission",
+   "start": "2027-03-02T19:00:00",
+   "location": "15900 E. Main Street, La Puente",
+   "online": null,
+   "url": "https://lapuenteca.portal.civicclerk.com/event/9482/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "La Puente",
+   "region": "San Gabriel Valley",
+   "subregion": "La Puente",
+   "topics": [],
+   "first_seen": "2026-12-29T20:45:14+00:00"
+  },
+  {
    "id": "rollinghills-827",
    "body": "City Council Meeting",
    "start": "2027-03-08T19:00:00",
@@ -10504,40 +10549,6 @@
    "subregion": "Maywood",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "lapuente-6424",
-   "body": "Planning Commission",
-   "start": "2027-04-06T19:00:00",
-   "location": "15900 E. Main Street, La Puente",
-   "online": null,
-   "url": "https://lapuenteca.portal.civicclerk.com/event/6424/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Puente",
-   "region": "San Gabriel Valley",
-   "subregion": "La Puente",
-   "topics": [],
-   "first_seen": "2026-12-18T06:31:15+00:00"
-  },
-  {
-   "id": "lapuente-8469",
-   "body": "Planning Commission",
-   "start": "2027-04-06T19:00:00",
-   "location": "15900 E. Main Street, La Puente",
-   "online": null,
-   "url": "https://lapuenteca.portal.civicclerk.com/event/8469/files",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "La Puente",
-   "region": "San Gabriel Valley",
-   "subregion": "La Puente",
-   "topics": [],
-   "first_seen": "2026-12-20T06:14:06+00:00"
   },
   {
    "id": "duarte-669",
