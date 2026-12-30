@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:51:38+00:00",
+ "generated_at": "2026-12-30T20:12:53+00:00",
  "window": {
   "start": "2026-11-30",
   "end": "2027-04-29"
@@ -673,7 +673,7 @@
    "subregion": "Calabasas",
    "how": "website",
    "ok": true,
-   "checked": 17,
+   "checked": 19,
    "flagged": 2
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 81,
-   "flagged": 81
+   "checked": 82,
+   "flagged": 82
   },
   {
    "name": "West Hollywood",
@@ -8999,6 +8999,36 @@
     "parking"
    ],
    "first_seen": "2026-12-23T07:11:23+00:00"
+  },
+  {
+   "id": "nc-ensncsouthrobertson809202193_01042027pdf",
+   "agency": "South Robertson NC",
+   "body": "Public Safety Committee Meeting Agenda",
+   "region": "City of Los Angeles",
+   "subregion": "Westside (City of LA)",
+   "start": "2027-01-04T19:00:00",
+   "location": "8965 W. Pico Blvd. LA, CA 90035",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202193_01042027.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202193_01042027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "crosswalks",
+      "speed cameras"
+     ],
+     "snippet": "…uts in the intersection on most nights. LAPD is aware. Suggest they put decoy car there to discourage. f. Speed cameras activated. Update g. Discussion and possible action to address safety issues in the community, from stop signs to crosswalks and any other safety issues."
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-30T20:12:53+00:00"
   },
   {
    "id": "elsegundo-1289",

@@ -6531,6 +6531,25 @@
   "items": []
  },
  {
+  "id": "nc-nsncsouthcentralnc3370202191_01022027pdf",
+  "agency": "South Central NC",
+  "body": "Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2027-01-02T10:00:00",
+  "location": "822 E 20th St",
+  "online": {
+   "url": "https://us02web.zoom.us/j/88976615380",
+   "service": "Zoom",
+   "meeting_id": "889 7661 5380",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370202191_01022027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370202191_01022027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-cveniceensncvenice3141202175_01042027pdf",
   "agency": "Venice NC",
   "body": "AGENDA",
@@ -6541,6 +6560,26 @@
   "online": null,
   "url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202175_01042027.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/venice/ensncvenice3141202175_01042027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-tensnccongressswest784202194_01042027pdf",
+  "agency": "Emp. Congress Southwest Area NDC",
+  "body": "Tunisia Johnson Special Executive Committee Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2027-01-04T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us05web.zoom.us/j/89366972888?pwd=GQQ0wmadozBb9liInIlVRY9ewomMRa.1",
+   "service": "Zoom",
+   "meeting_id": "822 5271 3782",
+   "passcode": "WxY0Um",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784202194_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784202194_01042027.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -6600,6 +6639,32 @@
   "agenda_url": "http://ens.lacity.org/ensnc/olympicpark/ensncolympicpark1023202183_01042027.pdf",
   "has_agenda": true,
   "items": []
+ },
+ {
+  "id": "nc-ensncsouthrobertson809202193_01042027pdf",
+  "agency": "South Robertson NC",
+  "body": "Public Safety Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2027-01-04T19:00:00",
+  "location": "8965 W. Pico Blvd. LA, CA 90035",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202193_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202193_01042027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "crosswalks",
+     "speed cameras"
+    ],
+    "snippet": "\u2026uts in the intersection on most nights. LAPD is aware. Suggest they put decoy car there to discourage. f. Speed cameras activated. Update g. Discussion and possible action to address safety issues in the community, from stop signs to crosswalks and any other safety issues."
+   }
+  ]
  },
  {
   "id": "nc-httpslmslacitygovmeetings20270105council",
@@ -6698,6 +6763,20 @@
     "snippet": "6) Standing Business Items a) City of LA Bicycle related council files (discussion and possible motions)"
    }
   ]
+ },
+ {
+  "id": "nc-kncensnceaglerocknc789202192_01052027pdf",
+  "agency": "Eagle Rock NC",
+  "body": "Board Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2027-01-05T19:00:00",
+  "location": "200 N. Spring Street Robbin Choi David Escobar Eagle Rock Los Angeles, CA 90012",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/eaglerocknc/ensnceaglerocknc789202192_01052027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/eaglerocknc/ensnceaglerocknc789202192_01052027.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-httpslmslacitygovmeetings20270106council",

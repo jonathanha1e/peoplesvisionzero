@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ensncsouthrobertson809202174_12292026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261230T075722Z
+DTSTAMP:20261230T201703Z
 DTSTART;TZID=America/Los_Angeles:20261229T190000
 DTEND;TZID=America/Los_Angeles:20261229T210000
 SUMMARY:South Robertson NC: Transportation Committee Special Meeting
@@ -46,5 +46,23 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81561072782 · Call in
 LOCATION:https://us02web.zoom.us/j/81561072782
 URL:http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson80920217
  4_12292026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ensncsouthrobertson809202193_01042027pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261230T201703Z
+DTSTART;TZID=America/Los_Angeles:20270104T190000
+DTEND;TZID=America/Los_Angeles:20270104T210000
+SUMMARY:South Robertson NC: Public Safety Committee Meeting Agenda
+DESCRIPTION:Topics: Street safety & redesign\n\n• …uts in the intersec
+ tion on most nights. LAPD is aware. Suggest they put decoy car there to d
+ iscourage. f. Speed cameras activated. Update g. Discussion and possible 
+ action to address safety issues in the community\, from stop signs to cro
+ sswalks and any other safety issues.\n\nAgenda: http://ens.lacity.org/ens
+ nc/southrobertson/ensncsouthrobertson809202193_01042027.pdf\nMore: https:
+ //peoplesvisionzero.org/urbanist-watch
+LOCATION:8965 W. Pico Blvd. LA\, CA 90035
+URL:http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson80920219
+ 3_01042027.pdf
 END:VEVENT
 END:VCALENDAR
