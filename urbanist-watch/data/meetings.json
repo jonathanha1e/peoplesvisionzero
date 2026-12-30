@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T20:45:14+00:00",
+ "generated_at": "2026-12-30T07:51:38+00:00",
  "window": {
-  "start": "2026-11-29",
-  "end": "2027-04-28"
+  "start": "2026-11-30",
+  "end": "2027-04-29"
  },
  "regions": {
   "Countywide": [
@@ -178,7 +178,7 @@
    "subregion": "Culver City",
    "how": "website",
    "ok": true,
-   "checked": 10,
+   "checked": 11,
    "flagged": 2
   },
   {
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 29,
+   "checked": 30,
    "flagged": 1
   },
   {
@@ -367,8 +367,8 @@
    "subregion": "Lynwood",
    "how": "website",
    "ok": true,
-   "checked": 4,
-   "flagged": 2
+   "checked": 1,
+   "flagged": 0
   },
   {
    "name": "Maywood",
@@ -394,7 +394,7 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 29,
+   "checked": 30,
    "flagged": 3
   },
   {
@@ -439,7 +439,7 @@
    "subregion": "Alhambra",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 5,
    "flagged": 3
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 78,
-   "flagged": 78
+   "checked": 81,
+   "flagged": 81
   },
   {
    "name": "West Hollywood",
@@ -1093,53 +1093,6 @@
    "topics": [
     "parking",
     "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "lynwood-428",
-   "body": "City Council",
-   "start": "2026-12-01T18:00:00",
-   "location": "11330 Bullis Road, Lynwood, CA 90262",
-   "online": {
-    "url": "https://us06web.zoom.us/j/86454725492",
-    "service": "Zoom",
-    "meeting_id": "864 5472 5492",
-    "phone": "(669) 444-9171"
-   },
-   "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428",
-   "agenda_url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "transit center"
-     ],
-     "snippet": "…70.04 11.4. APPROVAL OF PLANS AND SPECIFICATIONS AND AUTHORIZATION TO ADVERTISE THE LYNWOOD COMMUNITY AND TRANSIT CENTER REMODELING PROJECT, FY 2026–27 (CIP PROJECT NO. 4011.68.012), FOR CONSTRUCTION BIDS MOTION: It was moved by Council Member Cuellar, seconded by Council Member Soto, to approve the item. Motion carrie…",
-     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428"
-    },
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "transit center"
-     ],
-     "snippet": "…0 ENTITLED: APPROVAL OF PLANS AND SPECIFICATIONS AND AUTHORIZATION TO ADVERTISE THE LYNWOOD COMMUNITY AND TRANSIT CENTER REMODELING PROJECT, FY 2026–27 (CIP PROJECT NO. 4011.68.012), FOR CONSTRUCTION BIDS ADJOURNMENT At 7:20 p.m., it was moved by Council Member Cuellar, seconded by Council Member Soto, to adjourn the S…",
-     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12012026-428"
-    }
-   ],
-   "pending": false,
-   "agency": "Lynwood",
-   "region": "Gateway Cities",
-   "subregion": "Lynwood",
-   "topics": [
-    "transit"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -6307,7 +6260,7 @@
   {
    "id": "cerritos-clip_id6044",
    "body": "City Council Meeting",
-   "start": "2026-12-14T19:00:00",
+   "start": "2026-12-14T19:15:00",
    "location": "18125 Bloomfield Avenue",
    "online": {
     "url": "https://us02web.zoom.us/j/89786911692",
@@ -6719,110 +6672,6 @@
    "subregion": "Inglewood",
    "topics": [
     "parking"
-   ],
-   "first_seen": "2026-12-13T05:12:06+00:00"
-  },
-  {
-   "id": "lynwood-432",
-   "body": "City Council",
-   "start": "2026-12-15T17:00:00",
-   "location": "11330 Bullis Road, Lynwood, CA 90262",
-   "online": {
-    "url": "https://us06web.zoom.us/j/86454725492",
-    "service": "Zoom",
-    "meeting_id": "864 5472 5492",
-    "phone": "(669) 444-9171"
-   },
-   "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432",
-   "agenda_url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "urban forest"
-     ],
-     "snippet": "…of the demands. 13.2 AWARD OF A PROFESSIONAL SERVICES AGREEMENT TO LOS ANGELES CONSERVATION CORPS FOR THE URBAN FOREST MANAGEMENT PLAN AND COMMUNITY TREE PLANTING PROJECT IN AN AMOUNT NOT TO EXCEED $832,212.50 Executive Summary: Staff recommends awarding the agreement to Los Angeles Conservation Corps (LACC), the highe…",
-     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
-    },
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "urban forest"
-     ],
-     "snippet": "1. Adopt a resolution (Attachment 1) awarding a professional services agreement to Los Angeles Conservation Corps for the Urban Forest Management Plan and Community Tree Planting Project (Project No. 3561.68.197) in an amount not to exceed $832,212.50.",
-     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "affordable housing"
-     ],
-     "snippet": "…to address environmental contamination at the Alameda Triangle site to prepare the properties for future affordable housing and commercial development. The California Department of Toxic Substances Control (DTSC) awarded the City $6,252,725 through Round 2 of the Equitable Community Revitalization Grant (ECRG) program…",
-     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…or would provide a predictable cleanup and weed-abatement cycle while allowing City crews to address more sidewalk and street repairs, signs and pavement markings, graffiti, and urgent field work. Staff would review service performance after the first 90 days. Initial two-year compensation would not exceed $2,000,000,…",
-     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalk"
-     ],
-     "snippet": "…e PO # Description/Account Amount 305298 11/19/2026 000475 NATIONWIDE ENVIRONMENTAL SVCS. 40027 06-010644 SIDEWALK CLEANING SERVICES 3,341.41 40279 06-010713 GRAFFITI REMOVAL SERVICES 56,502.52 40279-1 11-002628 SUPPLEMENTAL MAINTENANCE 6,278.06 40341 06-010712 STREET SWE EPIN G SERVICES 57,790.05 40341-1 11-002628 SUP…",
-     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
-    },
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "urban forest"
-     ],
-     "snippet": "…Lynwood City Council AWARD OF A PROFESSIONAL SERVICES AGREEMENT TO LOS ANGELES CONSERVATION CORPS FOR THE URBAN FOREST MANAGEMENT PLAN AND COMMUNITY TREE PLANTING PROJECT IN AN AMOUNT NOT TO EXCEED $832,212.50 Andrew Maximous, Director of Public Works Recommended Action: Staff recommends City Council:",
-     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
-    },
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "urban forest"
-     ],
-     "snippet": "…rps (LACC), the highest-ranked proposer and the firm that submitted the lowest fee. LACC will prepare the Urban Forest Management Plan (UFMP), complete a citywide inventory of public trees and a canopy assessment, and lead community outreach, tree planting and tree distribution. Background: As part of the City’s effort…",
-     "url": "https://lynwoodca.gov/AgendaCenter/ViewFile/Agenda/_12152026-432"
-    }
-   ],
-   "pending": false,
-   "agency": "Lynwood",
-   "region": "Gateway Cities",
-   "subregion": "Lynwood",
-   "topics": [
-    "housing",
-    "publicspace",
-    "safety"
    ],
    "first_seen": "2026-12-13T05:12:06+00:00"
   },
@@ -8788,99 +8637,6 @@
    "first_seen": "2026-12-17T18:23:14+00:00"
   },
   {
-   "id": "alhambra-1673",
-   "body": "Planning Commission",
-   "start": "2026-12-21",
-   "location": "",
-   "online": {
-    "url": "https://us02web.zoom.us/j/82735405361",
-    "service": "Zoom",
-    "meeting_id": "827 3540 5361",
-    "phone": "(877) 853-5257"
-   },
-   "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12212026-1673",
-   "agenda_url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12212026-1673",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing",
-      "parking"
-     ],
-     "terms": [
-      "parking reduction",
-      "parking spaces",
-      "residential dwelling units"
-     ],
-     "snippet": "…king areas, warehouse/storage/maintenance buildings, and a vacant office building with 516 new, for-sale, residential dwelling units in five- story stacked flat and townhome configurations; 545 new rental apartments in five-story stacked flat configurations; and 4,347 total parking spaces to accommodate all new uses. I…",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12212026-1673"
-    },
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "outdoor dining"
-     ],
-     "snippet": "…original project approval, CSC converted the area into a café space with an approximately 621-square-foot outdoor dining area. The café was intended to provide food and beverage services to patients, visitors, and employees of the health center, as well as members of the general public. CSC, which is a non-profit organ…",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12212026-1673"
-    },
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "outdoor dining"
-     ],
-     "snippet": "…e Zoning Code in effect at that time required a Conditional Use Permit for the daycare use and the café’s outdoor dining area, and required a Planned Development Permit for the use of land, buildings, and structures on any property within the EMC zone. The proposed revision would maintain the existing daycare use and t…",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12212026-1673"
-    },
-    {
-     "title": null,
-     "topics": [
-      "parking",
-      "transit"
-     ],
-     "terms": [
-      "ab 2097",
-      "bus rapid transit",
-      "parking minimums",
-      "parking requirements",
-      "parking spaces",
-      "parking stalls",
-      "transit priority"
-     ],
-     "snippet": "…s modification on November 10, 2026 and approved the minor design changes with no conditions. Parking The parking requirements outlined in AMC Section 23.20.040 [Required Parking Spaces] are based on uses and floor area. Pursuant to this section, a total of 168 spaces are required for the existing and proposed uses (1…",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12212026-1673"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "mixed-use"
-     ],
-     "snippet": "…P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT Drawing Scale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUILDING \"A\" - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY/ PATIOS F.H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING \"B\" - CSC PACE ADULT DAYCARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…",
-     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12212026-1673"
-    }
-   ],
-   "pending": false,
-   "agency": "Alhambra",
-   "region": "San Gabriel Valley",
-   "subregion": "Alhambra",
-   "topics": [
-    "housing",
-    "parking",
-    "publicspace",
-    "transit"
-   ],
-   "first_seen": "2026-12-18T06:31:15+00:00"
-  },
-  {
    "id": "nc-sncensncwesthillsnc770202076_12212026pdf",
    "agency": "West Hills Neighborhood Councils",
    "body": "COMMITTEE MEETING AGENDA",
@@ -9039,23 +8795,6 @@
    "first_seen": "2026-12-22T19:54:00+00:00"
   },
   {
-   "id": "glendale-11170",
-   "body": "City Council",
-   "start": "2026-12-29T18:00:00",
-   "location": "",
-   "online": null,
-   "url": "https://glendaleca.primegov.com/public/portal",
-   "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
-   "agency": "Glendale",
-   "region": "Burbank, Glendale & San Fernando",
-   "subregion": "Glendale",
-   "topics": [],
-   "first_seen": "2026-12-16T21:41:17+00:00"
-  },
-  {
    "id": "nc-ensncsouthrobertson809202174_12292026pdf",
    "agency": "South Robertson NC",
    "body": "Transportation Committee Special Meeting",
@@ -9099,6 +8838,99 @@
     "safety"
    ],
    "first_seen": "2026-12-27T07:06:58+00:00"
+  },
+  {
+   "id": "alhambra-1679",
+   "body": "Planning Commission",
+   "start": "2027-01-04",
+   "location": "",
+   "online": {
+    "url": "https://us02web.zoom.us/j/82735405361",
+    "service": "Zoom",
+    "meeting_id": "827 3540 5361",
+    "phone": "(877) 853-5257"
+   },
+   "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679",
+   "agenda_url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing",
+      "parking"
+     ],
+     "terms": [
+      "parking reduction",
+      "parking spaces",
+      "residential dwelling units"
+     ],
+     "snippet": "…king areas, warehouse/storage/maintenance buildings, and a vacant office building with 516 new, for-sale, residential dwelling units in five- story stacked flat and townhome configurations; 545 new rental apartments in five-story stacked flat configurations; and 4,347 total parking spaces to accommodate all new uses. I…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "outdoor dining"
+     ],
+     "snippet": "…original project approval, CSC converted the area into a café space with an approximately 621-square-foot outdoor dining area. The café was intended to provide food and beverage services to patients, visitors, and employees of the health center, as well as members of the general public. CUP-26-08 Page 2 of 106",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679"
+    },
+    {
+     "title": null,
+     "topics": [
+      "publicspace"
+     ],
+     "terms": [
+      "outdoor dining"
+     ],
+     "snippet": "…e Zoning Code in effect at that time required a Conditional Use Permit for the daycare use and the café’s outdoor dining area, and required a Planned Development Permit for the use of land, buildings, and structures on any property within the EMC zone. The proposed revision would maintain the existing daycare use and t…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking",
+      "transit"
+     ],
+     "terms": [
+      "ab 2097",
+      "bus rapid transit",
+      "parking minimums",
+      "parking requirements",
+      "parking spaces",
+      "parking stalls",
+      "transit priority"
+     ],
+     "snippet": "…s modification on November 10, 2026 and approved the minor design changes with no conditions. Parking The parking requirements outlined in AMC Section 23.20.040 [Required Parking Spaces] are based on uses and floor area. Pursuant to this section, a total of 168 spaces are required for the existing and proposed uses (1…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "mixed-use"
+     ],
+     "snippet": "…P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT Drawing Scale: F.H. PT. F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUILDING \"A\" - CSC HEALTH CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY/ PATIOS F.H.W.S. P.T.D./R. GROUP U: STORAGE FIN. BUILDING \"B\" - CSC PACE ADULT DAYCARE FIX. PTN. GROUP I-4: ADULT DAY HEALTH…",
+     "url": "https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679"
+    }
+   ],
+   "pending": false,
+   "agency": "Alhambra",
+   "region": "San Gabriel Valley",
+   "subregion": "Alhambra",
+   "topics": [
+    "housing",
+    "parking",
+    "publicspace",
+    "transit"
+   ],
+   "first_seen": "2026-12-30T07:51:38+00:00"
   },
   {
    "id": "laverne-855",
@@ -9386,6 +9218,202 @@
     "safety"
    ],
    "first_seen": "2026-12-28T23:20:24+00:00"
+  },
+  {
+   "id": "nc-3442113",
+   "agency": "City of Los Angeles",
+   "body": "Bicycle Advisory Comm",
+   "region": "City of Los Angeles",
+   "subregion": "Citywide",
+   "start": "2027-01-05T19:00:00",
+   "location": "1466 S Westgate Ave, Los Angeles, CA 90025",
+   "online": {
+    "url": "https://us02web.zoom.us/j/88469146627",
+    "service": "Zoom",
+    "meeting_id": "884 6914 6627",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://lacity.gov/government/subscribe-agendas",
+   "agenda_url": null,
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bicyclists"
+     ],
+     "snippet": "4) Updates from LADOT/METRO/CalTrans/CalBike and League of American Bicyclists"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike"
+     ],
+     "terms": [
+      "bicycle"
+     ],
+     "snippet": "6) Standing Business Items a) City of LA Bicycle related council files (discussion and possible motions)"
+    }
+   ],
+   "topics": [
+    "bike"
+   ],
+   "first_seen": "2026-12-30T07:51:38+00:00"
+  },
+  {
+   "id": "nc-ncensncstudiocitync824202187_01062027pdf",
+   "agency": "Studio City NC",
+   "body": "COMMITTEE MEETING AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2027-01-06T18:00:00",
+   "location": "4024 Radford Avenue",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202187_01062027.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202187_01062027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "…2, Room 6 Studio City, CA 91604 (818) 655-5400 Enter through the 4024 Radford Gate using the drive-on or pedestrian access and follow instructions from Radford Studio Center Security. Stakeholders with disabilities who have a valid DMV placard, use a wheelchair, walker or cane, and/or those who have difficulties walki…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "c line",
+      "k line"
+     ],
+     "snippet": "…idents and travelers because the People Mover is the key link connecting LAX terminals with the new Metro K Line, Metro C Line, parking facilities, and the Consolidated Rent-A-Car Center. The repeated delays have raised concerns about whether the project can finally meet its latest timetable – Barry Johnson (10 min). L…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking",
+      "safety"
+     ],
+     "terms": [
+      "parking spaces",
+      "parking structure",
+      "sidewalk"
+     ],
+     "snippet": "…curity Office at 818-655-5085. All Stakeholders are required to park in (or walk into) the studios' Sater parking structure at 4200 Radford Avenue. There are a limited number of accessible parking spaces in front of the meeting room and while there is no direct path of travel to the meeting room via a sidewalk, the stu…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking structure"
+     ],
+     "snippet": "…ience members will be instructed to pick up their confiscated items at the first (1st) level of the Sater parking structure near the elevators at the completion of the event. No personal pets are allowed at any time on the Studio lot. If, at any time, an audience member or guest, wanders away from their event or meetin…"
+    }
+   ],
+   "topics": [
+    "parking",
+    "safety",
+    "transit"
+   ],
+   "first_seen": "2026-12-30T07:51:38+00:00"
+  },
+  {
+   "id": "nc-ncensncstudiocitync824202188_01062027pdf",
+   "agency": "Studio City NC",
+   "body": "COMMITTEE MEETING AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2027-01-06T19:30:00",
+   "location": "4024 Radford Avenue",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202188_01062027.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202188_01062027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "pedestrian"
+     ],
+     "snippet": "…2, Room 6 Studio City, CA 91604 (818) 655-5400 Enter through the 4024 Radford Gate using the drive-on or pedestrian access and follow instructions from Radford Studio Center Security. Stakeholders with disabilities who have a valid DMV placard, use a wheelchair, walker or cane, and/or those who have difficulties walki…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety",
+      "transit"
+     ],
+     "terms": [
+      "g line",
+      "pedestrian",
+      "sidewalks"
+     ],
+     "snippet": "…nduct an expedited assessment of the Universal City/Studio City Metro Station and the North Hollywood B & G line station, and their surrounding sidewalks, streets, and pedestrian gathering areas to identify locations vulnerable to vehicle intrusion and opportunities for enhanced physical protection, as well as, a plan…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic safety"
+     ],
+     "snippet": "…tors with cost recovery revenues dedicated to street maintenance and repair, public transit improvements, traffic safety, and the management and maintenance of the public right-of-way;"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "traffic safety"
+     ],
+     "snippet": "4. Operational restrictions: Allowing the City and local jurisdictions to establish geographic, time-of-day restrictions, and fleet-size limitations based on documented traffic safety, congestion, construction activity, and other local traffic and public safety conditions;"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking",
+      "safety"
+     ],
+     "terms": [
+      "parking spaces",
+      "parking structure",
+      "sidewalk"
+     ],
+     "snippet": "…curity Office at 818-655-5085. All Stakeholders are required to park in (or walk into) the studios' Sater parking structure at 4200 Radford Avenue. There are a limited number of accessible parking spaces in front of the meeting room and while there is no direct path of travel to the meeting room via a sidewalk, the stu…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "parking"
+     ],
+     "terms": [
+      "parking structure"
+     ],
+     "snippet": "…ience members will be instructed to pick up their confiscated items at the first (1st) level of the Sater parking structure near the elevators at the completion of the event. No personal pets are allowed at any time on the Studio lot. If, at any time, an audience member or guest, wanders away from their event or meetin…"
+    }
+   ],
+   "topics": [
+    "parking",
+    "safety",
+    "transit"
+   ],
+   "first_seen": "2026-12-30T07:51:38+00:00"
   },
   {
    "id": "nc-pw_cfacbpwbpw_cfac3530202166_01072027pdf",

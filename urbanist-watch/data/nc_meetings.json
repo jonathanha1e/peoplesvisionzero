@@ -6493,6 +6493,25 @@
   "items": []
  },
  {
+  "id": "nc-rkensnchighlandpark801202185_12302026pdf",
+  "agency": "Historic Highland Park NC",
+  "body": "Special Executive Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2026-12-30T17:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/89776670460",
+   "service": "Zoom",
+   "meeting_id": "897 7667 0460",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202185_12302026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/highlandpark/ensnchighlandpark801202185_12302026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-ingensnczapataking3371202181_12302026pdf",
   "agency": "Zapata King NC",
   "body": "Special General Board Meeting",
@@ -6623,6 +6642,64 @@
   ]
  },
  {
+  "id": "nc-sncensncwesthillsnc770202189_01052027pdf",
+  "agency": "West Hills Neighborhood Councils",
+  "body": "COMMITTEE MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-05T18:30:00",
+  "location": "23241 W. Cohasset Street, West Hills, CA 91304",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84321090352",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202189_01052027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202189_01052027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-3442113",
+  "agency": "City of Los Angeles",
+  "body": "Bicycle Advisory Comm",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2027-01-05T19:00:00",
+  "location": "1466 S Westgate Ave, Los Angeles, CA 90025",
+  "online": {
+   "url": "https://us02web.zoom.us/j/88469146627",
+   "service": "Zoom",
+   "meeting_id": "884 6914 6627",
+   "phone": "(669) 900-6833"
+  },
+  "url": "https://lacity.gov/government/subscribe-agendas",
+  "agenda_url": null,
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "bike"
+    ],
+    "terms": [
+     "bicyclists"
+    ],
+    "snippet": "4) Updates from LADOT/METRO/CalTrans/CalBike and League of American Bicyclists"
+   },
+   {
+    "title": null,
+    "topics": [
+     "bike"
+    ],
+    "terms": [
+     "bicycle"
+    ],
+    "snippet": "6) Standing Business Items a) City of LA Bicycle related council files (discussion and possible motions)"
+   }
+  ]
+ },
+ {
   "id": "nc-httpslmslacitygovmeetings20270106council",
   "agency": "City of Los Angeles",
   "body": "City Council",
@@ -6635,6 +6712,146 @@
   "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2027/2027-01-06-council-v1.pdf",
   "has_agenda": true,
   "items": []
+ },
+ {
+  "id": "nc-ncensncstudiocitync824202187_01062027pdf",
+  "agency": "Studio City NC",
+  "body": "COMMITTEE MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-06T18:00:00",
+  "location": "4024 Radford Avenue",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202187_01062027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202187_01062027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "pedestrian"
+    ],
+    "snippet": "\u20262, Room 6 Studio City, CA 91604 (818) 655-5400 Enter through the 4024 Radford Gate using the drive-on or pedestrian access and follow instructions from Radford Studio Center Security. Stakeholders with disabilities who have a valid DMV placard, use a wheelchair, walker or cane, and/or those who have difficulties walki\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "c line",
+     "k line"
+    ],
+    "snippet": "\u2026idents and travelers because the People Mover is the key link connecting LAX terminals with the new Metro K Line, Metro C Line, parking facilities, and the Consolidated Rent-A-Car Center. The repeated delays have raised concerns about whether the project can finally meet its latest timetable \u2013 Barry Johnson (10 min). L\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking",
+     "safety"
+    ],
+    "terms": [
+     "parking spaces",
+     "parking structure",
+     "sidewalk"
+    ],
+    "snippet": "\u2026curity Office at 818-655-5085. All Stakeholders are required to park in (or walk into) the studios' Sater parking structure at 4200 Radford Avenue. There are a limited number of accessible parking spaces in front of the meeting room and while there is no direct path of travel to the meeting room via a sidewalk, the stu\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "parking structure"
+    ],
+    "snippet": "\u2026ience members will be instructed to pick up their confiscated items at the first (1st) level of the Sater parking structure near the elevators at the completion of the event. No personal pets are allowed at any time on the Studio lot. If, at any time, an audience member or guest, wanders away from their event or meetin\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-ncensncstudiocitync824202188_01062027pdf",
+  "agency": "Studio City NC",
+  "body": "COMMITTEE MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-06T19:30:00",
+  "location": "4024 Radford Avenue",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202188_01062027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202188_01062027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "pedestrian"
+    ],
+    "snippet": "\u20262, Room 6 Studio City, CA 91604 (818) 655-5400 Enter through the 4024 Radford Gate using the drive-on or pedestrian access and follow instructions from Radford Studio Center Security. Stakeholders with disabilities who have a valid DMV placard, use a wheelchair, walker or cane, and/or those who have difficulties walki\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety",
+     "transit"
+    ],
+    "terms": [
+     "g line",
+     "pedestrian",
+     "sidewalks"
+    ],
+    "snippet": "\u2026nduct an expedited assessment of the Universal City/Studio City Metro Station and the North Hollywood B & G line station, and their surrounding sidewalks, streets, and pedestrian gathering areas to identify locations vulnerable to vehicle intrusion and opportunities for enhanced physical protection, as well as, a plan\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "traffic safety"
+    ],
+    "snippet": "\u2026tors with cost recovery revenues dedicated to street maintenance and repair, public transit improvements, traffic safety, and the management and maintenance of the public right-of-way;"
+   },
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "traffic safety"
+    ],
+    "snippet": "4. Operational restrictions: Allowing the City and local jurisdictions to establish geographic, time-of-day restrictions, and fleet-size limitations based on documented traffic safety, congestion, construction activity, and other local traffic and public safety conditions;"
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking",
+     "safety"
+    ],
+    "terms": [
+     "parking spaces",
+     "parking structure",
+     "sidewalk"
+    ],
+    "snippet": "\u2026curity Office at 818-655-5085. All Stakeholders are required to park in (or walk into) the studios' Sater parking structure at 4200 Radford Avenue. There are a limited number of accessible parking spaces in front of the meeting room and while there is no direct path of travel to the meeting room via a sidewalk, the stu\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "parking"
+    ],
+    "terms": [
+     "parking structure"
+    ],
+    "snippet": "\u2026ience members will be instructed to pick up their confiscated items at the first (1st) level of the Sater parking structure near the elevators at the completion of the event. No personal pets are allowed at any time on the Studio lot. If, at any time, an audience member or guest, wanders away from their event or meetin\u2026"
+   }
+  ]
  },
  {
   "id": "nc-pw_cfacbpwbpw_cfac3530202166_01072027pdf",

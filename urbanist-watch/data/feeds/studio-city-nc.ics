@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ncensncstudiocitync824201878_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261229T204924Z
+DTSTAMP:20261230T075722Z
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T213000
 SUMMARY:Studio City NC: Virtual Meeting
@@ -51,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncstudiocitync824201907_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261229T204924Z
+DTSTAMP:20261230T075722Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Studio City NC: CULTURAL AFFAIRS COMMITTEE MEETING
@@ -75,5 +75,78 @@ DESCRIPTION:Topics: Parking\, Street safety & redesign\n\n• …04 (818)
 LOCATION:4024 Radford Avenue
 URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824201907_12
  102026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ncensncstudiocitync824202187_01062027pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261230T075722Z
+DTSTART;TZID=America/Los_Angeles:20270106T180000
+DTEND;TZID=America/Los_Angeles:20270106T200000
+SUMMARY:Studio City NC: COMMITTEE MEETING AGENDA
+DESCRIPTION:Topics: Parking\, Street safety & redesign\, Transit & bus lan
+ es\n\n• …2\, Room 6 Studio City\, CA 91604 (818) 655-5400 Enter throu
+ gh the 4024 Radford Gate using the drive-on or pedestrian access and foll
+ ow instructions from Radford Studio Center Security. Stakeholders with di
+ sabilities who have a valid DMV placard\, use a wheelchair\, walker or ca
+ ne\, and/or those who have difficulties walki…\n\n• …idents and tra
+ velers because the People Mover is the key link connecting LAX terminals 
+ with the new Metro K Line\, Metro C Line\, parking facilities\, and the C
+ onsolidated Rent-A-Car Center. The repeated delays have raised concerns a
+ bout whether the project can finally meet its latest timetable – Barry 
+ Johnson (10 min). L…\n\n• …curity Office at 818-655-5085. All Stake
+ holders are required to park in (or walk into) the studios' Sater parking
+  structure at 4200 Radford Avenue. There are a limited number of accessib
+ le parking spaces in front of the meeting room and while there is no dire
+ ct path of travel to the meeting room via a sidewalk\, the stu…\n\n• 
+ …ience members will be instructed to pick up their confiscated items at
+  the first (1st) level of the Sater parking structure near the elevators 
+ at the completion of the event. No personal pets are allowed at any time 
+ on the Studio lot. If\, at any time\, an audience member or guest\, wande
+ rs away from their event or meetin…\n\nAgenda: http://ens.lacity.org/en
+ snc/studiocitync/ensncstudiocitync824202187_01062027.pdf\nMore: https://p
+ eoplesvisionzero.org/urbanist-watch
+LOCATION:4024 Radford Avenue
+URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202187_01
+ 062027.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ncensncstudiocitync824202188_01062027pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261230T075722Z
+DTSTART;TZID=America/Los_Angeles:20270106T193000
+DTEND;TZID=America/Los_Angeles:20270106T213000
+SUMMARY:Studio City NC: COMMITTEE MEETING AGENDA
+DESCRIPTION:Topics: Parking\, Street safety & redesign\, Transit & bus lan
+ es\n\n• …2\, Room 6 Studio City\, CA 91604 (818) 655-5400 Enter throu
+ gh the 4024 Radford Gate using the drive-on or pedestrian access and foll
+ ow instructions from Radford Studio Center Security. Stakeholders with di
+ sabilities who have a valid DMV placard\, use a wheelchair\, walker or ca
+ ne\, and/or those who have difficulties walki…\n\n• …nduct an exped
+ ited assessment of the Universal City/Studio City Metro Station and the N
+ orth Hollywood B & G line station\, and their surrounding sidewalks\, str
+ eets\, and pedestrian gathering areas to identify locations vulnerable to
+  vehicle intrusion and opportunities for enhanced physical protection\, a
+ s well as\, a plan…\n\n• …tors with cost recovery revenues dedicate
+ d to street maintenance and repair\, public transit improvements\, traffi
+ c safety\, and the management and maintenance of the public right-of-way\
+ ;\n\n• 4. Operational restrictions: Allowing the City and local jurisdi
+ ctions to establish geographic\, time-of-day restrictions\, and fleet-siz
+ e limitations based on documented traffic safety\, congestion\, construct
+ ion activity\, and other local traffic and public safety conditions\;\n\n
+ • …curity Office at 818-655-5085. All Stakeholders are required to pa
+ rk in (or walk into) the studios' Sater parking structure at 4200 Radford
+  Avenue. There are a limited number of accessible parking spaces in front
+  of the meeting room and while there is no direct path of travel to the m
+ eeting room via a sidewalk\, the stu…\n\n• …ience members will be i
+ nstructed to pick up their confiscated items at the first (1st) level of 
+ the Sater parking structure near the elevators at the completion of the e
+ vent. No personal pets are allowed at any time on the Studio lot. If\, at
+  any time\, an audience member or guest\, wanders away from their event o
+ r meetin…\n\nAgenda: http://ens.lacity.org/ensnc/studiocitync/ensncstud
+ iocitync824202188_01062027.pdf\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:4024 Radford Avenue
+URL:http://ens.lacity.org/ensnc/studiocitync/ensncstudiocitync824202188_01
+ 062027.pdf
 END:VEVENT
 END:VCALENDAR

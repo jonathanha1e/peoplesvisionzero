@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:alhambra-1667@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261229T204925Z
+DTSTAMP:20261230T075722Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Alhambra: Design Review Board
@@ -56,7 +56,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12082026-1667
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261229T204925Z
+DTSTAMP:20261230T075722Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Alhambra: City Council Adjourned
@@ -99,10 +99,10 @@ LOCATION:111 South First Street / https://cityofalhambra-org.zoom.us/j/897
 URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671
 END:VEVENT
 BEGIN:VEVENT
-UID:alhambra-1673@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261229T204925Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+UID:alhambra-1679@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261230T075722Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:Alhambra: Planning Commission
 DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82735405361 · Meeting
   ID 827 3540 5361 · Call in (877) 853-5257\n\nTopics: Housing & transit-
@@ -116,24 +116,24 @@ DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82735405361 · Meeting
  space with an approximately 621-square-foot outdoor dining area. The caf
  é was intended to provide food and beverage services to patients\, visit
  ors\, and employees of the health center\, as well as members of the gene
- ral public. CSC\, which is a non-profit organ…\n\n• …e Zoning Code 
- in effect at that time required a Conditional Use Permit for the daycare 
- use and the café’s outdoor dining area\, and required a Planned Develo
- pment Permit for the use of land\, buildings\, and structures on any prop
- erty within the EMC zone. The proposed revision would maintain the existi
- ng daycare use and t…\n\n• …s modification on November 10\, 2026 an
- d approved the minor design changes with no conditions. Parking The parki
- ng requirements outlined in AMC Section 23.20.040 [Required Parking Space
- s] are based on uses and floor area. Pursuant to this section\, a total o
- f 168 spaces are required for the existing and proposed uses (1…\n\n•
-  …P.S.I. F.F. FIRE SPRINKLER: NFPA-13 THROUGHOUT Drawing Scale: F.H. PT
- . F.H.C. P.T.D. AS NOTED OCCUPANCY (MIXED-USE): BUILDING "A" - CSC HEALTH
-  CENTER F.H.M.S. GROUP B: MEDICAL OFFICE / PHARMACY/ PATIOS F.H.W.S. P.T.
- D./R. GROUP U: STORAGE FIN. BUILDING "B" - CSC PACE ADULT DAYCARE FIX. PT
- N. GROUP I-4: ADULT DAY HEALTH…\n\nAgenda: https://cityofalhambra.org/A
- gendaCenter/ViewFile/Agenda/_12212026-1673\nMore: https://peoplesvisionze
- ro.org/urbanist-watch
+ ral public. CUP-26-08 Page 2 of 106\n\n• …e Zoning Code in effect at 
+ that time required a Conditional Use Permit for the daycare use and the c
+ afé’s outdoor dining area\, and required a Planned Development Permit 
+ for the use of land\, buildings\, and structures on any property within t
+ he EMC zone. The proposed revision would maintain the existing daycare us
+ e and t…\n\n• …s modification on November 10\, 2026 and approved th
+ e minor design changes with no conditions. Parking The parking requiremen
+ ts outlined in AMC Section 23.20.040 [Required Parking Spaces] are based 
+ on uses and floor area. Pursuant to this section\, a total of 168 spaces 
+ are required for the existing and proposed uses (1…\n\n• …P.S.I. F.
+ F. FIRE SPRINKLER: NFPA-13 THROUGHOUT Drawing Scale: F.H. PT. F.H.C. P.T.
+ D. AS NOTED OCCUPANCY (MIXED-USE): BUILDING "A" - CSC HEALTH CENTER F.H.M
+ .S. GROUP B: MEDICAL OFFICE / PHARMACY/ PATIOS F.H.W.S. P.T.D./R. GROUP U
+ : STORAGE FIN. BUILDING "B" - CSC PACE ADULT DAYCARE FIX. PTN. GROUP I-4:
+  ADULT DAY HEALTH…\n\nAgenda: https://cityofalhambra.org/AgendaCenter/V
+ iewFile/Agenda/_01042027-1679\nMore: https://peoplesvisionzero.org/urbani
+ st-watch
 LOCATION:https://us02web.zoom.us/j/82735405361
-URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12212026-1673
+URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679
 END:VEVENT
 END:VCALENDAR
