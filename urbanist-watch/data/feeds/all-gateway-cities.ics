@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:longbeach-7040@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -44,7 +44,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -63,7 +63,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
 END:VEVENT
 BEGIN:VEVENT
 UID:montebello-2029@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261202T180000
 DTEND;TZID=America/Los_Angeles:20261202T200000
 SUMMARY:Montebello: City Council - Special
@@ -82,7 +82,7 @@ URL:https://montebelloca.portal.civicclerk.com/event/2029/files
 END:VEVENT
 BEGIN:VEVENT
 UID:commerce-4663@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
 SUMMARY:Commerce: City Council
@@ -109,7 +109,7 @@ URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4663&GID=213&G=
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -133,7 +133,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
 END:VEVENT
 BEGIN:VEVENT
 UID:avalon-197@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261209T170000
 DTEND;TZID=America/Los_Angeles:20261209T190000
 SUMMARY:Avalon: Planning Commission December 9\, 2026
@@ -177,7 +177,7 @@ URL:https://cityofavalon.com/AgendaCenter/ViewFile/Agenda/_12092026-197
 END:VEVENT
 BEGIN:VEVENT
 UID:hawaiiangardens-1013@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Hawaiian Gardens: City Council Meeting
@@ -198,7 +198,7 @@ URL:https://hgcity.primegov.com/Portal/Meeting?meetingTemplateId=4776
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1329@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Norwalk: Special Planning Commission Meeting
@@ -228,7 +228,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7901
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7055@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261210T160000
 DTEND;TZID=America/Los_Angeles:20261210T180000
 SUMMARY:City of Long Beach: Climate Resilient and Sustainable City Commiss
@@ -245,7 +245,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37835
 END:VEVENT
 BEGIN:VEVENT
 UID:cerritos-clip_id6044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261214T191500
 DTEND;TZID=America/Los_Angeles:20261214T211500
 SUMMARY:Cerritos: City Council Meeting
@@ -266,7 +266,7 @@ URL:https://cerritos.granicus.com/AgendaViewer.php?view_id=8&clip_id=6044
 END:VEVENT
 BEGIN:VEVENT
 UID:vernon-543@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261215T090000
 DTEND;TZID=America/Los_Angeles:20261215T110000
 SUMMARY:Vernon: Regular City Council Meeting
@@ -290,7 +290,7 @@ URL:https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=297
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1337@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261215T170000
 DTEND;TZID=America/Los_Angeles:20261215T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -316,7 +316,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7960
 END:VEVENT
 BEGIN:VEVENT
 UID:paramount-202@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261215T180000
 DTEND;TZID=America/Los_Angeles:20261215T200000
 SUMMARY:Paramount: City Council Meeting
@@ -348,7 +348,7 @@ URL:https://paramountcity.primegov.com/Portal/Meeting?meetingTemplateId=97
 END:VEVENT
 BEGIN:VEVENT
 UID:southgate-d09f1879-066@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261216T103000
 DTEND;TZID=America/Los_Angeles:20261216T123000
 SUMMARY:South Gate: Public Planning
@@ -375,7 +375,7 @@ URL:https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Me
 END:VEVENT
 BEGIN:VEVENT
 UID:southgate-44c3920c-46c@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261216T120000
 DTEND;TZID=America/Los_Angeles:20261216T140000
 SUMMARY:South Gate: Council Meeting
@@ -392,7 +392,7 @@ URL:https://pub-southgate.escribemeetings.com/MeetingsCalendarView.aspx/Me
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261217T090000
 DTEND;TZID=America/Los_Angeles:20261217T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -406,8 +406,31 @@ LOCATION:5365 2ND STREET
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37920
 END:VEVENT
 BEGIN:VEVENT
+UID:commerce-5119@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261231T075811Z
+DTSTART;TZID=America/Los_Angeles:20270104T180000
+DTEND;TZID=America/Los_Angeles:20270104T200000
+SUMMARY:Commerce: City Council
+DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_3adeQW
+ IoR2CryVicNItehg\n\nTopics: Housing & transit-oriented development\n\n•
+  AN ORDINANCE AMENDING THE ZONING ORDINANCE AND ZONING MAP OF THE CITY OF
+  COMMERCE CITY\, COLORADO BY ZONING THE PROPERTY LOCATED AT 7110 COLORADO
+  BLVD ANNEXATION FROM ADAMS COUNTY LOW DENSITY RESIDENTIAL (R-1-C) TO MED
+ IUM DENSITY RESIDENTIAL (R-3)\n\n• AN ORDINANCE REPEALING AND REENACTIN
+ G THE CITY OF COMMERCE CITY OFFICIAL ZONING MAP AND REZONING PROPERTIES T
+ HEREBY\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?LEGID=
+ 5119&GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://people
+ svisionzero.org/urbanist-watch
+LOCATION:Council Chambers\, 7887 E 60th Ave\, Commerce City\, CO 80022. Th
+ e meeting will also be conducted in a hybrid format via Zoom. Registratio
+ n link: https://c3gov.zoom.us/webinar/register/WN_3adeQWIoR2CryVicNItehg 
+ / https://c3gov.zoom.us/webinar/register/WN_3adeQWIoR2CryVicNItehg
+URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=5119&GID=213&G=
+ 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
+END:VEVENT
+BEGIN:VEVENT
 UID:longbeach-7076@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20270105T170000
 DTEND;TZID=America/Los_Angeles:20270105T190000
 SUMMARY:City of Long Beach: City Council
@@ -423,5 +446,30 @@ DESCRIPTION:Join on Zoom: https://longbeach-gov.zoom.us/j/92878731826 · M
 LOCATION:411 W. Ocean Boulevard / https://longbeach-gov.zoom.us/j/92878731
  826
 URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37968
+END:VEVENT
+BEGIN:VEVENT
+UID:norwalk-1361@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261231T075811Z
+DTSTART;TZID=America/Los_Angeles:20270105T180000
+DTEND;TZID=America/Los_Angeles:20270105T200000
+SUMMARY:Norwalk: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/84988537476\n\nTopics:
+  Housing & transit-oriented development\n\n• ORDINANCE NO. 27-1773 - ZO
+ NE CHANGE NO. 2026-01 AS IT PERTAINS TO THE RE-ZONING FOR ASSESSOR PARCEL
+  NOS. 8070-019-036\, 8070-020-031\, AND 8070-020-032 FROM C-1 TO R-1 Staf
+ f recommend City Council:\n\n• introduce by title only Ordinance No. 27
+ -1773\, AN ORDINANCE OF THE CITY OF NORWALK\, SETTING FORTH ITS FINDINGS 
+ OF FACTS AND DECISION FOR ZONE CHANGE NO. 2026-01 AS IT PERTAINS TO THE R
+ E-ZONING FOR ASSESSOR PARCEL NOS. 8070-019-036\, 8070-020-031\, and 8070-
+ 020-032 FROM C-1 TO R-1\, and schedule for adoption\; and\n\n• consider
+  and adopt a “Common Sense” Exemption for the zone change pursuant to
+  the California Environmental Quality Act (CEQA) Guidelines Section 15061
+  (b)(3) in that it can be seen with certainty that there is no possibilit
+ y that the activity in question may have a significant effect on the envi
+ ronment. Staff Report Ba…\n\nAgenda: https://norwalk.primegov.com/Porta
+ l/Meeting?meetingTemplateId=8134\nMore: https://peoplesvisionzero.org/urb
+ anist-watch
+LOCATION:https://us06web.zoom.us/j/84988537476
+URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=8134
 END:VEVENT
 END:VCALENDAR

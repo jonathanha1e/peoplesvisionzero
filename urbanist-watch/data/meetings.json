@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T20:12:53+00:00",
+ "generated_at": "2026-12-31T07:55:10+00:00",
  "window": {
-  "start": "2026-11-30",
-  "end": "2027-04-29"
+  "start": "2026-12-01",
+  "end": "2027-04-30"
  },
  "regions": {
   "Countywide": [
@@ -178,7 +178,7 @@
    "subregion": "Culver City",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 10,
    "flagged": 2
   },
   {
@@ -305,7 +305,7 @@
    "how": "website",
    "ok": true,
    "checked": 30,
-   "flagged": 1
+   "flagged": 2
   },
   {
    "name": "Hawaiian Gardens",
@@ -358,7 +358,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 30,
+   "checked": 32,
    "flagged": 5
   },
   {
@@ -394,8 +394,8 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 30,
-   "flagged": 3
+   "checked": 28,
+   "flagged": 4
   },
   {
    "name": "Paramount",
@@ -430,7 +430,7 @@
    "subregion": "Vernon",
    "how": "website",
    "ok": true,
-   "checked": 4,
+   "checked": 5,
    "flagged": 1
   },
   {
@@ -547,7 +547,7 @@
    "subregion": "Monterey Park",
    "how": "website",
    "ok": true,
-   "checked": 7,
+   "checked": 6,
    "flagged": 1
   },
   {
@@ -584,7 +584,7 @@
    "how": "website",
    "ok": true,
    "checked": 4,
-   "flagged": 2
+   "flagged": 1
   },
   {
    "name": "San Marino",
@@ -628,7 +628,7 @@
    "subregion": "Burbank",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 6,
    "flagged": 2
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 82,
-   "flagged": 82
+   "checked": 84,
+   "flagged": 84
   },
   {
    "name": "West Hollywood",
@@ -1971,37 +1971,6 @@
     "publicspace"
    ],
    "first_seen": "2026-12-20T06:14:06+00:00"
-  },
-  {
-   "id": "sangabriel-1601",
-   "body": "12/7/26 Community Services Commission",
-   "start": "2026-12-07T18:30:00",
-   "location": "425 South Mission Drive San Gabriel, California 91776",
-   "online": null,
-   "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12072026-1601",
-   "agenda_url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12072026-1601",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "street closure"
-     ],
-     "snippet": "…jor events are included as either a half page or full-page ad in the Discover San Gabriel Magazine • If a street closure is occurring notices along with the event information is hand delivered by staff to residents and businesses within the impacted area • Event information is included on the City website under the Dep…",
-     "url": "https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12072026-1601"
-    }
-   ],
-   "pending": false,
-   "agency": "San Gabriel",
-   "region": "San Gabriel Valley",
-   "subregion": "San Gabriel",
-   "topics": [
-    "publicspace"
-   ],
-   "first_seen": "2026-12-04T01:58:23+00:00"
   },
   {
    "id": "nc-sncnorthridgesouth3134201787_12072026pdf",
@@ -8933,6 +8902,36 @@
    "first_seen": "2026-12-30T07:51:38+00:00"
   },
   {
+   "id": "nc-bpwagendasbpwagendas86202196_01042027pdf",
+   "agency": "City of Los Angeles",
+   "body": "Board of Public Works Commissioners",
+   "region": "City of Los Angeles",
+   "subregion": "Citywide",
+   "start": "2027-01-04T09:00:00",
+   "location": "200 North Spring Street Los Angeles, California 90012",
+   "online": null,
+   "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202196_01042027.pdf",
+   "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202196_01042027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "measure hla",
+      "sidewalks"
+     ],
+     "snippet": "…m Nuisance Abatement City of Murals Tech & Innovation Commercial Sewer Connection Above Ground Facilities Sidewalks Charter Reform Measure HLA Appeals Los Angeles Convention Center Expansion Update Sidewalks Executive Steering Committee Palisades Recovery ORAL REPORT Commissioner reports on community meetings, contacts…"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-31T07:55:10+00:00"
+  },
+  {
    "id": "laverne-855",
    "body": "City Council Meeting (1st Meeting)",
    "start": "2027-01-04T17:30:00",
@@ -8965,6 +8964,51 @@
    "subregion": "La Verne",
    "topics": [],
    "first_seen": "2026-12-17T07:13:09+00:00"
+  },
+  {
+   "id": "commerce-5119",
+   "body": "City Council",
+   "start": "2027-01-04T18:00:00",
+   "location": "Council Chambers, 7887 E 60th Ave, Commerce City, CO 80022. The meeting will also be conducted in a hybrid format via Zoom. Registration link: https://c3gov.zoom.us/webinar/register/WN_3adeQWIoR2CryVicNItehg",
+   "online": {
+    "url": "https://c3gov.zoom.us/webinar/register/WN_3adeQWIoR2CryVicNItehg",
+    "service": "Zoom"
+   },
+   "url": "https://commerce.legistar.com/MeetingDetail.aspx?LEGID=5119&GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B",
+   "agenda_url": "https://legistar.granicus.com/Commerce/meetings/2027/1/5119_A_City_Council_27-01-04_Meeting_Agenda.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zoning ordinance"
+     ],
+     "snippet": "AN ORDINANCE AMENDING THE ZONING ORDINANCE AND ZONING MAP OF THE CITY OF COMMERCE CITY, COLORADO BY ZONING THE PROPERTY LOCATED AT 7110 COLORADO BLVD ANNEXATION FROM ADAMS COUNTY LOW DENSITY RESIDENTIAL (R-1-C) TO MEDIUM DENSITY RESIDENTIAL (R-3)",
+     "url": "https://commerce.legistar.com/LegislationDetail.aspx?ID=13277&GUID=5AB3D094-E86F-4E30-B9C9-5209FC6F4EC1"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezoning"
+     ],
+     "snippet": "AN ORDINANCE REPEALING AND REENACTING THE CITY OF COMMERCE CITY OFFICIAL ZONING MAP AND REZONING PROPERTIES THEREBY",
+     "url": "https://commerce.legistar.com/LegislationDetail.aspx?ID=13215&GUID=A3B10DF1-737D-40F4-83D3-8D048DF78B5E"
+    }
+   ],
+   "pending": false,
+   "agency": "Commerce",
+   "region": "Gateway Cities",
+   "subregion": "Commerce",
+   "topics": [
+    "housing"
+   ],
+   "first_seen": "2026-12-31T07:55:10+00:00"
   },
   {
    "id": "pomona-3331",
@@ -9207,16 +9251,55 @@
    "body": "City Council Regular Meeting",
    "start": "2027-01-05T18:00:00",
    "location": "",
-   "online": null,
-   "url": "https://norwalk.primegov.com/public/portal",
+   "online": {
+    "url": "https://us06web.zoom.us/j/84988537476",
+    "service": "Zoom"
+   },
+   "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=8134",
    "agenda_url": null,
-   "has_agenda": false,
-   "items": [],
-   "pending": true,
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zone change"
+     ],
+     "snippet": "ORDINANCE NO. 27-1773 - ZONE CHANGE NO. 2026-01 AS IT PERTAINS TO THE RE-ZONING FOR ASSESSOR PARCEL NOS. 8070-019-036, 8070-020-031, AND 8070-020-032 FROM C-1 TO R-1 Staff recommend City Council:",
+     "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=8134"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zone change"
+     ],
+     "snippet": "introduce by title only Ordinance No. 27-1773, AN ORDINANCE OF THE CITY OF NORWALK, SETTING FORTH ITS FINDINGS OF FACTS AND DECISION FOR ZONE CHANGE NO. 2026-01 AS IT PERTAINS TO THE RE-ZONING FOR ASSESSOR PARCEL NOS. 8070-019-036, 8070-020-031, and 8070-020-032 FROM C-1 TO R-1, and schedule for adoption; and",
+     "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=8134"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "zone change"
+     ],
+     "snippet": "consider and adopt a “Common Sense” Exemption for the zone change pursuant to the California Environmental Quality Act (CEQA) Guidelines Section 15061 (b)(3) in that it can be seen with certainty that there is no possibility that the activity in question may have a significant effect on the environment. Staff Report Ba…",
+     "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=8134"
+    }
+   ],
+   "pending": false,
    "agency": "Norwalk",
    "region": "Gateway Cities",
    "subregion": "Norwalk",
-   "topics": [],
+   "topics": [
+    "housing"
+   ],
    "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
@@ -9292,6 +9375,40 @@
     "bike"
    ],
    "first_seen": "2026-12-30T07:51:38+00:00"
+  },
+  {
+   "id": "nc-bpwagendasbpwagendas86202198_01062027pdf",
+   "agency": "City of Los Angeles",
+   "body": "Board of Public Works Commissioners",
+   "region": "City of Los Angeles",
+   "subregion": "Citywide",
+   "start": "2027-01-06T10:00:00",
+   "location": "200 North Spring Street Los Angeles, California 90012",
+   "online": {
+    "url": "https://www.zoomgov.com/j/1616371032",
+    "service": "Zoom",
+    "phone": "(669) 254-5252"
+   },
+   "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202198_01062027.pdf",
+   "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202198_01062027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "active transportation",
+      "pedestrian"
+     ],
+     "snippet": "1. AUTHORIZE $606,137.54 in additional contingency and APPROVE a revised construction budget of $13,578,681.00 for the Active Transportation Program Cycle 3: Downtown Los Angeles Arts District Pedestrian and Cyclist Safety Project;"
+    }
+   ],
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-31T07:55:10+00:00"
   },
   {
    "id": "nc-ncensncstudiocitync824202187_01062027pdf",

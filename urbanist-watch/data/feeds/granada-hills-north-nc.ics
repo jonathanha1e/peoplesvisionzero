@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-nsncgranadahillsnor812202178_01052027pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20270105T183000
 DTEND;TZID=America/Los_Angeles:20270105T203000
 SUMMARY:Granada Hills North NC: General Board Meeting

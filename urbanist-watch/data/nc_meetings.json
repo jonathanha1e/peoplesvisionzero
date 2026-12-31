@@ -6531,6 +6531,24 @@
   "items": []
  },
  {
+  "id": "nc-ensncnthwestwoodnc3565202202_12312026pdf",
+  "agency": "North Westwood Neighborhood Council",
+  "body": "Special Community Health & Homelessness Committee Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2026-12-31T17:00:00",
+  "location": "200 N. Spring Street",
+  "online": {
+   "url": "https://us02web.zoom.us/j/87093598905",
+   "service": "Zoom",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/nthwestwoodnc/ensncnthwestwoodnc3565202202_12312026.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/nthwestwoodnc/ensncnthwestwoodnc3565202202_12312026.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-nsncsouthcentralnc3370202191_01022027pdf",
   "agency": "South Central NC",
   "body": "Meeting Agenda",
@@ -6546,6 +6564,50 @@
   },
   "url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370202191_01022027.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/southcentralnc/ensncsouthcentralnc3370202191_01022027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-bpwagendasbpwagendas86202196_01042027pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2027-01-04T09:00:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": null,
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202196_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202196_01042027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "measure hla",
+     "sidewalks"
+    ],
+    "snippet": "\u2026m Nuisance Abatement City of Murals Tech & Innovation Commercial Sewer Connection Above Ground Facilities Sidewalks Charter Reform Measure HLA Appeals Los Angeles Convention Center Expansion Update Sidewalks Executive Steering Committee Palisades Recovery ORAL REPORT Commissioner reports on community meetings, contacts\u2026"
+   }
+  ]
+ },
+ {
+  "id": "nc-bpwagendasbpwagendas86202195_01042027pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2027-01-04T10:00:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": {
+   "url": "https://www.zoomgov.com/j/1616371032",
+   "service": "Zoom",
+   "phone": "(669) 254-5252"
+  },
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202195_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202195_01042027.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -6580,6 +6642,25 @@
   },
   "url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784202194_01042027.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/congressswest/ensnccongressswest784202194_01042027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-sncnorthridgesouth3134202197_01042027pdf",
+  "agency": "Northridge South NC",
+  "body": "Board of Directors Agenda Preparation Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-04T18:30:00",
+  "location": "200 N. Spring Street Los Angeles, CA 90012",
+  "online": {
+   "url": "https://us02web.zoom.us/j/89115103868",
+   "service": "Zoom",
+   "meeting_id": "891 1510 3868",
+   "phone": "(646) 568-7788"
+  },
+  "url": "http://ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth3134202197_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth3134202197_01042027.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -6665,6 +6746,25 @@
     "snippet": "\u2026uts in the intersection on most nights. LAPD is aware. Suggest they put decoy car there to discourage. f. Speed cameras activated. Update g. Discussion and possible action to address safety issues in the community, from stop signs to crosswalks and any other safety issues."
    }
   ]
+ },
+ {
+  "id": "nc-cinoccensncencinocc818202199_12042027pdf",
+  "agency": "Encino Neighborhood Council",
+  "body": "NOTICE AND AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-04T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/87050942391",
+   "service": "Zoom",
+   "meeting_id": "870 5094 2391",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818202199_12042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/encinocc/ensncencinocc818202199_12042027.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-httpslmslacitygovmeetings20270105council",
@@ -6793,6 +6893,36 @@
   "items": []
  },
  {
+  "id": "nc-bpwagendasbpwagendas86202198_01062027pdf",
+  "agency": "City of Los Angeles",
+  "body": "Board of Public Works Commissioners",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2027-01-06T10:00:00",
+  "location": "200 North Spring Street Los Angeles, California 90012",
+  "online": {
+   "url": "https://www.zoomgov.com/j/1616371032",
+   "service": "Zoom",
+   "phone": "(669) 254-5252"
+  },
+  "url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202198_01062027.pdf",
+  "agenda_url": "http://ens.lacity.org/bpw/agendas/bpwagendas86202198_01062027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "active transportation",
+     "pedestrian"
+    ],
+    "snippet": "1. AUTHORIZE $606,137.54 in additional contingency and APPROVE a revised construction budget of $13,578,681.00 for the Active Transportation Program Cycle 3: Downtown Los Angeles Arts District Pedestrian and Cyclist Safety Project\u037e"
+   }
+  ]
+ },
+ {
   "id": "nc-ncensncstudiocitync824202187_01062027pdf",
   "agency": "Studio City NC",
   "body": "COMMITTEE MEETING AGENDA",
@@ -6850,6 +6980,24 @@
     "snippet": "\u2026ience members will be instructed to pick up their confiscated items at the first (1st) level of the Sater parking structure near the elevators at the completion of the event. No personal pets are allowed at any time on the Studio lot. If, at any time, an audience member or guest, wanders away from their event or meetin\u2026"
    }
   ]
+ },
+ {
+  "id": "nc-ensncsouthrobertson809202200_01062027pdf",
+  "agency": "South Robertson NC",
+  "body": "Elections Committee Special Meeting Agenda",
+  "region": "City of Los Angeles",
+  "subregion": "Westside (City of LA)",
+  "start": "2027-01-06T19:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84142730620",
+   "service": "Zoom",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202200_01062027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202200_01062027.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-ncensncstudiocitync824202188_01062027pdf",
@@ -6931,6 +7079,26 @@
     "snippet": "\u2026ience members will be instructed to pick up their confiscated items at the first (1st) level of the Sater parking structure near the elevators at the completion of the event. No personal pets are allowed at any time on the Studio lot. If, at any time, an audience member or guest, wanders away from their event or meetin\u2026"
    }
   ]
+ },
+ {
+  "id": "nc-eritageplnheritage1217202201_01072027pdf",
+  "agency": "City of Los Angeles",
+  "body": "Cultural Heritage Commission",
+  "region": "City of Los Angeles",
+  "subregion": "Citywide",
+  "start": "2027-01-07T10:00:00",
+  "location": "",
+  "online": {
+   "url": "https://planning-lacity-org.zoom.us/j/82121846587",
+   "service": "Zoom",
+   "meeting_id": "821 2184 6587",
+   "passcode": "700104",
+   "phone": "(213) 978-1454"
+  },
+  "url": "http://ens.lacity.org/pln/heritage/plnheritage1217202201_01072027.pdf",
+  "agenda_url": "http://ens.lacity.org/pln/heritage/plnheritage1217202201_01072027.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-pw_cfacbpwbpw_cfac3530202166_01072027pdf",

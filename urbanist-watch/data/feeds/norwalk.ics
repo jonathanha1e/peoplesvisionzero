@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261201T170000
 DTEND;TZID=America/Los_Angeles:20261201T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -44,7 +44,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1329@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Norwalk: Special Planning Commission Meeting
@@ -74,7 +74,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7901
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1337@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261215T170000
 DTEND;TZID=America/Los_Angeles:20261215T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -97,5 +97,30 @@ DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/84988537476\n\nTopics:
  anist-watch
 LOCATION:https://us06web.zoom.us/j/84988537476
 URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7960
+END:VEVENT
+BEGIN:VEVENT
+UID:norwalk-1361@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261231T075811Z
+DTSTART;TZID=America/Los_Angeles:20270105T180000
+DTEND;TZID=America/Los_Angeles:20270105T200000
+SUMMARY:Norwalk: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/84988537476\n\nTopics:
+  Housing & transit-oriented development\n\n• ORDINANCE NO. 27-1773 - ZO
+ NE CHANGE NO. 2026-01 AS IT PERTAINS TO THE RE-ZONING FOR ASSESSOR PARCEL
+  NOS. 8070-019-036\, 8070-020-031\, AND 8070-020-032 FROM C-1 TO R-1 Staf
+ f recommend City Council:\n\n• introduce by title only Ordinance No. 27
+ -1773\, AN ORDINANCE OF THE CITY OF NORWALK\, SETTING FORTH ITS FINDINGS 
+ OF FACTS AND DECISION FOR ZONE CHANGE NO. 2026-01 AS IT PERTAINS TO THE R
+ E-ZONING FOR ASSESSOR PARCEL NOS. 8070-019-036\, 8070-020-031\, and 8070-
+ 020-032 FROM C-1 TO R-1\, and schedule for adoption\; and\n\n• consider
+  and adopt a “Common Sense” Exemption for the zone change pursuant to
+  the California Environmental Quality Act (CEQA) Guidelines Section 15061
+  (b)(3) in that it can be seen with certainty that there is no possibilit
+ y that the activity in question may have a significant effect on the envi
+ ronment. Staff Report Ba…\n\nAgenda: https://norwalk.primegov.com/Porta
+ l/Meeting?meetingTemplateId=8134\nMore: https://peoplesvisionzero.org/urb
+ anist-watch
+LOCATION:https://us06web.zoom.us/j/84988537476
+URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=8134
 END:VEVENT
 END:VCALENDAR

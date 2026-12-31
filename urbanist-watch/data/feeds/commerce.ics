@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:commerce-4663@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261230T201703Z
+DTSTAMP:20261231T075811Z
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
 SUMMARY:Commerce: City Council
@@ -48,6 +48,29 @@ LOCATION:Council Chambers\, 7887 E 60th Ave\, Commerce City\, CO 80022. Th
  n link: https://c3gov.zoom.us/webinar/register/WN_WG_bC4BQSNeaba2XN-14Ng 
  / https://c3gov.zoom.us/webinar/register/WN_WG_bC4BQSNeaba2XN-14Ng
 URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=4663&GID=213&G=
+ 0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
+END:VEVENT
+BEGIN:VEVENT
+UID:commerce-5119@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261231T075811Z
+DTSTART;TZID=America/Los_Angeles:20270104T180000
+DTEND;TZID=America/Los_Angeles:20270104T200000
+SUMMARY:Commerce: City Council
+DESCRIPTION:Join on Zoom: https://c3gov.zoom.us/webinar/register/WN_3adeQW
+ IoR2CryVicNItehg\n\nTopics: Housing & transit-oriented development\n\n•
+  AN ORDINANCE AMENDING THE ZONING ORDINANCE AND ZONING MAP OF THE CITY OF
+  COMMERCE CITY\, COLORADO BY ZONING THE PROPERTY LOCATED AT 7110 COLORADO
+  BLVD ANNEXATION FROM ADAMS COUNTY LOW DENSITY RESIDENTIAL (R-1-C) TO MED
+ IUM DENSITY RESIDENTIAL (R-3)\n\n• AN ORDINANCE REPEALING AND REENACTIN
+ G THE CITY OF COMMERCE CITY OFFICIAL ZONING MAP AND REZONING PROPERTIES T
+ HEREBY\n\nAgenda: https://commerce.legistar.com/MeetingDetail.aspx?LEGID=
+ 5119&GID=213&G=0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B\nMore: https://people
+ svisionzero.org/urbanist-watch
+LOCATION:Council Chambers\, 7887 E 60th Ave\, Commerce City\, CO 80022. Th
+ e meeting will also be conducted in a hybrid format via Zoom. Registratio
+ n link: https://c3gov.zoom.us/webinar/register/WN_3adeQWIoR2CryVicNItehg 
+ / https://c3gov.zoom.us/webinar/register/WN_3adeQWIoR2CryVicNItehg
+URL:https://commerce.legistar.com/MeetingDetail.aspx?LEGID=5119&GID=213&G=
  0E6D2919-E05C-45B8-8B81-59BAFDE3CC4B
 END:VEVENT
 END:VCALENDAR
