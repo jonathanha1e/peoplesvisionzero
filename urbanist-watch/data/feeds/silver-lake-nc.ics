@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ncensncsilverlakenc833202054_12172026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261217T190000
 DTEND;TZID=America/Los_Angeles:20261217T210000
 SUMMARY:Silver Lake NC: Meeting Agenda
@@ -58,5 +58,29 @@ LOCATION:2499 North Silver Lake Blvd / https://us02web.zoom.us/j/850740045
  99
 URL:http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202054_12
  172026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-ncensncsilverlakenc833202227_01062027pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261231T203510Z
+DTSTART;TZID=America/Los_Angeles:20270106T190000
+DTEND;TZID=America/Los_Angeles:20270106T210000
+SUMMARY:Silver Lake NC: Governing Board Meeting
+DESCRIPTION:Topics: Bike lanes & cycling\, Parklets\, outdoor dining & pub
+ lic space\, Street safety & redesign\n\n• …○ VEGA committed to foll
+ owing up with Urban Forestry. ● CONSTANT requested support for infrastr
+ ucture and safety improvements along Robinson\, Descanso\, and the Meadow
+  vicinity. ● TENNEL inquired about parking permit administration adjace
+ nt to Hotel Lucille. ○ VEGA advised directing inquiries to Council Depu
+ ties Molina…\n\n• …ct planning monitoring. ○ Drafting an advocacy
+  letter for safety enhancements at the Silver Lake Dog Park bike lane. 
+ ○ Addressing pedestrian and bicycle safety along the Meadow-to-River Tr
+ ail corridor. ○ Establishing annual committee goals and vision focus ar
+ eas. i. Advocates for People Experiencing Homelessness ● Welc…\n\nAge
+ nda: http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202227_
+ 01062027.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:200 N. Spring Street
+URL:http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202227_01
+ 062027.pdf
 END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,29 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nc-grapagendarapagenda311202205_01072027pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20261231T203510Z
+DTSTART;TZID=America/Los_Angeles:20270107T093000
+DTEND;TZID=America/Los_Angeles:20270107T113000
+SUMMARY:Harbor City NC: MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/81561979100 · Meeting
+  ID 815 6197 9100 · Call in (669) 900-6833\n\nTopics: Bike lanes & cycli
+ ng\, Street safety & redesign\n\n• …s\, Plumbing\, and Electrical Con
+ veyances]\, Section 15301(c) [Maintenance of Existing Highways and Street
+ s\, Sidewalks\, Gutters\, Bicycle and Pedestrian Trails\, and Similar Fac
+ ilities]\, Section 15302 [Replacement or Reconstruction of Existing Struc
+ tures and Facilities Where the New Structure will be Located on the Same 
+ Sit…\n\n• …erior Partitions\, Plumbing\, and Electrical Conveyances
+ ]\, Section 15301(c) [Existing Highways and Streets\, Sidewalks\, Gutters
+ \, Bicycle and Pedestrian Trails\, and Similar Facilities]\, Section 1530
+ 2 [Replacement or Reconstruction of Existing Structures and Facilities wh
+ ere the New Structure will be Located on the Same Sit…\n\nAgenda: http:
+ //ens.lacity.org/rap/agenda/rapagenda311202205_01072027.pdf\nMore: https:
+ //peoplesvisionzero.org/urbanist-watch
+LOCATION:24901 Frampton Avenue Harbor City\, CA 90710 / https://us02web.zo
+ om.us/j/81561979100
+URL:http://ens.lacity.org/rap/agenda/rapagenda311202205_01072027.pdf
+END:VEVENT
 END:VCALENDAR

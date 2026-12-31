@@ -6612,6 +6612,25 @@
   "items": []
  },
  {
+  "id": "nc-stensnccongresswest786202225_01042027pdf",
+  "agency": "Emp. Congress West Area NDC",
+  "body": "Baldwin Vista, Cameo Plaza, Crenshaw Manor, Leimert Park and Village Green General Meetings",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2027-01-04T13:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/85417722870",
+   "service": "Zoom",
+   "meeting_id": "854 1772 2870",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786202225_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786202225_01042027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-cveniceensncvenice3141202175_01042027pdf",
   "agency": "Venice NC",
   "body": "AGENDA",
@@ -6661,6 +6680,25 @@
   },
   "url": "http://ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth3134202197_01042027.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/northridgesouth/ensncnorthridgesouth3134202197_01042027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-nsnchollywoodunited822202207_01042027pdf",
+  "agency": "Hollywood United NC",
+  "body": "COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2027-01-04T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/84870178962",
+   "service": "Zoom",
+   "meeting_id": "848 7017 8962",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/hollywoodunited/ensnchollywoodunited822202207_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/hollywoodunited/ensnchollywoodunited822202207_01042027.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -6767,6 +6805,20 @@
   "items": []
  },
  {
+  "id": "nc-ensncgriffithparknc803202208_01042027pdf",
+  "agency": "Los Feliz NC",
+  "body": "COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2027-01-04T19:30:00",
+  "location": "1700 Hillhurst Ave.",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202208_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/griffithparknc/ensncgriffithparknc803202208_01042027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-httpslmslacitygovmeetings20270105council",
   "agency": "City of Los Angeles",
   "body": "City Council",
@@ -6821,6 +6873,44 @@
   },
   "url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202189_01052027.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/westhillsnc/ensncwesthillsnc770202189_01052027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-stensnccongresswest786202226_01052027pdf",
+  "agency": "Emp. Congress West Area NDC",
+  "body": "EXECUTIVE COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "South LA",
+  "start": "2027-01-05T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/83789019842",
+   "service": "Zoom",
+   "meeting_id": "837 8901 9842",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786202226_01052027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786202226_01052027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-roensnccensanperdro851202228_01052027pdf",
+  "agency": "Central San Pedro NC",
+  "body": "Committees Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2027-01-05T18:30:00",
+  "location": "1840 S. Gaffey Street",
+  "online": {
+   "url": "https://us02web.zoom.us/j/86561824578",
+   "service": "Zoom",
+   "meeting_id": "865 6182 4578",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851202228_01052027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851202228_01052027.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -6982,6 +7072,51 @@
   ]
  },
  {
+  "id": "nc-censnclathirtytwonc800202209_01062027pdf",
+  "agency": "LA-32 NC",
+  "body": "General Board Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2027-01-06T18:00:00",
+  "location": "4818 Klamath Place Los Angeles, CA 90032",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/lathirtytwonc/ensnclathirtytwonc800202209_01062027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/lathirtytwonc/ensnclathirtytwonc800202209_01062027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "bus stop",
+     "bus stops"
+    ],
+    "snippet": "\u2026ar document, requesting from appropriate agencies the installation and maintenance of trash bins at every bus stop in El Sereno, starting with six bus stops along Huntington Drive. Supporting documents may be found at www.la32nc.com in the Documents section."
+   }
+  ]
+ },
+ {
+  "id": "nc-roensnccensanperdro851202229_01062027pdf",
+  "agency": "Central San Pedro NC",
+  "body": "Committee Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2027-01-06T18:30:00",
+  "location": "1840 S. Gaffey Street",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81159951915",
+   "service": "Zoom",
+   "meeting_id": "811 5995 1915",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851202229_01062027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/censanperdro/ensnccensanperdro851202229_01062027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
   "id": "nc-ensncsouthrobertson809202200_01062027pdf",
   "agency": "South Robertson NC",
   "body": "Elections Committee Special Meeting Agenda",
@@ -6998,6 +7133,46 @@
   "agenda_url": "http://ens.lacity.org/ensnc/southrobertson/ensncsouthrobertson809202200_01062027.pdf",
   "has_agenda": true,
   "items": []
+ },
+ {
+  "id": "nc-ncensncsilverlakenc833202227_01062027pdf",
+  "agency": "Silver Lake NC",
+  "body": "Governing Board Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "East & Northeast LA",
+  "start": "2027-01-06T19:00:00",
+  "location": "200 N. Spring Street",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202227_01062027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202227_01062027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "safety"
+    ],
+    "terms": [
+     "safety improvements"
+    ],
+    "snippet": "\u2026\u25cb VEGA committed to following up with Urban Forestry. \u25cf CONSTANT requested support for infrastructure and safety improvements along Robinson, Descanso, and the Meadow vicinity. \u25cf TENNEL inquired about parking permit administration adjacent to Hotel Lucille. \u25cb VEGA advised directing inquiries to Council Deputies Molina\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "bike",
+     "publicspace",
+     "safety"
+    ],
+    "terms": [
+     "bicycle",
+     "bike lane",
+     "pedestrian",
+     "street tree"
+    ],
+    "snippet": "\u2026ct planning monitoring. \u25cb Drafting an advocacy letter for safety enhancements at the Silver Lake Dog Park bike lane. \u25cb Addressing pedestrian and bicycle safety along the Meadow-to-River Trail corridor. \u25cb Establishing annual committee goals and vision focus areas. i. Advocates for People Experiencing Homelessness \u25cf Welc\u2026"
+   }
+  ]
  },
  {
   "id": "nc-ncensncstudiocitync824202188_01062027pdf",
@@ -7081,6 +7256,52 @@
   ]
  },
  {
+  "id": "nc-grapagendarapagenda311202205_01072027pdf",
+  "agency": "Harbor City NC",
+  "body": "MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "Harbor",
+  "start": "2027-01-07T09:30:00",
+  "location": "24901 Frampton Avenue Harbor City, CA 90710",
+  "online": {
+   "url": "https://us02web.zoom.us/j/81561979100",
+   "service": "Zoom",
+   "meeting_id": "815 6197 9100",
+   "phone": "(669) 900-6833"
+  },
+  "url": "http://ens.lacity.org/rap/agenda/rapagenda311202205_01072027.pdf",
+  "agenda_url": "http://ens.lacity.org/rap/agenda/rapagenda311202205_01072027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "bike",
+     "safety"
+    ],
+    "terms": [
+     "bicycle",
+     "pedestrian",
+     "sidewalks"
+    ],
+    "snippet": "\u2026s, Plumbing, and Electrical Conveyances], Section 15301(c) [Maintenance of Existing Highways and Streets, Sidewalks, Gutters, Bicycle and Pedestrian Trails, and Similar Facilities], Section 15302 [Replacement or Reconstruction of Existing Structures and Facilities Where the New Structure will be Located on the Same Sit\u2026"
+   },
+   {
+    "title": null,
+    "topics": [
+     "bike",
+     "safety"
+    ],
+    "terms": [
+     "bicycle",
+     "pedestrian",
+     "sidewalks"
+    ],
+    "snippet": "\u2026erior Partitions, Plumbing, and Electrical Conveyances], Section 15301(c) [Existing Highways and Streets, Sidewalks, Gutters, Bicycle and Pedestrian Trails, and Similar Facilities], Section 15302 [Replacement or Reconstruction of Existing Structures and Facilities where the New Structure will be Located on the Same Sit\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-eritageplnheritage1217202201_01072027pdf",
   "agency": "City of Los Angeles",
   "body": "Cultural Heritage Commission",
@@ -7150,6 +7371,25 @@
     "snippet": "B. Update and possible motion. Missing Middle Effect on Trees - Marianne King Council File 26-1817. (5 Minutes) 10. CFAC REPRESENTATIVES\u2019 UPDATES - (10 minutes)"
    }
   ]
+ },
+ {
+  "id": "nc-nsnchollywoodunited822202206_01072027pdf",
+  "agency": "Hollywood United NC",
+  "body": "COMMITTEE MEETING",
+  "region": "City of Los Angeles",
+  "subregion": "Central LA & Hollywood",
+  "start": "2027-01-07T18:30:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/86079133577",
+   "service": "Zoom",
+   "meeting_id": "860 7913 3577",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/hollywoodunited/ensnchollywoodunited822202206_01072027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/hollywoodunited/ensnchollywoodunited822202206_01072027.pdf",
+  "has_agenda": true,
+  "items": []
  },
  {
   "id": "nc-httpslmslacitygovmeetings20270108council",

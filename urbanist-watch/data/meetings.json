@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:55:10+00:00",
+ "generated_at": "2026-12-31T20:30:20+00:00",
  "window": {
   "start": "2026-12-01",
   "end": "2027-04-30"
@@ -358,7 +358,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 32,
+   "checked": 33,
    "flagged": 5
   },
   {
@@ -619,8 +619,8 @@
    "subregion": "Temple City",
    "how": "website",
    "ok": true,
-   "checked": 7,
-   "flagged": 2
+   "checked": 5,
+   "flagged": 1
   },
   {
    "name": "Burbank",
@@ -628,7 +628,7 @@
    "subregion": "Burbank",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 7,
    "flagged": 2
   },
   {
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 26,
+   "checked": 27,
    "flagged": 2
   },
   {
@@ -664,7 +664,7 @@
    "subregion": "Santa Clarita",
    "how": "website",
    "ok": true,
-   "checked": 13,
+   "checked": 15,
    "flagged": 2
   },
   {
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 84,
-   "flagged": 84
+   "checked": 87,
+   "flagged": 87
   },
   {
    "name": "West Hollywood",
@@ -1124,42 +1124,6 @@
    "subregion": "Diamond Bar",
    "topics": [
     "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "templecity-181",
-   "body": "City Council Regular Meeting",
-   "start": "2026-12-01T19:00:00",
-   "location": "9701 Las Tunas Drive, Temple City, California.",
-   "online": {
-    "url": "https://us02web.zoom.us/j/82314933364",
-    "service": "Zoom",
-    "meeting_id": "823 1493 3364",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181",
-   "agenda_url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "streetscape"
-     ],
-     "snippet": "F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro Tem Chen and Councilmember Yu) – Formed 5/16/23",
-     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181"
-    }
-   ],
-   "pending": false,
-   "agency": "Temple City",
-   "region": "San Gabriel Valley",
-   "subregion": "Temple City",
-   "topics": [
-    "safety"
    ],
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
@@ -7308,98 +7272,6 @@
    "first_seen": "2026-12-15T10:47:11+00:00"
   },
   {
-   "id": "templecity-187",
-   "body": "City Council Regular Meeting",
-   "start": "2026-12-15T19:00:00",
-   "location": "9701 Las Tunas Drive, Temple City, California.",
-   "online": {
-    "url": "https://us02web.zoom.us/j/82314933364",
-    "service": "Zoom",
-    "meeting_id": "823 1493 3364",
-    "phone": "(669) 900-6833"
-   },
-   "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187",
-   "agenda_url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "streetscape"
-     ],
-     "snippet": "C. ACCEPTANCE OF THE STREET POLE INSTALLATION AND ILLUMINATED ENTRY SIGNS FOR THE LAS TUNAS DRIVE STREETSCAPE PROJECT, CIP NO. P24-06 The City Council is requested to accept the Completion of the Street Pole Installation and Illuminated Entry Signs for the Las Tunas Drive Streetscape Project, CIP No. P24-06. Recommenda…",
-     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "streetscape"
-     ],
-     "snippet": "1. Accept project completion for the Street Pole Installation and Illuminated Entry Signs for the Las Tunas Drive Streetscape Project, Project No. P24-06 as performed by Square Signs LLC dba Front Signs for a total amount of $141,545;",
-     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "streetscape"
-     ],
-     "snippet": "D. ACCEPTANCE OF THE LAS TUNAS DRIVE STREET FURNITURE AND FIXTURE PAINTING FOR THE LAS TUNAS DRIVE STREETSCAPE PROJECT, CIP NO. P24- 06 The City Council is requested to accept the completion of the Las Tunas Drive Streetscape Furniture and Fixture Painting for the Las Tunas Drive Streetscape Project, CIP No. P24-06. Re…",
-     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "streetscape"
-     ],
-     "snippet": "City Council Agenda December 15, 2026 Page 5 of 7 Painting for the Las Tunas Drive Streetscape Project, Project No. P24-06 as performed by Streetlight Restoration Specialists, Inc. for a total amount of $424,007;",
-     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "mixed-use"
-     ],
-     "snippet": "…-1094 AND RESOLUTION NO. 26-5905 ESTABLISHING OBJECTIVE DESIGN STANDARDS FOR HIGH-DENSITY RESIDENTIAL AND MIXED-USE DEVELOPMENTS The City Council is requested to continue the public hearing for the adoption of Ordinance No. 26-1094 and Resolution No. 26-5905 from December 15, 2026, to January 19, 2027. Presenter: Assoc…",
-     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "streetscape"
-     ],
-     "snippet": "F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro Tem Chen and Councilmember Yu) – Formed 5/16/23",
-     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187"
-    }
-   ],
-   "pending": false,
-   "agency": "Temple City",
-   "region": "San Gabriel Valley",
-   "subregion": "Temple City",
-   "topics": [
-    "housing",
-    "safety"
-   ],
-   "first_seen": "2026-12-11T06:34:24+00:00"
-  },
-  {
    "id": "covina-19d8d7b5-437",
    "body": "Regular City Council Joint Meeting",
    "start": "2026-12-15T19:30:00",
@@ -9303,6 +9175,23 @@
    "first_seen": "2026-12-08T02:56:29+00:00"
   },
   {
+   "id": "santaclarita-ceaa357c-bc9",
+   "body": "Planning Commission Regular Meeting",
+   "start": "2027-01-05T18:00:00",
+   "location": "City Council Chambers, 23920 Valencia Blvd., Santa Clarita, CA 91355",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Santa Clarita",
+   "region": "North County",
+   "subregion": "Santa Clarita",
+   "topics": [],
+   "first_seen": "2026-12-31T20:30:20+00:00"
+  },
+  {
    "id": "nc-nsncgranadahillsnor812202178_01052027pdf",
    "agency": "Granada Hills North NC",
    "body": "General Board Meeting",
@@ -9331,6 +9220,42 @@
     "safety"
    ],
    "first_seen": "2026-12-28T23:20:24+00:00"
+  },
+  {
+   "id": "templecity-191",
+   "body": "City Council Regular Meeting",
+   "start": "2027-01-05T19:00:00",
+   "location": "9701 Las Tunas Drive, Temple City, California.",
+   "online": {
+    "url": "https://us02web.zoom.us/j/82314933364",
+    "service": "Zoom",
+    "meeting_id": "823 1493 3364",
+    "phone": "(669) 900-6833"
+   },
+   "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_01052027-191",
+   "agenda_url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_01052027-191",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "streetscape"
+     ],
+     "snippet": "F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro Tem Chen and Councilmember Yu) – Formed 5/16/23",
+     "url": "https://templecity.us/AgendaCenter/ViewFile/Agenda/_01052027-191"
+    }
+   ],
+   "pending": false,
+   "agency": "Temple City",
+   "region": "San Gabriel Valley",
+   "subregion": "Temple City",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2026-12-31T20:30:20+00:00"
   },
   {
    "id": "nc-3442113",
@@ -9375,6 +9300,23 @@
     "bike"
    ],
    "first_seen": "2026-12-30T07:51:38+00:00"
+  },
+  {
+   "id": "glendale-10879",
+   "body": "Planning Hearing Officer",
+   "start": "2027-01-06T09:30:00",
+   "location": "613 E. Broadway, 2nd Floor",
+   "online": null,
+   "url": "https://glendaleca.primegov.com/public/portal",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Glendale",
+   "region": "Burbank, Glendale & San Fernando",
+   "subregion": "Glendale",
+   "topics": [],
+   "first_seen": "2026-12-31T20:30:20+00:00"
   },
   {
    "id": "nc-bpwagendasbpwagendas86202198_01062027pdf",
@@ -9476,6 +9418,82 @@
    "first_seen": "2026-12-30T07:51:38+00:00"
   },
   {
+   "id": "nc-censnclathirtytwonc800202209_01062027pdf",
+   "agency": "LA-32 NC",
+   "body": "General Board Meeting",
+   "region": "City of Los Angeles",
+   "subregion": "East & Northeast LA",
+   "start": "2027-01-06T18:00:00",
+   "location": "4818 Klamath Place Los Angeles, CA 90032",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/lathirtytwonc/ensnclathirtytwonc800202209_01062027.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/lathirtytwonc/ensnclathirtytwonc800202209_01062027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "bus stop",
+      "bus stops"
+     ],
+     "snippet": "…ar document, requesting from appropriate agencies the installation and maintenance of trash bins at every bus stop in El Sereno, starting with six bus stops along Huntington Drive. Supporting documents may be found at www.la32nc.com in the Documents section."
+    }
+   ],
+   "topics": [
+    "transit"
+   ],
+   "first_seen": "2026-12-31T20:30:20+00:00"
+  },
+  {
+   "id": "nc-ncensncsilverlakenc833202227_01062027pdf",
+   "agency": "Silver Lake NC",
+   "body": "Governing Board Meeting",
+   "region": "City of Los Angeles",
+   "subregion": "East & Northeast LA",
+   "start": "2027-01-06T19:00:00",
+   "location": "200 N. Spring Street",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202227_01062027.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/silverlakenc/ensncsilverlakenc833202227_01062027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "safety improvements"
+     ],
+     "snippet": "…○ VEGA committed to following up with Urban Forestry. ● CONSTANT requested support for infrastructure and safety improvements along Robinson, Descanso, and the Meadow vicinity. ● TENNEL inquired about parking permit administration adjacent to Hotel Lucille. ○ VEGA advised directing inquiries to Council Deputies Molina…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "publicspace",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "bike lane",
+      "pedestrian",
+      "street tree"
+     ],
+     "snippet": "…ct planning monitoring. ○ Drafting an advocacy letter for safety enhancements at the Silver Lake Dog Park bike lane. ○ Addressing pedestrian and bicycle safety along the Meadow-to-River Trail corridor. ○ Establishing annual committee goals and vision focus areas. i. Advocates for People Experiencing Homelessness ● Welc…"
+    }
+   ],
+   "topics": [
+    "bike",
+    "publicspace",
+    "safety"
+   ],
+   "first_seen": "2026-12-31T20:30:20+00:00"
+  },
+  {
    "id": "nc-ncensncstudiocitync824202188_01062027pdf",
    "agency": "Studio City NC",
    "body": "COMMITTEE MEETING AGENDA",
@@ -9561,6 +9579,57 @@
     "transit"
    ],
    "first_seen": "2026-12-30T07:51:38+00:00"
+  },
+  {
+   "id": "nc-grapagendarapagenda311202205_01072027pdf",
+   "agency": "Harbor City NC",
+   "body": "MEETING AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "Harbor",
+   "start": "2027-01-07T09:30:00",
+   "location": "24901 Frampton Avenue Harbor City, CA 90710",
+   "online": {
+    "url": "https://us02web.zoom.us/j/81561979100",
+    "service": "Zoom",
+    "meeting_id": "815 6197 9100",
+    "phone": "(669) 900-6833"
+   },
+   "url": "http://ens.lacity.org/rap/agenda/rapagenda311202205_01072027.pdf",
+   "agenda_url": "http://ens.lacity.org/rap/agenda/rapagenda311202205_01072027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "pedestrian",
+      "sidewalks"
+     ],
+     "snippet": "…s, Plumbing, and Electrical Conveyances], Section 15301(c) [Maintenance of Existing Highways and Streets, Sidewalks, Gutters, Bicycle and Pedestrian Trails, and Similar Facilities], Section 15302 [Replacement or Reconstruction of Existing Structures and Facilities Where the New Structure will be Located on the Same Sit…"
+    },
+    {
+     "title": null,
+     "topics": [
+      "bike",
+      "safety"
+     ],
+     "terms": [
+      "bicycle",
+      "pedestrian",
+      "sidewalks"
+     ],
+     "snippet": "…erior Partitions, Plumbing, and Electrical Conveyances], Section 15301(c) [Existing Highways and Streets, Sidewalks, Gutters, Bicycle and Pedestrian Trails, and Similar Facilities], Section 15302 [Replacement or Reconstruction of Existing Structures and Facilities where the New Structure will be Located on the Same Sit…"
+    }
+   ],
+   "topics": [
+    "bike",
+    "safety"
+   ],
+   "first_seen": "2026-12-31T20:30:20+00:00"
   },
   {
    "id": "nc-pw_cfacbpwbpw_cfac3530202166_01072027pdf",
@@ -9976,6 +10045,23 @@
    "subregion": "South El Monte",
    "topics": [],
    "first_seen": "2026-12-11T06:34:24+00:00"
+  },
+  {
+   "id": "santaclarita-3b7fabd8-d68",
+   "body": "Planning Commission Regular Meeting",
+   "start": "2027-01-19T18:00:00",
+   "location": "City Council Chambers, 23920 Valencia Blvd., Santa Clarita, CA 91355",
+   "online": null,
+   "url": "",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Santa Clarita",
+   "region": "North County",
+   "subregion": "Santa Clarita",
+   "topics": [],
+   "first_seen": "2026-12-31T20:30:20+00:00"
   },
   {
    "id": "rollinghills-813",

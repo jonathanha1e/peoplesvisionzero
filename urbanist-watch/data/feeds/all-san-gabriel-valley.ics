@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:diamondbar-1355@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261201T183000
 DTEND;TZID=America/Los_Angeles:20261201T203000
 SUMMARY:Diamond Bar: City Council Meeting
@@ -42,24 +42,8 @@ LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\,
 URL:https://diamondbarca.portal.civicclerk.com/event/1355/files
 END:VEVENT
 BEGIN:VEVENT
-UID:templecity-181@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
-DTSTART;TZID=America/Los_Angeles:20261201T190000
-DTEND;TZID=America/Los_Angeles:20261201T210000
-SUMMARY:Temple City: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
-  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Street safety & re
- design\n\n• F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro 
- Tem Chen and Councilmember Yu) – Formed 5/16/23\n\nAgenda: https://temp
- lecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181\nMore: https://peopl
- esvisionzero.org/urbanist-watch
-LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
- b.zoom.us/j/82314933364
-URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_12012026-181
-END:VEVENT
-BEGIN:VEVENT
 UID:montereypark-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T203000
 SUMMARY:Monterey Park: City Council Regular Meeting - Amended
@@ -77,7 +61,7 @@ URL:https://montereyparkca.portal.civicclerk.com/event/3082/files
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-545@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261202T190000
 DTEND;TZID=America/Los_Angeles:20261202T210000
 SUMMARY:Baldwin Park: City Council Regular Meeting
@@ -100,7 +84,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/545/files
 END:VEVENT
 BEGIN:VEVENT
 UID:azusa-clip_id1661@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Azusa: City Council Meeting
@@ -128,7 +112,7 @@ URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3133@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -148,7 +132,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1443@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:El Monte: Zoning Review Committee
@@ -194,7 +178,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443
 END:VEVENT
 BEGIN:VEVENT
 UID:lapuente-2252@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:La Puente: City Council Meeting
@@ -212,7 +196,7 @@ URL:https://lapuenteca.portal.civicclerk.com/event/2252/files
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2273@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Claremont: City Council\, Financing Authority\, and Successor Agen
@@ -231,7 +215,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2273&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1667@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Alhambra: Design Review Board
@@ -262,7 +246,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12082026-1667
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1442@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:El Monte: Planning Commission
@@ -284,7 +268,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1442
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1445@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:El Monte: City Council Regular Meeting for December 9\, 2026
@@ -312,7 +296,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12092026-1445
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Pomona: Planning Commission
@@ -331,7 +315,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3082&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-370@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
@@ -358,7 +342,7 @@ URL:https://industryca.portal.civicclerk.com/event/370/files
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-286@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261210T090000
 DTEND;TZID=America/Los_Angeles:20261210T110000
 SUMMARY:Industry: City Council Meeting
@@ -375,7 +359,7 @@ URL:https://industryca.portal.civicclerk.com/event/286/files
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Alhambra: City Council Adjourned
@@ -419,7 +403,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671
 END:VEVENT
 BEGIN:VEVENT
 UID:sangabriel-1604@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261214T183000
 DTEND;TZID=America/Los_Angeles:20261214T203000
 SUMMARY:San Gabriel: 12/14/2026 Planning Commission
@@ -436,7 +420,7 @@ URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12142026-1604
 END:VEVENT
 BEGIN:VEVENT
 UID:duarte-655@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261214T190000
 DTEND;TZID=America/Los_Angeles:20261214T210000
 SUMMARY:Duarte: Planning and Economic Development Commission - Special Mee
@@ -456,45 +440,8 @@ LOCATION:Duarte Community Center \, 1600 Huntington Drive\, Duarte
 URL:https://duarteca.portal.civicclerk.com/event/655/files
 END:VEVENT
 BEGIN:VEVENT
-UID:templecity-187@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
-DTSTART;TZID=America/Los_Angeles:20261215T190000
-DTEND;TZID=America/Los_Angeles:20261215T210000
-SUMMARY:Temple City: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
-  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Housing & transit-
- oriented development\, Street safety & redesign\n\n• C. ACCEPTANCE OF T
- HE STREET POLE INSTALLATION AND ILLUMINATED ENTRY SIGNS FOR THE LAS TUNAS
-  DRIVE STREETSCAPE PROJECT\, CIP NO. P24-06 The City Council is requested
-  to accept the Completion of the Street Pole Installation and Illuminated
-  Entry Signs for the Las Tunas Drive Streetscape Project\, CIP No. P24-06
- . Recommenda…\n\n• 1. Accept project completion for the Street Pole I
- nstallation and Illuminated Entry Signs for the Las Tunas Drive Streetsca
- pe Project\, Project No. P24-06 as performed by Square Signs LLC dba Fron
- t Signs for a total amount of $141\,545\;\n\n• D. ACCEPTANCE OF THE LAS
-  TUNAS DRIVE STREET FURNITURE AND FIXTURE PAINTING FOR THE LAS TUNAS DRIV
- E STREETSCAPE PROJECT\, CIP NO. P24- 06 The City Council is requested to 
- accept the completion of the Las Tunas Drive Streetscape Furniture and Fi
- xture Painting for the Las Tunas Drive Streetscape Project\, CIP No. P24-
- 06. Re…\n\n• City Council Agenda December 15\, 2026 Page 5 of 7 Paint
- ing for the Las Tunas Drive Streetscape Project\, Project No. P24-06 as p
- erformed by Streetlight Restoration Specialists\, Inc. for a total amount
-  of $424\,007\;\n\n• …-1094 AND RESOLUTION NO. 26-5905 ESTABLISHING O
- BJECTIVE DESIGN STANDARDS FOR HIGH-DENSITY RESIDENTIAL AND MIXED-USE DEVE
- LOPMENTS The City Council is requested to continue the public hearing for
-  the adoption of Ordinance No. 26-1094 and Resolution No. 26-5905 from De
- cember 15\, 2026\, to January 19\, 2027. Presenter: Assoc…\n\n• F. LA
- S TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro Tem Chen and Counci
- lmember Yu) – Formed 5/16/23\n\nAgenda: https://templecity.us/AgendaCen
- ter/ViewFile/Agenda/_12152026-187\nMore: https://peoplesvisionzero.org/ur
- banist-watch
-LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
- b.zoom.us/j/82314933364
-URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_12152026-187
-END:VEVENT
-BEGIN:VEVENT
 UID:covina-19d8d7b5-437@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261215T193000
 DTEND;TZID=America/Los_Angeles:20261215T213000
 SUMMARY:Covina: Regular City Council Joint Meeting
@@ -519,7 +466,7 @@ URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3322@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261216T150000
 DTEND;TZID=America/Los_Angeles:20261216T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -537,7 +484,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3322&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:irwindale-1290@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261216T180000
 DTEND;TZID=America/Los_Angeles:20261216T200000
 SUMMARY:Irwindale: Planning Commission Meeting
@@ -573,7 +520,7 @@ URL:https://irwindaleca.portal.civicclerk.com/event/1290/files
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-1627@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting
@@ -590,7 +537,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/1627/files
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1447@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261217T090000
 DTEND;TZID=America/Los_Angeles:20261217T110000
 SUMMARY:El Monte: December 17\, 2026 Permit Committee
@@ -604,7 +551,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12172026-1447
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3134@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20261221T190000
 DTEND;TZID=America/Los_Angeles:20261221T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -629,7 +576,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3134&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1679@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Alhambra: Planning Commission
@@ -667,7 +614,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3331@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20270104T190000
 DTEND;TZID=America/Los_Angeles:20270104T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -686,8 +633,24 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3331&GID=660&G=A7
  C284AA-7536-4467-80FE-E5FB5B4AA15B
 END:VEVENT
 BEGIN:VEVENT
+UID:templecity-191@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20261231T203510Z
+DTSTART;TZID=America/Los_Angeles:20270105T190000
+DTEND;TZID=America/Los_Angeles:20270105T210000
+SUMMARY:Temple City: City Council Regular Meeting
+DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82314933364 · Meeting
+  ID 823 1493 3364 · Call in (669) 900-6833\n\nTopics: Street safety & re
+ design\n\n• F. LAS TUNAS DRIVE STREETSCAPE AD HOC COMMITTEE (Mayor Pro 
+ Tem Chen and Councilmember Yu) – Formed 5/16/23\n\nAgenda: https://temp
+ lecity.us/AgendaCenter/ViewFile/Agenda/_01052027-191\nMore: https://peopl
+ esvisionzero.org/urbanist-watch
+LOCATION:9701 Las Tunas Drive\, Temple City\, California. / https://us02we
+ b.zoom.us/j/82314933364
+URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_01052027-191
+END:VEVENT
+BEGIN:VEVENT
 UID:pomona-3337@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T075811Z
+DTSTAMP:20261231T203510Z
 DTSTART;TZID=America/Los_Angeles:20270114T180000
 DTEND;TZID=America/Los_Angeles:20270114T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)
