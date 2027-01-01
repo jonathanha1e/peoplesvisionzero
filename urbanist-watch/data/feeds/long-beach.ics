@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:longbeach-7044@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T081213Z
+DTSTAMP:20270101T205344Z
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T190000
 SUMMARY:City of Long Beach: City Council - Revised
@@ -49,7 +49,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37755
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7055@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T081213Z
+DTSTAMP:20270101T205344Z
 DTSTART;TZID=America/Los_Angeles:20261210T160000
 DTEND;TZID=America/Los_Angeles:20261210T180000
 SUMMARY:City of Long Beach: Climate Resilient and Sustainable City Commiss
@@ -66,7 +66,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37835
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7068@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T081213Z
+DTSTAMP:20270101T205344Z
 DTSTART;TZID=America/Los_Angeles:20261217T090000
 DTEND;TZID=America/Los_Angeles:20261217T110000
 SUMMARY:City of Long Beach: Belmont Shore Parking and Business Improvement
@@ -81,7 +81,7 @@ URL:https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37920
 END:VEVENT
 BEGIN:VEVENT
 UID:longbeach-7076@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T081213Z
+DTSTAMP:20270101T205344Z
 DTSTART;TZID=America/Los_Angeles:20270105T170000
 DTEND;TZID=America/Los_Angeles:20270105T190000
 SUMMARY:City of Long Beach: City Council - Revised

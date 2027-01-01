@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:rosemead-event_id1406@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T081213Z
+DTSTAMP:20270101T205344Z
 DTSTART;TZID=America/Los_Angeles:20261231T161800
 DTEND;TZID=America/Los_Angeles:20261231T181800
 SUMMARY:Rosemead: Traffic Commission Special Meeting
