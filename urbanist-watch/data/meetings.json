@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T20:30:20+00:00",
+ "generated_at": "2027-01-01T08:09:45+00:00",
  "window": {
-  "start": "2026-12-01",
-  "end": "2027-04-30"
+  "start": "2026-12-02",
+  "end": "2027-05-01"
  },
  "regions": {
   "Countywide": [
@@ -178,7 +178,7 @@
    "subregion": "Culver City",
    "how": "website",
    "ok": true,
-   "checked": 10,
+   "checked": 9,
    "flagged": 2
   },
   {
@@ -196,7 +196,7 @@
    "subregion": "El Segundo",
    "how": "website",
    "ok": true,
-   "checked": 12,
+   "checked": 11,
    "flagged": 0
   },
   {
@@ -205,7 +205,7 @@
    "subregion": "Hermosa Beach",
    "how": "website",
    "ok": true,
-   "checked": 15,
+   "checked": 14,
    "flagged": 2
   },
   {
@@ -223,7 +223,7 @@
    "subregion": "Lomita",
    "how": "website",
    "ok": true,
-   "checked": 13,
+   "checked": 10,
    "flagged": 1
   },
   {
@@ -232,7 +232,7 @@
    "subregion": "Manhattan Beach",
    "how": "website",
    "ok": true,
-   "checked": 9,
+   "checked": 7,
    "flagged": 0
   },
   {
@@ -259,7 +259,7 @@
    "subregion": "Redondo Beach",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 10,
    "flagged": 4
   },
   {
@@ -286,8 +286,8 @@
    "subregion": "Torrance",
    "how": "website",
    "ok": true,
-   "checked": 7,
-   "flagged": 1
+   "checked": 6,
+   "flagged": 0
   },
   {
    "name": "Avalon",
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 30,
+   "checked": 28,
    "flagged": 2
   },
   {
@@ -359,7 +359,7 @@
    "how": "website",
    "ok": true,
    "checked": 33,
-   "flagged": 5
+   "flagged": 4
   },
   {
    "name": "Lynwood",
@@ -385,7 +385,7 @@
    "subregion": "Montebello",
    "how": "website",
    "ok": true,
-   "checked": 8,
+   "checked": 9,
    "flagged": 1
   },
   {
@@ -394,8 +394,8 @@
    "subregion": "Norwalk",
    "how": "website",
    "ok": true,
-   "checked": 28,
-   "flagged": 4
+   "checked": 27,
+   "flagged": 3
   },
   {
    "name": "Paramount",
@@ -430,7 +430,7 @@
    "subregion": "Vernon",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 4,
    "flagged": 1
   },
   {
@@ -475,7 +475,7 @@
    "subregion": "Covina",
    "how": "website",
    "ok": true,
-   "checked": 3,
+   "checked": 2,
    "flagged": 1
   },
   {
@@ -485,7 +485,7 @@
    "how": "website",
    "ok": true,
    "checked": 14,
-   "flagged": 1
+   "flagged": 0
   },
   {
    "name": "Duarte",
@@ -565,8 +565,8 @@
    "subregion": "Rosemead",
    "how": "website",
    "ok": true,
-   "checked": 3,
-   "flagged": 0
+   "checked": 4,
+   "flagged": 1
   },
   {
    "name": "San Dimas",
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 27,
+   "checked": 25,
    "flagged": 2
   },
   {
@@ -655,7 +655,7 @@
    "subregion": "Palmdale",
    "how": "website",
    "ok": true,
-   "checked": 3,
+   "checked": 2,
    "flagged": 0
   },
   {
@@ -664,7 +664,7 @@
    "subregion": "Santa Clarita",
    "how": "website",
    "ok": true,
-   "checked": 15,
+   "checked": 13,
    "flagged": 2
   },
   {
@@ -673,8 +673,8 @@
    "subregion": "Calabasas",
    "how": "website",
    "ok": true,
-   "checked": 19,
-   "flagged": 2
+   "checked": 17,
+   "flagged": 1
   },
   {
    "name": "Hidden Hills",
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 87,
-   "flagged": 87
+   "checked": 89,
+   "flagged": 89
   },
   {
    "name": "West Hollywood",
@@ -940,193 +940,6 @@
   }
  ],
  "meetings": [
-  {
-   "id": "torrance-551",
-   "body": "City Council Meeting",
-   "start": "2026-12-01T17:00:00",
-   "location": "LeRoy J. Jackson Council Chamber",
-   "online": null,
-   "url": "https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2759",
-   "agenda_url": "https://torranceca.primegov.com/Public/CompiledDocument?meetingTemplateId=2759&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "microtransit"
-     ],
-     "snippet": "…Measure R Transit Investment Funding Agreement MR524.09 with LACMTA for the purchase of vehicles for the microtransit expansion of the Torrance Community Transit Program (C2022-163) to extend the term through December 31, 2026. Agenda Item 8F Combine item's attachments into one PDF and view View Item Details Share on…",
-     "url": "https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2759"
-    }
-   ],
-   "pending": false,
-   "agency": "Torrance",
-   "region": "South Bay",
-   "subregion": "Torrance",
-   "topics": [
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "longbeach-7040",
-   "body": "City Council - Revised",
-   "start": "2026-12-01T17:00:00",
-   "location": "411 W. Ocean Boulevard",
-   "online": {
-    "url": "https://longbeach-gov.zoom.us/j/92878731826",
-    "service": "Zoom",
-    "meeting_id": "928 7873 1826",
-    "phone": "(213) 338-8477"
-   },
-   "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725",
-   "agenda_url": "https://longbeach.primegov.com/Public/CompiledDocument?meetingTemplateId=37725&compileOutputType=1",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "housing element"
-     ],
-     "snippet": "…Code (Zoning Regulations) to implement the Housing Omnibus update which includes (1) adopting a number of Housing Element Implementation actions, (2) implementing provisions from the City’s 2023 Emergency Declaration of Housing and Homelessness, (3) satisfying new State Housing Law requirements, and (4) changing techni…",
-     "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37725"
-    }
-   ],
-   "pending": false,
-   "agency": "City of Long Beach",
-   "region": "Gateway Cities",
-   "subregion": "Long Beach",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T17:40:00+00:00"
-  },
-  {
-   "id": "norwalk-1332",
-   "body": "City Council Regular Meeting",
-   "start": "2026-12-01T17:00:00",
-   "location": "",
-   "online": {
-    "url": "https://us06web.zoom.us/j/84988537476",
-    "service": "Zoom"
-   },
-   "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923",
-   "agenda_url": null,
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "microtransit"
-     ],
-     "snippet": "ADVANCED RESERVATION DIAL-A-RIDE / SUBSCRIPTION SERVICES AND MICROTRANSIT SERVICE OVERVIEW Staff recommend City Council receive and file this report. Staff Report Background Doc View Item Details 9.",
-     "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923"
-    },
-    {
-     "title": null,
-     "topics": [
-      "bike",
-      "parking"
-     ],
-     "terms": [
-      "bicycle parking",
-      "parking requirements"
-     ],
-     "snippet": "…IT VILLAGE SPECIFIC PLAN (SPECIFIC PLAN AREA NO. 17) TO MODIFY DEVELOPMENT STANDARDS, FRONTAGE STANDARDS, BICYCLE PARKING REQUIREMENTS, AND PERMITTED USES WITHIN PLANNING AREAS 1 AND 7 Staff recommend City Council consider:",
-     "url": "https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923"
-    }
-   ],
-   "pending": false,
-   "agency": "Norwalk",
-   "region": "Gateway Cities",
-   "subregion": "Norwalk",
-   "topics": [
-    "bike",
-    "parking",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "calabasas-358",
-   "body": "City Council Special Meeting",
-   "start": "2026-12-01T17:00:00",
-   "location": "",
-   "online": {
-    "url": "https://cityofcalabasas.zoom.us/webinar/register/WN_mqKIjErJTOmKdtLWVFM59g",
-    "service": "Zoom",
-    "meeting_id": "862 0829 2176",
-    "passcode": "290432",
-    "phone": "(669) 900-9128"
-   },
-   "url": "https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845",
-   "agenda_url": null,
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking",
-      "safety"
-     ],
-     "terms": [
-      "preferential parking",
-      "speed limits"
-     ],
-     "snippet": "Introduce and conduct the first reading, waiving reading of the full text, of Ordinance No. 2026-430, adding Chapter 10.06 (Speed Limits) and amending Chapter 10.08 (Preferential Parking) of Title 10 of the Calabasas Municipal Code.",
-     "url": "https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845"
-    }
-   ],
-   "pending": false,
-   "agency": "Calabasas",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Calabasas",
-   "topics": [
-    "parking",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "diamondbar-1355",
-   "body": "City Council Meeting",
-   "start": "2026-12-01T18:30:00",
-   "location": "South Coast Air Quality Management District, 21865 Copley Dr., Diamond Bar",
-   "online": null,
-   "url": "https://diamondbarca.portal.civicclerk.com/event/1355/files",
-   "agenda_url": "https://diamondbarca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8635,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "zone change"
-     ],
-     "snippet": "…ing of Ordinance No. 07 (2026), and adopt: AN ORDINANCE OF THE CITY OF DIAMOND BAR, CALIFORNIA, APPROVING ZONE CHANGE CASE NO. PL2025-29 AMENDING THE ZONING FROM COMMERCIAL OFFICE TO MEDIUM HIGH RESIDENTIAL PLANNED DEVELOPMENT OVERLAY (RMH-PD) FOR PROPERTY LOCATED AT 1400 MONTEFINO AVENUE, DIAMOND BAR, CALIFORNIA (ASSE…",
-     "url": "https://diamondbarca.portal.civicclerk.com/event/1355/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Diamond Bar",
-   "region": "San Gabriel Valley",
-   "subregion": "Diamond Bar",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
   {
    "id": "westlakevillage-498",
    "body": "Development Impact Fees Annual Review - Fiscal Year 2025-2026 Report (CC1) - Advance",
@@ -8681,6 +8494,124 @@
    "first_seen": "2026-12-27T07:06:58+00:00"
   },
   {
+   "id": "rosemead-event_id1406",
+   "body": "Traffic Commission Special Meeting",
+   "start": "2026-12-31T16:18:00",
+   "location": "8838 E. Valley Boulevard",
+   "online": {
+    "url": "https://zoom.us/j/87382231729",
+    "service": "Zoom",
+    "meeting_id": "873 8223 1729",
+    "passcode": "710971",
+    "phone": "(669) 900-9128"
+   },
+   "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&event_id=1406",
+   "agenda_url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&event_id=1406",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed hump",
+      "speed humps",
+      "speed limit"
+     ],
+     "snippet": "A. Speed Hump Request along Ivar Avenue Between Ramona Boulevard and Garvey Avenue SUMMARY The City received a request to evaluate the feasibility of installing speed humps on Ivar Avenue between Ramona Boulevard and Garvey Avenue. Following the receipt of the request, Engineering Division staff completed a traffic rev…",
+     "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&event_id=1406"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed humps"
+     ],
+     "snippet": "1. INSTALL TWO SETS OF SPEED HUMPS: Install two sets of speed humps for northbound and southbound traffic along Ivar Avenue between Ramona Boulevard and Garvey Avenue: a. Approximately 490-feet south of Earlswood Drive; and b. Approximately 110-feet north of Lynn Lane.",
+     "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&event_id=1406"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed hump",
+      "speed humps"
+     ],
+     "snippet": "2. INSTALL “SPEED HUMP” (W17-1) SIGNS: Install “Speed Hump” (W17-1) signage for both northbound and southbound traffic along Ivar Avenue, adjacent to the speed humps along the street segment.",
+     "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&event_id=1406"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed hump"
+     ],
+     "snippet": "3. INSTALL “SPEED HUMP AHEAD” (W84(CA)) SIGNAGE: Install “Speed Hump Ahead” (W84 (CA)) signage for southbound traffic, approximately 260-feet south of Earlswood Drive.",
+     "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&event_id=1406"
+    },
+    {
+     "title": null,
+     "topics": [
+      "safety"
+     ],
+     "terms": [
+      "speed hump"
+     ],
+     "snippet": "4. INSTALL “SPEED HUMP AHEAD” (W84(CA)) SIGNAGE: Install “Speed Hump Ahead” (W84 (CA)) signage for northbound traffic, approximately 255-feet south of Lynn Lane. Staff Report 4. MATTERS FROM STAFF 5. COMMISSIONER REPORTS",
+     "url": "https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&event_id=1406"
+    }
+   ],
+   "pending": false,
+   "agency": "Rosemead",
+   "region": "San Gabriel Valley",
+   "subregion": "Rosemead",
+   "topics": [
+    "safety"
+   ],
+   "first_seen": "2027-01-01T08:09:45+00:00"
+  },
+  {
+   "id": "nc-sncnorthridgeastnc2413202233_01032027pdf",
+   "agency": "Northridge East NC",
+   "body": "JOINT BOARD SPECIAL MEETING AGENDA",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2027-01-03T15:30:00",
+   "location": "9250 Reseda Blvd. #285, Northridge, CA 91324",
+   "online": {
+    "url": "https://zoom.us/j/95547788844",
+    "service": "Zoom",
+    "meeting_id": "955 4778 8844",
+    "phone": "(888) 475-4499"
+   },
+   "url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413202233_01032027.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413202233_01032027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "bus shelters"
+     ],
+     "snippet": "…tions as of 7/15/2025; one remains as of 12/28/2026 (Etiwanda/Devonshire) - update ii. Advertising on new bus shelters (no digital locations within NENC per DONE) - referred to Election and Outreach committees iii. Storage space rate and adjustment - update iv. Making the NENC website and calendar more user friendly an…"
+    }
+   ],
+   "topics": [
+    "transit"
+   ],
+   "first_seen": "2027-01-01T08:09:45+00:00"
+  },
+  {
    "id": "alhambra-1679",
    "body": "Planning Commission",
    "start": "2027-01-04",
@@ -9016,7 +8947,7 @@
   },
   {
    "id": "longbeach-7076",
-   "body": "City Council",
+   "body": "City Council - Revised",
    "start": "2027-01-05T17:00:00",
    "location": "411 W. Ocean Boulevard",
    "online": {
@@ -9037,7 +8968,7 @@
      "terms": [
       "bike path"
      ],
-     "snippet": "Recommendation to request Police Department to explore new enforcement strategies along the Shoreline Bike Path, including the deployment of Tidelands-funded patrol units and/or the reassignment of bike officers, quality of life officers, and additional patrol units to reduce crime and quality of life disturbances, and…",
+     "snippet": "…equest City Manager to direct Police Department to explore new enforcement strategies along the Shoreline Bike Path, including the deployment of Tidelands-funded patrol units and/or the reassignment of bike officers, quality of life officers, and additional patrol units to reduce crime and quality of life disturbances,…",
      "url": "https://longbeach.primegov.com/Portal/Meeting?meetingTemplateId=37968"
     }
    ],
@@ -9190,6 +9121,57 @@
    "subregion": "Santa Clarita",
    "topics": [],
    "first_seen": "2026-12-31T20:30:20+00:00"
+  },
+  {
+   "id": "nc-uysncensncvannuysnc808202232_01052027pdf",
+   "agency": "Van Nuys NC",
+   "body": "Executive Committee Meeting",
+   "region": "City of Los Angeles",
+   "subregion": "San Fernando Valley",
+   "start": "2027-01-05T18:15:00",
+   "location": "6262 Van Nuys Blvd., Van Nuys, CA 91401",
+   "online": null,
+   "url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808202232_01052027.pdf",
+   "agenda_url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808202232_01052027.pdf",
+   "has_agenda": true,
+   "items": [
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "rezoning"
+     ],
+     "snippet": "…ed officials, Van Nuys Policy Chief, etc.) b. Van Nuys Airport is processing lease agreements even before rezoning issues are heard by City Planning. Info is being shared at VNY Citizen Advisory Committee meeting tonight (Jan 5) at Van Nuys City Hall (starts at 7 p.m.)"
+    },
+    {
+     "title": null,
+     "topics": [
+      "transit"
+     ],
+     "terms": [
+      "g-line",
+      "light rail"
+     ],
+     "snippet": "5. Metro staff reports a. ESFV Light Rail Line b. G-Line Improvements"
+    },
+    {
+     "title": null,
+     "topics": [
+      "housing"
+     ],
+     "terms": [
+      "community plan"
+     ],
+     "snippet": "13. PLUM Committee report a. Concerns related to Draft SE Valley Community Plan Update. b. Update regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 14. Dalilah report on East Valley Shelter"
+    }
+   ],
+   "topics": [
+    "housing",
+    "transit"
+   ],
+   "first_seen": "2027-01-01T08:09:45+00:00"
   },
   {
    "id": "nc-nsncgranadahillsnor812202178_01052027pdf",
@@ -9909,6 +9891,23 @@
    "first_seen": "2026-12-19T06:08:43+00:00"
   },
   {
+   "id": "elsegundo-1371",
+   "body": "Planning Commission",
+   "start": "2027-01-14T17:30:00",
+   "location": "City Council Chamber, 350 Main Street , El Segundo",
+   "online": null,
+   "url": "https://elsegundoca.portal.civicclerk.com/event/1371/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "El Segundo",
+   "region": "South Bay",
+   "subregion": "El Segundo",
+   "topics": [],
+   "first_seen": "2027-01-01T08:09:45+00:00"
+  },
+  {
    "id": "pomona-3337",
    "body": "Board of Parking Place Commissioners (VPD)",
    "start": "2027-01-14T18:00:00",
@@ -9979,6 +9978,23 @@
    "first_seen": "2026-12-19T06:08:43+00:00"
   },
   {
+   "id": "laverne-832",
+   "body": "City Council Meeting (2nd Meeting)",
+   "start": "2027-01-18T17:30:00",
+   "location": "3660 D St, City Council Chambers, La Verne",
+   "online": null,
+   "url": "https://laverneca.portal.civicclerk.com/event/832/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "La Verne",
+   "region": "San Gabriel Valley",
+   "subregion": "La Verne",
+   "topics": [],
+   "first_seen": "2027-01-01T08:09:45+00:00"
+  },
+  {
    "id": "rollinghills-859",
    "body": "Planning Commission Field Trips",
    "start": "2027-01-19T07:30:00",
@@ -9994,6 +10010,40 @@
    "subregion": "Rolling Hills",
    "topics": [],
    "first_seen": "2026-12-01T23:39:48+00:00"
+  },
+  {
+   "id": "elsegundo-1336",
+   "body": "City Council Meeting",
+   "start": "2027-01-19T16:00:00",
+   "location": "350 MAIN ST, EL SEGUNDO",
+   "online": null,
+   "url": "https://elsegundoca.portal.civicclerk.com/event/1336/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "El Segundo",
+   "region": "South Bay",
+   "subregion": "El Segundo",
+   "topics": [],
+   "first_seen": "2027-01-01T08:09:45+00:00"
+  },
+  {
+   "id": "elsegundo-1348",
+   "body": "City Council Meeting",
+   "start": "2027-01-19T16:00:00",
+   "location": "350 MAIN ST, EL SEGUNDO",
+   "online": null,
+   "url": "https://elsegundoca.portal.civicclerk.com/event/1348/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "El Segundo",
+   "region": "South Bay",
+   "subregion": "El Segundo",
+   "topics": [],
+   "first_seen": "2027-01-01T08:09:45+00:00"
   },
   {
    "id": "norwalk-1341",
@@ -10251,6 +10301,23 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
+   "id": "montebello-1992",
+   "body": "City Council",
+   "start": "2027-01-27T18:00:00",
+   "location": "1600 W. Beverly Boulevard, Montebello",
+   "online": null,
+   "url": "https://montebelloca.portal.civicclerk.com/event/1992/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Montebello",
+   "region": "Gateway Cities",
+   "subregion": "Montebello",
+   "topics": [],
+   "first_seen": "2027-01-01T08:09:45+00:00"
+  },
+  {
    "id": "norwalk-1366",
    "body": "Special Planning Commission Meeting",
    "start": "2027-01-27T18:00:00",
@@ -10334,6 +10401,23 @@
    "subregion": "South El Monte",
    "topics": [],
    "first_seen": "2026-12-26T07:13:33+00:00"
+  },
+  {
+   "id": "diamondbar-1357",
+   "body": "City Council Meeting",
+   "start": "2027-02-02T18:30:00",
+   "location": "South Coast Air Quality Management District, 21865 Copley Dr., Diamond Bar",
+   "online": null,
+   "url": "https://diamondbarca.portal.civicclerk.com/event/1357/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Diamond Bar",
+   "region": "San Gabriel Valley",
+   "subregion": "Diamond Bar",
+   "topics": [],
+   "first_seen": "2027-01-01T08:09:45+00:00"
   },
   {
    "id": "lapuente-5404",
@@ -10640,6 +10724,23 @@
    "subregion": "La Puente",
    "topics": [],
    "first_seen": "2026-12-29T20:45:14+00:00"
+  },
+  {
+   "id": "lapuente-9495",
+   "body": "Planning Commission",
+   "start": "2027-03-02T19:00:00",
+   "location": "15900 E. Main Street, La Puente",
+   "online": null,
+   "url": "https://lapuenteca.portal.civicclerk.com/event/9495/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "La Puente",
+   "region": "San Gabriel Valley",
+   "subregion": "La Puente",
+   "topics": [],
+   "first_seen": "2027-01-01T08:09:45+00:00"
   },
   {
    "id": "rollinghills-827",

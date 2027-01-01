@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:norwalk-1332@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T203510Z
-DTSTART;TZID=America/Los_Angeles:20261201T170000
-DTEND;TZID=America/Los_Angeles:20261201T190000
-SUMMARY:Norwalk: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/84988537476\n\nTopics:
-  Bike lanes & cycling\, Parking\, Transit & bus lanes\n\n• ADVANCED RES
- ERVATION DIAL-A-RIDE / SUBSCRIPTION SERVICES AND MICROTRANSIT SERVICE OVE
- RVIEW Staff recommend City Council receive and file this report. Staff Re
- port Background Doc View Item Details 9.\n\n• …IT VILLAGE SPECIFIC PL
- AN (SPECIFIC PLAN AREA NO. 17) TO MODIFY DEVELOPMENT STANDARDS\, FRONTAGE
-  STANDARDS\, BICYCLE PARKING REQUIREMENTS\, AND PERMITTED USES WITHIN PLA
- NNING AREAS 1 AND 7 Staff recommend City Council consider:\n\nAgenda: htt
- ps://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923\nMore: ht
- tps://peoplesvisionzero.org/urbanist-watch
-LOCATION:https://us06web.zoom.us/j/84988537476
-URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7923
-END:VEVENT
-BEGIN:VEVENT
 UID:norwalk-1329@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T203510Z
+DTSTAMP:20270101T081213Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:Norwalk: Special Planning Commission Meeting
@@ -74,7 +55,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7901
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1337@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T203510Z
+DTSTAMP:20270101T081213Z
 DTSTART;TZID=America/Los_Angeles:20261215T170000
 DTEND;TZID=America/Los_Angeles:20261215T190000
 SUMMARY:Norwalk: City Council Regular Meeting
@@ -100,7 +81,7 @@ URL:https://norwalk.primegov.com/Portal/Meeting?meetingTemplateId=7960
 END:VEVENT
 BEGIN:VEVENT
 UID:norwalk-1361@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T203510Z
+DTSTAMP:20270101T081213Z
 DTSTART;TZID=America/Los_Angeles:20270105T180000
 DTEND;TZID=America/Los_Angeles:20270105T200000
 SUMMARY:Norwalk: City Council Regular Meeting

@@ -6568,6 +6568,36 @@
   "items": []
  },
  {
+  "id": "nc-sncnorthridgeastnc2413202233_01032027pdf",
+  "agency": "Northridge East NC",
+  "body": "JOINT BOARD SPECIAL MEETING AGENDA",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-03T15:30:00",
+  "location": "9250 Reseda Blvd. #285, Northridge, CA 91324",
+  "online": {
+   "url": "https://zoom.us/j/95547788844",
+   "service": "Zoom",
+   "meeting_id": "955 4778 8844",
+   "phone": "(888) 475-4499"
+  },
+  "url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413202233_01032027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc2413202233_01032027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "bus shelters"
+    ],
+    "snippet": "\u2026tions as of 7/15/2025; one remains as of 12/28/2026 (Etiwanda/Devonshire) - update ii. Advertising on new bus shelters (no digital locations within NENC per DONE) - referred to Election and Outreach committees iii. Storage space rate and adjustment - update iv. Making the NENC website and calendar more user friendly an\u2026"
+   }
+  ]
+ },
+ {
   "id": "nc-bpwagendasbpwagendas86202196_01042027pdf",
   "agency": "City of Los Angeles",
   "body": "Board of Public Works Commissioners",
@@ -6627,6 +6657,24 @@
   },
   "url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786202225_01042027.pdf",
   "agenda_url": "http://ens.lacity.org/ensnc/congresswest/ensnccongresswest786202225_01042027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-uysncensncvannuysnc808202230_01042027pdf",
+  "agency": "Van Nuys NC",
+  "body": "Special Joint Meeting Van Nuys, CA 91407-3118",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-04T17:00:00",
+  "location": "",
+  "online": {
+   "url": "https://us02web.zoom.us/j/87538615553",
+   "service": "Zoom",
+   "phone": "(669) 444-9171"
+  },
+  "url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808202230_01042027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808202230_01042027.pdf",
   "has_agenda": true,
   "items": []
  },
@@ -6831,6 +6879,66 @@
   "agenda_url": "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2027/2027-01-05-council-v1.pdf",
   "has_agenda": true,
   "items": []
+ },
+ {
+  "id": "nc-uysncensncvannuysnc808202231_01052027pdf",
+  "agency": "Van Nuys NC",
+  "body": "AGENDA Neighborhood Council",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-05T18:00:00",
+  "location": "6250 Sylmar Ave.",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808202231_01052027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808202231_01052027.pdf",
+  "has_agenda": true,
+  "items": []
+ },
+ {
+  "id": "nc-uysncensncvannuysnc808202232_01052027pdf",
+  "agency": "Van Nuys NC",
+  "body": "Executive Committee Meeting",
+  "region": "City of Los Angeles",
+  "subregion": "San Fernando Valley",
+  "start": "2027-01-05T18:15:00",
+  "location": "6262 Van Nuys Blvd., Van Nuys, CA 91401",
+  "online": null,
+  "url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808202232_01052027.pdf",
+  "agenda_url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808202232_01052027.pdf",
+  "has_agenda": true,
+  "items": [
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "rezoning"
+    ],
+    "snippet": "\u2026ed officials, Van Nuys Policy Chief, etc.) b. Van Nuys Airport is processing lease agreements even before rezoning issues are heard by City Planning. Info is being shared at VNY Citizen Advisory Committee meeting tonight (Jan 5) at Van Nuys City Hall (starts at 7 p.m.)"
+   },
+   {
+    "title": null,
+    "topics": [
+     "transit"
+    ],
+    "terms": [
+     "g-line",
+     "light rail"
+    ],
+    "snippet": "5. Metro staff reports a. ESFV Light Rail Line b. G-Line Improvements"
+   },
+   {
+    "title": null,
+    "topics": [
+     "housing"
+    ],
+    "terms": [
+     "community plan"
+    ],
+    "snippet": "13. PLUM Committee report a. Concerns related to Draft SE Valley Community Plan Update. b. Update regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 14. Dalilah report on East Valley Shelter"
+   }
+  ]
  },
  {
   "id": "nc-nsncgranadahillsnor812202178_01052027pdf",

@@ -23,20 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:torrance-551@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T203510Z
-DTSTART;TZID=America/Los_Angeles:20261201T170000
-DTEND;TZID=America/Los_Angeles:20261201T190000
-SUMMARY:Torrance: City Council Meeting
-DESCRIPTION:Topics: Transit & bus lanes\n\n• …Measure R Transit Invest
- ment Funding Agreement MR524.09 with LACMTA for the purchase of vehicles 
- for the microtransit expansion of the Torrance Community Transit Program 
- (C2022-163) to extend the term through December 31\, 2026. Agenda Item 8F
-  Combine item's attachments into one PDF and view View Item Details Share
-  on…\n\nAgenda: https://torranceca.primegov.com/Portal/Meeting?meetingT
- emplateId=2759\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:LeRoy J. Jackson Council Chamber
-URL:https://torranceca.primegov.com/Portal/Meeting?meetingTemplateId=2759
-END:VEVENT
 END:VCALENDAR

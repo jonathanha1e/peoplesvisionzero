@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-sncnorthridgeastnc2413201817_12062026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261231T203510Z
+DTSTAMP:20270101T081213Z
 DTSTART;TZID=America/Los_Angeles:20261206T153000
 DTEND;TZID=America/Los_Angeles:20261206T173000
 SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
@@ -47,7 +47,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthridgeastnc2413202040_12162026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261231T203510Z
+DTSTAMP:20270101T081213Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Northridge East NC: REGULAR BOARD MEETING AGENDA
@@ -73,5 +73,26 @@ LOCATION:9250 Reseda Blvd.#285\, Northridge\, CA 91324 / https://zoom.us/j
  /92753645271
 URL:http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc241320
  2040_12162026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-sncnorthridgeastnc2413202233_01032027pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20270101T081213Z
+DTSTART;TZID=America/Los_Angeles:20270103T153000
+DTEND;TZID=America/Los_Angeles:20270103T173000
+SUMMARY:Northridge East NC: JOINT BOARD SPECIAL MEETING AGENDA
+DESCRIPTION:Join on Zoom: https://zoom.us/j/95547788844 · Meeting ID 955 
+ 4778 8844 · Call in (888) 475-4499\n\nTopics: Transit & bus lanes\n\n•
+  …tions as of 7/15/2025\; one remains as of 12/28/2026 (Etiwanda/Devons
+ hire) - update ii. Advertising on new bus shelters (no digital locations 
+ within NENC per DONE) - referred to Election and Outreach committees iii.
+  Storage space rate and adjustment - update iv. Making the NENC website a
+ nd calendar more user friendly an…\n\nAgenda: http://ens.lacity.org/ens
+ nc/northridgeastnc/ensncnorthridgeastnc2413202233_01032027.pdf\nMore: htt
+ ps://peoplesvisionzero.org/urbanist-watch
+LOCATION:9250 Reseda Blvd. #285\, Northridge\, CA 91324 / https://zoom.us/
+ j/95547788844
+URL:http://ens.lacity.org/ensnc/northridgeastnc/ensncnorthridgeastnc241320
+ 2233_01032027.pdf
 END:VEVENT
 END:VCALENDAR

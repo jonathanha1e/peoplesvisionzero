@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201778_12022026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261231T203510Z
+DTSTAMP:20270101T081213Z
 DTSTART;TZID=America/Los_Angeles:20261202T181500
 DTEND;TZID=America/Los_Angeles:20261202T201500
 SUMMARY:Van Nuys NC: Brian Edelman SPECIAL MEETING Van Nuys
@@ -50,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-uysncensncvannuysnc808201879_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20261231T203510Z
+DTSTAMP:20270101T081213Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Van Nuys NC: General Board Meeting
@@ -70,6 +70,28 @@ DESCRIPTION:Topics: Housing & transit-oriented development\, Transit & bus
  08201879_12092026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
 LOCATION:6262 Van Nuys Blvd
 URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201879_12092026
+ .pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-uysncensncvannuysnc808202232_01052027pdf@urbanist-watch.peoplesvisi
+ onzero.org
+DTSTAMP:20270101T081213Z
+DTSTART;TZID=America/Los_Angeles:20270105T181500
+DTEND;TZID=America/Los_Angeles:20270105T201500
+SUMMARY:Van Nuys NC: Executive Committee Meeting
+DESCRIPTION:Topics: Housing & transit-oriented development\, Transit & bus
+  lanes\n\n• …ed officials\, Van Nuys Policy Chief\, etc.) b. Van Nuys
+  Airport is processing lease agreements even before rezoning issues are h
+ eard by City Planning. Info is being shared at VNY Citizen Advisory Commi
+ ttee meeting tonight (Jan 5) at Van Nuys City Hall (starts at 7 p.m.)\n\n
+ • 5. Metro staff reports a. ESFV Light Rail Line b. G-Line Improvements
+ \n\n• 13. PLUM Committee report a. Concerns related to Draft SE Valley 
+ Community Plan Update. b. Update regarding CD 6 proposal for Prop 4 funds
+  for Van Nuys Civic Center park. 14. Dalilah report on East Valley Shelte
+ r\n\nAgenda: http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc80820223
+ 2_01052027.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
+LOCATION:6262 Van Nuys Blvd.\, Van Nuys\, CA 91401
+URL:http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808202232_01052027
  .pdf
 END:VEVENT
 END:VCALENDAR

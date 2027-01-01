@@ -24,27 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:calabasas-358@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T203511Z
-DTSTART;TZID=America/Los_Angeles:20261201T170000
-DTEND;TZID=America/Los_Angeles:20261201T190000
-SUMMARY:Calabasas: City Council Special Meeting
-DESCRIPTION:Join on Zoom: https://cityofcalabasas.zoom.us/webinar/register
- /WN_mqKIjErJTOmKdtLWVFM59g · Meeting ID 862 0829 2176 · Passcode 290432
-  · Call in (669) 900-9128\n\nTopics: Parking\, Street safety & redesign\
- n\n• Introduce and conduct the first reading\, waiving reading of the f
- ull text\, of Ordinance No. 2026-430\, adding Chapter 10.06 (Speed Limits
- ) and amending Chapter 10.08 (Preferential Parking) of Title 10 of the Ca
- labasas Municipal Code.\n\nAgenda: https://calabasas.primegov.com/Portal/
- Meeting?meetingTemplateId=1845\nMore: https://peoplesvisionzero.org/urban
- ist-watch
-LOCATION:https://cityofcalabasas.zoom.us/webinar/register/WN_mqKIjErJTOmKd
- tLWVFM59g
-URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=1845
-END:VEVENT
-BEGIN:VEVENT
 UID:calabasas-390@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T203511Z
+DTSTAMP:20270101T081213Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Calabasas: Development Review Committee Special Meeting

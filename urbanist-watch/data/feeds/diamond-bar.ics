@@ -23,22 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:diamondbar-1355@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20261231T203510Z
-DTSTART;TZID=America/Los_Angeles:20261201T183000
-DTEND;TZID=America/Los_Angeles:20261201T203000
-SUMMARY:Diamond Bar: City Council Meeting
-DESCRIPTION:Topics: Housing & transit-oriented development\n\n• …ing o
- f Ordinance No. 07 (2026)\, and adopt: AN ORDINANCE OF THE CITY OF DIAMON
- D BAR\, CALIFORNIA\, APPROVING ZONE CHANGE CASE NO. PL2025-29 AMENDING TH
- E ZONING FROM COMMERCIAL OFFICE TO MEDIUM HIGH RESIDENTIAL PLANNED DEVELO
- PMENT OVERLAY (RMH-PD) FOR PROPERTY LOCATED AT 1400 MONTEFINO AVENUE\, DI
- AMOND BAR\, CALIFORNIA (ASSE…\n\nAgenda: https://diamondbarca.portal.ci
- vicclerk.com/event/1355/files\nMore: https://peoplesvisionzero.org/urbani
- st-watch
-LOCATION:South Coast Air Quality Management District\, 21865 Copley Dr.\, 
- Diamond Bar
-URL:https://diamondbarca.portal.civicclerk.com/event/1355/files
-END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,36 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:rosemead-event_id1406@urbanist-watch.peoplesvisionzero.org
+DTSTAMP:20270101T081213Z
+DTSTART;TZID=America/Los_Angeles:20261231T161800
+DTEND;TZID=America/Los_Angeles:20261231T181800
+SUMMARY:Rosemead: Traffic Commission Special Meeting
+DESCRIPTION:Join on Zoom: https://zoom.us/j/87382231729 · Meeting ID 873 
+ 8223 1729 · Passcode 710971 · Call in (669) 900-9128\n\nTopics: Street 
+ safety & redesign\n\n• A. Speed Hump Request along Ivar Avenue Between 
+ Ramona Boulevard and Garvey Avenue SUMMARY The City received a request to
+  evaluate the feasibility of installing speed humps on Ivar Avenue betwee
+ n Ramona Boulevard and Garvey Avenue. Following the receipt of the reques
+ t\, Engineering Division staff completed a traffic rev…\n\n• 1. INSTA
+ LL TWO SETS OF SPEED HUMPS: Install two sets of speed humps for northboun
+ d and southbound traffic along Ivar Avenue between Ramona Boulevard and G
+ arvey Avenue: a. Approximately 490-feet south of Earlswood Drive\; and b.
+  Approximately 110-feet north of Lynn Lane.\n\n• 2. INSTALL “SPEED HU
+ MP” (W17-1) SIGNS: Install “Speed Hump” (W17-1) signage for both no
+ rthbound and southbound traffic along Ivar Avenue\, adjacent to the speed
+  humps along the street segment.\n\n• 3. INSTALL “SPEED HUMP AHEAD”
+  (W84(CA)) SIGNAGE: Install “Speed Hump Ahead” (W84 (CA)) signage for
+  southbound traffic\, approximately 260-feet south of Earlswood Drive.\n\
+ n• 4. INSTALL “SPEED HUMP AHEAD” (W84(CA)) SIGNAGE: Install “Spee
+ d Hump Ahead” (W84 (CA)) signage for northbound traffic\, approximately
+  255-feet south of Lynn Lane. Staff Report 4. MATTERS FROM STAFF 5. COMMI
+ SSIONER REPORTS\n\nAgenda: https://cityofrosemead.granicus.com/AgendaView
+ er.php?view_id=2&event_id=1406\nMore: https://peoplesvisionzero.org/urban
+ ist-watch
+LOCATION:8838 E. Valley Boulevard / https://zoom.us/j/87382231729
+URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&event_i
+ d=1406
+END:VEVENT
 END:VCALENDAR
