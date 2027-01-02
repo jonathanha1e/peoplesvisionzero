@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ranchopalosverdes-clip_id5109@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270102T074659Z
+DTSTAMP:20270102T185847Z
 DTSTART;TZID=America/Los_Angeles:20261216T191500
 DTEND;TZID=America/Los_Angeles:20261216T211500
 SUMMARY:Rancho Palos Verdes: City Council Meeting

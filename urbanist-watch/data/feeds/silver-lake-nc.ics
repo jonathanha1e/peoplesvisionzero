@@ -26,7 +26,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nc-ncensncsilverlakenc833202054_12172026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270102T074659Z
+DTSTAMP:20270102T185847Z
 DTSTART;TZID=America/Los_Angeles:20261217T190000
 DTEND;TZID=America/Los_Angeles:20261217T210000
 SUMMARY:Silver Lake NC: Meeting Agenda
@@ -62,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-ncensncsilverlakenc833202227_01062027pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270102T074659Z
+DTSTAMP:20270102T185847Z
 DTSTART;TZID=America/Los_Angeles:20270106T190000
 DTEND;TZID=America/Los_Angeles:20270106T210000
 SUMMARY:Silver Lake NC: Governing Board Meeting
