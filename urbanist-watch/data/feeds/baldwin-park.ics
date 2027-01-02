@@ -24,31 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:baldwinpark-545@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
-DTSTART;TZID=America/Los_Angeles:20261202T190000
-DTEND;TZID=America/Los_Angeles:20261202T210000
-SUMMARY:Baldwin Park: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
- \nTopics: Housing & transit-oriented development\, Transit & bus lanes\n\
- n• …9620 with the Los Angeles County Metropolitan Transportation Auth
- ority (LACMTA) for Grant Funding for the First/Last Mile Connections Proj
- ect for the Baldwin Park Transit Center It is recommended that the City C
- ouncil approve and authorize the Mayor to execute Amendment No. 7 to Fund
- ing Agreement No. F9620 with the LAC…\n\n• …rdinance No. 1532 Amend
- ing the Land Use Designation in the General Plan from Single-Family Resid
- ential to Multi-Family Residential For Five Parcels Located at 12769-1277
- 9 Torch Street\, APN No’s. 8550-020-079\, 8550-020-088\, 8550-020-089\,
-  8550-020-080\, and 8550-020-081 It is recommended that the City Council 
- waive furthe…\n\nAgenda: https://baldwinparkca.portal.civicclerk.com/ev
- ent/545/files\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:5121 Lante Street\, Valley County Water District\, Baldwin Park /
-  https://baldwinparkca.zoomgov.com/j/1654054143
-URL:https://baldwinparkca.portal.civicclerk.com/event/545/files
-END:VEVENT
-BEGIN:VEVENT
 UID:baldwinpark-1627@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting

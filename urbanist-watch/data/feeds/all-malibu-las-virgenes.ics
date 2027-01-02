@@ -24,55 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
- ear 2025-2026 Report (CC1) - Advance
-DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
-  & redesign\n\n• …pital assets and park land acquisition. • General
-  Government Capital Facilities - government buildings. • Sidewalk and P
- edestrian Safety Facilities - sidewalk construction\, pedestrian path lig
- hting\, and pedestrian hybrid beacons. • Intelligent Transportation Sys
- tem Masterplan - traffic signal controllers\, Advanced Traf…\n\n• 6. 
- The construction or addition of an accessory dwelling unit.\n\n• …an 
- be collected on qualifying projects. Summary of Maximum Allowable Fees pe
- r Square Foot Parks & General Sidewalk & Intelligent Police Parkways Gove
- rnment Pedestrian Transportation Protection Safety System Facilities Resi
- dential Uses (per square foot) Multifamily $16.777 $1.471 $3.886 $0.094 $
- 0.106 Non-Residential Use…\n\nAgenda: https://wlv.org/AgendaCenter/View
- File/Agenda/_12022026-498\nMore: https://peoplesvisionzero.org/urbanist-w
- atch
-LOCATION:
-URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
-END:VEVENT
-BEGIN:VEVENT
-UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
-DTSTART;TZID=America/Los_Angeles:20261202T183000
-DTEND;TZID=America/Los_Angeles:20261202T203000
-SUMMARY:Westlake Village: City Council (Special Meeting)
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
-  ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Parking\, Street s
- afety & redesign\n\n• …ADES\, NEW FENCE/GATE\, REVISED PARKING LOT ST
- RIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKING G
- ARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MONTHLY
-  IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department Report 2. Plann
- ing Department Report\n\n• 2. LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IM
- PROVEMENTS PROJECT - AMENDMENT NO. 1 TO THE PROFESSIONAL SERVICES AGREEME
- NT WITH STANTEC CONSULTING SERVICES - Approve Amendment No. 1 to the Prof
- essional Services Agreement with Stantec Consulting Services for professi
- onal engineering services for the Lakeview Canyon Road Pe…\n\nAgenda: h
- ttps://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501\nMore: https://
- peoplesvisionzero.org/urbanist-watch
-LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
- eb.zoom.us/j/82426409976
-URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
-END:VEVENT
-BEGIN:VEVENT
 UID:malibu-2838@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261208T103000
 DTEND;TZID=America/Los_Angeles:20261208T123000
 SUMMARY:Malibu: December 8\, 2026 Special Meeting
@@ -98,7 +51,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12082026-2838
 END:VEVENT
 BEGIN:VEVENT
 UID:calabasas-390@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261208T140000
 DTEND;TZID=America/Los_Angeles:20261208T160000
 SUMMARY:Calabasas: Development Review Committee Special Meeting
@@ -115,7 +68,7 @@ URL:https://calabasas.primegov.com/Portal/Meeting?meetingTemplateId=2023
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2840@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: 12/9/2026 Special Public Safety
@@ -131,7 +84,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2840
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2841@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Malibu: Special Public Safety Meeting
@@ -147,7 +100,7 @@ URL:https://malibucity.org/AgendaCenter/ViewFile/Agenda/_12092026-2841
 END:VEVENT
 BEGIN:VEVENT
 UID:westlakevillage-503@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Westlake Village: City Council Annual Reorganization
@@ -166,7 +119,7 @@ URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12092026-503
 END:VEVENT
 BEGIN:VEVENT
 UID:malibu-2844@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261215T080000
 DTEND;TZID=America/Los_Angeles:20261215T100000
 SUMMARY:Malibu: December 15\, 2026 Regular Meeting

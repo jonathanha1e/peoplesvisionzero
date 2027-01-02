@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T20:50:29+00:00",
+ "generated_at": "2027-01-02T07:42:07+00:00",
  "window": {
-  "start": "2026-12-02",
-  "end": "2027-05-01"
+  "start": "2026-12-03",
+  "end": "2027-05-02"
  },
  "regions": {
   "Countywide": [
@@ -214,7 +214,7 @@
    "subregion": "Inglewood",
    "how": "website",
    "ok": true,
-   "checked": 6,
+   "checked": 5,
    "flagged": 2
   },
   {
@@ -250,8 +250,8 @@
    "subregion": "Rancho Palos Verdes",
    "how": "website",
    "ok": true,
-   "checked": 5,
-   "flagged": 2
+   "checked": 4,
+   "flagged": 1
   },
   {
    "name": "Redondo Beach",
@@ -304,7 +304,7 @@
    "subregion": "Commerce",
    "how": "website",
    "ok": true,
-   "checked": 28,
+   "checked": 27,
    "flagged": 2
   },
   {
@@ -331,7 +331,7 @@
    "subregion": "La Habra Heights",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 4,
    "flagged": 0
   },
   {
@@ -358,7 +358,7 @@
    "subregion": "Long Beach",
    "how": "website",
    "ok": true,
-   "checked": 33,
+   "checked": 31,
    "flagged": 4
   },
   {
@@ -386,7 +386,7 @@
    "how": "website",
    "ok": true,
    "checked": 9,
-   "flagged": 1
+   "flagged": 0
   },
   {
    "name": "Norwalk",
@@ -421,7 +421,7 @@
    "subregion": "South Gate",
    "how": "website",
    "ok": true,
-   "checked": 19,
+   "checked": 18,
    "flagged": 2
   },
   {
@@ -458,7 +458,7 @@
    "how": "website",
    "ok": true,
    "checked": 9,
-   "flagged": 2
+   "flagged": 1
   },
   {
    "name": "Claremont",
@@ -466,7 +466,7 @@
    "subregion": "Claremont",
    "how": "website",
    "ok": true,
-   "checked": 3,
+   "checked": 2,
    "flagged": 1
   },
   {
@@ -520,7 +520,7 @@
    "subregion": "Irwindale",
    "how": "website",
    "ok": true,
-   "checked": 12,
+   "checked": 11,
    "flagged": 1
   },
   {
@@ -548,7 +548,7 @@
    "how": "website",
    "ok": true,
    "checked": 6,
-   "flagged": 1
+   "flagged": 0
   },
   {
    "name": "Pomona",
@@ -556,7 +556,7 @@
    "subregion": "Pomona",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 10,
    "flagged": 6
   },
   {
@@ -592,7 +592,7 @@
    "subregion": "San Marino",
    "how": "website",
    "ok": true,
-   "checked": 2,
+   "checked": 1,
    "flagged": 0
   },
   {
@@ -601,7 +601,7 @@
    "subregion": "South El Monte",
    "how": "website",
    "ok": true,
-   "checked": 10,
+   "checked": 11,
    "flagged": 0
   },
   {
@@ -637,7 +637,7 @@
    "subregion": "Glendale",
    "how": "website",
    "ok": true,
-   "checked": 25,
+   "checked": 23,
    "flagged": 2
   },
   {
@@ -673,7 +673,7 @@
    "subregion": "Calabasas",
    "how": "website",
    "ok": true,
-   "checked": 17,
+   "checked": 15,
    "flagged": 1
   },
   {
@@ -691,7 +691,7 @@
    "subregion": "Malibu",
    "how": "website",
    "ok": true,
-   "checked": 11,
+   "checked": 10,
    "flagged": 4
   },
   {
@@ -700,8 +700,8 @@
    "subregion": "Westlake Village",
    "how": "website",
    "ok": true,
-   "checked": 4,
-   "flagged": 3
+   "checked": 1,
+   "flagged": 1
   },
   {
    "name": "LA Neighborhood Councils & City commissions",
@@ -709,8 +709,8 @@
    "subregion": "by council",
    "how": "email",
    "ok": true,
-   "checked": 89,
-   "flagged": 89
+   "checked": 86,
+   "flagged": 86
   },
   {
    "name": "West Hollywood",
@@ -790,7 +790,7 @@
    "subregion": "Cerritos",
    "how": "website",
    "ok": true,
-   "checked": 5,
+   "checked": 3,
    "flagged": 1
   },
   {
@@ -940,396 +940,6 @@
   }
  ],
  "meetings": [
-  {
-   "id": "westlakevillage-498",
-   "body": "Development Impact Fees Annual Review - Fiscal Year 2025-2026 Report (CC1) - Advance",
-   "start": "2026-12-02",
-   "location": "",
-   "online": null,
-   "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498",
-   "agenda_url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "pedestrian",
-      "pedestrian safety",
-      "sidewalk"
-     ],
-     "snippet": "…pital assets and park land acquisition. • General Government Capital Facilities - government buildings. • Sidewalk and Pedestrian Safety Facilities - sidewalk construction, pedestrian path lighting, and pedestrian hybrid beacons. • Intelligent Transportation System Masterplan - traffic signal controllers, Advanced Traf…",
-     "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "accessory dwelling unit"
-     ],
-     "snippet": "6. The construction or addition of an accessory dwelling unit.",
-     "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "pedestrian",
-      "sidewalk"
-     ],
-     "snippet": "…an be collected on qualifying projects. Summary of Maximum Allowable Fees per Square Foot Parks & General Sidewalk & Intelligent Police Parkways Government Pedestrian Transportation Protection Safety System Facilities Residential Uses (per square foot) Multifamily $16.777 $1.471 $3.886 $0.094 $0.106 Non-Residential Use…",
-     "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498"
-    }
-   ],
-   "pending": false,
-   "agency": "Westlake Village",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Westlake Village",
-   "topics": [
-    "housing",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "montebello-2029",
-   "body": "City Council - Special",
-   "start": "2026-12-02T18:00:00",
-   "location": "1600 W. Beverly Blvd., Montebello",
-   "online": null,
-   "url": "https://montebelloca.portal.civicclerk.com/event/2029/files",
-   "agenda_url": "https://montebelloca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6924,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic safety"
-     ],
-     "snippet": "12. AUTHORIZE SUBMITTAL OF HIGHWAY SAFETY IMPROVEMENT PROGRAM (HSIP) CYCLE 13 GRANT APPLICATION FOR TRAFFIC SAFETY IMPROVEMENTS AS PART OF OLYMPIC BOULEVARD MULTIMODAL SAFETY IMPROVEMENT PROJECT (CP 905) RECOMMENDATION: It is recommended that the City Council:",
-     "url": "https://montebelloca.portal.civicclerk.com/event/2029/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "traffic safety"
-     ],
-     "snippet": "1. Authorize the submission of an application to the California Department of Transportation (Caltrans) Highway Safety Improvement Program (HSIP) Cycle 13 for eligible traffic safety improvement projects within the City of Montebello; and",
-     "url": "https://montebelloca.portal.civicclerk.com/event/2029/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Montebello",
-   "region": "Gateway Cities",
-   "subregion": "Montebello",
-   "topics": [
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "nc-uysncensncvannuysnc808201778_12022026pdf",
-   "agency": "Van Nuys NC",
-   "body": "Brian Edelman SPECIAL MEETING Van Nuys",
-   "region": "City of Los Angeles",
-   "subregion": "San Fernando Valley",
-   "start": "2026-12-02T18:15:00",
-   "location": "",
-   "online": {
-    "url": "https://us02web.zoom.us/j/81081618471",
-    "service": "Zoom",
-    "phone": "(669) 444-9171"
-   },
-   "url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026.pdf",
-   "agenda_url": "http://ens.lacity.org/ensnc/vannuysnc/ensncvannuysnc808201778_12022026.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "rezoning"
-     ],
-     "snippet": "4. Future Plans. a. Should we ask Council Member Padilla to attend the January VNNC meeting? b. We can invite Van Nuys LAPD Captain for January or February. c. Van Nuys Airport is processing lease agreements even before rezoning issues are heard by City Planning."
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing",
-      "transit"
-     ],
-     "terms": [
-      "community plan",
-      "sepulveda transit corridor"
-     ],
-     "snippet": "12. PLUM Committee report a. Concerns related to Draft SE Valley Community Plan Update. b. Concerns related to Sepulveda Transit Corridor proposed options for location of Management and Storage Facility (MSF) c. Input regarding CD 6 proposal for Prop 4 funds for Van Nuys Civic Center park. 13. Dalilah report on East Va…"
-    }
-   ],
-   "topics": [
-    "housing",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "montereypark-3082",
-   "body": "City Council Regular Meeting - Amended",
-   "start": "2026-12-02T18:30:00",
-   "location": "City Hall Council Chambers,, 320 W. Newmark Ave.,, Monterey Park",
-   "online": {
-    "url": "https://us06web.zoom.us/j/83333642600",
-    "service": "Zoom",
-    "meeting_id": "833 3364 2600",
-    "phone": "(669) 444-9171"
-   },
-   "url": "https://montereyparkca.portal.civicclerk.com/event/3082/files",
-   "agenda_url": "https://montereyparkca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5705,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "mixed-use"
-     ],
-     "snippet": "2. Taking such additional, related, action that may be desirable. 10.B. Second Reading for the Deerfield Mixed-Use Development at 740-780 W. Garvey Avenue and 220 S. Atlantic Boulevard It is recommended that the City Council consider:",
-     "url": "https://montereyparkca.portal.civicclerk.com/event/3082/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Monterey Park",
-   "region": "San Gabriel Valley",
-   "subregion": "Monterey Park",
-   "topics": [
-    "housing"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "westlakevillage-501",
-   "body": "City Council (Special Meeting)",
-   "start": "2026-12-02T18:30:00",
-   "location": "31200 Oak Crest Drive Westlake Village, CA 91361",
-   "online": {
-    "url": "https://us02web.zoom.us/j/82426409976",
-    "service": "Zoom",
-    "meeting_id": "824 2640 9976",
-    "phone": "(301) 715-8592"
-   },
-   "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501",
-   "agenda_url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking"
-     ],
-     "terms": [
-      "parking garage"
-     ],
-     "snippet": "…ADES, NEW FENCE/GATE, REVISED PARKING LOT STRIPING, NEW CONCRETE CURBS, AND LANDSCAPING FOR A NEW PRIVATE PARKING GARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293, 31283 VIA COLINAS MONTHLY IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department Report 2. Planning Department Report",
-     "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501"
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "pedestrian safety"
-     ],
-     "snippet": "2. LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IMPROVEMENTS PROJECT - AMENDMENT NO. 1 TO THE PROFESSIONAL SERVICES AGREEMENT WITH STANTEC CONSULTING SERVICES - Approve Amendment No. 1 to the Professional Services Agreement with Stantec Consulting Services for professional engineering services for the Lakeview Canyon Road Pe…",
-     "url": "https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501"
-    }
-   ],
-   "pending": false,
-   "agency": "Westlake Village",
-   "region": "Malibu & Las Virgenes",
-   "subregion": "Westlake Village",
-   "topics": [
-    "parking",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "nc-hireensncgwilshire1024201783_12022026pdf",
-   "agency": "Greater Wilshire NC",
-   "body": "Area 13 - Wilshire Park: John Gresham Committee Meeting Agenda 정기회의 의제",
-   "region": "City of Los Angeles",
-   "subregion": "Central LA & Hollywood",
-   "start": "2026-12-02T18:30:00",
-   "location": "419 N. Larchmont Blvd., #331, Los Angeles, CA 90004",
-   "online": {
-    "url": "https://us02web.zoom.us/j/92827811179",
-    "service": "Zoom",
-    "meeting_id": "928 2781 1179",
-    "phone": "(669) 900-6833"
-   },
-   "url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_12022026.pdf",
-   "agenda_url": "http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_12022026.pdf",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "publicspace"
-     ],
-     "terms": [
-      "street trees"
-     ],
-     "snippet": "…the GWNC's letters on reducing cosmetic pesticide use on City property and on compost and mulch for City street trees. If the committee is interested in pursuing this step, we will look for specific members to contact designated sustainability committee chairs."
-    },
-    {
-     "title": null,
-     "topics": [
-      "safety"
-     ],
-     "terms": [
-      "sidewalks"
-     ],
-     "snippet": "…on Plans – Reports from the action plan leads: tree care (MJ Anderson); maintenance of parks, medians and sidewalks (Andy Galan); pesticides (Anders Waalen); and gas-powered garden equipment, including distribution of the Board-approved handout at GWNC event tables (Aysie Bowers). Possible assignment of a lead for acce…"
-    }
-   ],
-   "topics": [
-    "publicspace",
-    "safety"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "ranchopalosverdes-clip_id5102",
-   "body": "City Council Meeting",
-   "start": "2026-12-02T18:45:00",
-   "location": "",
-   "online": {
-    "url": "https://rpvca.zoom.us/j/81973489719",
-    "service": "Zoom"
-   },
-   "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102",
-   "agenda_url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "bike",
-      "safety"
-     ],
-     "terms": [
-      "bicycle",
-      "pedestrian"
-     ],
-     "snippet": "…ntribution), $915 (CDBG), $1,044,999 (Capital Infrastructure Program), $467,501 (Federal Grants), $3,117 (Bicycle/Pedestrian Access), and $38,703 (Measure W); and b. Increasing FY 2026-27 Revised Budget for the same amounts listed in 2(a). 3) Approve Continuing Appropriations for previously approved projects (started b…",
-     "url": "https://rpv.granicus.com/AgendaViewer.php?view_id=1&clip_id=5102"
-    }
-   ],
-   "pending": false,
-   "agency": "Rancho Palos Verdes",
-   "region": "South Bay",
-   "subregion": "Rancho Palos Verdes",
-   "topics": [
-    "bike",
-    "safety"
-   ],
-   "first_seen": "2026-12-20T06:14:06+00:00"
-  },
-  {
-   "id": "baldwinpark-545",
-   "body": "City Council Regular Meeting",
-   "start": "2026-12-02T19:00:00",
-   "location": "5121 Lante Street, Valley County Water District, Baldwin Park",
-   "online": {
-    "url": "https://baldwinparkca.zoomgov.com/j/1654054143",
-    "service": "Zoom"
-   },
-   "url": "https://baldwinparkca.portal.civicclerk.com/event/545/files",
-   "agenda_url": "https://baldwinparkca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9072,plainText=false)",
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "transit"
-     ],
-     "terms": [
-      "first/last mile",
-      "transit center"
-     ],
-     "snippet": "…9620 with the Los Angeles County Metropolitan Transportation Authority (LACMTA) for Grant Funding for the First/Last Mile Connections Project for the Baldwin Park Transit Center It is recommended that the City Council approve and authorize the Mayor to execute Amendment No. 7 to Funding Agreement No. F9620 with the LAC…",
-     "url": "https://baldwinparkca.portal.civicclerk.com/event/545/files"
-    },
-    {
-     "title": null,
-     "topics": [
-      "housing"
-     ],
-     "terms": [
-      "multi-family residential"
-     ],
-     "snippet": "…rdinance No. 1532 Amending the Land Use Designation in the General Plan from Single-Family Residential to Multi-Family Residential For Five Parcels Located at 12769-12779 Torch Street, APN No’s. 8550-020-079, 8550-020-088, 8550-020-089, 8550-020-080, and 8550-020-081 It is recommended that the City Council waive furthe…",
-     "url": "https://baldwinparkca.portal.civicclerk.com/event/545/files"
-    }
-   ],
-   "pending": false,
-   "agency": "Baldwin Park",
-   "region": "San Gabriel Valley",
-   "subregion": "Baldwin Park",
-   "topics": [
-    "housing",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:39:48+00:00"
-  },
-  {
-   "id": "nc-1613843",
-   "agency": "Lake Balboa Neighborhood Council",
-   "body": "Special Board Meeting Agenda",
-   "region": "City of Los Angeles",
-   "subregion": "San Fernando Valley",
-   "start": "2026-12-02T21:00:00",
-   "location": "17000 Gault Street Lake Balboa CA",
-   "online": null,
-   "url": "https://lacity.gov/government/subscribe-agendas",
-   "agenda_url": null,
-   "has_agenda": true,
-   "items": [
-    {
-     "title": null,
-     "topics": [
-      "parking",
-      "transit"
-     ],
-     "terms": [
-      "g line",
-      "parking lot"
-     ],
-     "snippet": "2. METRO housing project of 248 units at Balboa/Victory @ G Line parking lot (East of Balboa)"
-    }
-   ],
-   "topics": [
-    "parking",
-    "transit"
-   ],
-   "first_seen": "2026-12-01T23:47:41+00:00"
-  },
   {
    "id": "metro-3555",
    "body": "Board of Directors - Regular Board Meeting",
@@ -9772,6 +9382,23 @@
    "first_seen": "2026-12-01T23:39:48+00:00"
   },
   {
+   "id": "montereypark-3323",
+   "body": "Planning Commission Meeting",
+   "start": "2027-01-12T18:30:00",
+   "location": "City Hall Council Chambers,, 320 W. Newmark Ave.,, Monterey Park",
+   "online": null,
+   "url": "https://montereyparkca.portal.civicclerk.com/event/3323/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Monterey Park",
+   "region": "San Gabriel Valley",
+   "subregion": "Monterey Park",
+   "topics": [],
+   "first_seen": "2027-01-02T07:42:07+00:00"
+  },
+  {
    "id": "duarte-666",
    "body": "Joint City Council/Financing/Housing Authorities Regular Meeting",
    "start": "2027-01-12T19:00:00",
@@ -9889,6 +9516,23 @@
    "subregion": "La Verne",
    "topics": [],
    "first_seen": "2026-12-19T06:08:43+00:00"
+  },
+  {
+   "id": "baldwinpark-1684",
+   "body": "Planning Commission Meeting",
+   "start": "2027-01-13T19:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://baldwinparkca.portal.civicclerk.com/event/1684/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Baldwin Park",
+   "region": "San Gabriel Valley",
+   "subregion": "Baldwin Park",
+   "topics": [],
+   "first_seen": "2027-01-02T07:42:07+00:00"
   },
   {
    "id": "elsegundo-1371",
@@ -10182,6 +9826,23 @@
    "first_seen": "2026-12-24T07:22:19+00:00"
   },
   {
+   "id": "baldwinpark-1626",
+   "body": "City Council Regular_FA_HA Meeting",
+   "start": "2027-01-20T19:00:00",
+   "location": "",
+   "online": null,
+   "url": "https://baldwinparkca.portal.civicclerk.com/event/1626/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Baldwin Park",
+   "region": "San Gabriel Valley",
+   "subregion": "Baldwin Park",
+   "topics": [],
+   "first_seen": "2027-01-02T07:42:07+00:00"
+  },
+  {
    "id": "montebello-2006",
    "body": "Traffic and Safety Commission",
    "start": "2027-01-25T18:00:00",
@@ -10401,6 +10062,23 @@
    "subregion": "South El Monte",
    "topics": [],
    "first_seen": "2026-12-26T07:13:33+00:00"
+  },
+  {
+   "id": "montebello-1963",
+   "body": "Planning Commission",
+   "start": "2027-02-02T18:30:00",
+   "location": "1600 W. Beverly Boulevard, Montebello",
+   "online": null,
+   "url": "https://montebelloca.portal.civicclerk.com/event/1963/files",
+   "agenda_url": null,
+   "has_agenda": false,
+   "items": [],
+   "pending": true,
+   "agency": "Montebello",
+   "region": "Gateway Cities",
+   "subregion": "Montebello",
+   "topics": [],
+   "first_seen": "2027-01-02T07:42:07+00:00"
   },
   {
    "id": "diamondbar-1357",

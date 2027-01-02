@@ -24,49 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:montereypark-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
-DTSTART;TZID=America/Los_Angeles:20261202T183000
-DTEND;TZID=America/Los_Angeles:20261202T203000
-SUMMARY:Monterey Park: City Council Regular Meeting - Amended
-DESCRIPTION:Join on Zoom: https://us06web.zoom.us/j/83333642600 · Meeting
-  ID 833 3364 2600 · Call in (669) 444-9171\n\nTopics: Housing & transit-
- oriented development\n\n• 2. Taking such additional\, related\, action 
- that may be desirable. 10.B. Second Reading for the Deerfield Mixed-Use D
- evelopment at 740-780 W. Garvey Avenue and 220 S. Atlantic Boulevard It i
- s recommended that the City Council consider:\n\nAgenda: https://monterey
- parkca.portal.civicclerk.com/event/3082/files\nMore: https://peoplesvisio
- nzero.org/urbanist-watch
-LOCATION:City Hall Council Chambers\,\, 320 W. Newmark Ave.\,\, Monterey P
- ark / https://us06web.zoom.us/j/83333642600
-URL:https://montereyparkca.portal.civicclerk.com/event/3082/files
-END:VEVENT
-BEGIN:VEVENT
-UID:baldwinpark-545@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
-DTSTART;TZID=America/Los_Angeles:20261202T190000
-DTEND;TZID=America/Los_Angeles:20261202T210000
-SUMMARY:Baldwin Park: City Council Regular Meeting
-DESCRIPTION:Join on Zoom: https://baldwinparkca.zoomgov.com/j/1654054143\n
- \nTopics: Housing & transit-oriented development\, Transit & bus lanes\n\
- n• …9620 with the Los Angeles County Metropolitan Transportation Auth
- ority (LACMTA) for Grant Funding for the First/Last Mile Connections Proj
- ect for the Baldwin Park Transit Center It is recommended that the City C
- ouncil approve and authorize the Mayor to execute Amendment No. 7 to Fund
- ing Agreement No. F9620 with the LAC…\n\n• …rdinance No. 1532 Amend
- ing the Land Use Designation in the General Plan from Single-Family Resid
- ential to Multi-Family Residential For Five Parcels Located at 12769-1277
- 9 Torch Street\, APN No’s. 8550-020-079\, 8550-020-088\, 8550-020-089\,
-  8550-020-080\, and 8550-020-081 It is recommended that the City Council 
- waive furthe…\n\nAgenda: https://baldwinparkca.portal.civicclerk.com/ev
- ent/545/files\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:5121 Lante Street\, Valley County Water District\, Baldwin Park /
-  https://baldwinparkca.zoomgov.com/j/1654054143
-URL:https://baldwinparkca.portal.civicclerk.com/event/545/files
-END:VEVENT
-BEGIN:VEVENT
 UID:azusa-clip_id1661@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261207T183000
 DTEND;TZID=America/Los_Angeles:20261207T203000
 SUMMARY:Azusa: City Council Meeting
@@ -94,7 +53,7 @@ URL:https://azusa.granicus.com/AgendaViewer.php?view_id=2&clip_id=1661
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3133@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -114,7 +73,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3133&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1443@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:El Monte: Zoning Review Committee
@@ -160,7 +119,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1443
 END:VEVENT
 BEGIN:VEVENT
 UID:lapuente-2252@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
 SUMMARY:La Puente: City Council Meeting
@@ -178,7 +137,7 @@ URL:https://lapuenteca.portal.civicclerk.com/event/2252/files
 END:VEVENT
 BEGIN:VEVENT
 UID:claremont-2273@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Claremont: City Council\, Financing Authority\, and Successor Agen
@@ -197,7 +156,7 @@ URL:https://claremontca.legistar.com/MeetingDetail.aspx?LEGID=2273&GID=453
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1667@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:Alhambra: Design Review Board
@@ -228,7 +187,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12082026-1667
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1442@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
 SUMMARY:El Monte: Planning Commission
@@ -250,7 +209,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12082026-1442
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1445@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
 SUMMARY:El Monte: City Council Regular Meeting for December 9\, 2026
@@ -278,7 +237,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12092026-1445
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3082@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T210000
 SUMMARY:Pomona: Planning Commission
@@ -297,7 +256,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3082&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-370@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261210T083000
 DTEND;TZID=America/Los_Angeles:20261210T103000
 SUMMARY:Industry: Special Successor Agency to the Industry Urban Developme
@@ -324,7 +283,7 @@ URL:https://industryca.portal.civicclerk.com/event/370/files
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-286@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261210T090000
 DTEND;TZID=America/Los_Angeles:20261210T110000
 SUMMARY:Industry: City Council Meeting
@@ -341,7 +300,7 @@ URL:https://industryca.portal.civicclerk.com/event/286/files
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1671@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Alhambra: City Council Adjourned
@@ -385,7 +344,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_12142026-1671
 END:VEVENT
 BEGIN:VEVENT
 UID:sangabriel-1604@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261214T183000
 DTEND;TZID=America/Los_Angeles:20261214T203000
 SUMMARY:San Gabriel: 12/14/2026 Planning Commission
@@ -402,7 +361,7 @@ URL:https://sangabrielcity.com/AgendaCenter/ViewFile/Agenda/_12142026-1604
 END:VEVENT
 BEGIN:VEVENT
 UID:duarte-655@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261214T190000
 DTEND;TZID=America/Los_Angeles:20261214T210000
 SUMMARY:Duarte: Planning and Economic Development Commission - Special Mee
@@ -423,7 +382,7 @@ URL:https://duarteca.portal.civicclerk.com/event/655/files
 END:VEVENT
 BEGIN:VEVENT
 UID:covina-19d8d7b5-437@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261215T193000
 DTEND;TZID=America/Los_Angeles:20261215T213000
 SUMMARY:Covina: Regular City Council Joint Meeting
@@ -448,7 +407,7 @@ URL:https://pub-covinaca.escribemeetings.com/MeetingsCalendarView.aspx/Mee
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3322@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261216T150000
 DTEND;TZID=America/Los_Angeles:20261216T170000
 SUMMARY:Pomona: Zoning Administrator
@@ -466,7 +425,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3322&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:irwindale-1290@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261216T180000
 DTEND;TZID=America/Los_Angeles:20261216T200000
 SUMMARY:Irwindale: Planning Commission Meeting
@@ -502,7 +461,7 @@ URL:https://irwindaleca.portal.civicclerk.com/event/1290/files
 END:VEVENT
 BEGIN:VEVENT
 UID:baldwinpark-1627@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Baldwin Park: City Council Regular_FA_HA Meeting
@@ -519,7 +478,7 @@ URL:https://baldwinparkca.portal.civicclerk.com/event/1627/files
 END:VEVENT
 BEGIN:VEVENT
 UID:elmonte-1447@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261217T090000
 DTEND;TZID=America/Los_Angeles:20261217T110000
 SUMMARY:El Monte: December 17\, 2026 Permit Committee
@@ -533,7 +492,7 @@ URL:https://elmonteca.gov/AgendaCenter/ViewFile/Agenda/_12172026-1447
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3134@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261221T190000
 DTEND;TZID=America/Los_Angeles:20261221T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -558,7 +517,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3134&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:rosemead-event_id1406@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261231T161800
 DTEND;TZID=America/Los_Angeles:20261231T181800
 SUMMARY:Rosemead: Traffic Commission Special Meeting
@@ -590,7 +549,7 @@ URL:https://cityofrosemead.granicus.com/AgendaViewer.php?view_id=2&event_i
 END:VEVENT
 BEGIN:VEVENT
 UID:alhambra-1679@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Alhambra: Planning Commission
@@ -628,7 +587,7 @@ URL:https://cityofalhambra.org/AgendaCenter/ViewFile/Agenda/_01042027-1679
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3331@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20270104T190000
 DTEND;TZID=America/Los_Angeles:20270104T210000
 SUMMARY:Pomona: City Council and Housing Authority
@@ -648,7 +607,7 @@ URL:https://pomona.legistar.com/MeetingDetail.aspx?LEGID=3331&GID=660&G=A7
 END:VEVENT
 BEGIN:VEVENT
 UID:templecity-191@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20270105T190000
 DTEND;TZID=America/Los_Angeles:20270105T210000
 SUMMARY:Temple City: City Council Regular Meeting
@@ -664,7 +623,7 @@ URL:https://templecity.us/AgendaCenter/ViewFile/Agenda/_01052027-191
 END:VEVENT
 BEGIN:VEVENT
 UID:pomona-3337@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20270114T180000
 DTEND;TZID=America/Los_Angeles:20270114T200000
 SUMMARY:Pomona: Board of Parking Place Commissioners (VPD)

@@ -24,55 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:westlakevillage-498@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Westlake Village: Development Impact Fees Annual Review - Fiscal Y
- ear 2025-2026 Report (CC1) - Advance
-DESCRIPTION:Topics: Housing & transit-oriented development\, Street safety
-  & redesign\n\n• …pital assets and park land acquisition. • General
-  Government Capital Facilities - government buildings. • Sidewalk and P
- edestrian Safety Facilities - sidewalk construction\, pedestrian path lig
- hting\, and pedestrian hybrid beacons. • Intelligent Transportation Sys
- tem Masterplan - traffic signal controllers\, Advanced Traf…\n\n• 6. 
- The construction or addition of an accessory dwelling unit.\n\n• …an 
- be collected on qualifying projects. Summary of Maximum Allowable Fees pe
- r Square Foot Parks & General Sidewalk & Intelligent Police Parkways Gove
- rnment Pedestrian Transportation Protection Safety System Facilities Resi
- dential Uses (per square foot) Multifamily $16.777 $1.471 $3.886 $0.094 $
- 0.106 Non-Residential Use…\n\nAgenda: https://wlv.org/AgendaCenter/View
- File/Agenda/_12022026-498\nMore: https://peoplesvisionzero.org/urbanist-w
- atch
-LOCATION:
-URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-498
-END:VEVENT
-BEGIN:VEVENT
-UID:westlakevillage-501@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
-DTSTART;TZID=America/Los_Angeles:20261202T183000
-DTEND;TZID=America/Los_Angeles:20261202T203000
-SUMMARY:Westlake Village: City Council (Special Meeting)
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/82426409976 · Meeting
-  ID 824 2640 9976 · Call in (301) 715-8592\n\nTopics: Parking\, Street s
- afety & redesign\n\n• …ADES\, NEW FENCE/GATE\, REVISED PARKING LOT ST
- RIPING\, NEW CONCRETE CURBS\, AND LANDSCAPING FOR A NEW PRIVATE PARKING G
- ARAGE (GRAND PRIX AUTO CLUB) LOCATED AT 31293\, 31283 VIA COLINAS MONTHLY
-  IN-HOUSE DEPARTMENTAL REPORTS: 1. Engineering Department Report 2. Plann
- ing Department Report\n\n• 2. LAKEVIEW CANYON ROAD PEDESTRIAN SAFETY IM
- PROVEMENTS PROJECT - AMENDMENT NO. 1 TO THE PROFESSIONAL SERVICES AGREEME
- NT WITH STANTEC CONSULTING SERVICES - Approve Amendment No. 1 to the Prof
- essional Services Agreement with Stantec Consulting Services for professi
- onal engineering services for the Lakeview Canyon Road Pe…\n\nAgenda: h
- ttps://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501\nMore: https://
- peoplesvisionzero.org/urbanist-watch
-LOCATION:31200 Oak Crest Drive Westlake Village\, CA 91361 / https://us02w
- eb.zoom.us/j/82426409976
-URL:https://wlv.org/AgendaCenter/ViewFile/Agenda/_12022026-501
-END:VEVENT
-BEGIN:VEVENT
 UID:westlakevillage-503@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Westlake Village: City Council Annual Reorganization

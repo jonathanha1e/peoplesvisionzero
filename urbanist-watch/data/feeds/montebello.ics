@@ -23,23 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:montebello-2029@urbanist-watch.peoplesvisionzero.org
-DTSTAMP:20270101T205344Z
-DTSTART;TZID=America/Los_Angeles:20261202T180000
-DTEND;TZID=America/Los_Angeles:20261202T200000
-SUMMARY:Montebello: City Council - Special
-DESCRIPTION:Topics: Street safety & redesign\n\n• 12. AUTHORIZE SUBMITTA
- L OF HIGHWAY SAFETY IMPROVEMENT PROGRAM (HSIP) CYCLE 13 GRANT APPLICATION
-  FOR TRAFFIC SAFETY IMPROVEMENTS AS PART OF OLYMPIC BOULEVARD MULTIMODAL 
- SAFETY IMPROVEMENT PROJECT (CP 905) RECOMMENDATION: It is recommended tha
- t the City Council:\n\n• 1. Authorize the submission of an application 
- to the California Department of Transportation (Caltrans) Highway Safety 
- Improvement Program (HSIP) Cycle 13 for eligible traffic safety improveme
- nt projects within the City of Montebello\; and\n\nAgenda: https://monteb
- elloca.portal.civicclerk.com/event/2029/files\nMore: https://peoplesvisio
- nzero.org/urbanist-watch
-LOCATION:1600 W. Beverly Blvd.\, Montebello
-URL:https://montebelloca.portal.civicclerk.com/event/2029/files
-END:VEVENT
 END:VCALENDAR

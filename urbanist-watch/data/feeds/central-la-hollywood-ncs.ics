@@ -24,35 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nc-hireensncgwilshire1024201783_12022026pdf@urbanist-watch.peoplesvisi
- onzero.org
-DTSTAMP:20270101T205344Z
-DTSTART;TZID=America/Los_Angeles:20261202T183000
-DTEND;TZID=America/Los_Angeles:20261202T203000
-SUMMARY:Greater Wilshire NC: Area 13 - Wilshire Park: John Gresham Committ
- ee Meeting Agenda 정기회의 의제
-DESCRIPTION:Join on Zoom: https://us02web.zoom.us/j/92827811179 · Meeting
-  ID 928 2781 1179 · Call in (669) 900-6833\n\nTopics: Parklets\, outdoor
-  dining & public space\, Street safety & redesign\n\n• …the GWNC's le
- tters on reducing cosmetic pesticide use on City property and on compost 
- and mulch for City street trees. If the committee is interested in pursui
- ng this step\, we will look for specific members to contact designated su
- stainability committee chairs.\n\n• …on Plans – Reports from the ac
- tion plan leads: tree care (MJ Anderson)\; maintenance of parks\, medians
-  and sidewalks (Andy Galan)\; pesticides (Anders Waalen)\; and gas-powere
- d garden equipment\, including distribution of the Board-approved handout
-  at GWNC event tables (Aysie Bowers). Possible assignment of a lead for a
- cce…\n\nAgenda: http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire102
- 4201783_12022026.pdf\nMore: https://peoplesvisionzero.org/urbanist-watch
-LOCATION:419 N. Larchmont Blvd.\, #331\, Los Angeles\, CA 90004 / https://
- us02web.zoom.us/j/92827811179
-URL:http://ens.lacity.org/ensnc/gwilshire/ensncgwilshire1024201783_1202202
- 6.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201871_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -76,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-wnlaensncdowntownla793201873_12082026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261208T183000
 DTEND;TZID=America/Los_Angeles:20261208T203000
 SUMMARY:Downtown Los Angeles NC: VIRTUAL MEETING AGENDA
@@ -100,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-pico_ncensncpico_nc781201885_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:P.I.C.O. NC: Sustainability\, Transportation and Mobility Committe
@@ -123,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201886_12092026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261209T183000
 DTEND;TZID=America/Los_Angeles:20261209T203000
 SUMMARY:Greater Wilshire NC: Patricia Carroll General Board Meeting Agenda
@@ -159,7 +133,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-sncnorthwestlakenc3217201915_12102026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
 SUMMARY:Westlake North NC: AGENDA
@@ -179,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201983_12142026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261214T160000
 DTEND;TZID=America/Los_Angeles:20261214T180000
 SUMMARY:Greater Wilshire NC: Area 12 - Western-Wilton: MJ Anderson Meeting
@@ -197,7 +171,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-hireensncgwilshire1024201956_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261215T173000
 DTEND;TZID=America/Los_Angeles:20261215T193000
 SUMMARY:Greater Wilshire NC: Area 12 - Western-Wilton: MJ Anderson Meeting
@@ -226,7 +200,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nc-censncmidcitywestnc805202013_12152026pdf@urbanist-watch.peoplesvisi
  onzero.org
-DTSTAMP:20270101T205344Z
+DTSTAMP:20270102T074659Z
 DTSTART;TZID=America/Los_Angeles:20261215T183000
 DTEND;TZID=America/Los_Angeles:20261215T203000
 SUMMARY:Mid City West NC: BOARD OF DIRECTORS 200 N. Spring Street
